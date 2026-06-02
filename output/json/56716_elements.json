@@ -1,0 +1,725 @@
+{
+  "id": "56716",
+  "elements": [
+    {
+      "id": 24,
+      "type": "caption",
+      "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        713.991,
+        287.229,
+        756.903
+      ],
+      "linked content id": 25,
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 23,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        404.2,
+        705.5,
+        535.0,
+        757.7
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib-09-23-2015_images/imageFile1.png"
+    },
+    {
+      "id": 25,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        74.5,
+        690.0,
+        537.5,
+        698.05
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib-09-23-2015_images/imageFile2.png"
+    },
+    {
+      "id": 26,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        72.0,
+        667.58,
+        271.031,
+        688.951
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 15.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "DATE: September 23, 2015 FROM: Tim Hill, Deputy Director",
+      "page": 1,
+      "bbox": [
+        72.0,
+        613.116,
+        270.036,
+        656.712
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "Center for Medicaid and CHIP Services",
+      "page": 1,
+      "bbox": [
+        144.0,
+        599.316,
+        335.508,
+        615.084
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 29,
+      "type": "heading",
+      "text": "SUBJECT: Minimum Acceptable Risk Standards for Exchanges (MARS-E) 2.0",
+      "page": 1,
+      "bbox": [
+        72.0,
+        571.476,
+        489.24,
+        587.472
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "This Informational Bulletin is intended to introduce the publication of the MARS-E 2.0 suite of documents which replaces the MARS-E 1.0 document suite, published in August 2012.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        516.516,
+        530.316,
+        546.084
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "The information in the MARS-E document suite addresses the mandates of the Patient Protection and Affordable Care Act of 2010 and the Department of Health and Human Services (HHS) Affordable Care Act Regulations (45 CFR §§155.260 and 155.280), and now applies to all Affordable Care Act Administering Entities (AEs) to include Exchanges or Marketplaces, whether Federal, state, Medicaid Agencies, Children’s Health Insurance Program (CHIP) agencies, state agencies administering the Basic Health Program (BHP), as well as all contractors and subcontractors.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        406.116,
+        539.387,
+        504.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "The purpose of MARS-E is to provide security information aimed to protect and ensure the confidentiality, integrity and availability of Personally Identifiable Information (PII), Protected Health Information (PHI) or Federal Tax Information (FTI) of enrollees of Administering Entities. MARS-E 2.0 is comprised of security updates that respond to the National Institute of Standards and Technology (NIST) updates and the evolving technology and threat space such as mobile and cloud computing, insider threat, applications security, advanced persistent threat, supply chain risks, trustworthiness, assurance and resilience of systems.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        295.716,
+        534.708,
+        394.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 33,
+      "type": "heading",
+      "text": "Applicability to Medicaid/CHIP",
+      "page": 1,
+      "bbox": [
+        72.0,
+        267.876,
+        236.172,
+        283.872
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "The Patient Protection and Affordable Care Act of 2010 (hereafter referred to simply as the “Affordable Care Act”), provides as described in Section 1411(g) of the Affordable Care Act, the confidentiality of applicant information is a primary consideration and applicant information may only be used for the purposes of, and to the extent necessary in, ensuring the efficient operation of the Exchange. HHS has recognized the importance of incorporating security and privacy standards into the Health Insurance Exchange (HIE) program. 45 CFR §155.260 serves as the cornerstone for protecting the privacy and security of PII; it permits the collection, creation, use, and disclosure of PII only for the performance of the functions of Exchanges (per 45 CFR §155.200).",
+      "page": 1,
+      "bbox": [
+        72.0,
+        130.116,
+        539.808,
+        256.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 35,
+      "type": "paragraph",
+      "text": "Section 155.260 (a)(3) requires Exchanges to establish and implement security and privacy standards consistent with the eight Fair Information Practice Principles (FIPP): (1) Individual Access; (2) Correction; (3) Openness and Transparency; (4) Individual Choice; (5) Collection,",
+      "page": 1,
+      "bbox": [
+        72.0,
+        74.916,
+        525.12,
+        118.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "Use and Disclosure Limitations; (6) Data Quality and Integrity; (7) Safeguards; and (8) Accountability. Section 155.260 (e) requires agreements between Exchanges and agencies administering Medicaid, CHIP, or the BHP for the exchange of eligibility information to meet any applicable requirements under §155.260. Medicaid and CHIP downstream entities must comply with any applicable requirements under §155.260.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        650.316,
+        523.656,
+        721.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 38,
+      "type": "heading",
+      "text": "Drivers for MARS-E 2.0 Update",
+      "page": 2,
+      "bbox": [
+        72.0,
+        622.476,
+        237.648,
+        638.472
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "Since publication of MARS-E 1.0 in 2012, several Federal government regulations and documents have been revised, including the following:",
+      "page": 2,
+      "bbox": [
+        72.0,
+        581.316,
+        545.268,
+        610.884
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 40,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.0,
+        383.796,
+        537.96,
+        568.524
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 5,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            539.076,
+            525.948,
+            568.524
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• NIST SP 800-53 Rev4, Security and Privacy Controls for Federal Information Systems and Organizations, April 2013.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            510.636,
+            537.96,
+            540.084
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• NIST SP 800-53A Rev4, Assessing Security and Privacy Controls in Federal Information Systems and Organizations, December 2014.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            454.596,
+            520.2,
+            511.644
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Updates to HHS ACA-related regulations since 2012. 45 CFR § 155.260 Privacy and Security of Personally Identifiable Information was amended in March, 2014 with clarifications on data sharing, and the privacy and security standards to which an Exchange binds non-Exchange entities.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            412.236,
+            530.052,
+            455.604
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• CMS published the Acceptable Risk Safeguards (ARS) 2.0, September 2013. MARS-E 2.0 is consistent with ARS 2.0 as interpreted for the ACA Administering Entity environment.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            383.796,
+            513.12,
+            413.364
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The IRS revised requirements for safeguarding Federal Taxpayer Information (FTI), 2014.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "MARS-E 2.0 Documentation Suite MARS-E 2.0 is a suite of four documents:",
+      "page": 2,
+      "bbox": [
+        72.0,
+        328.596,
+        274.536,
+        371.952
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 44,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.0,
+        76.836,
+        536.868,
+        315.804
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            272.556,
+            507.047,
+            315.804
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Volume I: Harmonized Security and Privacy Framework. This is a high-level introduction of Affordable Care Act Security and Privacy policy and standards as a framework for compliance governance.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            175.116,
+            535.428,
+            259.764
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Volume II: Minimum Acceptable Risk Standards for Exchanges. This volume introduces the concept of a Catalog of Controls; one catalog for security and another for privacy. This volume also has two appendices: 1) Security Controls Selection Table, showing MARS-E V1.0, NIST 800-53 Rev4 Moderate Baseline, ARS 2.0, and MARS-E V2.0 control set; and 2) Mapping of 45 CFR §155.260 to MARS-E Security and Privacy Controls.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            119.076,
+            536.868,
+            162.324
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Volume III: Catalog of Minimum Acceptable Risk Security and Privacy Controls for Exchanges. This volume contains the security and privacy control tables. It also contains the IRS Requirements for Safeguarding FTI in Appendix A.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            76.836,
+            517.56,
+            106.284
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Volume IV: ACA Administering Entity System Security Plan. This is a consolidated volume containing System Security Plan (SSP) Instructions and fill-in the blanks",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "type": "paragraph",
+      "text": "template for SSP Content.",
+      "page": 3,
+      "bbox": [
+        108.0,
+        705.516,
+        233.28,
+        721.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 48,
+      "type": "heading",
+      "text": "MARS-E Update Impact to Medicaid/CHIP",
+      "page": 3,
+      "bbox": [
+        72.0,
+        677.676,
+        296.653,
+        693.672
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 49,
+      "type": "paragraph",
+      "text": "A new catalog of privacy controls has been added to MARS-E 2.0. All Administering Entities will be required to submit documentation of privacy control implementation details as part of their SSP. This now includes Medicaid/CHIP Agencies, as Administering Entities, who must now submit an Affordable Care Act Health Insurance Administering Entity Privacy Impact Assessment (PIA) to CMS. Previously, only state-based Marketplaces had to submit a PIA to CMS.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        595.116,
+        549.0,
+        666.084
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "Introduction of Privacy Controls The following privacy control families are new to MARS-E 2.0:",
+      "page": 3,
+      "bbox": [
+        72.0,
+        539.916,
+        380.736,
+        583.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 51,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        90.0,
+        79.356,
+        537.479,
+        527.124
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 6,
+      "next list id": 54,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            483.876,
+            521.52,
+            527.124
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Authority and Purpose: Ensures that organizations: (i) identify the legal bases that authorize a particular PII collection or activity that impacts privacy; and (ii) specify in their notices the purpose(s) for which PII is collected.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            414.036,
+            507.84,
+            471.084
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Accountability, Audit, and Risk Management: Enhances public confidence through effective controls for governance, monitoring, risk management, and assessment to demonstrate that organizations are complying with applicable privacy protection requirements and minimizing overall privacy risk.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            357.996,
+            525.168,
+            401.244
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Data Quality and Integrity: Enhances public confidence that any PII collected and maintained by organizations is accurate, relevant, timely, and complete for the purpose for which it is to be used, as specified in public notices.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            260.556,
+            532.921,
+            345.204
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Data Minimization and Retention: Helps organizations implement the data minimization and retention requirements to collect, use, and retain only PII that is relevant and necessary for the purpose for which it was originally collected. Organizations retain PII for only as long as necessary to fulfill the purpose(s) specified in public notices and in accordance with a National Archives and Records Administration (NARA)-approved record retention schedule.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            176.796,
+            530.88,
+            247.764
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Individual Participation and Redress: Addresses the need to make individuals active participants in the decision-making process regarding the collection and use of their PII. By providing individuals with access to PII and the ability to have their PII corrected or amended, as appropriate, the controls in this family enhance public confidence in organizational decisions made based on the PII.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            79.356,
+            537.479,
+            164.124
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Security: Supplements the security controls in Appendix F to ensure that technical, physical, and administrative safeguards are in place to protect PII collected or maintained by organizations against loss, unauthorized access, or disclosure, and to ensure that planning and responses to privacy incidents comply with OMB policies and guidance. The controls in this family are implemented in coordination with information security personnel and in accordance with the existing NIST Risk Management Framework.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        90.0,
+        607.236,
+        536.329,
+        706.524
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "previous list id": 51,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            677.076,
+            508.8,
+            706.524
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Transparency: Ensures that organizations provide public notice of their information practices and the privacy impact of their programs and activities.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            607.236,
+            536.329,
+            664.284
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Use Limitation: Ensures that organizations only use PII either as specified in their public notices, in a manner compatible with those specified purposes, or as otherwise permitted by law. Implementation of the controls in this family will ensure that the scope of PII use is limited accordingly.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "type": "paragraph",
+      "text": "For those with access to the Collaborative Application Lifecycle Tool (CALT), a copy of the MARS-E 2.0 close-to-final draft has been made available for states at: https://calt.cms.gov/sf/projects/cms_aca_program_security_privacy/",
+      "page": 4,
+      "bbox": [
+        72.0,
+        552.036,
+        517.488,
+        595.404
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 58,
+      "type": "paragraph",
+      "text": "For questions or more information about MARS-E 2.0 and its application to Medicaid and CHIP agencies in states not operating their own state-based marketplace, please contact Marty Rice, Director Division of State Systems (DSS) at Martin.Rice1@cms.hhs.gov.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        496.836,
+        535.512,
+        540.204
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

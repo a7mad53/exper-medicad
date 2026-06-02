@@ -1,0 +1,2686 @@
+{
+  "id": "57116",
+  "elements": [
+    {
+      "id": 23,
+      "type": "caption",
+      "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        713.994,
+        291.851,
+        756.96
+      ],
+      "linked content id": 24,
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 25,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        404.2,
+        705.5,
+        535.0,
+        757.7
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib073117_images/imageFile1.png"
+    },
+    {
+      "id": 24,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        74.5,
+        689.65,
+        537.5,
+        697.7
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib073117_images/imageFile2.png"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "CMCS Informational Bulletin DATE: FROM:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        599.184,
+        221.472,
+        674.544
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "July 31, 2017",
+      "page": 1,
+      "bbox": [
+        144.0,
+        630.996,
+        206.844,
+        647.16
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "Brian Neale, Director Center for Medicaid and CHIP Services",
+      "page": 1,
+      "bbox": [
+        144.0,
+        585.636,
+        335.495,
+        615.6
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 29,
+      "type": "heading",
+      "text": "SUBJECT: Medical Loss Ratio (MLR) Credibility Adjustments",
+      "page": 1,
+      "bbox": [
+        72.0,
+        557.544,
+        408.95,
+        574.152
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "The Centers for Medicare & Medicaid Services’ (CMS) Medicaid managed care final rule1 adopted standards for the calculation and reporting of a medical loss ratio (MLR) applicable to Medicaid and CHIP managed care contracts, including contracts with managed care organizations (MCOs), prepaid inpatient health plans (PIHPs), and prepaid ambulatory health plans (PAHPs). In Medicaid managed care contracts that start on or after July 1, 2017, states must include requirements for managed care plans to calculate and report an MLR and related underlying data as described in 42 CFR 438.8(k). CHIP also adopts the Medicaid requirements for calculating and reporting MLRs in 42 CFR 438.8 for CHIP managed care contracts at 42 CFR 457.1203(c) through (f); however, the CHIP requirements go into effect for CHIP managed care contracts as of the state fiscal year beginning on or after July 1, 2018. Medicaid and CHIP managed care plans2 must submit an MLR report to the state in a timeframe and manner determined by the state, which must be within 12 months of the end of the MLR reporting year.3",
+      "page": 1,
+      "bbox": [
+        72.0,
+        378.396,
+        536.16,
+        546.802
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "Included in the MLR standards is a credibility adjustment, described in 42 CFR 438.8(h). The regulations require CMS to publish the credibility adjustment annually, based on the methodology in §438.8(h)(4). The purpose of this Information Bulletin is to publish the credibility adjustment for rating periods beginning July 1, 2017 or later.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        309.156,
+        525.288,
+        366.72
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "Overview of Credibility Adjustments As discussed in the Medicaid and CHIP managed care proposed4 and final rules, a managed care plan’s actual MLR is dependent on the accuracy of the actuary’s assumptions (for example, the characteristics and health status of the enrollees, the intensity and frequency with which its",
+      "page": 1,
+      "bbox": [
+        72.0,
+        240.036,
+        536.446,
+        297.552
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 36,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        71.991,
+        59.157,
+        536.419,
+        216.24
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            173.037,
+            531.986,
+            216.24
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1 Medicaid and Children’s Health Insurance Program (CHIP) Programs; Medicaid Managed Care, CHIP Delivered in Managed Care, and Revisions Related to Third Party Liability; Final Rule, 81 Fed. Reg. 27498 (May 6, 2016); available at: https://www.federalregister.gov/documents/2016/05/06/2016-09581/medicaid-and-childrens-health-insurance-program-chipprograms-medicaid-managed-care-chip-delivered.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            152.277,
+            517.897,
+            174.84
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2 For CHIP managed care plans only, 42 CFR 457.1203(e) requires that the description of the reports received from MCOs, PIHPs, and PAHPs under 42 CFR 438.8(k) will be submitted independently, and not with the actuarial certification.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            71.991,
+            100.545,
+            533.895,
+            154.077
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "3 This is different than the requirement that capitation rates must be developed in such a way that the MCO, PIHP, or PAHP would reasonably achieve an MLR of at least 85 percent as described in §438.4(b)(9). That provision is applicable for managed care contract rating periods that begin on or after July 1, 2019. Information from the MLR reports provided by managed care plans before states are required to set managed care capitation rates to meet targeted MLR thresholds will be useful for purposes of rate setting.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            59.157,
+            536.419,
+            102.36
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "4 Medicaid and Children’s Health Insurance Program (CHIP) Programs; Medicaid Managed Care, CHIP Delivered in Managed Care, Medicaid and CHIP Comprehensive Quality Strategies, and Revisions Related to Third Party Liability; Notice of Proposed Rule Making, 80 Fed. Reg. 31098 (June 1, 2015); available at: https://www.federalregister.gov/documents/2015/06/01/201512965/medicaid-and-childrens-health-insurance-program-chip-programs-medicaid-managed-care-chip-delivered.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "enrollees will use health care services, and unit cost). All things being equal, it is more likely that the assumptions made by the actuary will be more accurate when a plan insures a larger number of enrollees rather than a smaller number. Similarly, differences between the assumptions and actual experience will likely be smaller when a managed care plan covers more enrollees. Even though the state or the managed care plan estimated in good faith that the combination of the capitation payments and claims would produce an MLR that meets a specific standard (for example, 85 percent), a smaller managed care plan’s reported MLR is more likely to vary, and vary more widely, around a targeted standard, due to the disproportionate effect random variations can have on smaller managed care plans. Random variations are less likely to have such large effects on managed care plans with more enrollees.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        575.916,
+        536.4,
+        716.28
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "In alignment with MLR requirements for health plans operating in the private market and Medicare Advantage, the Medicaid and CHIP managed care rule provides a credibility adjustment to account for the potential variation in smaller managed care plans. As defined in 42 CFR 438.8(b), the credibility adjustment is used to account for random statistical variation related to the number of enrollees in a managed care plan. The credibility adjustment categorizes managed care plans into three groups:",
+      "page": 2,
+      "bbox": [
+        72.0,
+        479.196,
+        539.867,
+        564.24
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 44,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        95.76,
+        202.116,
+        538.922,
+        466.752
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            95.76,
+            367.716,
+            522.876,
+            466.752
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Fully-credible: Managed care plans with sufficient claims experience, measured in terms of member months, to calculate an MLR with a minimal chance that the difference between the actual and target MLR is not statistically significant. In other words, for managed care plans in this group, it is highly likely that the difference between the actual and target MLR is statistically significant and not due to random variation. Such managed care plans will not receive a credibility adjustment for their MLRs.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            95.76,
+            264.276,
+            538.922,
+            363.312
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Partially-credible: Managed care plans with sufficient claims experience, measured in terms of member months, to calculate an MLR with a reasonable chance that the difference between the actual and target medical loss ratios is statistically significant. In other words, for managed care plans in this group, it is somewhat likely that the difference between the actual and target MLR is statistically significant but such difference could, at least in part, be due to random variation. Such managed care plans will receive a partial credibility adjustment to their calculated MLRs.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            95.76,
+            202.116,
+            535.92,
+            259.872
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Non-credible: Managed care plans with insufficient claims experience, measured in terms of member months, to calculate a reliable MLR. Such plans will not be measured against the MLR standard; managed care plans in this group are presumed to meet or exceed the target MLR standard.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "Methodology The CMS Office of the Actuary (OACT) calculated:",
+      "page": 2,
+      "bbox": [
+        72.0,
+        168.636,
+        323.615,
+        198.432
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 47,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        93.6,
+        70.956,
+        522.876,
+        156.0
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            93.6,
+            126.156,
+            521.64,
+            156.0
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The minimum number of member months for a managed care plans’ MLR to be fully credible;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            93.6,
+            91.716,
+            522.876,
+            121.56
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The maximum number of member months for a managed care plans’ MLR to be noncredible; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            93.6,
+            70.956,
+            497.76,
+            87.12
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The number of member months for several partial credibility adjustment factors.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "type": "paragraph",
+      "text": "These credibility adjustment factors were developed for two types of Medicaid and CHIP managed care plans that may operate in each state: 1) all managed care plans that provide health care services, except managed care plans that only provide long-term services and supports (referenced as “Standard Plans”); and 2) managed care plans that only provide long-term services and supports. The credibility adjustment factors for both types of plans are shown in Table 1 below. The majority of plans will use the “Standard Plans” credibility adjustment factors, including MCOs that cover long-term services and supports in addition to other services. The only exception will be plans that cover only long-term services and supports and no other services; such plans will use the “LTSS Only Plans” credibility adjustment factors.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        589.716,
+        536.88,
+        716.28
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "Table 1: Credibility Adjustment for Medicaid and CHIP Managed Care Plans with Rating Periods Beginning July 1, 2017 or Later",
+      "page": 3,
+      "bbox": [
+        76.08,
+        533.784,
+        535.789,
+        577.992
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 51,
+      "type": "table",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        295.2,
+        526.56,
+        495.36
+      ],
+      "pdfua_tag": "Table",
+      "level": "3",
+      "number of rows": 11,
+      "number of columns": 4,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                73.44,
+                439.44,
+                195.48,
+                494.64
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 3,
+                  "bounding box": [
+                    81.12,
+                    452.304,
+                    186.408,
+                    496.512
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Standard Plans Member Months in MLR reporting year"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                195.48,
+                439.44,
+                309.6,
+                494.64
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 3,
+                  "bounding box": [
+                    212.64,
+                    452.304,
+                    291.708,
+                    496.512
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Standard Plans Credibility Adjustment"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                309.6,
+                439.44,
+                423.96,
+                494.64
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "page number": 3,
+                  "bounding box": [
+                    316.92,
+                    438.504,
+                    416.232,
+                    496.512
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "LTSS Only Plans Member Months in MLR reporting year"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                423.96,
+                439.44,
+                525.12,
+                494.64
+              ],
+              "row number": 1,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 15,
+                  "page number": 3,
+                  "bounding box": [
+                    430.2,
+                    452.304,
+                    518.988,
+                    496.512
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "LTSS Only Plans Credibility Adjustment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                73.44,
+                425.16,
+                195.48,
+                439.44
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 18,
+                  "page number": 3,
+                  "bounding box": [
+                    117.0,
+                    424.716,
+                    150.72,
+                    440.88
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "<5,400"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                195.48,
+                425.16,
+                309.6,
+                439.44
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 19,
+                  "page number": 3,
+                  "bounding box": [
+                    220.56,
+                    424.716,
+                    283.848,
+                    440.88
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Non-credible"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                309.6,
+                425.16,
+                423.96,
+                439.44
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 20,
+                  "page number": 3,
+                  "bounding box": [
+                    354.24,
+                    424.716,
+                    378.96,
+                    440.88
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "<630"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                423.96,
+                425.16,
+                525.12,
+                439.44
+              ],
+              "row number": 2,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 21,
+                  "page number": 3,
+                  "bounding box": [
+                    442.92,
+                    424.716,
+                    506.208,
+                    440.88
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Non-credible"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                73.44,
+                410.88,
+                195.48,
+                425.16
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 22,
+                  "page number": 3,
+                  "bounding box": [
+                    120.36,
+                    410.436,
+                    147.36,
+                    426.6
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "5,400"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                195.48,
+                410.88,
+                309.6,
+                425.16
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 23,
+                  "page number": 3,
+                  "bounding box": [
+                    239.76,
+                    410.436,
+                    264.756,
+                    426.6
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "8.4%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                309.6,
+                410.88,
+                423.96,
+                425.16
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 24,
+                  "page number": 3,
+                  "bounding box": [
+                    357.6,
+                    410.436,
+                    375.6,
+                    426.6
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "630"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                423.96,
+                410.88,
+                525.12,
+                425.16
+              ],
+              "row number": 3,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 25,
+                  "page number": 3,
+                  "bounding box": [
+                    462.12,
+                    410.436,
+                    487.116,
+                    426.6
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "8.4%"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                73.44,
+                396.6,
+                195.48,
+                410.88
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 26,
+                  "page number": 3,
+                  "bounding box": [
+                    117.36,
+                    396.156,
+                    150.36,
+                    412.32
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "12,000"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                195.48,
+                396.6,
+                309.6,
+                410.88
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 27,
+                  "page number": 3,
+                  "bounding box": [
+                    239.76,
+                    396.156,
+                    264.756,
+                    412.32
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "5.7%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                309.6,
+                396.6,
+                423.96,
+                410.88
+              ],
+              "row number": 4,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 28,
+                  "page number": 3,
+                  "bounding box": [
+                    353.04,
+                    396.156,
+                    380.04,
+                    412.32
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "1,000"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                423.96,
+                396.6,
+                525.12,
+                410.88
+              ],
+              "row number": 4,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 29,
+                  "page number": 3,
+                  "bounding box": [
+                    462.12,
+                    396.156,
+                    487.116,
+                    412.32
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "6.7%"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                73.44,
+                382.32,
+                195.48,
+                396.6
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 30,
+                  "page number": 3,
+                  "bounding box": [
+                    117.36,
+                    381.876,
+                    150.36,
+                    398.04
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "24,000"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                195.48,
+                382.32,
+                309.6,
+                396.6
+              ],
+              "row number": 5,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 31,
+                  "page number": 3,
+                  "bounding box": [
+                    239.76,
+                    381.876,
+                    264.756,
+                    398.04
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "4.0%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                309.6,
+                382.32,
+                423.96,
+                396.6
+              ],
+              "row number": 5,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 32,
+                  "page number": 3,
+                  "bounding box": [
+                    353.04,
+                    381.876,
+                    380.04,
+                    398.04
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "2,000"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                423.96,
+                382.32,
+                525.12,
+                396.6
+              ],
+              "row number": 5,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 33,
+                  "page number": 3,
+                  "bounding box": [
+                    462.12,
+                    381.876,
+                    487.116,
+                    398.04
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "4.7%"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 6,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                73.44,
+                368.04,
+                195.48,
+                382.32
+              ],
+              "row number": 6,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 34,
+                  "page number": 3,
+                  "bounding box": [
+                    117.36,
+                    367.596,
+                    150.36,
+                    383.76
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "48,000"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                195.48,
+                368.04,
+                309.6,
+                382.32
+              ],
+              "row number": 6,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 35,
+                  "page number": 3,
+                  "bounding box": [
+                    239.76,
+                    367.596,
+                    264.756,
+                    383.76
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "2.9%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                309.6,
+                368.04,
+                423.96,
+                382.32
+              ],
+              "row number": 6,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 36,
+                  "page number": 3,
+                  "bounding box": [
+                    353.04,
+                    367.596,
+                    380.04,
+                    383.76
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "4,000"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                423.96,
+                368.04,
+                525.12,
+                382.32
+              ],
+              "row number": 6,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 37,
+                  "page number": 3,
+                  "bounding box": [
+                    462.12,
+                    367.596,
+                    487.116,
+                    383.76
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "3.4%"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 7,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                73.44,
+                353.64,
+                195.48,
+                368.04
+              ],
+              "row number": 7,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 38,
+                  "page number": 3,
+                  "bounding box": [
+                    117.36,
+                    353.196,
+                    150.36,
+                    369.36
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "96,000"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                195.48,
+                353.64,
+                309.6,
+                368.04
+              ],
+              "row number": 7,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 39,
+                  "page number": 3,
+                  "bounding box": [
+                    239.76,
+                    353.196,
+                    264.756,
+                    369.36
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "2.0%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                309.6,
+                353.64,
+                423.96,
+                368.04
+              ],
+              "row number": 7,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 40,
+                  "page number": 3,
+                  "bounding box": [
+                    353.04,
+                    353.196,
+                    380.04,
+                    369.36
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "8,000"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                423.96,
+                353.64,
+                525.12,
+                368.04
+              ],
+              "row number": 7,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 41,
+                  "page number": 3,
+                  "bounding box": [
+                    462.12,
+                    353.196,
+                    487.116,
+                    369.36
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "2.4%"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 8,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                73.44,
+                339.36,
+                195.48,
+                353.64
+              ],
+              "row number": 8,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 42,
+                  "page number": 3,
+                  "bounding box": [
+                    114.36,
+                    338.916,
+                    153.36,
+                    355.08
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "192,000"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                195.48,
+                339.36,
+                309.6,
+                353.64
+              ],
+              "row number": 8,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 43,
+                  "page number": 3,
+                  "bounding box": [
+                    239.76,
+                    338.916,
+                    264.756,
+                    355.08
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "1.5%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                309.6,
+                339.36,
+                423.96,
+                353.64
+              ],
+              "row number": 8,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 44,
+                  "page number": 3,
+                  "bounding box": [
+                    350.04,
+                    338.916,
+                    383.04,
+                    355.08
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "16,000"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                423.96,
+                339.36,
+                525.12,
+                353.64
+              ],
+              "row number": 8,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 45,
+                  "page number": 3,
+                  "bounding box": [
+                    462.12,
+                    338.916,
+                    487.116,
+                    355.08
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "1.7%"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 9,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                73.44,
+                325.08,
+                195.48,
+                339.36
+              ],
+              "row number": 9,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 46,
+                  "page number": 3,
+                  "bounding box": [
+                    114.36,
+                    324.636,
+                    153.36,
+                    340.8
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "380,000"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                195.48,
+                325.08,
+                309.6,
+                339.36
+              ],
+              "row number": 9,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 47,
+                  "page number": 3,
+                  "bounding box": [
+                    239.76,
+                    324.636,
+                    264.756,
+                    340.8
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "1.0%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                309.6,
+                325.08,
+                423.96,
+                339.36
+              ],
+              "row number": 9,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 48,
+                  "page number": 3,
+                  "bounding box": [
+                    350.04,
+                    324.636,
+                    383.04,
+                    340.8
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "32,000"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                423.96,
+                325.08,
+                525.12,
+                339.36
+              ],
+              "row number": 9,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 49,
+                  "page number": 3,
+                  "bounding box": [
+                    462.12,
+                    324.636,
+                    487.116,
+                    340.8
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "1.2%"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 10,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                73.44,
+                310.8,
+                195.48,
+                325.08
+              ],
+              "row number": 10,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 50,
+                  "page number": 3,
+                  "bounding box": [
+                    111.0,
+                    310.356,
+                    156.72,
+                    326.52
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": ">380,000"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                195.48,
+                310.8,
+                309.6,
+                325.08
+              ],
+              "row number": 10,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 51,
+                  "page number": 3,
+                  "bounding box": [
+                    218.76,
+                    310.356,
+                    285.648,
+                    326.52
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Fully credible"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                309.6,
+                310.8,
+                423.96,
+                325.08
+              ],
+              "row number": 10,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 52,
+                  "page number": 3,
+                  "bounding box": [
+                    350.04,
+                    310.356,
+                    383.04,
+                    326.52
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "45,000"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                423.96,
+                310.8,
+                525.12,
+                325.08
+              ],
+              "row number": 10,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 53,
+                  "page number": 3,
+                  "bounding box": [
+                    462.12,
+                    310.356,
+                    487.116,
+                    326.52
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "1.0%"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 11,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                73.44,
+                296.64,
+                195.48,
+                310.8
+              ],
+              "row number": 11,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                195.48,
+                296.64,
+                309.6,
+                310.8
+              ],
+              "row number": 11,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                309.6,
+                296.64,
+                423.96,
+                310.8
+              ],
+              "row number": 11,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 54,
+                  "page number": 3,
+                  "bounding box": [
+                    346.68,
+                    296.076,
+                    386.4,
+                    312.24
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": ">45,000"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                423.96,
+                296.64,
+                525.12,
+                310.8
+              ],
+              "row number": 11,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 55,
+                  "page number": 3,
+                  "bounding box": [
+                    441.12,
+                    296.076,
+                    508.008,
+                    312.24
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Fully credible"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "type": "caption",
+      "text": "The following steps describe the methodology that each managed care plan, separately for each state, shall follow to determine the applicable MLR credibility adjustment factor.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        252.636,
+        529.798,
+        282.48
+      ],
+      "linked content id": 51,
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 53,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        85.836,
+        534.6,
+        240.792
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            196.956,
+            534.6,
+            240.792
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1. The managed care plan shall calculate the number of member months for the MLR reporting year. This shall equal the number of member months calculated and reported pursuant to §438.8(k)(1)(xiii).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            127.476,
+            525.576,
+            185.112
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2. Determine which set of credibility adjustment factors in Table 1 should be used – the “Standard Plans” or the “LTSS Only Plans.” If the managed care plan only provides longterm services and supports (LTSS), then use the “LTSS Only Plans” credibility adjustment factors. Otherwise, the “Standard” table must be used.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            85.836,
+            519.841,
+            115.872
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "3. Using the correct credibility adjustment factors, determine where the plan’s enrollment in terms of member months falls in Table 1.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        81.0,
+        505.956,
+        538.2,
+        716.352
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "english letters",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            81.0,
+            644.916,
+            538.2,
+            716.352
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "a. If the number of member months is less than the number of member months corresponding to “Non-credible” in Table 1, no adjustment to the MLR calculation shall be made, and the MLR calculation shall be determined not credible. (Reminder: Such plans will not be measured against the MLR standard; managed care plans in this group are presumed to meet or exceed the target MLR standard.)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            81.0,
+            575.436,
+            529.536,
+            633.072
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "b. If the number of member months is more than the number of member months corresponding to “Fully credible” in Table 1, no adjustment to the MLR calculation shall be made, and the MLR calculation shall be determined fully credible. The MLR reported may be compared to the MLR standard.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            81.0,
+            505.956,
+            534.6,
+            563.592
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "c. If the number of member months is between the number of member months corresponding to “Non-credible” or “Fully credible” in Table 1, the managed care plan shall calculate a partial credibility adjustment. The partial credibility adjustment shall be calculated as follows:",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "type": "image",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        159.6,
+        471.221,
+        452.4,
+        506.621
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib073117_images/imageFile3.png"
+    },
+    {
+      "id": 56,
+      "type": "paragraph",
+      "text": "Where: MM is the number of member-months for a specific managed care plan. This is the number of member months calculated in step 1.",
+      "page": 4,
+      "bbox": [
+        126.0,
+        428.556,
+        526.908,
+        472.32
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 57,
+      "type": "paragraph",
+      "text": "𝑀𝑀𝑀𝑀𝑎𝑎 is the number of member months where MM is rounded down to the nearest “Annual Member Months” number in Table 1.",
+      "page": 4,
+      "bbox": [
+        144.0,
+        386.916,
+        536.976,
+        416.76
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 58,
+      "type": "paragraph",
+      "text": "𝑀𝑀𝑀𝑀𝑏𝑏 is the number of member months where MM is rounded up to the nearest “Annual Member Months” number in Table 1.",
+      "page": 4,
+      "bbox": [
+        144.0,
+        345.156,
+        522.096,
+        375.12
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 59,
+      "type": "paragraph",
+      "text": "𝐶𝐶𝐶𝐶𝑎𝑎 and 𝐶𝐶𝐶𝐶𝑏𝑏 are the credibility adjustment factors found in the applicable table for 𝑀𝑀𝑀𝑀𝑎𝑎 and 𝑀𝑀𝑀𝑀𝑏𝑏, respectively.",
+      "page": 4,
+      "bbox": [
+        144.0,
+        302.547,
+        527.088,
+        333.36
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 60,
+      "type": "paragraph",
+      "text": "Round the credibility adjustment factor to the nearest tenth. This credibility adjustment factor shall be added to the plan’s calculated MLR.",
+      "page": 4,
+      "bbox": [
+        130.56,
+        261.396,
+        495.84,
+        291.24
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 61,
+      "type": "paragraph",
+      "text": "Examples",
+      "page": 4,
+      "bbox": [
+        72.0,
+        228.504,
+        121.908,
+        245.112
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 63,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        72.0,
+        201.156,
+        129.036,
+        217.224
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            201.156,
+            129.036,
+            217.224
+          ],
+          "font": "TimesNewRomanPS-BoldItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Example 1:",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        72.0,
+        173.796,
+        506.52,
+        203.76
+      ],
+      "pdfua_tag": "L",
+      "level": "5",
+      "numbering style": "english letters",
+      "number of list items": 1,
+      "next list id": 72,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            173.796,
+            506.52,
+            203.76
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "In State A, a managed care plan only provides long-term services and supports, and has calculated an MLR of 81.1 percent prior to any credibility adjustment. The plan has 1,475",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        72.0,
+        159.996,
+        333.241,
+        176.16
+      ],
+      "pdfua_tag": "L",
+      "level": "6",
+      "numbering style": "english letters",
+      "number of list items": 1,
+      "next list id": 15,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            159.996,
+            333.241,
+            176.16
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "member months in the MLR reporting year in State A.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        72.0,
+        132.396,
+        497.856,
+        148.56
+      ],
+      "pdfua_tag": "L",
+      "level": "7",
+      "numbering style": "english letters",
+      "number of list items": 1,
+      "next list id": 16,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            132.396,
+            497.856,
+            148.56
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "The credibility adjustment is calculated as follows for this managed care plan in State A:",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "type": "paragraph",
+      "text": "The “LTSS Only Plans” factors in Table 1 show the credibility adjustment for a plan with 1,000 member months is 6.7 percent and the credibility adjustment for a plan with 2,000 member months is 4.7 percent. The credibility adjustment is calculated as follows:",
+      "page": 4,
+      "bbox": [
+        72.0,
+        77.196,
+        532.68,
+        120.96
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 76,
+      "type": "image",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        143.1,
+        687.004,
+        468.9,
+        714.604
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib073117_images/imageFile4.png"
+    },
+    {
+      "id": 70,
+      "type": "paragraph",
+      "text": "The final MLR including the credibility adjustment is 81.1% + 5.8% = 86.9%.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        658.716,
+        448.08,
+        674.88
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 71,
+      "type": "heading",
+      "text": "Example 2:",
+      "page": 5,
+      "bbox": [
+        72.0,
+        630.876,
+        129.036,
+        646.944
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 72,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        72.0,
+        603.516,
+        521.76,
+        633.48
+      ],
+      "pdfua_tag": "L",
+      "level": "5",
+      "numbering style": "english letters",
+      "number of list items": 1,
+      "previous list id": 64,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            603.516,
+            521.76,
+            633.48
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "In State B, a managed care plan provides behavioral health services only and has a calculated MLR of 81.1 percent prior to any credibility adjustment. The managed care plan has 100,000",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 15,
+              "level": "6",
+              "page number": 5,
+              "bounding box": [
+                72.0,
+                589.716,
+                332.521,
+                605.88
+              ],
+              "numbering style": "english letters",
+              "number of list items": 1,
+              "previous list id": 65,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 5,
+                  "bounding box": [
+                    72.0,
+                    589.716,
+                    332.521,
+                    605.88
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "member months in the MLR reporting year in State B.",
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 16,
+              "level": "7",
+              "page number": 5,
+              "bounding box": [
+                72.0,
+                160.716,
+                497.856,
+                578.28
+              ],
+              "numbering style": "english letters",
+              "number of list items": 3,
+              "previous list id": 66,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 5,
+                  "bounding box": [
+                    72.0,
+                    562.116,
+                    497.136,
+                    578.28
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "The credibility adjustment is calculated as follows for this managed care plan in State B:",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 11,
+                      "page number": 5,
+                      "bounding box": [
+                        72.0,
+                        506.916,
+                        526.56,
+                        550.68
+                      ],
+                      "font": "TimesNewRomanPSMT",
+                      "font size": 12.0,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "The “Standard Plans” factors in Table 1 show the credibility adjustment for a plan with 96,000 member months is 2.0 percent and the credibility adjustment for a plan with 192,000 member months is 1.5 percent. The credibility adjustment is calculated as follows:"
+                    },
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 12,
+                      "page number": 5,
+                      "bounding box": [
+                        72.0,
+                        353.916,
+                        524.996,
+                        452.88
+                      ],
+                      "font": "TimesNewRomanPSMT",
+                      "font size": 12.0,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "The final MLR including the credibility adjustment is 81.1% + 2.0% = 83.1%. Example 3: In State C, a managed care plan provides comprehensive services (for example, acute care and long term services and supports) and has a calculated MLR of 81.1 percent prior to any credibility adjustment. The managed care plan has 400,000 member months in the MLR reporting year in State C."
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 5,
+                  "bounding box": [
+                    72.0,
+                    326.316,
+                    497.256,
+                    342.48
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "The credibility adjustment is calculated as follows for this managed care plan in State C:",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 13,
+                      "page number": 5,
+                      "bounding box": [
+                        72.0,
+                        284.916,
+                        535.56,
+                        314.88
+                      ],
+                      "font": "TimesNewRomanPSMT",
+                      "font size": 12.0,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "The “Standard Plans” factors in Table 1 show the plan’s MLR is determined to be fully credible, because 400,000 > 380,000. No credibility adjustment is added to the MLR."
+                    },
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 14,
+                      "page number": 5,
+                      "bounding box": [
+                        72.0,
+                        188.316,
+                        525.396,
+                        273.48
+                      ],
+                      "font": "TimesNewRomanPSMT",
+                      "font size": 12.0,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "The final MLR is 81.1%. Example 4: In State D, a managed care plan provides targeted case management services, and has a calculated MLR of 81.1 percent prior to any credibility adjustment. The plan has 400 member months in the MLR reporting year in State D."
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 5,
+                  "bounding box": [
+                    72.0,
+                    160.716,
+                    497.856,
+                    176.88
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "The credibility adjustment is calculated as follows for this managed care plan in State D:",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "type": "image",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        151.2,
+        465.02,
+        496.8,
+        493.82
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib073117_images/imageFile5.png"
+    },
+    {
+      "id": 73,
+      "type": "paragraph",
+      "text": "The “Standard Plans” factors in Table 1 show the plan’s MLR is determined to be non-credible, because 400 < 5,400. This plan will not be measured against the MLR standard; it is presumed to meet or exceed the MLR calculation standard in the regulation.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        105.516,
+        531.96,
+        149.28
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 74,
+      "type": "heading",
+      "text": "Technical Assistance",
+      "page": 5,
+      "bbox": [
+        72.0,
+        72.864,
+        178.368,
+        89.472
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 80,
+      "type": "paragraph",
+      "text": "If you have questions or would like to request technical assistance related to credibility adjustments with respect to the MLR standards applicable to Medicaid and CHIP managed care contracts, please send an email to ManagedCareRule@cms.hhs.gov. We look forward to continuing our partnership to deliver on our shared goals of providing high quality, sustainable health care to those who need it most.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        644.916,
+        530.808,
+        716.28
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

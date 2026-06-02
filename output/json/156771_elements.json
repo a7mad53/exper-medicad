@@ -1,0 +1,937 @@
+{
+  "id": "156771",
+  "elements": [
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        71.991,
+        673.906,
+        283.955,
+        719.55
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 16,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        421.75,
+        665.2,
+        562.95,
+        719.45
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib12122023_images/imageFile1.png"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "CENTERS FOR MEDICARE & MEDICAID SERVICES",
+      "page": 1,
+      "bbox": [
+        443.71,
+        672.033,
+        555.221,
+        678.059
+      ],
+      "pdfua_tag": "P",
+      "font": "Times-Roman",
+      "font size": 5.4,
+      "text color": "[0.165, 0.326, 0.569]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "CENTER FOR MEDICAID & CHIP SERVICES",
+      "page": 1,
+      "bbox": [
+        435.05,
+        663.885,
+        563.131,
+        671.264
+      ],
+      "pdfua_tag": "P",
+      "font": "Times-Bold",
+      "font size": 6.4,
+      "text color": "[0.059, 0.255, 0.541]"
+    },
+    {
+      "id": 17,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        72.0,
+        592.232,
+        271.021,
+        609.906
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 15.96,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "DATE: December 12, 2023 FROM: Daniel Tsai",
+      "page": 1,
+      "bbox": [
+        72.0,
+        537.044,
+        238.2,
+        577.933
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "Deputy Administrator and Director Center for Medicaid and CHIP Services",
+      "page": 1,
+      "bbox": [
+        144.0,
+        509.444,
+        335.508,
+        536.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "SUBJECT: Development and Maintenance of Direct Support Worker Registries: Benefits of",
+      "page": 1,
+      "bbox": [
+        72.0,
+        481.844,
+        530.916,
+        495.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "Utilization and Enhanced Federal Funding Availability",
+      "page": 1,
+      "bbox": [
+        144.0,
+        468.044,
+        408.36,
+        481.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "The Center for Medicaid and CHIP Services (CMCS) is issuing this Informational Bulletin to remind states and stakeholders that the use of worker management platforms, often called registries, is an important strategy for ensuring that individuals receiving Medicaid-covered home and community-based services (HCBS) have awareness of and access to qualified workers who deliver services. Importantly, the use of these registries does not require CMCS approval.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        385.844,
+        536.387,
+        454.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 23,
+      "type": "paragraph",
+      "text": "Even before the COVID-19 public health emergency (PHE), CMCS was aware of a national shortage in the direct support workforce (DSW), and the PHE has exacerbated this crisis.1 This Informational Bulletin is part of a series of steps CMCS is taking to maximize beneficiary access to Medicaid services they need, recognizing the critical role direct support workers have in delivering HCBS.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        303.044,
+        537.468,
+        371.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "Background Worker registries can serve as a critical bridge between individuals needing services, and individuals qualified and available to provide those services. Registries can be used for personal care and other HCBS, provided under traditional agency-delivered models and in self-directed delivery models. The types of workers included on a registry can vary according to state preference and can include position titles such as home care worker, home care attendant, home health aide, personal care attendant, direct support worker, direct care worker, direct support professional, and others.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        178.844,
+        533.016,
+        288.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "As CMCS first discussed in 2016,2 only workers who have attained the state’s minimum requirements for education or training should be included on a registry. This ensures that a worker selected off the registry is qualified to provide Medicaid-covered HCBS immediately.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        123.644,
+        521.28,
+        165.565
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 26,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        71.997,
+        72.006,
+        533.645,
+        106.454
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "next list id": 40,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            71.997,
+            83.522,
+            533.645,
+            106.454
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "1 National Core Indicators®Intellectual and Developmental Disabilities 2021 State of the Workforce Survey Report https://idd.nationalcoreindicators.org/wp-content/uploads/2023/02/2021StateoftheWorkforceReport_FINAL.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            72.006,
+            389.107,
+            83.414
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "2 https://www.medicaid.gov/federal-policy-guidance/downloads/cib080316.pdf",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "States should also determine and be transparent about reasons that would exclude a worker from being reflected on the registry. For example, state laws could prohibit individuals with certain criminal histories from inclusion. CMCS continues to advise states to balance these safety concerns with the ability of beneficiaries to choose a qualified service provider.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        664.844,
+        534.456,
+        719.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "To ensure maximum worker buy-in, states should educate workers about the mandatory or voluntary nature of participation on the registry, along with the scope of information the state requires for both internal use and public reflection. Likewise, it is important to educate beneficiaries about how the registry is to be used under the relevant service delivery mechanisms to ensure maximum utility. Worker registries may also be used in the delivery of services across multiple Medicaid state plan and waiver authorities. Programmatically, the use of registries does not require CMCS approval.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        554.444,
+        538.189,
+        650.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "Implementation of registries can support the following functions:",
+      "page": 2,
+      "bbox": [
+        72.0,
+        526.844,
+        384.936,
+        540.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 32,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.0,
+        303.524,
+        532.92,
+        513.064
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            470.804,
+            532.92,
+            513.064
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Helping beneficiaries identify and employ qualified workers who meet their needs, including the operation of a robust electronic matching system that provides information about worker skills and background.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            359.564,
+            530.352,
+            457.024
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Facilitating recruitment and retention of workers in the Medicaid program to ensure an adequate supply of workers, including activities such as screening workers and facilitating the participation of both family members and non-family members in HCBS programs, as well as providing access to training and other benefits. Examples of training can include requirements for professional certification and specialized experience in delivering services to populations such as individuals with dementia and complex behavioral conditions.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            303.524,
+            527.076,
+            345.784
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Supporting state oversight activities related to program integrity, monitoring access to and quality of care for beneficiaries who receive services, and maintaining a system for communication with workers.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "type": "paragraph",
+      "text": "Registries often take different forms in different states. Variation among states may reflect differences in, for example, states’ Medicaid HCBS programs, their oversight approach for the workforce, the use of a third party, or their existing information technology (IT) infrastructure regarding services and workers.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        234.524,
+        526.128,
+        289.213
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "Promising Practices Regardless of the state Medicaid agency’s approach for structure of the registry and (if applicable) its relationship with a third-party entity, registries generally preserve the central role of beneficiary decision making and autonomy in self-directed models. To that end, CMCS offers the following promising practices that states may consider in developing a registry to connect individuals needing HCBS with individuals qualified to deliver them. CMCS will make available additional practices received from continued state implementation of registries.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        124.124,
+        538.968,
+        220.213
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 38,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        90.0,
+        234.483,
+        528.096,
+        720.064
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            705.363,
+            528.096,
+            720.064
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Registry functions may help beneficiaries connect to care and support self-direction by:",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 9,
+              "level": "3",
+              "page number": 3,
+              "bounding box": [
+                126.0,
+                567.404,
+                528.888,
+                704.893
+              ],
+              "numbering style": "unordered",
+              "number of list items": 3,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 3,
+                  "bounding box": [
+                    126.0,
+                    650.204,
+                    521.28,
+                    704.893
+                  ],
+                  "font": "CourierNewPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "o Maintaining an electronic system to help beneficiaries identify and match with appropriate workers, potentially including the ability for beneficiaries to sort available workers based on characteristics such as language proficiency, certifications, and previous experience or special skills.",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 3,
+                  "bounding box": [
+                    126.0,
+                    622.604,
+                    497.4,
+                    649.693
+                  ],
+                  "font": "CourierNewPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "o Assisting beneficiaries and their families in navigating the HCBS system, including specific support on self-direction.",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 3,
+                  "bounding box": [
+                    126.0,
+                    567.404,
+                    528.888,
+                    622.093
+                  ],
+                  "font": "CourierNewPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "o Integrating financial management service (FMS) functions, such as processing payments to workers and making tax withholdings and other deductions for standard employment benefits on behalf of the beneficiary. In some states, these functions may currently be performed by independent FMS entities.",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            525.164,
+            498.888,
+            553.624
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Registry functions can support recruitment and retention of a qualified home care workforce by:",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 10,
+              "level": "2",
+              "page number": 3,
+              "bounding box": [
+                126.0,
+                262.964,
+                534.648,
+                524.653
+              ],
+              "numbering style": "unordered",
+              "number of list items": 5,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 3,
+                  "bounding box": [
+                    126.0,
+                    483.764,
+                    531.84,
+                    524.653
+                  ],
+                  "font": "CourierNewPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "o Helping workers become HCBS Medicaid providers as well as stay enrolled as a provider. This could include worker screening, verification of qualifications, and assessment of skills capabilities.",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 3,
+                  "bounding box": [
+                    126.0,
+                    468.956,
+                    486.12,
+                    483.253
+                  ],
+                  "font": "CourierNewPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "o Actively recruiting new workers (e.g., through advertising or job fairs).",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 3,
+                  "bounding box": [
+                    126.0,
+                    400.964,
+                    533.196,
+                    469.453
+                  ],
+                  "font": "CourierNewPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "o Connecting workers to training benefits and opportunities for professional development, including by contracting with training programs operated by labormanagement partnerships or other entities with experience in training direct support workers, and providing other opportunities to reduce rates of worker turnover.",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 3,
+                  "bounding box": [
+                    126.0,
+                    304.364,
+                    534.648,
+                    400.453
+                  ],
+                  "font": "CourierNewPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "o Facilitating access to health coverage and other benefits, in addition to training. Subject to other applicable laws governing employment and employer-sponsored health coverage, the entity operating the registry could act as an employer for the purchase of a group health plan for workers or, where there is a collective bargaining agreement in place, through contributions to a union health fund. The entity may also facilitate enrollment in Marketplace or Medicaid coverage for eligible workers.",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 3,
+                  "bounding box": [
+                    126.0,
+                    262.964,
+                    509.88,
+                    303.853
+                  ],
+                  "font": "CourierNewPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "o Ensuring there is a system for communication with and support for workers, particularly in the case of health or other emergencies (e.g., distribution of personal protective equipment and virus tests).",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            234.483,
+            345.936,
+            249.184
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Registry functions can support state oversight by:",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        126.0,
+        110.324,
+        539.868,
+        235.045
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            126.0,
+            137.924,
+            539.868,
+            235.045
+          ],
+          "font": "CourierNewPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "o Providing background checks. Our 2016 Program Integrity CIB3 discusses the important role of background checks in identifying criminal histories of individuals seeking to provide HCBS in Medicaid programs. States are encouraged to adopt background checks, and in doing so, are encouraged to collaborate with stakeholders, including beneficiary advocates, to develop policies that support consumer-directed programs that allow friends and family members to be recognized providers.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            126.0,
+            110.324,
+            532.608,
+            137.413
+          ],
+          "font": "CourierNewPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "o Verifying worker qualifications and identifying special skills. As we noted in the 2016 Program Integrity CIB, while states have discretion in determining who is",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        72.006,
+        261.196,
+        83.414
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 26,
+      "next list id": 51,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            72.006,
+            261.196,
+            83.414
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "3 CMCS Informational Bulletin (medicaid.gov)",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "type": "paragraph",
+      "text": "qualified to furnish Medicaid HCBS, each state should have in place procedures for ensuring that workers are in compliance with those requirements and should develop procedures for documenting compliance. As a repository of information about qualified direct support workers available to provide HCBS to Medicaid beneficiaries, the registry should only include workers when the worker’s qualifications have been verified as meeting the State’s requirements to be a Medicaid-enrolled provider of HCBS. In addition, the worker’s additional or special skills should also be verified in accordance with the State’s established documentation procedures prior to publication in the registry. Such verifications are important so Medicaid beneficiaries may have confidence in the accuracy of the information in the registry and the qualifications of the workers listed therein.",
+      "page": 4,
+      "bbox": [
+        144.0,
+        568.244,
+        534.84,
+        719.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "o Creating a system for communication with workers and beneficiaries in selfdirected programs to facilitate communication with HCBS providers in public health and other emergencies and to provide program updates and access to other supports.",
+      "page": 4,
+      "bbox": [
+        126.0,
+        513.044,
+        533.916,
+        567.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "CMCS also notes that several potential registry functions could generate useful data for purposes of states’ monitoring of HCBS access and quality, such as by providing data on the recruitment and retention of Medicaid HCBS workers over time, as well as on the prevalence of proficiency in different languages and other special skills; and providing data on total worker compensation, taking into account Medicaid payments as well as benefits. Filling gaps in data on this workforce is a priority for President Biden, who tasked the Department of Health and Human Services and the Department of Labor with identifying opportunities to enhance and expand data on the HCBS workforce in a recent Executive Order4.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        388.844,
+        539.832,
+        498.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 47,
+      "type": "paragraph",
+      "text": "Availability of Enhanced Federal Match for Worker Registry Development and Maintenance State Medicaid agency IT System costs associated with developing and maintaining a worker registry may be eligible for enhanced federal financial participation (FFP). Approval for enhanced match requires the submission of an Advanced Planning Document (APD). A state may submit an APD requesting the 90/10 percent enhanced match for the design, development, and implementation of their Medicaid Enterprise Systems (MES) initiatives that contribute to the economic and efficient operation of the Medicaid and CHIP programs, including worker registries in support of HCBS.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        264.644,
+        537.893,
+        374.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 48,
+      "type": "paragraph",
+      "text": "Interested states should refer to 45 C.F.R. Part 95 Subpart F – Automatic Data Processing Equipment and Services-Conditions for FFP – for the specifics related to APD submission.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        223.244,
+        509.04,
+        250.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 49,
+      "type": "paragraph",
+      "text": "States may also request a 75/25 percent enhanced match for ongoing operations of CMSapproved systems. Interested states should refer to 42 C.F.R. Part 433 Subpart C – Mechanized Claims Processing and Information Retrieval Systems – for the specifics related to systems approval.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        154.244,
+        531.48,
+        208.933
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "MES projects that benefit more than one program require an allocation of costs to each program benefiting from the project which are unique to that project. 45 C.F.R. Part 75 provides principles and standards for determining appropriate cost allocation.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        99.044,
+        532.896,
+        139.933
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 51,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        72.0,
+        72.006,
+        505.899,
+        83.414
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 40,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            72.006,
+            505.899,
+            83.414
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "4 Executive Order on Increasing Access to High-Quality Care and Supporting Caregivers | The White House",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "type": "paragraph",
+      "text": "The basic concept for cost allocating MES projects is to break the project down into its functional component parts, and to charge a share of the cost of each component to only those programs that will directly benefit. If the component only benefits one program, then the total cost of that component will be direct charged to that program. CMCS is available for technical assistance on cost allocation.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        637.244,
+        525.697,
+        705.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 55,
+      "type": "paragraph",
+      "text": "Additional Funding Opportunity",
+      "page": 5,
+      "bbox": [
+        72.0,
+        610.228,
+        221.64,
+        622.986
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 11.52,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 56,
+      "type": "paragraph",
+      "text": "Section 9817 of the American Rescue Plan Act of 2021 (ARP, P.L. 117-2) provided qualifying states with a temporary 10 percentage point increase to the federal medical assistance percentage (FMAP) for certain Medicaid expenditures for HCBS, beginning April 1, 2021, and ending March 31, 2022. The funds must be used to supplement, not supplant, existing state funds expended for Medicaid HCBS in effect as of April 1, 2021. Section 9817 also requires states to use state funds equivalent to the amount of federal funds attributable to the increased FMAP (commonly referred to as “state equivalent funds”) to enhance, expand, or strengthen HCBS under the Medicaid program. CMS expects states to expend such funds by March 31, 2025. States interested in using the state equivalent funds under ARP section 9817 for the development and maintenance of worker registries should reach out to their CMCS contacts or HCBSIncreasedFMAP@cms.hhs.gov.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        458.444,
+        537.216,
+        609.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 57,
+      "type": "paragraph",
+      "text": "For additional information on utilizing worker registries in Medicaid programs, please contact Melissa Harris, Deputy Director, Medicaid Benefits and Health Programs Group, at melissa.harris@cms.hhs.gov. For additional information on enhanced federal funding for the development and maintenance of worker registries, please contact Edward Dolly, Director, Division of State Systems, at edward.dolly@cms.hhs.gov.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        376.244,
+        523.056,
+        444.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    }
+  ]
+}

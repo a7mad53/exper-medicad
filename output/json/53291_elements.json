@@ -1,0 +1,439 @@
+{
+  "id": "53291",
+  "elements": [
+    {
+      "id": 1,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        355.08,
+        703.62,
+        508.164,
+        764.82
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SHO101706_images/imageFile1.png"
+    },
+    {
+      "id": 2,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850 Centers for Medicaid and State Operations",
+      "page": 1,
+      "bbox": [
+        36.0,
+        690.288,
+        283.733,
+        756.917
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 4,
+      "type": "paragraph",
+      "text": "SHO #06-006",
+      "page": 1,
+      "bbox": [
+        468.0,
+        665.029,
+        529.421,
+        679.456
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 5,
+      "type": "paragraph",
+      "text": "October 17, 2006 Dear State Children’s Health Insurance Program Director:",
+      "page": 1,
+      "bbox": [
+        35.999,
+        614.51,
+        291.957,
+        654.197
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 6,
+      "type": "paragraph",
+      "text": "As you are aware, the State Children’s Health Insurance Program (SCHIP) regulations (42 CFR 457.740) require States to report statistical enrollment data for all individuals enrolled in programs that receive Title XXI funds. The purpose of this letter is to remind States of the importance of the timely submission of enrollment data for children in SCHIP State plans, as well as children and adults with Title XXI funding covered in Section 1115 demonstrations. This letter also highlights the process for States to adhere to this requirement.",
+      "page": 1,
+      "bbox": [
+        35.988,
+        538.682,
+        573.983,
+        603.617
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 7,
+      "type": "paragraph",
+      "text": "States are required to submit quarterly and annual enrollment data into the Internet-based SCHIP Statistical Enrollment Data System (SEDS) which is accessed via our website at http://63.148.94.170/mbescbes\\. States complete different types of enrollment forms in SEDS depending upon whether children are covered through a separate SCHIP or a Medicaid expansion program. States with separate child health programs must submit data on the CMS-21E Form and States with SCHIP Medicaid expansion programs must submit data on the CMS-64.21E Form.",
+      "page": 1,
+      "bbox": [
+        35.999,
+        469.435,
+        575.946,
+        534.438
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 9,
+      "type": "paragraph",
+      "text": "In addition to enrollment data provided for children covered in the SCHIP State plan, States with approved Section 1115 SCHIP demonstrations must submit enrollment data on a timely basis into SEDS by the type of demonstration population (i.e., pregnant women, parents, childless adults) on the CMS-21 Waiver Form. States with an approved Employee Sponsored Insurance (ESI) program under the SCHIP State plan must also complete the CMS-21E1 Informational Form and States with an approved 1115 demonstration ESI component must complete the CMS-21 Waiver Informational Form.",
+      "page": 1,
+      "bbox": [
+        36.001,
+        400.256,
+        573.074,
+        465.257
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 10,
+      "type": "paragraph",
+      "text": "States are required to submit data into SEDS within 30 days after the end of a quarter and year on a Federal Fiscal Year (FFY) basis. Data is due as follows:",
+      "page": 1,
+      "bbox": [
+        36.001,
+        368.996,
+        561.756,
+        396.017
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 11,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        54.0,
+        300.289,
+        176.822,
+        363.978
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            54.0,
+            349.55,
+            174.145,
+            363.978
+          ],
+          "font": "SymbolMT",
+          "font size": 10.98,
+          "text color": "[0.0]",
+          "content": "• Quarter 1 - January 30;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            54.0,
+            333.11,
+            163.086,
+            347.537
+          ],
+          "font": "SymbolMT",
+          "font size": 10.98,
+          "text color": "[0.0]",
+          "content": "• Quarter 2 - April 30;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            54.0,
+            316.669,
+            176.822,
+            331.097
+          ],
+          "font": "SymbolMT",
+          "font size": 10.98,
+          "text color": "[0.0]",
+          "content": "• Quarter 3 - July 30; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            54.0,
+            300.289,
+            174.967,
+            314.717
+          ],
+          "font": "SymbolMT",
+          "font size": 10.98,
+          "text color": "[0.0]",
+          "content": "• Quarter 4 - October 30.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "For example, the FFY 2006 fourth quarter enrollment data and 2006 annual enrollment data are both due on October 30, 2006.",
+      "page": 1,
+      "bbox": [
+        36.0,
+        271.97,
+        565.508,
+        299.057
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "All forms collect the following information for each quarter of the Federal Fiscal Year:",
+      "page": 1,
+      "bbox": [
+        36.0,
+        253.37,
+        419.329,
+        267.797
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 14,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        59.759,
+        140.87,
+        440.44,
+        249.137
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 7,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            59.759,
+            234.709,
+            309.97,
+            249.137
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.98,
+          "text color": "[0.0]",
+          "content": "1. Unduplicated number of ever enrolled during quarter;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            59.759,
+            219.049,
+            313.0,
+            233.477
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.98,
+          "text color": "[0.0]",
+          "content": "2. Unduplicated number of new enrollees during quarter;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            59.759,
+            203.449,
+            304.802,
+            217.877
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.98,
+          "text color": "[0.0]",
+          "content": "3. Unduplicated number of disenrollees during quarter;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            59.759,
+            187.789,
+            314.322,
+            202.217
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.98,
+          "text color": "[0.0]",
+          "content": "4. Number of member months enrollment during quarter;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            59.759,
+            172.13,
+            301.495,
+            186.557
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.98,
+          "text color": "[0.0]",
+          "content": "5. Average number of months enrolled during quarter;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            59.759,
+            156.529,
+            350.58,
+            170.957
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.98,
+          "text color": "[0.0]",
+          "content": "6. Number enrolled on last day of the quarter (point-in-time); and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            59.759,
+            140.87,
+            440.44,
+            155.297
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.98,
+          "text color": "[0.0]",
+          "content": "7. Unduplicated number enrolled during the Federal Fiscal Year (fourth quarter only).",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "Should you have any questions regarding the submission of enrollment data into SEDS for populations covered through Title XXI funds, please contact Ms. Kathleen Farrell, Director, Division of State Children’s Health Insurance, Family and Children’s Health Programs Group at (410) 786-1236.",
+      "page": 1,
+      "bbox": [
+        35.998,
+        99.956,
+        572.151,
+        139.638
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "Sincerely,",
+      "page": 1,
+      "bbox": [
+        251.999,
+        81.29,
+        296.318,
+        95.718
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "/s/ Dennis G. Smith Director",
+      "page": 1,
+      "bbox": [
+        251.999,
+        43.371,
+        325.574,
+        83.118
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "Enclosure cc: CMS Regional Administrators CMS Associate Regional Administrators for Medicaid and State Operations Martha Roherty, Director, Health Policy Unit, American Public Human Services Association Joy Wilson, Director, Health Committee, National Conference of State Legislature Matt Salo, Director of Health Legislation, National Governors Association Jacalyn Bryan Carden, Director of Policy and Programs, Association of State and Territorial Health Officials Christie Raniszewski Herrera, Director, Health and Human Services Task Force, American Legislative Exchange Council Lynne Flynn, Director for Health Policy, Council of State Governments",
+      "page": 2,
+      "bbox": [
+        36.0,
+        628.731,
+        572.458,
+        756.917
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.98,
+      "text color": "[0.0]"
+    }
+  ]
+}

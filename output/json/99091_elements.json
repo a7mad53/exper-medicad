@@ -1,0 +1,2156 @@
+{
+  "id": "99091",
+  "elements": [
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        703.377,
+        284.112,
+        751.613
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 34,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        398.95,
+        697.3,
+        540.02,
+        751.5
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib060520_new_images/imageFile1.png"
+    },
+    {
+      "id": 33,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        72.0,
+        667.828,
+        246.212,
+        686.547
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 13.98,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 36,
+      "type": "paragraph",
+      "text": "DATE: FROM:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        602.844,
+        112.656,
+        646.992
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "June 5, 2020",
+      "page": 1,
+      "bbox": [
+        145.899,
+        631.123,
+        209.571,
+        644.412
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "Calder Lynch, Deputy Administrator and Director Center for Medicaid and CHIP Services (CMCS)",
+      "page": 1,
+      "bbox": [
+        144.002,
+        589.875,
+        403.219,
+        617.564
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "SUBJECT: Medicaid Managed Care Frequently Asked Questions (FAQs) – Medical Loss Ratio",
+      "page": 1,
+      "bbox": [
+        72.0,
+        546.966,
+        511.788,
+        576.634
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 40,
+      "type": "paragraph",
+      "text": "The Centers for Medicare & Medicaid Services’ (CMS) Medicaid and Children’s Health Insurance Program (CHIP) managed care Final Rule adopted standards for the calculation and reporting of a medical loss ratio (MLR) applicable to Medicaid and CHIP managed care contracts, including contracts with managed care organizations (MCOs), prepaid inpatient health plans (PIHPs), and prepaid ambulatory health plans (PAHPs). In Medicaid managed care contracts that started on or after July 1, 2017, states were required to include contract requirements for managed care plans to calculate and report an MLR. CHIP also adopted the Medicaid requirements for calculating and reporting MLRs in 42 CFR 438.8 for CHIP managed care contracts at 42 CFR 457.1203(c) through (f); however, the CHIP requirements were effective for CHIP managed care contracts as of the state fiscal year beginning on or after July 1, 2018. Although we refer to the MLR requirements as part of the Medicaid program in this guidance, this guidance is equally applicable to CHIP managed care entities for contracts and rating periods that begin on or after July 1, 2018, pursuant to § 457.1203.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        351.538,
+        536.401,
+        533.242
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "The Substance Use-Disorder Prevention that Promotes Opioid Recovery and Treatment for Patients and Communities Act (SUPPORT Act) (Pub. L. 115-271, enacted October 24, 2018) modified statute to temporarily allow states to keep a larger percentage of remittances from managed care plans when they don’t meet MLR requirements. Section 4001 of the SUPPORT Act amended Section 1903(m) of the Social Security Act to permit states to keep a larger percentage of MLR remittances collected specific to the Expansion group (that is, the group described in subclause (VIII) of section 1902(a)(10)(A)(i) of the Act), an amount consistent with the federal matching rate applicable to the state’s traditional Medicaid population (that is, the Federal medical assistance percentage that applies under section 1905(b) of the Act), for a limited period of time.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        199.738,
+        536.656,
+        340.102
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "This FAQ document addresses common questions related to the MLR requirements in 42 CFR 438.81 as well as implementation and compliance with the legislative changes made by the SUPPORT Act. We encourage states, managed care plans, and other stakeholders to submit questions to ManagedCareRule@cms.hhs.gov to inform future guidance and FAQs.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        130.738,
+        526.519,
+        188.302
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 44,
+      "type": "paragraph",
+      "text": "1 This FAQ document also addresses other regulatory requirements in 42 CFR part 438 that relate to MLR, including the requirements in §§ 438.74 and 438.4(b)(9).",
+      "page": 1,
+      "bbox": [
+        72.0,
+        71.201,
+        539.93,
+        96.221
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.02,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "The “2016 Final Rule” is the Medicaid and Children’s Health Insurance Program (CHIP) Programs; Medicaid Managed Care, CHIP Delivered in Managed Care, and Revisions Related to Third Party Liability Final Rule, published in the Federal Register on May 6, 2016. 81 FR",
+      "page": 2,
+      "bbox": [
+        72.0,
+        677.616,
+        537.836,
+        721.38
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 47,
+      "type": "paragraph",
+      "text": "27498. It is available at https://www.gpo.gov/fdsys/pkg/FR-2016-05-06/pdf/2016-09581.pdf.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        663.816,
+        522.3,
+        679.98
+      ],
+      "pdfua_tag": "P",
+      "level": "1",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 1.0]"
+    },
+    {
+      "id": 49,
+      "type": "paragraph",
+      "text": "Medicaid MLR Standards – 42 CFR 438.8",
+      "page": 2,
+      "bbox": [
+        72.0,
+        627.864,
+        288.3,
+        644.472
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 51,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.0,
+        600.264,
+        447.9,
+        616.872
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            600.264,
+            447.9,
+            616.872
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Q1. What is required for compliance with the Medicaid and CHIP MLR?",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.0,
+        448.836,
+        538.556,
+        589.392
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 62,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            448.836,
+            538.556,
+            589.392
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A1. The 2016 Final Rule included various MLR-related standards in the actuarial soundness requirements in 42 CFR 438.4 and 438.5; added new minimum standards for the calculation and reporting of an MLR applicable to Medicaid managed care contracts at 42 CFR 438.8; and added requirements for state oversight of MLR reporting at 42 CFR 438.74. In addition, the 2016 Final Rule, in 42 CFR 457.1203, incorporated these MLR standards into the CHIP requirements for managed care plans. 81 FR 27758-59. The aforementioned provisions require that an MLR be calculated, reported, and used in the Medicaid and CHIP managed care rate setting context by establishing, respectively, the substantive standards for how an MLR is calculated and reported by MCOs, PIHPs, and PAHPs (referred to as managed care plans), and state responsibilities in oversight of the MLR standards.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "type": "paragraph",
+      "text": "For rating periods starting on or after July 1, 2017, states were required to include the following requirements in their Medicaid managed care plan contracts:",
+      "page": 2,
+      "bbox": [
+        72.0,
+        407.436,
+        531.9,
+        437.4
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 54,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.0,
+        297.036,
+        537.108,
+        409.8
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            379.836,
+            533.856,
+            409.8
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1. Calculate and report an MLR in accordance with the standards laid out in 42 CFR 438.8; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            297.036,
+            537.108,
+            382.2
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2. Submit to the state an annual MLR report, as required in 42 CFR 438.8(k), that includes the calculated MLR, the underlying data components and methodologies for allocating expenditures, any remittance owed to the state if applicable, a comparison of the information reported with the audited financial report required under 42 CFR 438.3(m), a description of the aggregation method used under 42 CFR 438.8(i), and the number of member months for each MLR reporting year.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "type": "paragraph",
+      "text": "Managed care plans are required to submit the annual report in the time and manner established by the state, which must be within 12 months after the end of the MLR reporting year. For example, if a state operated on a rating period of July 1, 2017 through June 30, 2018, the MLR report would be due to the state sometime between July 1, 2018 and June 30, 2019.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        228.036,
+        530.94,
+        285.6
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 56,
+      "type": "paragraph",
+      "text": "In accordance with 42 CFR 438.74(a), states are required to annually submit to CMS a summary description of the MLR report(s) received from the managed care plans. This summary description must be submitted with the related rate certifications under 42 CFR 438.7. In addition, this summary description must include at least: the amount of the numerator, the amount of the denominator, the MLR percentage achieved, the number of member months, and if applicable any remittances owed by each managed care plan for that MLR reporting year.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        131.436,
+        535.5,
+        216.6
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 57,
+      "type": "paragraph",
+      "text": "For contract rating periods beginning on or after July 1, 2019 for Medicaid managed care contracts, capitation rates must be developed in such a way that the managed care plan would reasonably achieve a medical loss ratio standard of at least 85 percent for the rate year, following",
+      "page": 2,
+      "bbox": [
+        72.0,
+        76.296,
+        538.2,
+        120.06
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 58,
+      "type": "paragraph",
+      "text": "the method laid out in 42 CFR 438.8. This is required as part of the actuarial soundness requirements under 42 CFR 438.4(b)(9). States must also take into account the managed care plan’s past MLR, as calculated under 42 CFR 438.8, in the development of the capitation rates consistent with 42 CFR 438.5(b)(5).",
+      "page": 3,
+      "bbox": [
+        72.0,
+        663.816,
+        525.948,
+        721.38
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 59,
+      "type": "paragraph",
+      "text": "As noted above, managed care plans are required to submit the annual report within 12 months of the end of the rating period. Because states will need some time to analyze these reports from the plans to create the summary description of the MLR report(s) received from managed care plans as required under 438.74(a), CMS does not expect to see the first summary MLR reports from states until the contract rating periods beginning on or after July 1, 2020. However, states must still use the MLR data available from plans in the development of rates for contract rating periods starting on or after July 1, 2019.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        553.416,
+        536.254,
+        652.38
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 60,
+      "type": "paragraph",
+      "text": "The MLR and MLR-related parallel requirements for CHIP were effective for CHIP managed care contracts as of the state fiscal year beginning on or after July 1, 2018.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        512.016,
+        522.538,
+        541.98
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 61,
+      "type": "heading",
+      "text": "Q2. Are states required to implement a minimum MLR or require an MLR remittance?",
+      "page": 3,
+      "bbox": [
+        72.0,
+        484.044,
+        521.941,
+        500.652
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 62,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        84.276,
+        539.928,
+        473.172
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 52,
+      "next list id": 68,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            291.276,
+            539.928,
+            473.172
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A2. In general, while CMS believes that a minimum MLR with a remittance requirement is a reasonable and effective program integrity approach to ensure high quality of care and appropriate service delivery in Medicaid managed care programs, states are not required to set a minimum MLR or require a remittance under federal law. However, 42 CFR 438.8(c) requires that if a state elects to mandate a minimum MLR for its managed care plans, the minimum MLR must be equal to or higher than 85 percent and must be calculated and reported for each MLR reporting year consistent with 42 CFR 438.8. Likewise, under 42 CFR 438.8(j), if required by the state, the managed care plan must provide a remittance for an MLR reporting year if the MLR for that MLR reporting year does not meet the minimum MLR standard of 85 percent (or higher if set by the state). For contract rating periods beginning on or after July 1, 2019, actuarially sound capitation rates must be developed in such a way that the managed care plan would reasonably achieve a medical loss ratio standard, as calculated under 42 CFR 438.8, of at least 85 percent for the rate year.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 2,
+              "page number": 3,
+              "bounding box": [
+                72.0,
+                194.676,
+                536.868,
+                279.84
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Regardless of whether a state elects to mandate a minimum MLR, all states must ensure that managed care plans calculate and report an MLR in accordance with the requirements in 42 CFR 438.8. Such requirements must be included in Medicaid managed care contracts starting on or after July 1, 2017. For contract rating periods beginning on or after July 1, 2019, states are also required to annually submit to CMS a summary description of the MLR reports they receive from their Medicaid and CHIP managed care plans with the related rate certifications."
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 4,
+              "page number": 3,
+              "bounding box": [
+                72.0,
+                152.904,
+                539.567,
+                183.312
+              ],
+              "font": "TimesNewRomanPS-BoldMT",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Q3. What are the requirements on states that collect a remittance from managed care plans if the minimum MLR is not met?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            84.276,
+            526.824,
+            142.032
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A3. If required by the state, a managed care plan must provide a remittance for an MLR reporting year if the MLR for that MLR reporting year does not meet the minimum MLR standard of 85% or higher if set by the state. The regulation at 42 CFR 438.8 does not set the methodology for calculating or collecting remittances. As stated in the 2016 Final Rule (81 FR",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "type": "paragraph",
+      "text": "27532), because remittances would be imposed under state authority, we believe the state is best suited to determine the methodology for remittances and therefore has the flexibility to set its own methodology. For example, states could decide to use the standard single MLR reporting year data or a 3-year data average for determining any remittance owed; such a decision is within a state’s discretion. Regardless of the remittance methodology states elect, the managed care plan must calculate and report an MLR for each MLR reporting year pursuant to 42 CFR 438.8. Additionally, capitation rates for contract rating periods beginning on or after July 1, 2019 must be developed so the managed care plan would reasonably achieve a MLR standard, as calculated under 42 CFR 438.8, of at least 85 percent for the rate year.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        594.816,
+        539.52,
+        721.38
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 64,
+      "type": "paragraph",
+      "text": "Federal regulations, at 42 CFR 438.8(c) and (j), address states’ authority to establish a minimum MLR and remittances. If a state elects to mandate a minimum MLR for its managed care plans, 42 CFR 438.8(c) specifies that minimum MLR must be equal to or higher than 85 percent and the MLR must be calculated and reported for each MLR reporting year by the managed care plan. If the state requires a remittance for failure to meet that minimum MLR, 42 CFR 438.8(j) mandates that the managed care plan pay the remittance.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        498.216,
+        534.876,
+        583.38
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 65,
+      "type": "paragraph",
+      "text": "States must also comply with the requirements related to remittances under 42 CFR 438.74(b), which require the return to CMS of the federal government’s share of any remittance a state collects, taking into account applicable differences in the federal matching rate (except in those instances outlined in section 1903(m)(9) of the Act as added by Section 4001 of the SUPPORT Act – see Qs 13-18 below). If a remittance is collected, 42 CFR 438.74(b)(2) stipulates the state must also submit a separate report describing the methodology used to determine the state and federal share of the remittance.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        387.816,
+        532.248,
+        486.78
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 66,
+      "type": "paragraph",
+      "text": "We also remind states of the requirements in 42 CFR 438.4(b)(1), which require that any proposed differences among capitation rates according to covered populations must be based on valid rate development standards and not based on the rate of federal financial participation associated with the covered populations.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        318.876,
+        532.56,
+        376.44
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 67,
+      "type": "heading",
+      "text": "Q4. How is the MLR reporting year defined?",
+      "page": 4,
+      "bbox": [
+        72.0,
+        290.904,
+        302.698,
+        307.512
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 68,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        72.0,
+        222.276,
+        536.628,
+        280.032
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 62,
+      "next list id": 75,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            222.276,
+            536.628,
+            280.032
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A4. The MLR reporting year is defined in 42 CFR 438.8(b) as a period of 12 months consistent with the rating period selected by the state. The rating period, as defined by 42 CFR 438.2, is the period of 12 months selected by the State for which the actuarially sound capitation rates are developed and documented in the rate certification submitted to CMS as required by §438.7(a).",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "type": "paragraph",
+      "text": "However, CMS acknowledges that there are limited situations when the rating period would not be 12 months. For example, if a state was moving from a rating period that aligned with the calendar year to one that aligned with the state fiscal year (e.g., July 1 through June 30), the state may choose to either have a rating period of 6 months or 18 months to accommodate such a change. In FAQs published in November 2016, CMS indicated it would take unusual circumstances into account when reviewing compliance with the rating period duration requirements. An explanation for using a rating period that differs from 12 months as defined in the regulation in §438.2 must be specified in the rate certification required in §438.7 for such consideration.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        84.276,
+        537.288,
+        210.84
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 71,
+      "type": "paragraph",
+      "text": "In the 2016 Final Rule (81 FR 27522, 27525-27526), we acknowledged that states may choose to align their MLR reporting year with the contract year so long as the MLR reporting year is the same as the rating period, although states would not be permitted to have an MLR reporting year that is more than 12 months. To illustrate this, we’ve provided the following examples below for a state transitioning from a calendar year rating period to a state fiscal year rating period (July 1 through June 30).",
+      "page": 5,
+      "bbox": [
+        72.0,
+        622.416,
+        538.98,
+        707.58
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 72,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        108.0,
+        374.016,
+        539.556,
+        611.172
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            108.0,
+            539.616,
+            538.92,
+            611.172
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Example 1: State chooses to have a 6 month rating period (January 2018 to June 2018) followed by a rating period that aligned with the state fiscal year (July 2018 to June 2019). In this example, the state could choose to align their MLR reporting years in the same way (a 6 month MLR reporting period from January 2018 to June 2018 followed by a 12 month MLR reporting period from July 2018 to June 2019).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            108.0,
+            374.016,
+            539.556,
+            528.372
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Example 2: State chooses to have an 18 month rating period (January 2017 to June 2018) followed by a 12 month rating period (July 2018 to June 2019). In this example, the state could not choose to align their MLR reporting year with the 18 month rating period. The MLR reporting period would need to remain 12 months. The state could choose to have the MLR calculation done for two 12 month periods with some period of overlap (e.g., January 2017 to December 2017 and July 2017 to June 2018, in which case the period from July 2017 through December 2017 would be included in both 12 month MLR calculations). The state must be clear what the MLR reporting years are in the actuarial certification submitted under 42 CFR 438.7 and take into account any overlap between the 2 MLR reporting years if it exists when determining the remittances (if applicable) on the MCO, PIHP, or PAHP for not meeting the standards developed by the state.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "type": "heading",
+      "text": "Q5. Is there a reporting template states should require their managed care plans to use?",
+      "page": 5,
+      "bbox": [
+        72.0,
+        346.104,
+        521.638,
+        362.712
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 75,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        72.0,
+        208.476,
+        537.288,
+        335.232
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 68,
+      "next list id": 79,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            208.476,
+            537.288,
+            335.232
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A5. There is currently no standardized MLR reporting template. CMS may consider in the future developing a standardized template along with reporting specifications for MLR summary reports; we intend that such a template and any reporting specifications would be published on Medicaid.gov so that they could be used on a prospective basis. Until such a standardized template is developed, each state can require managed care plans to report in any format that the state chooses, including using a reporting template created by the state, so long as the report contains the required information outlined in 42 CFR 438.8(k). The report must contain at least the following information for each MLR reporting year:",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        90.0,
+        84.276,
+        468.866,
+        210.84
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "arabic numbers",
+      "number of list items": 8,
+      "next list id": 77,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.0,
+            194.676,
+            210.588,
+            210.84
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1. Total incurred claims",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.0,
+            180.876,
+            321.948,
+            197.04
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2. Expenditures on quality improving activities",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.0,
+            153.276,
+            468.866,
+            183.24
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "3. Expenditures related to program integrity activities compliant with 42 CFR 438.608(a)(1)-(5), 42 CFR 438.608(a)(7)-(8) and 42 CFR 438.608(b)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.0,
+            139.476,
+            191.027,
+            155.64
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "4. Non-claims costs",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.0,
+            125.676,
+            193.008,
+            141.84
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "5. Premium revenue",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.0,
+            111.876,
+            280.966,
+            128.04
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "6. Taxes, licensing and regulatory fees",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.0,
+            98.076,
+            338.628,
+            114.24
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "7. Methodology(ies) for allocation of expenditures",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.0,
+            84.276,
+            274.98,
+            100.44
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "8. Any credibility adjustment applied",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        90.0,
+        636.216,
+        524.916,
+        721.38
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "arabic numbers",
+      "number of list items": 5,
+      "previous list id": 76,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            90.0,
+            705.216,
+            207.323,
+            721.38
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "9. The calculated MLR",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            90.0,
+            691.416,
+            330.948,
+            707.58
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "10. Any remittance owed to the State if applicable",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            90.0,
+            663.816,
+            524.916,
+            693.78
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "11. A comparison of the information reported in the MLR report with the audited financial report required under 42 CFR 438.3(m)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            90.0,
+            650.016,
+            439.656,
+            666.18
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "12. A description of the aggregation method used under 42 CFR 438.8(i)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            90.0,
+            636.216,
+            259.968,
+            652.38
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "13. The number of member months",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "type": "heading",
+      "text": "Q6. Which types of managed care plans must calculate and report an MLR?",
+      "page": 6,
+      "bbox": [
+        72.0,
+        608.244,
+        462.3,
+        624.852
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 79,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        72.0,
+        84.276,
+        536.16,
+        597.372
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "previous list id": 75,
+      "next list id": 24,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            539.616,
+            536.16,
+            597.372
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A6. The requirements for managed care plans to calculate and report MLRs under 42 CFR 438.8 apply to Medicaid MCOs, PIHPs, and PAHPs. At 42 CFR 457.1203, these same provisions for calculating and reporting an MLR apply to MCOs, PIHPs, and PAHPs that participate in the CHIP program as well.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 5,
+              "page number": 6,
+              "bounding box": [
+                72.0,
+                470.616,
+                533.34,
+                528.18
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "However, PAHPs that deliver only non-emergency medical transportation (NEMT) do not need to comply with the MLR requirements. Under 42 CFR 438.9, NEMT PAHPs are not required to comply with 42 CFR 438.8. Due to this exemption, CMS does not expect states to apply the related requirements in 42 CFR 438.4(b)(9) to setting the capitation rates for NEMT PAHPs."
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 6,
+              "page number": 6,
+              "bounding box": [
+                72.0,
+                428.844,
+                478.632,
+                459.252
+              ],
+              "font": "TimesNewRomanPS-BoldMT",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Q7. What adjustments are allowed for smaller managed care plans with limited experience?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            332.676,
+            535.896,
+            417.972
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A7.The 2016 Final Rule provided for a credibility adjustment to account for the potential variation in smaller managed care plans. We acknowledged in the 2016 Final Rule that a smaller managed care plan’s reported MLR is more likely to vary, and vary more widely, due to the disproportionate effect random variations can have on smaller managed care plans compared to larger plans with more enrollees. (81 FR 27525, 27759) As defined in 42 CFR 438.8(b), the credibility adjustment is used to account for random statistical variation.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 7,
+              "page number": 6,
+              "bounding box": [
+                72.0,
+                180.876,
+                539.28,
+                321.24
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "The 2016 Final Rule at 42 CFR 438.8(h) describes the methodology CMS will use to publish credibility factors for plans using the most recently available and complete managed care encounter data or FFS claims data and enrollment data reported by states to CMS. The credibility adjustment is calculated so that a plan receiving a capitation payment that is estimated to have a medical loss ratio of 85 percent would be expected to experience a loss ratio less than 85 percent 1 out of every 4 years, or 25 percent of the time. CMS published a CMCS Information Bulletin on July 31, 2017 that provides the MLR credibility adjustments in accordance with 42 CFR 438.8(h) for rating periods beginning on or after July 1, 2017. CMS will publish updated MLR credibility adjustments as needed to reflect updated data, but states should continue to use the creditability adjustments in that informational bulletin until such time as a new one is published."
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 10,
+              "page number": 6,
+              "bounding box": [
+                72.0,
+                152.904,
+                513.66,
+                169.512
+              ],
+              "font": "TimesNewRomanPS-BoldMT",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Q8. How should plans calculate the plan’s premium revenue for the MLR calculation?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            84.276,
+            531.6,
+            142.032
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A8. Pursuant to 42 CFR 438.8(f), the denominator must equal the managed care plan’s adjusted premium revenue, which is the plan’s premium revenue (as defined in § 438.8(f)(2)) minus the plan’s Federal, State, and local taxes and licensing and regulatory fees (as defined in § 438.8(f)(3)). The adjusted premium revenue is aggregated in accordance with § 438.8(i) unless",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "type": "paragraph",
+      "text": "the state requires separate reporting and calculation of the MLR for different population groups covered under the contract between the state and the managed care plan.",
+      "page": 7,
+      "bbox": [
+        72.0,
+        691.416,
+        529.488,
+        721.38
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 81,
+      "type": "paragraph",
+      "text": "As noted in 81 FR 27530, the basis for the premium revenue, for purposes of determining the denominator for the MLR calculation, may be either:",
+      "page": 7,
+      "bbox": [
+        72.0,
+        650.016,
+        519.888,
+        679.98
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 82,
+      "type": "list",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        90.0,
+        581.016,
+        528.456,
+        652.38
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            90.0,
+            622.416,
+            513.226,
+            652.38
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1. the direct earned premium as reported on annual financial statements filed with state regulators or",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            90.0,
+            581.016,
+            528.456,
+            624.78
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2. the direct earned premium attributable solely to coverage provided in the reporting year that reflects any necessary adjustments (e.g. for withholds that are earned back by the plan) and uses the same run-out period as that for claims.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "type": "paragraph",
+      "text": "We anticipate that the only time a managed care plan would use the first approach is when the MLR reporting year is on a calendar year basis since annual financial statements are based on a calendar year. If the MLR reporting year is not on a calendar year basis, the second approach would apply. If, and only if, the capitation payments are changed retroactively, the plan will need to recalculate the MLR – see Question 10 below.",
+      "page": 7,
+      "bbox": [
+        72.0,
+        498.216,
+        539.58,
+        569.58
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 84,
+      "type": "list",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        72.0,
+        456.444,
+        524.288,
+        486.852
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 86,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            456.444,
+            524.288,
+            486.852
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Q9. How should managed care plans calculate the MLR if they cover both Medicare and Medicaid enrollees under an integrated product?",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 24,
+              "level": "3",
+              "page number": 7,
+              "bounding box": [
+                72.0,
+                84.276,
+                534.167,
+                445.572
+              ],
+              "numbering style": "arabic numbers",
+              "number of list items": 2,
+              "previous list id": 79,
+              "next list id": 25,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 7,
+                  "bounding box": [
+                    72.0,
+                    360.276,
+                    534.167,
+                    445.572
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A9. As noted at 81 FR 27525, per the requirements in 42 CFR 438.8, all Medicaid MCOs, PIHPs, and PAHPs need to calculate and report their MLR experience for Medicaid, unless an MLR covering both Medicare and Medicaid experience is calculated and reported consistent with the CMS requirements for an integrated Medicare-Medicaid product approved under a financial alignment demonstration approved under Section 1115A. We note as well that there is a separate MLR requirement for Medicare Advantage plans under 42 CFR Part 422, subpart X.",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 11,
+                      "page number": 7,
+                      "bounding box": [
+                        72.0,
+                        249.876,
+                        538.116,
+                        348.84
+                      ],
+                      "font": "TimesNewRomanPSMT",
+                      "font size": 12.0,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "CMS is further clarifying, if the plan is a Medicare-Medicaid product under the financial alignment demonstration approved under Section 1115A, the plan should include the experience and calculate the MLR consistent with the terms of the specific demonstration. CMS has not created an exception to 42 CFR 438.8 for all integrated Medicare-Medicaid products. Therefore, unless the state has authority to require their plans to calculate the MLR differently than as is required under 42 CFR 438.8, such as under a financial alignment demonstration approved under Section 1115A, the plan must calculate and report their MLR experience for Medicaid only."
+                    },
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 12,
+                      "page number": 7,
+                      "bounding box": [
+                        72.0,
+                        221.904,
+                        312.359,
+                        238.512
+                      ],
+                      "font": "TimesNewRomanPS-BoldMT",
+                      "font size": 12.0,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "Q10. When should plans recalculate the MLR?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 7,
+                  "bounding box": [
+                    72.0,
+                    84.276,
+                    534.108,
+                    211.032
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A10. Generally, plans should calculate and report the MLR after the conclusion of the MLR reporting year and recalculation is not necessary or permitted if the MLR is calculated correctly using the rules in 42 CFR 438.8. However, under 42 CFR 438.8(m), plans must recalculate the MLR for all MLR reporting years affected where a state makes a permissible retroactive change to capitation payments. If such an adjustment is made, managed care plans must timely submit a new MLR report to the state once the recalculation of the MLR is complete. States should then provide CMS with a revised MLR summary report. Managed care plans are only permitted to recalculate the MLR when the state makes a",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "type": "list",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        72.0,
+        649.644,
+        525.912,
+        721.38
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 84,
+      "next list id": 88,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "id": 85,
+          "page number": 8,
+          "bounding box": [
+            72.0,
+            705.216,
+            432.24,
+            721.38
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "retroactive change to the capitation payments used in the MLR calculation.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            72.0,
+            649.644,
+            525.912,
+            693.852
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Q11. How should payments made to subcontracted third-party vendors that are not directly furnishing covered services to enrollees be accounted for in a Medicaid managed care plan’s MLR calculation?",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 25,
+              "level": "3",
+              "page number": 8,
+              "bounding box": [
+                72.0,
+                84.024,
+                535.68,
+                638.772
+              ],
+              "numbering style": "arabic numbers",
+              "number of list items": 3,
+              "previous list id": 24,
+              "next list id": 26,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 8,
+                  "bounding box": [
+                    72.0,
+                    581.016,
+                    530.82,
+                    638.772
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A11. Additional details on the regulatory requirements for treating payments made by managed care plans to subcontracted third-party vendors (e.g. Pharmacy Benefit Managers) can be found in the following Informational bulletin on this topic: https://www.medicaid.gov/federal-policyguidance/downloads/cib051519.pdf.",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 15,
+                      "page number": 8,
+                      "bounding box": [
+                        72.0,
+                        429.216,
+                        535.98,
+                        569.58
+                      ],
+                      "font": "TimesNewRomanPSMT",
+                      "font size": 12.0,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "For the purposes of calculating incurred claims under 42 CFR 438.8(e)(2), a Medicaid managed care plan may only include in incurred claims for Medicaid covered services the amount that the subcontractor actually pays the medical provider or supplier for providing Medicaid covered services to enrollees. Where the subcontractor is performing an administrative function (such as eligibility and coverage verification, claims processing, utilization review, or network development), expenditures and profits on these functions are considered a non-claims administrative expense as described in 42 CFR 438.8(e)(2)(v)(A), and must not be counted as an incurred claim for the purposes of MLR calculations. Therefore, payments to the subcontractor that are not the amount actually paid to a provider or supplier for furnishing covered services must not be included in incurred claims."
+                    },
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 16,
+                      "page number": 8,
+                      "bounding box": [
+                        72.0,
+                        291.276,
+                        539.916,
+                        417.78
+                      ],
+                      "font": "TimesNewRomanPSMT",
+                      "font size": 12.0,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "The guidance published in May 2019 is a clarification of and is specific to the calculating and reporting requirements in 42 CFR 438.8. As noted earlier, the regulations at 42 CFR 438.8 do not set the methodology for calculating remittances where required by a state. As stated in the 2016 Final Rule (81 FR 27532), remittances would be imposed under state authority and are not required by § 438.8. The applicability of this guidance to the state’s MLR remittances would be dependent on the requirements in state contracts. This guidance is not a directive to require remittance or make retrospective changes to existing contracts. CMS encourages states to clarify this requirement with plans on a prospective basis to ensure they have the necessary data for future MLR reporting."
+                    },
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 17,
+                      "page number": 8,
+                      "bounding box": [
+                        72.0,
+                        235.704,
+                        539.568,
+                        279.912
+                      ],
+                      "font": "TimesNewRomanPS-BoldMT",
+                      "font size": 12.0,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "Q12. As states are exploring social determinants of health in their Medicaid programs, does CMS have additional guidance on the use of social determinants of health and how related expenditures should be captured in a state’s MLR reporting?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 8,
+                  "bounding box": [
+                    72.0,
+                    152.904,
+                    535.68,
+                    224.832
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A12. CMS is currently developing additional guidance on the use of social determinants of health in state Medicaid programs; this guidance is also expected to address how such activities should be captured in a plan’s MLR reporting. The guidance will be published on Medicaid.gov. SUPPORT for Patients and Communities Act Medicaid MLR Provision – Section 4001",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 19,
+                      "page number": 8,
+                      "bounding box": [
+                        72.0,
+                        111.504,
+                        527.35,
+                        141.912
+                      ],
+                      "font": "TimesNewRomanPS-BoldMT",
+                      "font size": 12.0,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "Q13. What does the provision in the SUPPORT Act on Medicaid MLR remittances mean for states?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 8,
+                  "bounding box": [
+                    72.0,
+                    84.024,
+                    516.598,
+                    100.632
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A13. Section 4001 of the SUPPORT for Patients and Communities Act, enacted October 24,",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "type": "paragraph",
+      "text": "2018, amended section 1903(m) of the Act to add a new paragraph (m)(9). Section 1903(m)(9) provides a time-limited authorization (after fiscal year 2020 but before fiscal year 2024) for states that collect an MLR remittance from their Medicaid managed care plans for the eligibility group described in section 1902(a)(10)(A)(i)(VIII) (referred to here as “the Expansion Group”). Section 4001 allows states to apply the state’s regular federal medical assistance percentage (FMAP) match rate (calculated pursuant to section 1905(b) of the Act) for the purposes of determining the federal share of the remittance instead of the higher FMAP match rate specified under 1905(y) for use in connection with the Expansion Group.",
+      "page": 9,
+      "bbox": [
+        72.0,
+        608.616,
+        533.216,
+        721.38
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 88,
+      "type": "list",
+      "text": "",
+      "page": 9,
+      "bbox": [
+        72.0,
+        83.904,
+        528.653,
+        597.252
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 86,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            72.0,
+            566.844,
+            514.584,
+            597.252
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Q14. What are the requirements that states must meet in order to qualify for the MLR provision added by Section 4001 of the SUPPORT Act?",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 26,
+              "level": "3",
+              "page number": 9,
+              "bounding box": [
+                72.0,
+                539.364,
+                374.616,
+                555.972
+              ],
+              "numbering style": "arabic numbers",
+              "number of list items": 1,
+              "previous list id": 25,
+              "next list id": 89,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 9,
+                  "bounding box": [
+                    72.0,
+                    539.364,
+                    374.616,
+                    555.972
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A14. In order to qualify, the following conditions must be met:",
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 27,
+              "level": "3",
+              "page number": 9,
+              "bounding box": [
+                90.0,
+                387.816,
+                539.34,
+                541.98
+              ],
+              "numbering style": "arabic numbers",
+              "number of list items": 4,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 9,
+                  "bounding box": [
+                    90.0,
+                    512.016,
+                    532.56,
+                    541.98
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "1. The MLR required by the state must be calculated as prescribed under 42 CFR 438.8(d), as in effect on June 1, 2018.",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 9,
+                  "bounding box": [
+                    90.0,
+                    456.816,
+                    539.34,
+                    514.38
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "2. The minimum MLR required must also be equal to 85 percent, unless the state had a higher minimum MLR for the Expansion group in place as of May 31, 2018, and elects to use a minimum MLR that is higher than 85 percent and lower than or equal to the higher minimum MLR used as of May 31, 2018.",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 9,
+                  "bounding box": [
+                    90.0,
+                    415.416,
+                    537.523,
+                    459.18
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "3. The state received a remittance from the plan (an MCO, PIHP or PAHP) due to its failure to meet the minimum MLR requirement. This remittance must be specific to the Expansion population.",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 9,
+                  "bounding box": [
+                    90.0,
+                    387.816,
+                    521.88,
+                    417.78
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "4. The remittance must be related to capitation rate or premium expenditures incurred by states after fiscal year 2020 and before fiscal year 2024. (See Question 15 below.)",
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 28,
+              "page number": 9,
+              "bounding box": [
+                90.0,
+                360.276,
+                347.617,
+                376.44
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "For reporting purposes, CMS will require the state to:"
+            },
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 29,
+              "level": "3",
+              "page number": 9,
+              "bounding box": [
+                90.0,
+                208.476,
+                532.5,
+                348.84
+              ],
+              "numbering style": "arabic numbers",
+              "number of list items": 3,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 9,
+                  "bounding box": [
+                    90.0,
+                    332.676,
+                    421.92,
+                    348.84
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "1. Isolate the MLR for the Expansion group from other populations.",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 9,
+                  "bounding box": [
+                    90.0,
+                    277.476,
+                    530.82,
+                    335.04
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "2. Require plans to submit each of the required components of the MLR report (referenced in the answer to Question 5 above) specific to this population, either in a separate MLR report or as part of the larger MLR report but separately identified (e.g. in a separate appendix).",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 9,
+                  "bounding box": [
+                    90.0,
+                    208.476,
+                    532.5,
+                    279.84
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "3. Isolate the MLR findings for this population from other populations in the annual summary description submitted by states to CMS of the plan level MLR findings. States can elect to do so by submitting a separate MLR summary report specific to this population or as part of the larger MLR summary report but separately identified (e.g. in a separate appendix).",
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 30,
+              "page number": 9,
+              "bounding box": [
+                108.0,
+                125.676,
+                534.78,
+                197.04
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "States will also need to isolate the MLR findings for this population in the report submitted by states to CMS describing the methodology used to determine the state and federal share of the remittance as required in 42 CFR 438.74. States can elect to do so by submitting a separate report specific to this population or as part of the larger report but separately identified (e.g. in a separate appendix).”"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            72.0,
+            83.904,
+            528.653,
+            114.312
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Q15. Does the SUPPORT Act MLR provision affect how states incorporate the MLR into their managed care capitation rate development?",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "type": "list",
+      "text": "",
+      "page": 10,
+      "bbox": [
+        72.0,
+        443.016,
+        537.287,
+        707.772
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 26,
+      "next list id": 95,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            72.0,
+            622.416,
+            537.287,
+            707.772
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A15. No. The SUPPORT Act MLR provision is a time-limited authorization that only affects the match rate applied to remittances that comply with the requirements noted above. The requirements in 42 CFR 438.4(b)(1), which require that any proposed differences among capitation rates according to covered populations must be based on valid rate development standards and not based on the rate of federal financial participation associated with the covered populations, remain in effect.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 20,
+              "page number": 10,
+              "bounding box": [
+                72.0,
+                566.844,
+                527.899,
+                611.052
+              ],
+              "font": "TimesNewRomanPS-BoldMT",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Q16. Based on the timeframes in the SUPPORT Act MLR provision, what expenditures would qualify for use of the regular FMAP rate to calculate the federal share of the MLR remittance?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            72.0,
+            443.016,
+            534.116,
+            555.972
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A16. The SUPPORT Act MLR provision applies to expenditures incurred by states for payment for medical assistance provided by an MCO, PIHP or PAHP for the Expansion group after federal fiscal year 2020 and before federal fiscal year 2024. Therefore, this provision will apply to expenditures incurred after the start of federal fiscal year 2020, which is October 1, 2019, and before the start of federal fiscal year 2024, which is October 1, 2023. For states with an MLR reporting period that does not align with the federal fiscal year, states must pro-rate the remittance amount based on the share of capitation payments that fall within this timeframe to determine which expenditures qualify under this provision.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "type": "paragraph",
+      "text": "Below are some examples for states that have MLR reporting periods that are on a calendar year basis (Example 1) and a state fiscal year from July to June (Example 2), which are the 2 most common MLR reporting periods. States will need to detail how they are pro-rating the remittance amount in the annual summary description submitted by states to CMS of the plan level MLR findings and in the report submitted by states to CMS describing the methodology used to determine the state and federal share of the remittance as required in 42 CFR 438.74.",
+      "page": 10,
+      "bbox": [
+        72.0,
+        346.476,
+        539.688,
+        431.58
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 91,
+      "type": "list",
+      "text": "",
+      "page": 10,
+      "bbox": [
+        108.0,
+        153.276,
+        539.916,
+        335.112
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            108.0,
+            208.476,
+            539.916,
+            335.112
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Example 1 – State has an MLR reporting period that aligns with the Calendar Year: There would be 3 months of overlap between the 2019 MLR reporting period and the period that the SUPPORT Act MLR provision would be in effect – specifically October, November and December 2019. In this instance, States must pro-rate the remittance owed for this period based on the share of the capitation payments actually made during the months of October, November, and December compared to the total amounts paid during calendar year 2019. These states would also do the same for the period of their CY 2023 MLR reporting period that overlaps with the period that the SUPPORT Act MLR provision would be in effect – January through September 2023.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            108.0,
+            153.276,
+            539.196,
+            197.112
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Example 2 – State has an MLR reporting period that aligns with a State Fiscal Year (July – June): There would be 9 months of overlap between the SFY 2020 MLR reporting period and the period that the SUPPORT Act MLR provision would be in effect",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "type": "paragraph",
+      "text": "– specifically October 2019 through June 2020. In this instance, States must pro-rate the remittance owed for this period based on the share of the capitation payments actually made during the months of October 2019 through June 2020 compared to the total amounts paid during state fiscal year 2020. These states would also do the same for the period of their SFY 2024 MLR reporting period that overlaps with the period that the",
+      "page": 10,
+      "bbox": [
+        108.0,
+        84.276,
+        531.588,
+        155.64
+      ],
+      "pdfua_tag": "P",
+      "level": "5",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 93,
+      "type": "paragraph",
+      "text": "SUPPORT Act MLR provision would be in effect – July through September 2023.",
+      "page": 11,
+      "bbox": [
+        108.0,
+        705.216,
+        504.96,
+        721.38
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 94,
+      "type": "heading",
+      "text": "Q17. How should states claim for the SUPPORT Act MLR provision on the CMS-64?",
+      "page": 11,
+      "bbox": [
+        72.0,
+        677.244,
+        508.68,
+        693.852
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 95,
+      "type": "list",
+      "text": "",
+      "page": 11,
+      "bbox": [
+        72.0,
+        498.216,
+        528.72,
+        666.372
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 89,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 11,
+          "bounding box": [
+            72.0,
+            636.216,
+            528.72,
+            666.372
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A17. CMS will be publishing guidance on how to claim for the SUPPORT Act MLR provision in the near future on Medicaid.gov.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 21,
+              "page number": 11,
+              "bounding box": [
+                72.0,
+                608.244,
+                533.701,
+                624.852
+              ],
+              "font": "TimesNewRomanPS-BoldMT",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Q18. How will CMS be monitoring implementation of the SUPPORT Act MLR provision?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 11,
+          "bounding box": [
+            72.0,
+            498.216,
+            527.615,
+            597.372
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A18. CMS intends to continue working with states to conduct financial audits of Medicaid managed care plans’ MLR calculations and remittances. One area of focus for these audits will be the implementation of the SUPPORT for Patients and Communities Act MLR provision in those instances states elect to adopt this option. If you have questions or would like to request technical assistance related to this guidance or with respect to the MLR standards applicable to Medicaid and CHIP managed care contracts, please send an email to ManagedCareRule@cms.hhs.gov.",
+          "kids": []
+        }
+      ]
+    }
+  ]
+}

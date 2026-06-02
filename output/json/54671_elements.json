@@ -1,0 +1,862 @@
+{
+  "id": "54671",
+  "elements": [
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        696.943,
+        298.476,
+        742.11
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 39,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        345.48,
+        679.32,
+        546.96,
+        759.96
+      ],
+      "pdfua_tag": "Figure",
+      "source": "6501-Term_images/imageFile1.png"
+    },
+    {
+      "id": 23,
+      "type": "heading",
+      "text": "CPI–CMCS INFORMATIONAL BULLETIN",
+      "page": 1,
+      "bbox": [
+        70.563,
+        637.21,
+        377.384,
+        656.725
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Arial-Black",
+      "font size": 14.799,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 24,
+      "type": "heading",
+      "text": "DATE: May 31, 2011 CPI-B 11-05",
+      "page": 1,
+      "bbox": [
+        72.0,
+        593.676,
+        529.08,
+        609.672
+      ],
+      "pdfua_tag": "H3",
+      "level": "Subtitle",
+      "heading level": 3,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "FROM: Peter Budetti Director Center for Program Integrity (CPI)",
+      "page": 1,
+      "bbox": [
+        72.0,
+        524.676,
+        311.196,
+        568.272
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "Cindy Mann Director Center for Medicaid, CHIP and Survey & Certification (CMCS)",
+      "page": 1,
+      "bbox": [
+        144.0,
+        469.476,
+        452.436,
+        512.844
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "SUBJECT: Affordable Care Act Program Integrity Provisions - Guidance to States -Section 6501 - Termination of Provider Participation under Medicaid if Terminated under Medicare or other State Plan",
+      "page": 1,
+      "bbox": [
+        72.0,
+        414.036,
+        519.876,
+        457.632
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "This Informational Bulletin is part of a series of bulletins intended to provide guidance regarding implementation of certain provisions of the Patient Protection and Affordable Care Act, Pub. L. 111-148, as amended by the Health Care and Education Reconciliation Act of 2010, Pub. L. 111152, together called the “Affordable Care Act.” Specifically, this bulletin provides guidance on the following program integrity provision in the Affordable Care Act that was included in the final rule CMS-6028-FC, published in the Federal Register on February 2, 2011:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        317.676,
+        538.836,
+        402.444
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "• Section 6501 regarding termination of participation in Medicaid and the Children’s Health Insurance Program (CHIP) upon termination from Medicare or another State’s Medicaid program or CHIP.",
+      "page": 1,
+      "bbox": [
+        90.0,
+        261.636,
+        519.828,
+        304.884
+      ],
+      "pdfua_tag": "P",
+      "level": "1",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 31,
+      "type": "heading",
+      "text": "Termination of Provider Participation Under Medicaid and CHIP",
+      "page": 1,
+      "bbox": [
+        72.0,
+        233.796,
+        410.412,
+        249.792
+      ],
+      "pdfua_tag": "H3",
+      "level": "Subtitle",
+      "heading level": 3,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 33,
+      "type": "paragraph",
+      "text": "Section 6501 of the Affordable Care Act, Termination of Provider Participation Under Medicaid if Terminated Under Medicare or Other State Plan amends section 1902(a)(39) of the Social Security Act and requires States to terminate the participation of any individual or entity if such individual or entity is terminated under Medicare or any other Medicaid State plan.1",
+      "page": 1,
+      "bbox": [
+        72.0,
+        165.036,
+        539.568,
+        222.264
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 36,
+      "type": "paragraph",
+      "text": "On February 2, 2011, the Centers for Medicare & Medicaid Services (CMS) published the final rule implementing this provision, applicable to terminations occurring on or after the statutory effective date of January 1, 2011. See .",
+      "page": 1,
+      "bbox": [
+        72.0,
+        123.636,
+        534.528,
+        180.804
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "http://edocket.access.gpo.gov/2011/pdf/2011-1686.pdf",
+      "page": 1,
+      "bbox": [
+        257.88,
+        123.636,
+        520.596,
+        139.404
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 1.0]"
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "1 Although Section 6501 of the Affordable Care Act does not specifically include terminations from CHIP, CMS has required CHIP, through Federal regulations, to take similar action regarding termination of a provider that is also terminated or had its billing privileges terminated under Medicare or any Medicaid State plan.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        74.095,
+        539.087,
+        111.285
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "Page 2 – CPI-CMCS Informational Bulletin Termination",
+      "page": 2,
+      "bbox": [
+        72.0,
+        700.236,
+        282.96,
+        743.724
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 44,
+      "type": "paragraph",
+      "text": "“Termination” occurs when the Medicare program, a State Medicaid program, or CHIP has taken an action to revoke a provider's billing privileges, a provider has exhausted all applicable appeal rights or the timeline for appeal has expired, and there is no expectation on the part of a provider or supplier or the Medicare program, State Medicaid program, or CHIP that the revocation is temporary. The requirement for termination based upon a termination in another program applies in cases where providers, suppliers, or eligible professionals were terminated or had their billing privileges revoked for cause which may include reasons based on fraud, integrity, or quality.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        576.276,
+        539.4,
+        688.644
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 45,
+      "type": "heading",
+      "text": "Reporting of Terminations",
+      "page": 2,
+      "bbox": [
+        72.0,
+        548.796,
+        209.388,
+        564.792
+      ],
+      "pdfua_tag": "H3",
+      "level": "Subtitle",
+      "heading level": 3,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "As discussed above, States are required to terminate the participation of any individual or entity if such individual or entity is terminated under Medicare, or any other State’s Medicaid program, or CHIP on or after January 1, 2011. In order to help States identify those providers whose billing privileges have been revoked by Medicare or who have been terminated by other State Medicaid programs or CHIP, CMS has established a secure web-based portal that allows States to share information regarding terminated providers. Using this web-based portal, a State is able to download information regarding terminated providers in other States and Medicare and to upload information regarding its own terminations. States are not required to report information on those providers who were terminated prior to January 1, 2011. The web-based portal, however, is designed to accept information regarding terminations that have occurred as early as January 1, 2010. Access to the information-sharing portal is limited to users approved by CMS. CMS has already provided guidance and training regarding the web-based portal to States.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        369.636,
+        537.72,
+        537.204
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 47,
+      "type": "paragraph",
+      "text": "To assist States, we are in the process of developing a Medicaid State plan preprint that may be used when submitting a State plan amendment (SPA) to implement this and other program integrity provisions and anticipate distributing the preprint to States in the near future.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        314.436,
+        529.128,
+        357.804
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 48,
+      "type": "paragraph",
+      "text": "The provisions of section 1902(a)(39), as amended by Section 6501 of the Affordable Care Act, are effective January 1, 2011.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        273.036,
+        532.44,
+        302.604
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 49,
+      "type": "heading",
+      "text": "Questions and Answers",
+      "page": 2,
+      "bbox": [
+        72.0,
+        245.196,
+        192.108,
+        261.192
+      ],
+      "pdfua_tag": "H3",
+      "level": "Subtitle",
+      "heading level": 3,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 51,
+      "type": "paragraph",
+      "text": "Attached to this Informational Bulletin is operational guidance in the form of “Frequently Asked Questions” regarding Section 6501 of the Affordable Care Act.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        204.036,
+        536.28,
+        233.604
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 52,
+      "type": "paragraph",
+      "text": "Thank you for your continued commitment to combating fraud, waste and abuse in the Medicaid program and CHIP. We look forward to our continuing work together as we implement this important legislation. Questions regarding this information can be directed to Angela BriceSmith at 410-786-4340 or via email at Angela.Brice-Smith@cms.hhs.gov.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        135.396,
+        536.16,
+        192.564
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 54,
+      "type": "paragraph",
+      "text": "Enclosure",
+      "page": 2,
+      "bbox": [
+        72.0,
+        93.996,
+        119.928,
+        109.764
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 58,
+      "type": "paragraph",
+      "text": "Section 6501 of the Affordable Care Act requires each State Medicaid program to terminate any provider who has been terminated under Medicare or by another State Medicaid program. On February 2, 2011, CMS issued final Federal regulations implementing this provision, including defining “termination” and extending the requirements of this provision to include providers participating in the Children’s Health Insurance Program (CHIP) as well. See http://edocket.access.gpo.gov/2011/pdf/2011-1686.pdf . CMS has defined “termination” as occurring when a State Medicaid program, CHIP, or the Medicare program has taken action to revoke a Medicaid or CHIP provider’s or Medicare provider or supplier’s billing privileges and the provider, supplier or eligible professional has exhausted all applicable appeal rights or the timeline for appeal has expired. The requirement to terminate only applies in cases where providers, suppliers or eligible professionals have been terminated or had their billing privileges revoked “for cause.” CMS will facilitate the sharing of information to States through a secure web-based portal about terminated Medicaid and CHIP providers as well as Medicare providers who have had their billing privileges revoked. The information contained in the portal about Medicaid and CHIP providers who were terminated for cause will be provided by the States reporting such information. Information reported by States will not be independently verified by CMS.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        445.356,
+        537.36,
+        681.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 60,
+      "type": "paragraph",
+      "text": "Q. What does “for cause” mean for Medicaid or CHIP providers? A. For cause may include, but is not limited to, termination for reasons based upon fraud,",
+      "page": 3,
+      "bbox": [
+        72.0,
+        390.156,
+        522.24,
+        433.512
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 61,
+      "type": "paragraph",
+      "text": "integrity, or quality. For cause does not include cases where a State terminates a Medicaid or CHIP provider as a result of a failure to submit claims due to inactivity.",
+      "page": 3,
+      "bbox": [
+        108.0,
+        362.676,
+        513.12,
+        392.124
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 62,
+      "type": "paragraph",
+      "text": "In addition, for cause does not include any voluntary action taken by the provider to end its participation in the program, except where that “voluntary” action is taken to avoid sanction. For example, if a provider submits a request to the State to “voluntarily” terminate its provider agreement in an effort to avoid sanctions due to non-compliance, then this does not qualify as voluntary action.",
+      "page": 3,
+      "bbox": [
+        108.0,
+        279.876,
+        531.24,
+        350.844
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 63,
+      "type": "paragraph",
+      "text": "Q. How will States know of terminations by other State Medicaid programs? A. CMS has established a secure web-based portal to facilitate the sharing of information by",
+      "page": 3,
+      "bbox": [
+        72.0,
+        224.796,
+        537.12,
+        268.032
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 64,
+      "type": "paragraph",
+      "text": "States regarding terminated Medicaid and CHIP providers. Using this web-based portal, States are able to upload their own information as well as view information regarding terminated providers that is reported by Medicare and other States and use this information to help protect their respective programs from potential fraud, waste, and abuse. CMS has already provided guidance and training regarding the web-based portal to States. Access to the information-sharing portal is limited to users approved by CMS.",
+      "page": 3,
+      "bbox": [
+        108.0,
+        141.996,
+        534.0,
+        226.764
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 68,
+      "type": "paragraph",
+      "text": "Q. Do the terms “termination” and “exclusion” mean the same thing? A. No. For purposes of section 6501, a “termination” occurs when the State terminates the",
+      "page": 4,
+      "bbox": [
+        72.0,
+        608.556,
+        529.848,
+        651.912
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 69,
+      "type": "paragraph",
+      "text": "participation of a Medicaid or CHIP provider from the program or the Medicare program has revoked a Medicare provider or supplier’s billing privileges, and the provider has exhausted its appeal rights or the timeline for appeal has expired. Generally, “exclusion” from participation in a federal health care program, including Medicare, Medicaid, and CHIP is a penalty imposed on providers and suppliers by the Department’s Office of Inspector General (HHS-OIG). Individuals and entities may be excluded from participating in federal health care programs for misconduct ranging from fraud convictions to patient abuse to defaulting on health education loans. We recognize, however, that certain States give the same meaning to the terms “exclusion” and “termination” and these actions; therefore, ultimately result in the provider’s involuntary departure from the Medicaid program or CHIP.",
+      "page": 4,
+      "bbox": [
+        108.0,
+        456.876,
+        536.328,
+        610.524
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 70,
+      "type": "paragraph",
+      "text": "Q. Are States expected to report information on providers who are excluded by HHSOIG from participation in the Medicaid and/or CHIP program?",
+      "page": 4,
+      "bbox": [
+        72.0,
+        415.236,
+        530.076,
+        445.032
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 71,
+      "type": "paragraph",
+      "text": "A. States should report information on providers they have terminated from participation in their respective Medicaid programs and CHIP regardless of any action taken against such providers by any other entity including exclusion by HHS-OIG.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        360.276,
+        537.12,
+        403.872
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 72,
+      "type": "paragraph",
+      "text": "Q. When will States be expected to start reporting terminations? A. States are expected to report those providers who were terminated on or after",
+      "page": 4,
+      "bbox": [
+        72.0,
+        305.196,
+        477.876,
+        348.552
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 73,
+      "type": "paragraph",
+      "text": "January 1, 2011. In addition, reporting of terminations must not occur until after the timeline for appeal has expired or the provider has exhausted all applicable appeal rights. States are not required to report those providers who were terminated prior to January 1, 2011.",
+      "page": 4,
+      "bbox": [
+        108.0,
+        249.996,
+        535.8,
+        307.164
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 74,
+      "type": "paragraph",
+      "text": "Q. What are the timeframes for States reporting provider terminations? A. There is no specified timeframe for reporting terminations. However, at a minimum,",
+      "page": 4,
+      "bbox": [
+        72.0,
+        194.916,
+        516.36,
+        238.152
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 75,
+      "type": "paragraph",
+      "text": "States should report terminations on a monthly basis in order to assist other States with protecting themselves from providers who pose an increased risk to government health care programs.",
+      "page": 4,
+      "bbox": [
+        108.0,
+        153.516,
+        525.36,
+        196.884
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 76,
+      "type": "paragraph",
+      "text": "Q. If a State notifies the HHS-OIG under 42 C.F.R. § 1002.3(b)(3) of actions the State takes to limit a provider’s participation in the program, must the State also report terminations to the portal under section 6501?",
+      "page": 4,
+      "bbox": [
+        72.0,
+        98.076,
+        528.648,
+        141.672
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 77,
+      "type": "paragraph",
+      "text": "A. Yes. A State should still report terminations under section 6501.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        70.836,
+        419.4,
+        86.832
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 81,
+      "type": "paragraph",
+      "text": "Q. What is the duration of State provider terminations and denials of enrollment in other State Medicaid programs or CHIP as a result of a termination?",
+      "page": 5,
+      "bbox": [
+        72.0,
+        638.196,
+        518.592,
+        667.992
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 82,
+      "type": "paragraph",
+      "text": "A. The duration of a termination should be consistent with the terminating State’s law. For example, State A terminates a provider and the length of termination is 3 years. A termination action is triggered in State B with regard to that same provider as a result of the State A termination action. State B’s length of termination is 1 year. The provider is not allowed to re-enroll in State B’s Medicaid program for a 1-year period as opposed to State A’s 3-year bar to re-enrollment. Similarly, the State should follow its own State law with regard to the length of the denial of enrollment period for providers who are seeking to enroll in a State Medicaid program or CHIP that were previously terminated by other State programs or had their billing privileges revoked under Medicare.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        500.556,
+        534.828,
+        626.832
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 83,
+      "type": "paragraph",
+      "text": "Q. What is the scope of appeals by terminating programs? A. The scope of appeals for the original terminating program, i.e., Medicare, Medicaid, or CHIP, should include a full appeal on the merits with regard to the basis of the termination. When subsequent States terminate based upon that initial termination, the scope of their appeals should only review whether the provider was, in fact, terminated by the initiating program. The subsequent appeals process should not review the underlying reasons for the initiating termination. The appeal process in subsequent States does not provide a new forum in which to litigate the basis of termination by another State Medicaid program, Medicare or CHIP.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        348.876,
+        539.628,
+        488.712
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 84,
+      "type": "paragraph",
+      "text": "Q. Will managed care organizations be able to access provider termination information?",
+      "page": 5,
+      "bbox": [
+        72.0,
+        307.236,
+        475.032,
+        337.032
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 85,
+      "type": "paragraph",
+      "text": "A. CMS will not provide managed care entities with direct access to the web-based portal",
+      "page": 5,
+      "bbox": [
+        72.0,
+        279.876,
+        523.416,
+        295.872
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 86,
+      "type": "paragraph",
+      "text": "reflecting provider termination information. Q. When is a Medicaid or CHIP termination triggered under section 6501? A. A Medicaid or CHIP termination is triggered when a provider is terminated by Medicare",
+      "page": 5,
+      "bbox": [
+        72.0,
+        210.996,
+        533.688,
+        281.844
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 87,
+      "type": "paragraph",
+      "text": "or terminated by Medicaid or CHIP for cause and the provider has either exhausted all applicable appeal rights or the timeline for appeal has expired.",
+      "page": 5,
+      "bbox": [
+        108.0,
+        183.396,
+        522.576,
+        212.964
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 88,
+      "type": "paragraph",
+      "text": "Q. What if existing State law is inconsistent with the requirements of section 6501? A. A State may delay implementation of the requirements of section 6501 if the Secretary",
+      "page": 5,
+      "bbox": [
+        72.0,
+        128.196,
+        524.4,
+        171.552
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 89,
+      "type": "paragraph",
+      "text": "determines that State legislation is required. Accordingly, CMS will work with those States that require statutory, regulatory, or administrative changes. If this applies to your State, send an email to providerterms@cms.hhs.gov with the word “Termination” in the subject line.",
+      "page": 5,
+      "bbox": [
+        108.0,
+        73.116,
+        539.208,
+        130.164
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 94,
+      "type": "paragraph",
+      "text": "Q. Are there any exceptions to the requirement to terminate a provider that was terminated by Medicare or another State Medicaid program or CHIP?",
+      "page": 6,
+      "bbox": [
+        72.0,
+        638.196,
+        502.668,
+        667.992
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 95,
+      "type": "paragraph",
+      "text": "A. Yes. The statute provides for the same limitations on termination that apply to exclusion under §§ 1128(c)(3)(B) and 1128(d)(3)(B) of the Social Security Act. Thus, a State may request a waiver of the requirement to terminate a particular provider’s participation. State agencies may submit such waiver requests to their respective CMS Regional Offices.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        555.636,
+        534.96,
+        626.832
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 96,
+      "type": "paragraph",
+      "text": "Q. When is the web-based portal going to be available for use by the States? A. The web-based portal is currently available for use by States. Several State users have",
+      "page": 6,
+      "bbox": [
+        72.0,
+        505.116,
+        523.608,
+        548.472
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 97,
+      "type": "paragraph",
+      "text": "already been trained on how to use the portal. For additional information regarding access to the web-based portal please provide your name, email address, agency, and telephone number via email to providerterms@cms.hhs.gov.",
+      "page": 6,
+      "bbox": [
+        108.0,
+        463.596,
+        509.4,
+        507.084
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

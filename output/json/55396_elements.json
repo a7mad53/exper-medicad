@@ -1,0 +1,411 @@
+{
+  "id": "55396",
+  "elements": [
+    {
+      "id": 1,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        369.342,
+        663.909,
+        553.092,
+        737.659
+      ],
+      "pdfua_tag": "Figure",
+      "source": "CIB-3-15-12_images/imageFile1.png"
+    },
+    {
+      "id": 2,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        677.991,
+        287.217,
+        720.903
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 3,
+      "type": "caption",
+      "text": "Center for Medicaid and CHIP Services",
+      "page": 1,
+      "bbox": [
+        72.0,
+        650.076,
+        276.948,
+        666.072
+      ],
+      "linked content id": 4,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 4,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        74.886,
+        639.448,
+        537.886,
+        647.498
+      ],
+      "pdfua_tag": "Figure",
+      "source": "CIB-3-15-12_images/imageFile2.png"
+    },
+    {
+      "id": 5,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        72.0,
+        617.42,
+        271.021,
+        638.791
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 15.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 6,
+      "type": "paragraph",
+      "text": "DATE: March 15, 2012 FROM: Cindy Mann, Director",
+      "page": 1,
+      "bbox": [
+        72.0,
+        549.156,
+        250.236,
+        592.752
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 7,
+      "type": "paragraph",
+      "text": "Center for Medicaid and CHIP Services (CMCS) SUBJECT: Medicaid and CHIP Updates This bulletin provides information on the following topics:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        480.156,
+        379.956,
+        551.124
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 8,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        108.0,
+        435.996,
+        463.08,
+        481.164
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            108.0,
+            465.396,
+            375.24,
+            481.164
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• 5010 Implementation Moratorium Period Extension",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            108.0,
+            450.756,
+            463.08,
+            466.524
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Approval of Nation’s First Balancing Incentive Program Grant Award",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            108.0,
+            435.996,
+            412.908,
+            451.764
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Award of Medicaid Emergency Psychiatric Demonstrations",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "type": "heading",
+      "text": "5010 Implementation Moratorium Period Extension",
+      "page": 1,
+      "bbox": [
+        72.0,
+        399.73,
+        383.197,
+        418.445
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 14.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 10,
+      "type": "paragraph",
+      "text": "This is a follow up to the announcement the Centers for Medicare & Medicaid Services (CMS) made on November 17, 2011, about enforcement discretion regarding compliance with new HIPAA standards for electronic health transactions. The prior informational bulletin on this topic is available at http://www.cms.gov/CMCSbulletins/downloads/CIB-HIPAA-11-17-11.pdf",
+      "page": 1,
+      "bbox": [
+        72.0,
+        331.236,
+        538.248,
+        388.404
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "Today CMS has announced a three month extension of the 90-day moratorium period allowing HIPAA covered entities (including State Medicaid programs) to exercise discretion in accepting and submitting both Version 4010 and Version 5010 electronic health transactions, as well as NCPDP Telecom 5.1 and D.0 for pharmacy transactions. The compliance date for use of Version 5010, NCPDP D.0 and 3.0 by HIPAA covered entities remains January 1, 2012. With this extension, the three month moratorium period now will begin on April 1, 2012 and will end on June 30, 2012.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        220.836,
+        533.52,
+        319.404
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "The announcement can be found at http://www.cms.gov/ICD10, under “Latest News” link.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        193.236,
+        508.44,
+        209.004
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 15,
+      "type": "heading",
+      "text": "Approval of Nation’s First Balancing Incentive Program Grant Award",
+      "page": 1,
+      "bbox": [
+        72.0,
+        156.85,
+        494.506,
+        175.565
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 14.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "On March 1, 2012, CMS approved the nation’s first Balancing Incentive Program grant award. The Balancing Incentive Program is authorized under section 10202 of the Affordable Care Act. This program offers $3 billion enhanced Federal matching dollars to support States in further developing community-based services and supports for people who need long-term care so those people can continue to live in the community instead of living in an institutional setting, like a nursing home.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        74.556,
+        526.32,
+        145.524
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "CMCS Informational Bulletin – Page 2",
+      "page": 2,
+      "bbox": [
+        72.0,
+        741.516,
+        260.16,
+        757.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "The New Hampshire DHHS Balancing Incentive Program, in partnership with community organizations throughout the state, plans to further develop the systems of community-based care that serve individuals with behavioral health needs, physical and/or intellectual disabilities. The goal of the New Hampshire Balancing Incentive Program is to increase the percentage of expenditures for LTSS that are provided in community settings to equal or exceed the expenditures for facility-based LTSS. We anticipate New Hampshire will spend approximately $26 million over the 3-year grant period.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        608.796,
+        538.848,
+        707.484
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "The press release for this award is located at: http://www.cms.gov/apps/media/press/release.asp?Counter=4296",
+      "page": 2,
+      "bbox": [
+        72.0,
+        571.236,
+        386.4,
+        600.924
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 1.0]"
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "For more information about the Balancing Incentives Program, please refer to the letter issued to State Medicaid Directors on September 12, 2011, available at http://medicaid.gov/FederalPolicy-Guidance/Federal-Policy-Guidance.html",
+      "page": 2,
+      "bbox": [
+        72.0,
+        519.756,
+        536.16,
+        563.244
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 24,
+      "type": "heading",
+      "text": "Award of Medicaid Emergency Psychiatric Demonstrations",
+      "page": 2,
+      "bbox": [
+        72.0,
+        471.245,
+        427.802,
+        489.96
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 14.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "On March 13, 2012, CMS announced that 11 States and the District of Columbia will participate in the Medicaid Emergency Psychiatric Demonstration, established under the Affordable Care Act to help people who are experiencing a psychiatric emergency get immediate, appropriate care.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        402.756,
+        535.608,
+        459.924
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "This demonstration will provide up to $75 million in federal Medicaid matching funds over three years to 11 States—Alabama, California, Connecticut, Illinois, Maine, Maryland, Missouri, North Carolina, Rhode Island, Washington, and West Virginia— and the District of Columbia, to enable institutions for mental diseases (IMDs) to receive Medicaid reimbursement for emergency care provided to Medicaid enrollees aged 21 to 64 who have an acute need for treatment.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        319.956,
+        539.76,
+        390.924
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "The Demonstration will be administered by the Center for Medicare and Medicaid Innovation, which was created by the Affordable Care Act to test innovative payment and service delivery models that have the potential to reduce program expenditures while preserving or enhancing the quality of care. Additional information can be found here: innovations.cms.gov/initiatives/medicaid-emergencypsychiatric-demo To read the full CMS Press Release issued: http://www.cms.gov/apps/media/press/release.asp?Counter=4300 Also, the CMS Fact Sheet Additional information: http://www.cms.gov/apps/media/press/factsheet.asp?Counter=4301",
+      "page": 2,
+      "bbox": [
+        72.0,
+        140.556,
+        538.92,
+        308.124
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

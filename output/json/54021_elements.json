@@ -1,0 +1,1659 @@
+{
+  "id": "54021",
+  "elements": [
+    {
+      "id": 20,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        28.5,
+        716.25,
+        82.5,
+        767.25
+      ],
+      "pdfua_tag": "Figure",
+      "source": "smd011901b_images/imageFile1.png"
+    },
+    {
+      "id": 21,
+      "type": "heading",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES",
+      "page": 1,
+      "bbox": [
+        270.0,
+        726.753,
+        585.233,
+        741.752
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRoman,Bold",
+      "font size": 13.5,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "Health Care Financing Administration Center for Medicaid and State Operations",
+      "page": 1,
+      "bbox": [
+        375.0,
+        697.086,
+        586.772,
+        725.418
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 23,
+      "type": "paragraph",
+      "text": "7500 Security Boulevard Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        448.5,
+        667.086,
+        585.894,
+        695.418
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "January 19, 2001 SMDL #01-012",
+      "page": 1,
+      "bbox": [
+        27.0,
+        651.75,
+        465.0,
+        666.006
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "Dear State Medicaid Director:",
+      "page": 1,
+      "bbox": [
+        27.0,
+        621.75,
+        165.27,
+        636.006
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "This letter encloses revised Federal review criteria for children with special health care needs (CSHCN) who are mandatorily enrolled in Medicaid managed care programs. The goal of the revised review criteria is to provide the necessary assurances that CSHCN benefit from appropriate safeguards in Medicaid waiver and demonstration programs. These revised criteria build upon the “Draft Interim Review Criteria (DIRC) for Special Needs Children” that was released on June 4, 1999.",
+      "page": 1,
+      "bbox": [
+        27.0,
+        531.75,
+        580.116,
+        606.006
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "Section 1915(b)(1) of the Social Security Act requires that programs that waive freedom-of-choice of provider must “not substantially impair access to services of adequate quality when medically necessary.” These revised criteria represent HCFA’s articulation of the safeguards necessary to ensure that access to needed services is not impaired for this vulnerable population within a mandatory managed care environment. As such, these revised criteria – as with the DIRC – will apply to:",
+      "page": 1,
+      "bbox": [
+        27.0,
+        456.75,
+        590.778,
+        516.006
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 28,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        63.0,
+        336.75,
+        581.726,
+        441.75
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 5,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            63.0,
+            426.75,
+            376.148,
+            441.75
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Existing section 1915(b) waiver programs upon next renewal;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            63.0,
+            396.75,
+            581.726,
+            426.75
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Existing section 1915(b) waiver programs upon modifications that mandatorily move beneficiaries that were in fee-for-service Medicaid into capitated MCOs;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            63.0,
+            381.75,
+            441.324,
+            396.75
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• New section 1915(b) waiver program or new section 1115 demonstrations;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            63.0,
+            351.75,
+            577.079,
+            381.75
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Section 1115 demonstrations upon the end of a 3-year extension period authorized by section 4757 of the Balanced Budget Act of 1997; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            63.0,
+            336.75,
+            425.449,
+            351.75
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Section 1115 demonstrations otherwise extended (“non-section 4757”).",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "In all these instances, the criteria apply to managed care programs in which Medicaid beneficiaries are mandatorily enrolled (or default-enrolled) into capitated Managed Care Organizations (MCOs)/Prepaid Health Plans (PHPs). In States operating mixed-model MCO/PHP and Primary Care Case Management programs, the revised criteria must be addressed for the MCO/PHP component only.",
+      "page": 1,
+      "bbox": [
+        27.0,
+        261.75,
+        585.293,
+        321.006
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "Upon the release of the DIRC, we informed States and other stakeholders that the revised document would be informed by the results of a series of case studies conducted by the National Academy of State Health Policy, our experience working with States using the draft document, and comments from interested parties. That work has now been completed; thus the attached revised document reflects the input of States, advocates, providers, and MCOs. The revised document is also consistent with the requirements addressing populations with special health care needs in the quality provisions (subpart D) of the Final Medicaid Managed Care Rule, released pursuant to the Balanced Budget Act of 1997. The Final Medicaid Managed Care Rule outlines the State’s responsibilities for",
+      "page": 1,
+      "bbox": [
+        27.0,
+        141.75,
+        581.694,
+        246.006
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "Page 2 – State Medicaid Director",
+      "page": 2,
+      "bbox": [
+        27.0,
+        754.5,
+        180.288,
+        768.756
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 33,
+      "type": "paragraph",
+      "text": "its overall quality strategy for all managed care enrollees and the State’s responsibility to address the quality and appropriateness of care delivered to enrollees with special health care needs.",
+      "page": 2,
+      "bbox": [
+        27.0,
+        709.5,
+        528.404,
+        738.756
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "We will soon be working to incorporate this revised document into a new addendum to Section F of the section 1915(b) Waiver Pre-Print, replacing the addendum that currently incorporates the DIRC. Use of the Pre-Print itself remains optional; however, each item in the addendum must be fully addressed in order to obtain HCFA approval to mandatorily enroll beneficiaries into MCOs/PHPs under the circumstances described above.",
+      "page": 2,
+      "bbox": [
+        27.0,
+        634.5,
+        549.184,
+        693.756
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 35,
+      "type": "paragraph",
+      "text": "Throughout this process, HCFA has learned a great deal about State efforts already in place to ensure that CSHCN receive the Medicaid services to which they are entitled. We look forward to these revised criteria further demonstrating States’ and HCFA’s commitment to this population.",
+      "page": 2,
+      "bbox": [
+        27.0,
+        574.5,
+        549.275,
+        618.756
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 36,
+      "type": "paragraph",
+      "text": "Thank you for your past efforts in applying the DIRC and for your attention to the revised criteria. If you or your staff have any comments or questions, please contact Clarke Cagey of my staff on (410) 786-7700 or ccagey@hcfa.gov.",
+      "page": 2,
+      "bbox": [
+        27.0,
+        514.5,
+        534.403,
+        558.756
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "Enclosure",
+      "page": 2,
+      "bbox": [
+        27.0,
+        379.5,
+        71.666,
+        393.756
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "cc: HCFA Regional Administrators",
+      "page": 2,
+      "bbox": [
+        27.0,
+        334.5,
+        169.926,
+        363.756
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 40,
+      "type": "paragraph",
+      "text": "HCFA Associate Regional Administrators For Medicaid and State Operations",
+      "page": 2,
+      "bbox": [
+        27.0,
+        289.5,
+        223.752,
+        318.756
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "Lee Partridge Director, Health Policy Unit American Public Human Services Association",
+      "page": 2,
+      "bbox": [
+        27.0,
+        229.5,
+        234.402,
+        273.756
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "Joy Wilson Director, Health Committee National Conference of State Legislatures",
+      "page": 2,
+      "bbox": [
+        27.0,
+        169.5,
+        215.587,
+        213.756
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "Matt Salo Director of Health Legislation National Governors’ Association",
+      "page": 2,
+      "bbox": [
+        27.0,
+        109.5,
+        176.568,
+        153.756
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 44,
+      "type": "paragraph",
+      "text": "Sincerely,",
+      "page": 2,
+      "bbox": [
+        279.0,
+        484.5,
+        322.982,
+        498.756
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "/s/",
+      "page": 2,
+      "bbox": [
+        279.0,
+        454.5,
+        289.781,
+        468.756
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "Timothy M. Westmoreland Director",
+      "page": 2,
+      "bbox": [
+        279.0,
+        409.5,
+        400.944,
+        438.756
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 48,
+      "type": "paragraph",
+      "text": "Review Criteria for Certain Children with Special Health Care Needs",
+      "page": 3,
+      "bbox": [
+        115.5,
+        754.836,
+        459.008,
+        768.168
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 49,
+      "type": "paragraph",
+      "text": "in Mandatory Capitated Managed Care Programs December 2000",
+      "page": 3,
+      "bbox": [
+        181.5,
+        724.836,
+        429.974,
+        753.168
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "When addressing these criteria, States should ensure that each of the following are addressed, as appropriate: the State’s responsibilities in managed care programs enrolling children with special health care needs; the State’s requirements for MCOs/PHPs enrolling children with special health care needs; and how the State monitors its own actions and that of its contracting MCOs and PHPs. Please also note additional resources that may be helpful to States, which are included as endnotes to this document.",
+      "page": 3,
+      "bbox": [
+        27.0,
+        619.5,
+        583.572,
+        693.756
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman,Italic",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 53,
+      "type": "heading",
+      "text": "Public Process",
+      "page": 3,
+      "bbox": [
+        27.0,
+        589.836,
+        99.182,
+        603.168
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 54,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        27.0,
+        469.5,
+        575.628,
+        574.5
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            27.0,
+            514.5,
+            567.473,
+            574.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The State has in place a public process for the involvement of relevant parties (e.g., advocates, providers, families, caregivers, consumer groups, State agencies, MCOs/PHPs) that treat or otherwise serve children with special health care needs. The State seeks the participation of these parties during the development and ongoing operation of the managed care program.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            27.0,
+            469.5,
+            575.628,
+            499.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The State assures that MCOs/PHPs have a process to seek input from these same groups on relevant operational and monitoring issues on a regular basis.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "type": "heading",
+      "text": "Definition of Children with Special Health Care Needs",
+      "page": 3,
+      "bbox": [
+        27.0,
+        439.836,
+        295.716,
+        453.168
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 56,
+      "type": "paragraph",
+      "text": "• Using health status/functioning or a categorical basis, the State has developed a definition or definitions of children with special health care needs. At a minimum, the State’s definition must include the following five subsets (inasmuch as such groups are enrolled in a mandatory capitated managed care program).1",
+      "page": 3,
+      "bbox": [
+        27.0,
+        379.5,
+        582.566,
+        424.5
+      ],
+      "pdfua_tag": "P",
+      "level": "3",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 57,
+      "type": "paragraph",
+      "text": "Medicaid-eligible children under age 19 who are:",
+      "page": 3,
+      "bbox": [
+        63.0,
+        349.5,
+        284.59,
+        363.756
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 58,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        63.0,
+        229.5,
+        583.769,
+        333.756
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "arabic numbers",
+      "number of list items": 5,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            63.0,
+            319.5,
+            469.903,
+            333.756
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1. Blind/Disabled Children and Related Populations (eligible for SSI under title XVI);",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            63.0,
+            304.5,
+            372.75,
+            319.785
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2. Eligible under section 1902(e)(3) of the Social Security Act;2",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            63.0,
+            289.5,
+            310.172,
+            303.756
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "3. In foster care or other out-of-home placement;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            63.0,
+            274.5,
+            300.163,
+            288.756
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "4. Receiving foster care or adoption assistance;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            63.0,
+            229.5,
+            583.769,
+            273.756
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "5. Receiving services through a family-centered, community-based coordinated care system that receives grant funds under section 501(a)(1)(D) of title V, as defined by the State in terms of either program participant or special health care needs.3",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "type": "heading",
+      "text": "Identification and Enrollment",
+      "page": 3,
+      "bbox": [
+        27.0,
+        169.836,
+        171.376,
+        183.168
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 60,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        27.0,
+        109.5,
+        576.482,
+        154.5
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 1,
+      "next list id": 62,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            27.0,
+            109.5,
+            576.482,
+            154.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• To ensure that the safeguards in this document are applied, the State identifies and/or requires MCOs/PHPs to identify children with special health care needs once they are enrolled in an MCO/PHP. The State indicates which entity is to determine if a child is identified as having a special health care need.4",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        27.0,
+        334.5,
+        583.186,
+        769.5
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 8,
+      "previous list id": 60,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            27.0,
+            739.5,
+            558.324,
+            769.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• For foster-care children only, the State describes the enrollment provisions that address the broader, unique issues occurring because of out-of-home, out-of-geographic area placement.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            27.0,
+            679.5,
+            562.181,
+            724.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The State explains the processes it has for identifying any child in one of the five groups described in the Definition section, including: relevant information on screening tools; linkages with other State agencies (e.g., Child Protective Services and Title V); Medicaid claims data; new member outreach; and client surveys.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            27.0,
+            634.5,
+            577.949,
+            664.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The State performs outreach activities that are targeted specifically to reach children with special health care needs and their families, caregivers, providers, and other interested parties regarding the managed care program.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            27.0,
+            559.5,
+            583.186,
+            619.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The State ensures that enrollment counselors have information and training to assist children with special health care needs in selecting appropriate MCOs/PHPs and providers based on their medical needs, including information on how to access up-to-date provider listings. The State articulates the processes it has in place to facilitate interaction between families and enrollment selection counselors.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            27.0,
+            529.5,
+            570.344,
+            559.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Auto-assignment processes assign children with special health care needs to an MCO/PHP that includes their current primary care provider and/or specialists or to an MCO/PHP that is capable of providing a medical home.5",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            27.0,
+            454.5,
+            580.763,
+            514.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• A child with special health care needs can disenroll into fee-for-service or transfer enrollment into another MCO/PHP for good cause or without cause. The State describes the process for disenrollment or transfer under these circumstances. The State ensures that such disenrollment information is appropriately factored into its quality assurance efforts.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            27.0,
+            379.5,
+            580.872,
+            439.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• If an MCO/PHP requests to disenroll or transfer enrollment of an enrollee to another plan, the reasons for reassignment are not discriminatory in any way -- including adverse change in an enrollee’s health status and non-compliant behavior of individuals with mental health and substance abuse diagnoses -- against the enrollee. The State describes the corrective action that would take place in instances of any discrimination.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            27.0,
+            334.5,
+            576.374,
+            364.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The State has processes in place for children with special health care needs who have lost and then regained Medicaid eligibility to re-enroll, if desired, with their most recent MCO/PHP.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "type": "heading",
+      "text": "Provider and Specialist Capacity",
+      "page": 4,
+      "bbox": [
+        27.0,
+        304.836,
+        189.221,
+        318.168
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 64,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        27.0,
+        94.5,
+        583.336,
+        289.5
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 4,
+      "next list id": 66,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            27.0,
+            274.5,
+            507.898,
+            289.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The State consults with its Title V agency to determine how Aexperienced provider” will be interpreted.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            27.0,
+            214.5,
+            571.859,
+            259.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The State ensures that the MCOs/PHPs in a geographic area have sufficient experienced providers with the ability to meet the unique needs of children with special health care needs (e.g., primary care, specialists, ancillary therapists, hospitals, and mental health providers).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            27.0,
+            169.5,
+            564.325,
+            199.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The State describes how it monitors access to experienced providers, including those who provide specialty care to children.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            27.0,
+            94.5,
+            583.336,
+            154.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The State requires particular specialist types to be included in the MCO/PHP network, taking into account the necessity of including pediatric subspecialties to provide care for children with special health care needs. If necessary primary or specialty care cannot be provided within the network, arrangements are made for enrollees to access these providers (for Medicaid services covered by the contract).",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        27.0,
+        649.5,
+        585.505,
+        754.5
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "previous list id": 64,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            27.0,
+            709.5,
+            585.505,
+            754.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The State has provisions in MCOs=/PHPs= contracts that allow children with special needs who use specialists frequently for their health care to be allowed to maintain these types of specialists as PCPs or be allowed direct access /standing referral to specialists for the needed care.6",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            27.0,
+            649.5,
+            580.106,
+            694.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The State describes how it monitors to ensure access to specialty medical equipment and supplies that may be required by children with special health care needs. The State describes how it resolves situations in which there are disputes regarding supplies and equipment.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "type": "heading",
+      "text": "Coordination",
+      "page": 5,
+      "bbox": [
+        27.0,
+        619.836,
+        92.534,
+        633.168
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 68,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        27.0,
+        349.5,
+        583.067,
+        604.5
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            27.0,
+            544.5,
+            573.326,
+            604.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The State requires a timely and comprehensive assessment of each child=s health care needs and implementation of a treatment plan based on that assessment, for any of the five subsets of children described above. The State describes the process for ensuring that children receive these assessments, which include face-to-face physical examinations of children with special health care needs by MCO/PHP providers.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            27.0,
+            499.5,
+            578.606,
+            529.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The State provides or requires the MCOs/PHPs to provide case management or care coordination services to children with special health care needs. The State identifies what entity is held accountable for providing these services.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            27.0,
+            424.5,
+            583.067,
+            484.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The State has a process for coordination with other systems of care that receive Federal funding (for example, Medicare, HRSA Title V grants, Ryan White CARE Act, SAMHSA Mental Health and Substance Abuse Block Grant Funds) and other State and local funding sources (state education agency, child welfare/other social services, Part C lead agency).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            27.0,
+            349.5,
+            576.337,
+            409.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The State requires the MCOs/PHPs to coordinate health care services for children with special health care needs with the services of other agencies (e.g., mental health and substance abuse, public health department, transportation, home and community based care, developmental disabilities, Title V, local schools, IDEA programs, and child welfare), and with families, caregivers, and advocates.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "type": "heading",
+      "text": "Quality of Care",
+      "page": 5,
+      "bbox": [
+        27.0,
+        319.836,
+        103.075,
+        333.168
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 70,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        27.0,
+        94.5,
+        585.402,
+        304.5
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 4,
+      "next list id": 76,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            27.0,
+            259.5,
+            569.899,
+            304.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The State has specific performance measures for children with special health care needs (for example, Consumer Assessment of Health Plans [CAHPS] for children with special health care needs; Health Employer Data Information Set [HEDIS] measures stratified by children with special health care needs, etc.).7",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            27.0,
+            199.836,
+            585.402,
+            244.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The State has specific performance improvement projects that address issues for children with special health care needs. Other Policy Guidance",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            27.0,
+            124.836,
+            553.75,
+            184.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• To the extent appropriate, the State has adequately addressed any policy guidance that HCFA has issued to date relevant to children with special health care needs. Payment Methodology",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            27.0,
+            94.5,
+            545.03,
+            109.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The State develops a payment methodology that accounts for children with special health care needs enrolled in",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        27.0,
+        694.5,
+        567.523,
+        768.756
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "previous list id": 70,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "id": 75,
+          "page number": 6,
+          "bounding box": [
+            45.0,
+            754.5,
+            155.508,
+            768.756
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "capitated managed care.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            27.0,
+            694.5,
+            567.523,
+            739.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The State provides information on any future plans it may have to institute additional risk adjustment for children with special health care needs, including intentions to work with other appropriate State agencies to develop such risk adjustment methodologies.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "type": "heading",
+      "text": "Plan Monitoring",
+      "page": 6,
+      "bbox": [
+        27.0,
+        664.836,
+        107.593,
+        678.168
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 78,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        27.0,
+        424.5,
+        585.418,
+        649.5
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            27.0,
+            604.5,
+            572.575,
+            649.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The State has in place a process for monitoring children with special health care needs enrolled in MCOs/PHPs for access to services (including EPSDT and also Aday-to-day@ services such as wheelchairs, in-home therapy, and other supplies), quality of care, coordination of care, and enrollee satisfaction.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            27.0,
+            559.5,
+            563.627,
+            589.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The State has standards or efforts in place regarding MCOs=/PHPs= compliance with ADA access requirements for enrollees with physical disabilities.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            27.0,
+            484.5,
+            585.192,
+            544.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The State’s MCO/PHP contracts specify what constitute medically necessary services for children with special health care needs, and it makes these specifications available to families and advocates. The State’s specifications address the extent to which the MCO/PHP is responsible for covering services related to a child’s ability to achieve age-appropriate growth and development. Also, the specifications allow approval/authorization of services in a timely fashion.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            27.0,
+            424.5,
+            585.418,
+            469.5
+          ],
+          "font": "Symbol",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The State monitors MCOs/PHPs service authorization policies to ensure that the criteria are consistent with the medical necessity contract specifications and any practice guidelines adopted by the MCO/PHP that are relevant to children with special health care needs.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "type": "heading",
+      "text": "ENDNOTES (REFERENCES AND RESOURCES FOR REVIEW CRITERIA)",
+      "page": 6,
+      "bbox": [
+        27.0,
+        379.836,
+        426.173,
+        393.168
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 80,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        26.998,
+        94.124,
+        585.604,
+        349.832
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "next list id": 84,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            27.0,
+            272.624,
+            581.274,
+            349.832
+          ],
+          "font": "TimesNewRoman",
+          "font size": 10.5,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1 In the Balanced Budget Act of 1997 (BBA), Congress identified these five groups of children as ones to be excluded from mandatory enrollment in managed care under the BBA’s state plan amendment process, although it continued to permit their enrollment through waiver or demonstration authority. States should be aware that the BBA “definition” does not include all children who may have a special health care need. In developing a definition, States should consult with appropriate stakeholders, and may want to consider the following definition, which has been endorsed by the Health Resources and Services Administration, DHHS; the American Academy of Pediatrics, and the Association of Maternal & Child Health Programs:",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 15,
+              "page number": 6,
+              "bounding box": [
+                27.0,
+                234.375,
+                554.331,
+                259.599
+              ],
+              "font": "TimesNewRoman,Italic",
+              "font size": 10.5,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "“Children with special health care needs are those who have a chronic physical, developmental, behavioral, or emotional condition and who also require health and related services of a type or amount beyond that required by children generally.”"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            26.999,
+            170.625,
+            584.375,
+            222.332
+          ],
+          "font": "TimesNewRoman",
+          "font size": 10.5,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2 Children who are eligible for Medicaid under 1902 (e)(3) are an optional Medicaid eligibility group (also known as “Katie Beckett” children) who require a level of care provided in institutions but reside in the community. States that do not include this optional category may cover similar children under a home and community-based waiver. As Congress spoke only to those children eligible through 1902(e)(3) in the BBA, these criteria only apply to such children when the optional eligibility category is used.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            26.998,
+            94.124,
+            585.604,
+            158.582
+          ],
+          "font": "TimesNewRoman",
+          "font size": 10.5,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "3 Title V of the Social Security Act provides formula block grants to 59 States and territories to develop service systems for women and children. A minimum of 30 percent of the block grant funds must be used to Aprovide and promote family centered, coordinated care for children with special health care needs and to facilitate the development of community-based systems for such children and their families@ State Title V CSHCN programs use a broad range of activities to carry out this responsibility and meet the needs of CSHCN in their state. These activities include: direct service provision of medical, specialty services and enabling",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "type": "list",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        26.997,
+        244.125,
+        584.322,
+        753.849
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 5,
+      "previous list id": 80,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "id": 83,
+          "page number": 7,
+          "bounding box": [
+            27.0,
+            703.125,
+            584.322,
+            753.849
+          ],
+          "font": "TimesNewRoman",
+          "font size": 10.5,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "services such as case management; consultative services concerning the care of CSHCN; health care management activities at both the individual and systems level; and managing resources, including negotiating and reimbursing providers for specific services and benefits. States should take into consideration that the group of Title V children in the “BBA definition” must be eligible for Medicaid.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            26.997,
+            511.874,
+            584.276,
+            691.082
+          ],
+          "font": "TimesNewRoman",
+          "font size": 10.5,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "4 The identification of children with special health care needs is an ongoing process and serves many purposes including enrolling children in the appropriate MCO, assessing their health care needs and assigning them to the appropriate primary care provider, and monitoring quality of care. There are efforts underway to develop efficient tools and strategies for identifying and monitoring children with special health care needs. One strategy is the use of ALiving with Illness Screening Tool@ which was developed by the Foundation for Accountability (FACCT), Child and Adolescent Health Measurement Initiative (CAHMI) (For additional information, contact www.facct.org ). Another tool is the QuICCC (Questionnaire for Identifying Children with Chronic Conditions), which contains 39 questions for the family or care giver (or the 19-question version of this instrument, called QuICCC-R) (For additional information, see R.E. Stein et al, AThe Questionnaire for Identifying Children with Chronic Conditions: A Measure Based on a Noncategorical Approach@, Pediatrics, (April 1997) pp 513-521). An additional strategy is using Clinical Risk Groups (CRGs), a classification system developed by the National Association of Children=s Hospital and Related Institutions (NACHRI) in conjunction with 3M (see Muldoon, J; Neff, J; Gay J; (1997) Profiling Health Service Needs of Populations using Diagnosis Based Classification System, Journal of Ambulatory Care Management, 20, 1-18. These strategies can be supplemented by using administrative data bases (e.g. cost and utilization data, ICD-9 and other diagnostic coding) and aid code analysis to identify children with special health care needs",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            27.0,
+            422.625,
+            583.536,
+            501.0
+          ],
+          "font": "Arial",
+          "font size": 10.5,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "5 The pediatric standard for care for children with special health care needs is that of a “medical home”. A medical home is an approach to providing care that is accessible, family-centered, comprehensive, continuous, coordinated, compassionate and culturally competent. For further information, see the American Academy for Pediatrics, Managed Care and Children with Special Needs: Medical Home Checklist; www.aap.org/advocacy/medhome/resourcesmedhomechecklist.htm). Families and caregivers of children with special health care needs should be allowed to choose as a medical home either a primary care provider or a specialist with the capacity and expertise to provide primary care services to such children.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            27.0,
+            295.124,
+            578.242,
+            410.582
+          ],
+          "font": "TimesNewRoman",
+          "font size": 10.5,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "6 State officials may want to review the technical assistance document \"Optional Purchasing Specifications: Medicaid Managed Care for Children with Special Health Care Needs to develop contract provisions on behalf of these children. These specifications provide illustrative language on covered benefits and delivery of services to children with special health care needs. The specifications were prepared by George Washington University Center for Health Services Research and Policy (CHSRP) with funding from the Health Resources and Services Administration (HRSA) and the March of Dimes Birth Defects Foundation, in collaboration with the Health Care Financing Administration (HCFA), the Substance Abuse and Mental Health Services Administration (SAMSHA) and the Department of Education (DOE). They were reviewed through a series of vetting meetings involving State Medicaid and public health officials, health care providers, managed care organization representatives, consumers and other outside experts. The specifications can be found at the following website: www.gwu.edu/~chsrp.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            27.0,
+            244.125,
+            582.054,
+            283.082
+          ],
+          "font": "TimesNewRoman",
+          "font size": 10.5,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "7 Title V agencies can assist in monitoring the quality of care for CSCCN. Therefore, we recommend that the Single State Agency responsible for administering Medicaid contact the Title V agency to coordinate performance measures for children with special health care needs.",
+          "kids": []
+        }
+      ]
+    }
+  ]
+}

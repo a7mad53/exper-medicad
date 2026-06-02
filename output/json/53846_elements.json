@@ -1,0 +1,655 @@
+{
+  "id": "53846",
+  "elements": [
+    {
+      "id": 11,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        695.626,
+        283.959,
+        741.27
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 10,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        421.867,
+        686.683,
+        563.067,
+        740.933
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-003_images/imageFile1.png"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "Center for Medicaid and CHIP Services",
+      "page": 1,
+      "bbox": [
+        72.0,
+        668.733,
+        279.288,
+        683.2
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua-Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "SMDL # 12-003 ACA # 21",
+      "page": 1,
+      "bbox": [
+        288.0,
+        626.676,
+        368.64,
+        656.472
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "RE: Essential Health Benefits in the Medicaid Program",
+      "page": 1,
+      "bbox": [
+        288.0,
+        585.516,
+        512.16,
+        615.084
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "November 20, 2012 Dear State Medicaid Director: The purpose of this letter is to provide guidance to states on Medicaid benchmark benefit coverage options (hereafter referred to as “Alternative Benefit Plans”) under section 1937 of the Social Security Act. Under the Affordable Care Act, states will rely on the benefit options available under section 1937 as they expand eligibility to low-income adults beginning January 1, 2014. This letter provides guidance on the use of Alternative Benefit Plans for the new eligibility group for low-income adults; the relationship between Alternative Benefit Plans and Essential Health Benefits (EHBs); and the relationship of section 1937 with other Title XIX provisions. General Background Enacted as part of the Deficit Reduction Act of 2005, section 1937 of the Social Security Act (hereafter referred to as the Act) provides states with significant flexibility to design Medicaid benefit packages under the State plan. There are many options in selecting an Alternative Benefit Plan, including the option to offer the Medicaid state plan adult benefit package, and states may offer different Alternative Benefit Plans to targeted populations to appropriately meet their needs.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        295.716,
+        535.776,
+        573.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "Through section 1937 Alternative Benefit Plans, State Medicaid programs have the option to provide certain groups of Medicaid enrollees with “benchmark” or “benchmark-equivalent” coverage based on one of three commercial insurance products, or a fourth, “Secretaryapproved” coverage option. “Benchmark” means that the benefits are at least equal to one the statutorily specified benchmark plans, and “benchmark-equivalent” means that the benefits include certain specified services, and the overall benefits are at least actuarially equivalent to one of the statutorily specified benchmark coverage packages. The four benchmarks are:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        185.316,
+        522.36,
+        283.884
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 17,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.0,
+        61.116,
+        534.036,
+        173.484
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "next list id": 20,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            143.916,
+            531.696,
+            173.484
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "(1) The Standard Blue Cross/Blue Shield Preferred Provider Option offered through the Federal Employees Health Benefit program (hereafter referred to as “FEHBP”);",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            102.516,
+            534.036,
+            132.084
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "(2) State employee coverage that is offered and generally available to state employees (hereafter referred to as “State Employee Coverage”);",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            61.116,
+            531.408,
+            90.684
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "(3) The commercial HMO with the largest insured commercial, non-Medicaid enrollment in the state (hereafter referred to as “Commercial HMO”) and",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.0,
+        713.316,
+        517.32,
+        729.084
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 17,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            713.316,
+            517.32,
+            729.084
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "(4) Secretary-approved coverage, which, as noted above, can include the Medicaid state plan",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "-benefit package offered in that state.",
+      "page": 2,
+      "bbox": [
+        90.0,
+        699.516,
+        268.56,
+        715.284
+      ],
+      "pdfua_tag": "P",
+      "level": "2",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "These section 1937 benchmark options are minimum standards and states can augment coverage with additional benefits as described below. In addition, for children under age 21, states must ensure Early and Periodic Screening, Diagnostic, and Treatment (EPSDT) services are included either as part of the benefit package itself or through a combination of the benefit package and additional services. Services provided to individuals age 21 or older will be deemed to meet Medicaid amount, duration and scope requirements when provided in accordance with the parameters of the commercial market product selected by the state, as reflected in items (1)-(3) above.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        575.316,
+        535.128,
+        687.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 23,
+      "type": "paragraph",
+      "text": "Certain populations such as people who are blind and disabled are exempt from mandatory enrollment in an Alternative Benefit Plan, as identified at section 1937(a)(2)(B) of the Act and 42 CFR 440.315. States are, however, permitted to offer voluntary enrollment in an Alternative Benefit Plan to those exempt groups. 42 CFR 440.320 outlines the procedures that apply when such voluntary enrollment is offered.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        492.516,
+        532.488,
+        563.484
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "The Affordable Care Act made a number of changes related to section 1937 that are effective on January 1, 2014. These changes include:",
+      "page": 2,
+      "bbox": [
+        72.0,
+        451.116,
+        534.36,
+        480.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 25,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.0,
+        256.116,
+        524.808,
+        438.324
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            408.876,
+            518.808,
+            438.324
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Any Alternative Benefit Plan must cover EHBs as described in section 1302(b) of the Affordable Care Act and applicable regulations;",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 9,
+              "page number": 2,
+              "bounding box": [
+                126.0,
+                298.476,
+                536.748,
+                411.012
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "o EHBs include the following ten benefit categories, recognizing that some of the benefit categories include more than one type of benefit: (1) ambulatory patient services, (2) emergency services, (3) hospitalization, (4) maternity and newborn care, (5) mental health and substance use disorder services, including behavioral health treatment, (6) prescription drugs, (7) rehabilitative and habilitative services and devices, (8) laboratory services, (9) preventive and wellness services and chronic disease management, and (10) pediatric services, including oral and vision care."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            256.116,
+            524.808,
+            285.684
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The Mental Health Parity and Addiction Equity Act (MHPAEA) applies to Alternative Benefit.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "Alternative Benefit Plans and Essential Health Benefits We intend to propose that the definition and coverage provisions for EHBs in section 1302 of the Affordable Care Act and as described in the Notice of Proposed Rulemaking, CMS-9980-P, generally apply to Medicaid. However, because of the role of the states in defining Medicaid benefits and existing title XIX statutory provisions, we will propose through regulation some modifications that will apply when furnishing these services to Medicaid beneficiaries. Section 1937 coverage options are a starting point for states to establish their Alternative Benefit Plans, and the process for ensuring coverage of and, as necessary, adding EHBs will mirror steps taken by issuers in the individual and small group markets as described below.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        94.476,
+        538.488,
+        234.504
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "Coverage of EHBs in Alternative Benefit Plans To develop a benefit plan that meets the statutory provisions discussed above, we propose that states will first choose a coverage option from the choices set forth in section 1937. The next step is to determine whether the 1937 coverage option selected is one of the options available for defining EHBs in the individual and small group market. There is considerable overlap between the 1937 coverage options and the base benchmark plan options identified at 45 CFR 156.100. We intend to propose, in forthcoming regulations, the following:",
+      "page": 3,
+      "bbox": [
+        72.0,
+        631.116,
+        537.156,
+        729.744
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 29,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        89.998,
+        492.996,
+        536.16,
+        619.284
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            562.116,
+            532.164,
+            619.284
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• If the 1937 coverage option selected is one of the options available for defining EHBs, the state would be deemed to have met the requirement for EHB coverage in an Alternative Benefit Plan to the extent that the selected coverage option includes all EHB categories.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            89.998,
+            492.996,
+            536.16,
+            564.084
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• If the state selects a 1937 coverage option that is not one of the options for defining EHBs in the individual and small group market, states will select any one of the EHB base benchmark options and will then compare the coverage between the 1937 coverage option and the selected EHB base benchmark plan and, if needed, supplement the section 1937 coverage option.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "Under either approach, we intend to propose that the supplementation process proposed at 45 CFR 156.110(b) to ensure coverage of the ten statutorily-specified EHBs will apply to Medicaid as well. Further, we intend to propose that states may select more than one benchmark plan to define EHBs for different segments of the Medicaid population, in keeping with states’ flexibility to design benefit plans appropriate to meet the needs of targeted populations.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        414.156,
+        534.48,
+        485.124
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "Additional Coverage Provisions for EHBs Certain EHB definitions or options will be adapted to Medicaid as follows: Habilitative Services: CMS will propose rules relating to Medicaid to specify that states will define the benefit and will request comment on the parameters for this benefit. Pediatrics: The EHB proposed regulation provides options for a state to supplement its benchmark plan in the individual and small group market if it is lacking with respect to pediatric services. For children enrolled in Medicaid, all medically necessary services in general, including pediatric oral and vision services, are covered under the Medicaid EPSDT benefit, which applies to every section 1937 Alternative Benefit Plan. As a result, EHB supplementation for pediatric services is not necessary in Medicaid.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        220.956,
+        536.52,
+        402.384
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "Prescription Drugs: Section 1927 of the Act, which describes the conditions for Medicaid coverage of outpatient drugs and the Medicaid drug rebate program, applies to Alternative Benefit Plans. Consistent with this title XIX provision, states have the flexibility to adopt prior authorization and other utilization control measures as well as policies that promote use of generic drugs.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        138.156,
+        529.596,
+        209.316
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 33,
+      "type": "paragraph",
+      "text": "All other provisions under title XIX of the Act apply, unless, as described in section 1937, the state can satisfactorily demonstrate that implementing such other provisions would be directly contrary to their ability to implement Alternative Benefit Plans under section 1937. States can use commercial market and/or Medicaid provider qualifications for each benefit. Free choice of qualified providers continues to apply.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        55.356,
+        533.796,
+        126.324
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 35,
+      "type": "paragraph",
+      "text": "Updating EHBs and Alternative Benefit Plans The Secretary has proposed through regulation that the EHB benchmark plan options for the individual and small group markets must be identified based on enrollment data available in the first quarter of 2012. These options will remain effective from January 1, 2014 through December 31, 2015, and the process will be evaluated for future years. We will propose that Medicaid adopt this same approach for the initial implementation of the new adult group and all other populations that may be provided benefits under Section 1937. CMS will consult with states and reevaluate the process to determine how often states will update their Alternative Benefit Plans to reflect benefit changes made to 1937 commercial plans and EHBs in individual and small group plans.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        589.116,
+        532.776,
+        729.144
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 36,
+      "type": "paragraph",
+      "text": "Administrative Procedures Pertaining to Alternative Benefit Plans Medicaid State Plan Amendments (SPAs) describing section 1937 Alternative Benefit Plans may be submitted to CMS beginning in the first calendar quarter of 2013, for individuals in the new adult group effective January 1, 2014. Over the course of 2013, a new automated web-based system for submitting section 1937 SPAs will be implemented.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        506.316,
+        538.32,
+        577.344
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "Three major sections must be submitted together as a package and approved by CMS through the SPA process: Section 2.2/2.6 pertaining to Eligibility for the program; Section 3.1-C pertaining to Benefits/Services covered by the program; and Section 4.19-B pertaining to fee-for-service reimbursement methodology, if applicable. In addition, a Section 4.18 SPA pertaining to costsharing must be submitted to CMS and approved if the State plan needs to be modified to reflect cost-sharing for individuals in the Alternative Benefit Plan. States implementing Alternative Benefit Plans in a managed care delivery system will also need to submit for CMS review any contracts with health plans, consistent with current practice.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        382.116,
+        538.848,
+        494.484
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "Regulations at 42 CFR 440.305(d) require that states wishing to establish a new 1937 Alternative Benefit Plan or to substantially modify an existing one, need to publish a public notice with reasonable opportunity for public comment prior to submitting a SPA to CMS.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        326.916,
+        538.968,
+        370.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "We intend to work closely with states as you consider the options for designing appropriate benefit packages in the Medicaid program and also will be scheduling webinars to review the information and processes described in this guidance. We expect the proposed regulation will be published shortly, which may also include changes related to cost sharing to similarly modernize them for the new system that starts in 2014. If you have any questions regarding section 1937 Medicaid Alternative Benefit Plan, please contact Ms. Barbara Edwards, Director of the Disabled and Elderly Health Programs Group, at 410-786-0325.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        216.516,
+        538.248,
+        315.084
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 40,
+      "type": "paragraph",
+      "text": "Sincerely,",
+      "page": 4,
+      "bbox": [
+        288.0,
+        181.956,
+        336.24,
+        197.724
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "/s/",
+      "page": 4,
+      "bbox": [
+        288.0,
+        140.556,
+        299.376,
+        156.324
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "Cindy Mann Director",
+      "page": 4,
+      "bbox": [
+        288.0,
+        78.396,
+        348.24,
+        114.924
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 44,
+      "type": "paragraph",
+      "text": "cc:",
+      "page": 5,
+      "bbox": [
+        72.0,
+        672.396,
+        85.896,
+        688.164
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "CMS Regional Administrators CMS Associate Regional Administrators Division of Medicaid and Children’s Health Operations Matt Salo Executive Director National Association of Medicaid Directors Joy Wilson Director, Health Committee National Conference of State Legislatures Alan R. Weil, J.D., M.P.P. Executive Director National Academy for State Health Policy William Garner Legislative Director National Governors Association Ron Smith Director Legislative Affairs American Public Human Services Association Christopher Gould Director, Government Relations Association of State and Territorial Health Officials Debra Miller Director for Health Policy Council of State Governments",
+      "page": 5,
+      "bbox": [
+        72.0,
+        189.516,
+        339.348,
+        646.884
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

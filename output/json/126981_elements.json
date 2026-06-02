@@ -1,0 +1,3169 @@
+{
+  "id": "126981",
+  "elements": [
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        71.991,
+        672.223,
+        283.955,
+        735.39
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 15,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        398.95,
+        681.132,
+        540.02,
+        735.332
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib102021_images/imageFile1.png"
+    },
+    {
+      "id": 14,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        72.0,
+        644.843,
+        246.502,
+        660.391
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "DATE: October 20, 2021 FROM: Daniel Tsai, Deputy Administrator and Director SUBJECT: Guidance on Coordinating Care Provided by Out-of-State Providers for Children",
+      "page": 1,
+      "bbox": [
+        72.0,
+        552.284,
+        532.2,
+        621.013
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "with Medically Complex Conditions",
+      "page": 1,
+      "bbox": [
+        144.0,
+        538.484,
+        319.788,
+        551.773
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "The Centers for Medicare & Medicaid Services (CMS) is releasing this Informational Bulletin and accompanying guidance document in accordance with section 1945A(e)(1) of the Social Security Act (the Act), as added by the Medicaid Services Investment and Accountability Act of 2019 (Pub. L. No. 116-16, enacted April 18, 2019). Section 1945A(e)(1) requires the Secretary of Health and Human Services (HHS) to issue guidance to states, and to update it as the Secretary determines necessary, on the following topics:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        428.204,
+        534.755,
+        510.493
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 21,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        108.0,
+        276.404,
+        530.808,
+        413.893
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "english letters",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            108.0,
+            386.804,
+            501.241,
+            413.893
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(A) Best practices for using out-of-state providers to provide care to children with medically complex conditions;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            108.0,
+            345.404,
+            527.556,
+            386.293
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(B) Coordinating care for children with medically complex conditions provided by outof-state providers (including when provided in emergency and non-emergency situations);",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            108.0,
+            317.804,
+            513.216,
+            344.893
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(C) Reducing barriers that prevent children with medically complex conditions from receiving care from out-of-state providers in a timely fashion; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            108.0,
+            276.404,
+            530.808,
+            317.293
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(D) Processes for screening and enrolling out-of-state providers in the respective state plan (or a waiver of such plan), including efforts to streamline these processes or reduce the burden of these processes on these providers.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "The attached Guidance on Coordinating Care Provided by Out-of-State Providers for Children with Medically Complex Conditions provides a description of best practices and other implementation considerations related to coordination of care from out-of-state providers for children with medically complex conditions. These best practices and other considerations were informed by public comments received in response to a Request for Information (RFI) issued by CMS in January 2020, in accordance with section 1945A(e)(2) of the Act.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        184.484,
+        535.488,
+        266.773
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 25,
+      "type": "heading",
+      "text": "Background",
+      "page": 1,
+      "bbox": [
+        72.0,
+        156.884,
+        135.432,
+        170.173
+      ],
+      "pdfua_tag": "H3",
+      "level": "Subtitle",
+      "heading level": 3,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "Under section 1945A of the Act, beginning October 1, 2022, states have the option to cover health home services for Medicaid-eligible children with medically complex conditions. A child with medically complex conditions is defined in section 1945A(i)(1) to be an individual under 21 years of age who is eligible for medical assistance under the state Medicaid plan (or under a waiver of such plan), and who has at least (1) one or more chronic conditions that cumulatively",
+      "page": 1,
+      "bbox": [
+        72.0,
+        74.084,
+        539.16,
+        142.573
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "affect three or more organ systems and severely reduces cognitive or physical functioning (such as the ability to eat, drink, or breathe independently) and also requires the use of medication, durable medical equipment, therapy, surgery, or other treatments; or (2) one life-limiting illness or rare pediatric disease, as defined at 21 U.S.C. 360ff(a)(3). Often, children with medically complex conditions require specialized diagnostic or treatment services that may not always be readily available from providers within their state of permanent residence (home state).",
+      "page": 2,
+      "bbox": [
+        72.0,
+        637.244,
+        532.08,
+        719.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 40,
+      "type": "heading",
+      "text": "January 2020 Request for Information",
+      "page": 2,
+      "bbox": [
+        72.0,
+        609.644,
+        269.832,
+        622.933
+      ],
+      "pdfua_tag": "H3",
+      "level": "Subtitle",
+      "heading level": 3,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "Section 1945A(e)(2) of the Act directed the Secretary to issue an RFI to seek input from children with medically complex conditions and their families, states, providers (including children’s hospitals, hospitals, pediatricians, and other providers), managed care plans, children’s health groups, family and beneficiary advocates, and other stakeholders with respect to coordinating the care provided by out-of-state providers to children with medically complex conditions. On January 21, 2020, CMS issued this RFI (85 Fed. Reg. 3330). The initial comment period on this RFI closed on March 23, 2020, but, in light of the COVID-19 pandemic and stakeholder requests for additional time, on May 4, 2020, CMS reopened and extended the comment period on this RFI for 30 days, until June 3, 2020 (85 Fed. Reg. 26438), https://www.federalregister.gov/documents/2020/05/04/2020-09392/coordinating-care-from-outof-state-providers-for-medicaid-eligible-children-with-medically-complex.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        444.044,
+        538.488,
+        595.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 44,
+      "type": "paragraph",
+      "text": "The full RFI can be found here: https://www.federalregister.gov/documents/2020/01/21/2020-",
+      "page": 2,
+      "bbox": [
+        72.0,
+        416.444,
+        524.316,
+        429.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 1.0]"
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "00796/coordinating-care-from-out-of-state-providers-for-medicaid-eligible-children-withmedically-complex and the fact sheet can be found here: https://www.medicaid.gov/stateresource-center/downloads/technical-assistance/cms-2324-ifc3-fact-sheet.pdf",
+      "page": 2,
+      "bbox": [
+        72.0,
+        375.044,
+        505.716,
+        415.933
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 1.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "Guidance for States The Guidance on Coordinating Care Provided by Out-of-State Providers for Children with Medically Complex Conditions includes CMS recommendations for best practices based on the comments received in response to the CMS RFI. These best practices align with the topics specified in section 1945A(e)(1) of the Act. Stakeholders also provided other suggestions for consideration related to coordination of care for children with medically complex conditions who receive care from out-of-state providers. CMS is also sharing some of these suggested implementation considerations in the guidance document in an effort to be helpful to states. Overall, the guidance is aimed at assisting states as they develop protocols, procedures, and agreements that will help to ensure that children with medically complex conditions receive prompt, high-quality care from out-of-state providers when needed. As further discussed in the guidance document, CMS recommends the following best practices:",
+      "page": 2,
+      "bbox": [
+        72.0,
+        168.044,
+        539.4,
+        360.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 51,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.0,
+        99.044,
+        536.88,
+        153.733
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 53,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            99.044,
+            536.88,
+            153.733
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "1. Person-Centered Service Plan. States, managed care plans, and providers should ensure person-centered service planning; this planning should include a multi-disciplinary treatment team using an interoperable electronic health record to allow the individual, family members or guardians, and the entire care team to access information in real-time.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        90.0,
+        347.444,
+        539.436,
+        719.533
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 5,
+      "previous list id": 51,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            664.844,
+            534.36,
+            719.533
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "2. Provider screening and enrollment. States should screen and enroll out-of-state providers within an abbreviated timeframe to help ensure that Medicaid-eligible children with medically complex conditions can access care from these providers in a timely fashion.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            582.044,
+            539.436,
+            664.333
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "3. Agreements between states. States should develop standard agreements with other states governing coverage and payment for services furnished to Medicaid-eligible children with medically complex conditions living in each state by providers screened and enrolled in the other state(s). For example, states could streamline the process of enrolling out of state providers by relying on the enrollment screening conducted by other states based on criteria outlined in agreements between states.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            526.844,
+            527.76,
+            581.533
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "4. Telehealth. States should take steps to encourage arrangements to promote access to services provided via telehealth from out-of-state providers, when appropriate, to improve access to care from these providers and enhance care coordination for children with medically complex conditions.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            444.044,
+            537.72,
+            526.333
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "5. Electronic health records (EHR) and data interoperability. States should encourage both home state and out-of-state providers to use EHRs and other interoperability methods to automate access to and sharing of health information and to support other care-related activities directly or indirectly using various technology tools, as is consistent with sections 1945A(f)(2) and 1945A(i)(4)(B)(vi) (e.g., data sharing networks can provide care alerts regarding patients).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            347.444,
+            538.068,
+            443.533
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "6. Economic and efficient provider payment rates. States must establish economic and efficient provider payment rates to ensure access to care and services available under the state plan and, under certain circumstances, provide coverage and payment when services are provided by out-of-state providers who serve children with medically complex conditions, consistent with section 1902(a)(30)(A) of the Act and 42 CFR § 431.52. States use a variety of payment methods to set rates paid to out-of-state providers and these methods should be clearly described in the Medicaid state plan.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "type": "paragraph",
+      "text": "It is important to note that states that elect to offer a health home under section 1945A of the Act will need to report on their use of the best practices described in the guidance, as required in the statute. Specifically, states will need to submit to CMS no later than 90 days after a state has an approved state plan amendment under section 1945A, and make publicly available on the state’s website, a report on how the state is implementing this guidance, including through any best practices adopted by the state.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        250.844,
+        536.136,
+        333.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 56,
+      "type": "paragraph",
+      "text": "CMS expects to issue future guidance to states on the development of health homes serving children with medically complex conditions in accordance with section 1945A of the Act and will also be available to provide technical assistance to states. For technical assistance, please contact Sara Rhoades, Technical Director for the health homes program at sara.rhoades@cms.hhs.gov.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        168.044,
+        523.844,
+        236.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 58,
+      "type": "paragraph",
+      "text": "Disclaimer Language The contents of this document do not have the force and effect of law and are not meant to bind the public in any way, unless specifically incorporated into a contract. This document is intended only to provide clarity to the public regarding existing requirements under the law.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        92.177,
+        537.942,
+        142.438
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 11.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 60,
+      "type": "heading",
+      "text": "Guidance on Coordinating Care Provided By Out-of-State Providers for Children with Medically Complex Conditions",
+      "page": 4,
+      "bbox": [
+        86.281,
+        559.516,
+        525.654,
+        627.68
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 20.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 61,
+      "type": "text block",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        14.675,
+        21.275,
+        595.225,
+        772.825
+      ],
+      "kids": [
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 7,
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            69.958,
+            538.655,
+            104.035
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "The contents of this document do not have the force and effect of law and are not meant to bind the public in any way, unless specifically incorporated into a contract. This document is intended only to provide clarity to the public regarding existing requirements under the law."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 8,
+          "page number": 5,
+          "bounding box": [
+            303.48,
+            36.15,
+            308.53,
+            46.11
+          ],
+          "font": "Calibri-Light",
+          "font size": 9.96,
+          "text color": "[0.357, 0.608, 0.835]",
+          "content": "1"
+        },
+        {
+          "type": "heading",
+          "pdfua_tag": "H2",
+          "id": 9,
+          "level": "Subtitle",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            671.731,
+            502.19,
+            703.355
+          ],
+          "heading level": 2,
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 14.04,
+          "text color": "[0.0]",
+          "content": "Guidance on Coordinating Care Provided by Out-of-State Providers for Children with Medically Complex Conditions"
+        },
+        {
+          "type": "heading",
+          "pdfua_tag": "H2",
+          "id": 10,
+          "level": "Subtitle",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            638.499,
+            121.06,
+            654.047
+          ],
+          "heading level": 2,
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 14.04,
+          "text color": "[0.0]",
+          "content": "Purpose"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 11,
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            569.564,
+            538.8,
+            624.253
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Under section 1945A(e)(1) of the Social Security Act (the Act), as added by the Medicaid Services Investment and Accountability Act of 2019 (Pub. L. No. 116-16, enacted April 18, 2019), the Secretary of Health and Human Services (HHS) is required to issue guidance to states, and to update it as the Secretary determines necessary, on the following topics:"
+        },
+        {
+          "type": "list",
+          "pdfua_tag": "L",
+          "id": 13,
+          "level": "1",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            431.564,
+            533.087,
+            555.253
+          ],
+          "numbering style": "english letters",
+          "number of list items": 4,
+          "list items": [
+            {
+              "type": "list item",
+              "pdfua_tag": "LI",
+              "page number": 5,
+              "bounding box": [
+                72.0,
+                528.164,
+                515.64,
+                555.253
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "(A) Best practices for using out-of-state providers to provide care to children with medically complex conditions;",
+              "kids": []
+            },
+            {
+              "type": "list item",
+              "pdfua_tag": "LI",
+              "page number": 5,
+              "bounding box": [
+                72.0,
+                500.564,
+                527.448,
+                527.653
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "(B) Coordinating care for children with medically complex conditions provided by out-of-state providers (including when provided in emergency and non-emergency situations);",
+              "kids": []
+            },
+            {
+              "type": "list item",
+              "pdfua_tag": "LI",
+              "page number": 5,
+              "bounding box": [
+                72.0,
+                472.964,
+                524.88,
+                500.053
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "(C) Reducing barriers that prevent children with medically complex conditions from receiving care from out-of-state providers in a timely fashion; and",
+              "kids": []
+            },
+            {
+              "type": "list item",
+              "pdfua_tag": "LI",
+              "page number": 5,
+              "bounding box": [
+                72.0,
+                431.564,
+                533.087,
+                472.453
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "(D) Processes for screening and enrolling out-of-state providers in the respective state plan (or a waiver of such plan), including efforts to streamline these processes or reduce the burden of these processes on these providers.",
+              "kids": []
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 16,
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            328.484,
+            535.116,
+            416.173
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "This guidance, which is required under section 1945A(e)(1) of the Act, provides a description of best practices and other implementation considerations related to coordination of care from outof-state providers for children with medically complex conditions. Consistent with section 1945A(e)(2) of the Act, these best practices and other considerations were informed by public comments received in response to a Request for Information issued by the Centers for Medicare & Medicaid Services (CMS) in January 2020."
+        },
+        {
+          "type": "heading",
+          "pdfua_tag": "H2",
+          "id": 17,
+          "level": "Subtitle",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            293.84,
+            146.037,
+            309.388
+          ],
+          "heading level": 2,
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 14.04,
+          "text color": "[0.0]",
+          "content": "Background"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 20,
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            140.804,
+            539.16,
+            278.293
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Under section 1945A of the Act, beginning October 1, 2022, states have the option to cover health home services for Medicaid-eligible children with medically complex conditions. A child with medically complex conditions is defined in section 1945A(i)(1) to be an individual under 21 years of age who is eligible for medical assistance under the state Medicaid plan (or under a waiver of such plan), and who has at least: (1) one or more chronic conditions that cumulatively affect three or more organ systems and severely reduces cognitive or physical functioning (such as the ability to eat, drink, or breathe independently) and also requires the use of medication, durable medical equipment, therapy, surgery, or other treatments; or (2) one life-limiting illness or rare pediatric disease, as defined at 21 U.S.C. 360ff(a)(3). Often, children with medically complex conditions require specialized diagnostic or treatment services that may not always be"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "type": "text block",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        14.675,
+        21.275,
+        595.225,
+        772.825
+      ],
+      "kids": [
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 4,
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            69.958,
+            538.655,
+            104.035
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "The contents of this document do not have the force and effect of law and are not meant to bind the public in any way, unless specifically incorporated into a contract. This document is intended only to provide clarity to the public regarding existing requirements under the law."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 5,
+          "page number": 6,
+          "bounding box": [
+            303.48,
+            36.15,
+            308.53,
+            46.11
+          ],
+          "font": "Calibri-Light",
+          "font size": 9.96,
+          "text color": "[0.357, 0.608, 0.835]",
+          "content": "2"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 7,
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            692.444,
+            532.079,
+            719.533
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "readily available from providers within their state of permanent residence (which CMS refers to below as the child’s “home state”)."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 10,
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            643.004,
+            444.348,
+            678.133
+          ],
+          "font": "TimesNewRomanPS-BoldItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "General Overview: Medicaid Services and Out-of-State Provider Provisions Early and Periodic Screening, Diagnostic and Treatment Benefit"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 11,
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            428.084,
+            535.8,
+            634.573
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Medicaid generally provides broad coverage to eligible children, both through required benefits packages for eligible children, and through the Early and Periodic Screening, Diagnostic, and Treatment (EPSDT) benefit. Through the EPSDT benefit, states must provide any service listed in section 1905(a) of the Act to eligible beneficiaries under age 21, when the service is determined to be necessary to correct or ameliorate an identified condition, and in any amount that is medically necessary, regardless of whether the service is covered in the state plan. For example, the state must cover under EPSDT medically necessary services to correct or ameliorate health conditions, including physical and mental illnesses, discovered through screening. This includes services that maintain or improve a child’s current health condition, or that prevent conditions from worsening, prevent development of additional health problems, or reduce pain, if deemed medically necessary through the screening process. Examples of such services may include adaptive equipment to prevent ulcers or pressure sores, bed/bathroom rails, augmentative communication devices, rehabilitative services, and physical or occupational therapy. In some cases, children with medically complex conditions may require specialized diagnostic or treatment services that are not available from providers in their home state."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 15,
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            406.244,
+            181.548,
+            419.533
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Out-of-State Providers"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 17,
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            287.924,
+            537.828,
+            397.813
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Federal statutory and regulatory provisions govern coverage of services provided by out-of-state providers under Medicaid. The statutory provision at section 1945A of the Act, which creates the new state option to cover health home services for children with medically complex conditions, specifically mentions services provided by out-of-state providers, as is further discussed below. In addition, section 1902(a)(16) of the Act requires states to include provisions in the state plan with respect to the furnishing of medical assistance under the state plan to individuals who are residents of the state, but are absent from the state; the state plan provisions on this topic should be consistent with CMS regulations at 42 CFR § 431.52."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 26,
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            238.964,
+            529.476,
+            279.853
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Under 42 CFR § 431.52, any one of the following circumstances requires a state to pay for outof-state services furnished to beneficiaries who are residents of the state, to the same extent the state would pay for services furnished within its boundaries:"
+        },
+        {
+          "type": "list",
+          "pdfua_tag": "L",
+          "id": 30,
+          "level": "1",
+          "page number": 6,
+          "bounding box": [
+            90.0,
+            144.884,
+            538.44,
+            231.424
+          ],
+          "numbering style": "unordered",
+          "number of list items": 3,
+          "list items": [
+            {
+              "type": "list item",
+              "pdfua_tag": "LI",
+              "page number": 6,
+              "bounding box": [
+                90.0,
+                216.723,
+                405.48,
+                231.424
+              ],
+              "font": "SymbolMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "• Medical services are needed because of a medical emergency.",
+              "kids": []
+            },
+            {
+              "type": "list item",
+              "pdfua_tag": "LI",
+              "page number": 6,
+              "bounding box": [
+                90.0,
+                180.884,
+                538.44,
+                209.344
+              ],
+              "font": "SymbolMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "• Medical services are needed and the beneficiary’s health would be endangered if required to travel to their state of residence.",
+              "kids": []
+            },
+            {
+              "type": "list item",
+              "pdfua_tag": "LI",
+              "page number": 6,
+              "bounding box": [
+                90.0,
+                144.884,
+                535.476,
+                173.344
+              ],
+              "font": "SymbolMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "• The state determines, on the basis of medical advice, that the needed medical services, or necessary supplementary resources, are more readily available in the other state.",
+              "kids": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "type": "text block",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        14.675,
+        21.275,
+        595.225,
+        772.825
+      ],
+      "kids": [
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 1,
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            69.958,
+            538.655,
+            104.035
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "The contents of this document do not have the force and effect of law and are not meant to bind the public in any way, unless specifically incorporated into a contract. This document is intended only to provide clarity to the public regarding existing requirements under the law."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 2,
+          "page number": 7,
+          "bounding box": [
+            303.48,
+            36.15,
+            308.53,
+            46.11
+          ],
+          "font": "Calibri-Light",
+          "font size": 9.96,
+          "text color": "[0.357, 0.608, 0.835]",
+          "content": "3"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 4,
+          "level": "1",
+          "page number": 7,
+          "bounding box": [
+            90.0,
+            691.604,
+            528.36,
+            720.064
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• It is general practice for beneficiaries in a particular locality to use medical resources in another state."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 7,
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            587.444,
+            539.639,
+            683.533
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "These provisions governing out-of-state providers also apply with respect to services provided to Medicaid-eligible children with medically complex conditions as defined under section 1945A of the Act, who may need access to out-of-state care based on circumstances mentioned above, such as when the state has determined that the beneficiary needs unique, innovative specialty services that are more readily available outside the home state. Cooperation among states is necessary to assure they establish procedures to facilitate the furnishing of medical services to individuals who are present in the state and are eligible for Medicaid under another state’s plan."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 15,
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            566.204,
+            144.288,
+            579.493
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.2]",
+          "content": "Managed Care"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 16,
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            406.964,
+            538.44,
+            558.133
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Under Medicaid managed care, 42 CFR § 438.206(b)(4) provides that if the provider network of a plan is unable to provide necessary services covered under the contract to an enrollee, the managed care plan must adequately and timely cover the services out-of-network for the enrollee for so long as the managed care plan’s network is unable to provide those services. Furthermore, 42 CFR §§ 435.930(c) and 438.114(c), require coverage by state Medicaid agencies (SMAs) and Medicaid managed care plans of needed emergency services as defined in regulations. In the case of an individual with an “emergency medical condition,” managed care plans must cover and pay for emergency services, and in some instances post-stabilization care services, “regardless of whether the provider that furnishes the services has a contract” with the managed care plan, whether in-state or out-of-state, when the managed care contract requires the plan to be responsible for those services."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 17,
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            385.124,
+            379.668,
+            398.413
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Health Homes for Children with Medically Complex Conditions"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 18,
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            251.804,
+            536.52,
+            375.493
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Section 1945A of the Act includes provisions specific to out-of-state providers. Section 1945A(b) of the Act lists health home qualification standards, including, at paragraph (b)(5), a requirement that health homes be able to coordinate care for children with medically complex conditions with out-of-state providers furnishing care to such children to the maximum extent practicable for the families of such children and where medically necessary, in accordance with CMS guidance issued under section 1945A(e)(1) (including this document) and 42 CFR 431.52. Under section 1945A(f)(3), a state must develop and include in its section 1945A health home state plan amendment a methodology for tracking prompt and timely access to medically necessary care for children with medically complex conditions from out-of-state providers."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 25,
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            133.484,
+            532.788,
+            243.373
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.129]",
+          "content": "Section 1945A(g)(2)(A)(v) of the Act requires states to report on the number and characteristics of designated providers, teams of health care professionals operating with such providers, and health teams selected as health homes pursuant to section 1945A, including the number and characteristics of out-of-state providers, teams of health care professionals operating with such providers, and health teams who have provided health care items and services to children receiving services from section 1945A health homes. Section 1945A(i)(4)(B)(ii) of the Act defines health home services for children with medically complex conditions to include (among other services) care coordination, health promotion, and providing access to the full range of"
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "type": "text block",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        14.675,
+        21.275,
+        595.225,
+        772.825
+      ],
+      "kids": [
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 1,
+          "page number": 8,
+          "bounding box": [
+            72.0,
+            69.958,
+            538.655,
+            104.035
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "The contents of this document do not have the force and effect of law and are not meant to bind the public in any way, unless specifically incorporated into a contract. This document is intended only to provide clarity to the public regarding existing requirements under the law."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 2,
+          "page number": 8,
+          "bounding box": [
+            303.48,
+            36.15,
+            308.53,
+            46.11
+          ],
+          "font": "Calibri-Light",
+          "font size": 9.96,
+          "text color": "[0.357, 0.608, 0.835]",
+          "content": "4"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 4,
+          "page number": 8,
+          "bounding box": [
+            72.0,
+            692.444,
+            502.608,
+            719.533
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.129]",
+          "content": "pediatric specialty and subspecialty medical services, including services from out-of-state providers, as medically necessary."
+        },
+        {
+          "type": "heading",
+          "pdfua_tag": "H3",
+          "id": 6,
+          "level": "Subtitle",
+          "page number": 8,
+          "bounding box": [
+            72.0,
+            648.884,
+            224.436,
+            662.173
+          ],
+          "heading level": 3,
+          "font": "TimesNewRomanPS-BoldItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Request for Information (RFI)"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 7,
+          "page number": 8,
+          "bounding box": [
+            72.0,
+            489.044,
+            538.488,
+            640.333
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Section 1945A(e)(2) of the Act directed the Secretary to issue an RFI to seek input from children with medically complex conditions and their families, states, providers (including children’s hospitals, hospitals, pediatricians, and other providers), managed care plans, children’s health groups, family and beneficiary advocates, and other stakeholders with respect to coordinating the care provided by out-of-state providers to children with medically complex conditions. On January 21, 2020, CMS issued this RFI (85 Fed. Reg. 3330). The initial comment period on this RFI closed on March 23, 2020, but, in light of the COVID-19 pandemic and stakeholder requests for additional time, on May 4, 2020, CMS reopened and extended the comment period on this RFI for 30 days, until June 3, 2020 (85 Fed. Reg. 26438), https://www.federalregister.gov/documents/2020/05/04/2020-09392/coordinating-care-from-outof-state-providers-for-medicaid-eligible-children-with-medically-complex."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 10,
+          "page number": 8,
+          "bounding box": [
+            72.0,
+            425.924,
+            538.356,
+            480.493
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 1.0]",
+          "content": "The full RFI can be found at: https://www.federalregister.gov/documents/2020/01/21/202000796/coordinating-care-from-out-of-state-providers-for-medicaid-eligible-children-withmedically-complex, and the fact sheet can be found at: https://www.medicaid.gov/state-resourcecenter/downloads/technical-assistance/cms-2324-ifc3-fact-sheet.pdf."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 16,
+          "page number": 8,
+          "bounding box": [
+            72.0,
+            210.884,
+            535.236,
+            417.373
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "In response to the RFI, families, providers and other stakeholders noted various challenges that could prevent children with medically complex conditions from receiving prompt care from outof-state providers. The overarching theme across the comments was that there is a need to reduce unnecessary burdens and streamline administrative processes in order to support expedited approval of and timely access to services from out-of-state providers for children with medically complex conditions. Families and advocates noted challenges such as delays in treatment due to prior authorization requirements, the expense of traveling out-of-state, difficulties sharing electronic health records (EHRs) across all treating providers to ensure appropriate medical treatment, and inconsistent utilization of telehealth to allow for access to out-of-state expertise. The providers who serve children with medically complex conditions noted administrative and fiscal barriers that prevent children from receiving care in a timely fashion from out-of-state providers. Providers commented that they spend significant time and resources to overcome the administrative burdens related to enrolling in Medicaid across state lines, due to complex enrollment processes and requirements that can vary significantly across states."
+        },
+        {
+          "type": "heading",
+          "pdfua_tag": "H2",
+          "id": 31,
+          "level": "Subtitle",
+          "page number": 8,
+          "bounding box": [
+            72.0,
+            160.287,
+            488.421,
+            191.911
+          ],
+          "heading level": 2,
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 14.04,
+          "text color": "[0.0]",
+          "content": "GUIDANCE ON COORDINATING CARE FOR CHILDREN WITH MEDICALLY COMPLEX CONDITIONS"
+        },
+        {
+          "type": "heading",
+          "pdfua_tag": "H2",
+          "id": 32,
+          "level": "Subtitle",
+          "page number": 8,
+          "bounding box": [
+            72.0,
+            125.723,
+            204.733,
+            141.271
+          ],
+          "heading level": 2,
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 14.04,
+          "text color": "[0.0]",
+          "content": "I. BEST PRACTICES"
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "type": "text block",
+      "text": "",
+      "page": 9,
+      "bbox": [
+        14.675,
+        21.275,
+        595.225,
+        772.825
+      ],
+      "kids": [
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 1,
+          "page number": 9,
+          "bounding box": [
+            72.0,
+            69.958,
+            538.655,
+            104.035
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "The contents of this document do not have the force and effect of law and are not meant to bind the public in any way, unless specifically incorporated into a contract. This document is intended only to provide clarity to the public regarding existing requirements under the law."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 2,
+          "page number": 9,
+          "bounding box": [
+            303.48,
+            36.15,
+            308.53,
+            46.11
+          ],
+          "font": "Calibri-Light",
+          "font size": 9.96,
+          "text color": "[0.357, 0.608, 0.835]",
+          "content": "5"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 3,
+          "page number": 9,
+          "bounding box": [
+            72.0,
+            662.564,
+            530.64,
+            703.453
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "CMS recommends the specific best practices described below, based on the comments received in response to the CMS RFI. These best practices align with the four topics listed in section 1945A(e)(1) of the Act."
+        },
+        {
+          "type": "heading",
+          "pdfua_tag": "H2",
+          "id": 5,
+          "level": "Subtitle",
+          "page number": 9,
+          "bounding box": [
+            72.0,
+            630.323,
+            250.923,
+            645.871
+          ],
+          "heading level": 2,
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 14.04,
+          "text color": "[0.0]",
+          "content": "Person-Centered Service Plan"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 6,
+          "page number": 9,
+          "bounding box": [
+            72.0,
+            575.204,
+            539.388,
+            630.925
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "States, managed care plans,1 and providers should ensure person-centered service planning; this planning should include a multi-disciplinary treatment team using an interoperable electronic health record (EHR) to allow the individual, family members or guardians, and the entire care team to access information in real-time."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 7,
+          "page number": 9,
+          "bounding box": [
+            72.0,
+            409.604,
+            536.448,
+            560.893
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "States and providers commented that successful health outcomes can result from implementing a multidisciplinary, person-centered care model for children with medically complex conditions in accordance with systematically reviewed, data-driven clinical practice guidelines. This model employs a team of dedicated health care professionals, such as primary care providers, mental health specialists, pulmonologists, respiratory therapists, dieticians, social workers, program coordinators, and other specialists as needed. Care management teams that help the child and family navigate the health care system can ensure timely and appropriate care that promotes wellness. Establishing a team of providers and specialists to best meet the needs of the child is the foundation of appropriate person-centered planning. Such a team could include both in-state and out-of-state providers, to ensure access to out-of-state providers who provide specialty services not readily available in the home state of the child."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 8,
+          "page number": 9,
+          "bounding box": [
+            72.0,
+            174.764,
+            537.72,
+            395.053
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Health home qualification standards in section 1945A(b)(2) of the Act require section 1945A health home providers to demonstrate to the state their ability to develop an individualized comprehensive pediatric family-centered care plan for children with medically complex conditions that accommodates patient preferences. CMS recommends that all states encourage or require the use of a person-centered service planning process when any type of Medicaid provider, including a section 1945A health home, develops a care plan for children with medically complex conditions. A person-centered service plan is generally understood in the health care community and by CMS to mean a written record of the agreements and decisions reached through a person-centered service care planning approach by the enrollee, the enrollee’s family member or guardian (if applicable), and the interdisciplinary team. The person-centered service plan should reflect services to address enrollee needs identified on the basis of a comprehensive needs assessment and should reflect the enrollee’s values, preferences, and goals. The care planning process should be directed by the individual enrollee, with assistance, as needed or requested, from a representative of the individual’s choosing (including a family member or guardian responsible for the minor child). It should identify the strengths, capacities, preferences, and needs of the individual enrollee, and desired measurable outcomes for the"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 10,
+          "page number": 9,
+          "bounding box": [
+            72.0,
+            118.322,
+            528.966,
+            141.254
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "1 “Managed care plans” is used here to collectively reference managed care organizations, prepaid inpatient health plans, and prepaid ambulatory health plans as defined in 42 C.F.R. § 438.2."
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "type": "text block",
+      "text": "",
+      "page": 10,
+      "bbox": [
+        14.675,
+        21.275,
+        595.225,
+        772.825
+      ],
+      "kids": [
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 1,
+          "page number": 10,
+          "bounding box": [
+            72.0,
+            69.958,
+            538.655,
+            104.035
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "The contents of this document do not have the force and effect of law and are not meant to bind the public in any way, unless specifically incorporated into a contract. This document is intended only to provide clarity to the public regarding existing requirements under the law."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 2,
+          "page number": 10,
+          "bounding box": [
+            303.48,
+            36.15,
+            308.53,
+            46.11
+          ],
+          "font": "Calibri-Light",
+          "font size": 9.96,
+          "text color": "[0.357, 0.608, 0.835]",
+          "content": "6"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 3,
+          "page number": 10,
+          "bounding box": [
+            72.0,
+            692.444,
+            538.608,
+            719.533
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "individual. The process may include other persons, freely chosen by the individual, who are able to serve as important contributors to the process."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 4,
+          "page number": 10,
+          "bounding box": [
+            72.0,
+            513.044,
+            537.48,
+            678.133
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "The principles of whole-person care and person-centered care planning support the incorporation into the service plan of all care providers and specialists who best meet the needs of the child, including out-of-state providers and the services they provide. As part of care coordination, health home providers should assist children with medically complex conditions and their families and caregivers to identify and consider out-of-state treatment options to be included in the person-centered service plan. Care coordination includes attention to all areas of a person’s life and should be provided in a manner that is interdisciplinary, family-centered, community based, and culturally competent. CMS recommends, based on RFI comments, that all states, including those with health homes for children with medically complex conditions, encourage or require Medicaid providers, including section 1945A health homes, to develop a person-centered service plan like that described in 42 CFR § 441.725(a) and (b) for children with medically complex conditions."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 5,
+          "page number": 10,
+          "bounding box": [
+            72.0,
+            457.844,
+            536.759,
+            498.733
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "To ensure that a child’s care team can readily access information in real-time, CMS also recommends that the care team use an interoperable EHR in service planning. More information is provided below about best practices related to EHRs and section 1945A health homes."
+        },
+        {
+          "type": "heading",
+          "pdfua_tag": "H2",
+          "id": 6,
+          "level": "Subtitle",
+          "page number": 10,
+          "bounding box": [
+            72.0,
+            427.883,
+            285.606,
+            443.431
+          ],
+          "heading level": 2,
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 14.04,
+          "text color": "[0.0]",
+          "content": "Provider Screening and Enrollment"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 7,
+          "page number": 10,
+          "bounding box": [
+            72.0,
+            358.964,
+            537.228,
+            427.453
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "States should screen and enroll out-of-state providers within an abbreviated timeframe to help ensure that Medicaid-eligible children with medically complex conditions can access care from these providers in a timely fashion. For example, states could streamline the process of enrolling out-of-state providers by relying on the enrollment screening conducted by other states based on criteria outlined in agreements between states."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 8,
+          "page number": 10,
+          "bounding box": [
+            72.0,
+            262.364,
+            530.448,
+            344.653
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Another best practice for states seeking to reduce barriers to timely access to out-of-state providers for children with medically complex conditions is to screen and enroll out-of-state providers within an abbreviated timeframe. SMAs should consider an expedited screening and enrollment process with respect to out-of-state providers, to help ensure that beneficiaries, including Medicaid-eligible children with medically complex conditions, who need out-of-state care can receive it promptly."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 9,
+          "page number": 10,
+          "bounding box": [
+            72.0,
+            220.964,
+            532.596,
+            248.053
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "SMAs may reimburse otherwise payable claims from out-of-state providers not enrolled in their Medicaid programs if the following four criteria are met:"
+        },
+        {
+          "type": "list",
+          "pdfua_tag": "L",
+          "id": 10,
+          "level": "1",
+          "page number": 10,
+          "bounding box": [
+            72.0,
+            149.804,
+            531.936,
+            212.533
+          ],
+          "numbering style": "arabic numbers",
+          "number of list items": 2,
+          "list items": [
+            {
+              "type": "list item",
+              "pdfua_tag": "LI",
+              "page number": 10,
+              "bounding box": [
+                72.0,
+                171.644,
+                511.416,
+                212.533
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "1) The item or service is furnished by an institutional provider, individual practitioner, or pharmacy at an out-of-state/territory practice location (i.e., located outside the geographical boundaries of the reimbursing state/territory’s Medicaid plan);",
+              "kids": []
+            },
+            {
+              "type": "list item",
+              "pdfua_tag": "LI",
+              "page number": 10,
+              "bounding box": [
+                72.0,
+                149.804,
+                531.936,
+                163.093
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "2) The National Provider Identifier (NPI) of the furnishing provider is represented on the claim;",
+              "kids": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "type": "text block",
+      "text": "",
+      "page": 11,
+      "bbox": [
+        14.675,
+        21.275,
+        595.225,
+        772.825
+      ],
+      "kids": [
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 1,
+          "page number": 11,
+          "bounding box": [
+            72.0,
+            69.958,
+            538.655,
+            104.035
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "The contents of this document do not have the force and effect of law and are not meant to bind the public in any way, unless specifically incorporated into a contract. This document is intended only to provide clarity to the public regarding existing requirements under the law."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 2,
+          "page number": 11,
+          "bounding box": [
+            303.48,
+            36.15,
+            308.53,
+            46.11
+          ],
+          "font": "Calibri-Light",
+          "font size": 9.96,
+          "text color": "[0.357, 0.608, 0.835]",
+          "content": "7"
+        },
+        {
+          "type": "list",
+          "pdfua_tag": "L",
+          "id": 3,
+          "level": "1",
+          "page number": 11,
+          "bounding box": [
+            72.0,
+            629.204,
+            536.796,
+            719.533
+          ],
+          "numbering style": "arabic numbers",
+          "number of list items": 2,
+          "list items": [
+            {
+              "type": "list item",
+              "pdfua_tag": "LI",
+              "page number": 11,
+              "bounding box": [
+                72.0,
+                692.444,
+                513.396,
+                719.533
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "3) The furnishing provider is enrolled and in an “approved” status in Medicare or in another state/territory’s Medicaid plan; and",
+              "kids": []
+            },
+            {
+              "type": "list item",
+              "pdfua_tag": "LI",
+              "page number": 11,
+              "bounding box": [
+                72.0,
+                629.204,
+                536.796,
+                683.893
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "4) The claim represents services furnished and covered under the state plan. This includes medically necessary services for eligible children under age 21 under the EPSDT benefit, even if such services are not otherwise covered under the state plan (consistent with the definition of EPSDT at section 1905(r)).",
+              "kids": []
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 4,
+          "page number": 11,
+          "bounding box": [
+            72.0,
+            497.084,
+            539.759,
+            620.773
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Additionally, the claim must represent one of the following: 1) a single instance of care furnished over a 180-day period or 2) multiple instances of care furnished to a single participant over a 180-day period. For instances of care that exceed these thresholds, or for SMAs that are unable to reimburse providers not enrolled in their Medicaid programs due to system limitations, those SMAs should refer to the sub-regulatory Medicaid provider enrollment guidance found in the Medicaid Provider Enrollment Compendium (available here: https://www.medicaid.gov/sites/default/files/2019-12/mpec-7242018.pdf) for guidance on the enrollment of out-of-state providers. CMS encourages states to upgrade and/or update systems as needed when feasible."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 6,
+          "page number": 11,
+          "bounding box": [
+            72.0,
+            374.444,
+            536.076,
+            484.333
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "For emergency/urgent care, states can also refer to 42 CFR § 435.930 and the Medicaid Provider Enrollment Compendium, which instruct SMAs to furnish Medicaid promptly without delay, to all eligible individuals, and to make arrangements to assist applicants and beneficiaries to get emergency medical care whenever needed. The regulation at 42 CFR § 431.52 and the Compendium further instruct SMAs to pay for services furnished in another state to the same extent they would pay for services furnished within their boundaries to a beneficiary that is a resident of the state, under conditions including and not limited to emergency services and services that are more readily available in another state.2"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 7,
+          "page number": 11,
+          "bounding box": [
+            72.0,
+            236.444,
+            538.836,
+            360.133
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Pursuant to 42 CFR § 455.410(c), as part of the enrollment process, the SMA may, but is not required to, rely on provider screening performed by another state’s Medicaid Program or by Medicare. If the state Medicaid agency opts not to rely on screening performed by either another state’s Medicaid agency or by Medicare, the state Medicaid agency must perform screening in compliance with the requirements within 42 CFR part 455, subpart E, as further detailed in the Compendium. However, to ensure timely treatment for children with medically complex conditions, arrangements between states such as those identified in the next section will assist SMAs with the proper and efficient processing of non-urgent care provided by out-of-state providers for this population."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 8,
+          "page number": 11,
+          "bounding box": [
+            72.0,
+            168.978,
+            520.559,
+            222.118
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 11.04,
+          "text color": "[0.0]",
+          "content": "CMS also reminds states to work with the CMS Center for Program Integrity (CPI) in order to rely on Medicare screenings to facilitate provider enrollment in the Medicaid program. States can leverage CMS/CPI in the following ways: 1.) using the Provider Enrollment Chain and Ownership System (PECOS), 2.) taking advantage of the Medicare data compare service for provider screening, or, 3.)"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 10,
+          "page number": 11,
+          "bounding box": [
+            72.0,
+            118.47,
+            442.349,
+            141.54
+          ],
+          "font": "Calibri",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 1.0]",
+          "content": "2 https://www.ecfr.gov/cgi-bin/textidx?SID=4cc33b916dc4ccdcf0e0735e840cbd41&mc=true&node=se42.4.431_152&rgn=div8"
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "type": "text block",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        14.675,
+        21.275,
+        595.225,
+        772.825
+      ],
+      "kids": [
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 1,
+          "page number": 12,
+          "bounding box": [
+            72.0,
+            69.958,
+            538.655,
+            104.035
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "The contents of this document do not have the force and effect of law and are not meant to bind the public in any way, unless specifically incorporated into a contract. This document is intended only to provide clarity to the public regarding existing requirements under the law."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 2,
+          "page number": 12,
+          "bounding box": [
+            303.48,
+            36.15,
+            308.53,
+            46.11
+          ],
+          "font": "Calibri-Light",
+          "font size": 9.96,
+          "text color": "[0.357, 0.608, 0.835]",
+          "content": "8"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 3,
+          "page number": 12,
+          "bounding box": [
+            72.0,
+            693.612,
+            514.419,
+            719.518
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 11.04,
+          "text color": "[0.0]",
+          "content": "participating in the CPI pilot project to screen Medicaid-only providers on behalf of states. For more information please contact MedicaidProviderEnrollment@cms.hhs.gov."
+        },
+        {
+          "type": "heading",
+          "pdfua_tag": "H2",
+          "id": 5,
+          "level": "Subtitle",
+          "page number": 12,
+          "bounding box": [
+            72.0,
+            654.803,
+            235.382,
+            670.351
+          ],
+          "heading level": 2,
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 14.04,
+          "text color": "[0.0]",
+          "content": "Agreements between States"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 6,
+          "page number": 12,
+          "bounding box": [
+            72.0,
+            613.484,
+            531.6,
+            654.373
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "States should develop standard agreements with other states governing coverage and payment for services furnished to Medicaid-eligible children with medically complex conditions living in each state by providers screened and enrolled in the other state(s)."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 7,
+          "page number": 12,
+          "bounding box": [
+            72.0,
+            447.884,
+            537.408,
+            599.173
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "In order to facilitate and expedite access to care, states have had success in developing memoranda of understanding (MOU), state compacts or other types of arrangements or agreements with other states, in which two or more states agree on key topics related to coverage and payment for care furnished to children with medically complex conditions living in each state by providers screened and enrolled in the other state(s). The topics in the agreement could also include the following: care management, prior authorization, care coordination, and service delivery arrangements. With regard to provider screening, states could streamline this process by relying on screening conducted by another state as permitted under 42 CFR § 455.410(c). States may also be able to leverage, in their enrollment processes, information collected by another state such as the disclosures required under 42 CFR part 455, subpart B. However, each state must still separately enroll and execute provider agreements with each provider."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 8,
+          "page number": 12,
+          "bounding box": [
+            72.0,
+            343.244,
+            537.12,
+            439.333
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Agreements between states could be used in developing each state’s guidelines regarding out-ofstate providers. When developing these types of arrangements, it is important to consider whether all statutory and regulatory requirements for out-of-state care are met for the type of care being covered (i.e., urgent vs. standard). Further, utilizing agreements with other states will not only help states develop protocols for covering emergent and non-emergent care provided by out-of-state providers but also help them establish expedited timelines for accessing out-of-state care and provide clear care coordination guidelines."
+        },
+        {
+          "type": "heading",
+          "pdfua_tag": "H2",
+          "id": 11,
+          "level": "Subtitle",
+          "page number": 12,
+          "bounding box": [
+            72.0,
+            311.003,
+            135.12,
+            326.551
+          ],
+          "heading level": 2,
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 14.04,
+          "text color": "[0.2]",
+          "content": "Telehealth"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 12,
+          "page number": 12,
+          "bounding box": [
+            72.0,
+            269.684,
+            528.238,
+            310.573
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "States should take steps to encourage arrangements to promote access to services provided via telehealth from out-of-state providers, when appropriate, to improve access to care from these providers and enhance care coordination for children with medically complex conditions."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 14,
+          "page number": 12,
+          "bounding box": [
+            72.0,
+            159.284,
+            539.039,
+            255.373
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.129]",
+          "content": "Section 1945A(f)(2) of the Act specifies that a state must include in its section 1945A health home state plan amendment a proposal for use of health information technology (health IT) in providing health home services and improving service delivery and coordination across the care continuum (including the use of wireless patient technology to improve coordination and management of care and patient adherence to recommendations made by their provider). Section 1945A(i)(4)(B)(vi) of the Act also includes in the definition of health home services for children with medically complex conditions use of health IT to link services, as feasible and appropriate."
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "type": "text block",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        14.675,
+        21.275,
+        595.225,
+        772.825
+      ],
+      "kids": [
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 1,
+          "page number": 13,
+          "bounding box": [
+            72.0,
+            69.958,
+            538.655,
+            104.035
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "The contents of this document do not have the force and effect of law and are not meant to bind the public in any way, unless specifically incorporated into a contract. This document is intended only to provide clarity to the public regarding existing requirements under the law."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 2,
+          "page number": 13,
+          "bounding box": [
+            303.48,
+            36.15,
+            308.53,
+            46.11
+          ],
+          "font": "Calibri-Light",
+          "font size": 9.96,
+          "text color": "[0.357, 0.608, 0.835]",
+          "content": "9"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 3,
+          "page number": 13,
+          "bounding box": [
+            72.0,
+            568.244,
+            537.96,
+            719.533
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Telehealth can be a useful tool to help coordinate and access care. Based on the comments received on the RFI, CMS recommends the use of telehealth as a best practice to facilitate treatment from out-of-state providers, when appropriate. Telemedicine or telehealth seeks to improve a patient’s health by permitting two-way, interactive communication between the patient and a physician or practitioner. Although the dominant form of telehealth is generally thought of as two-way audio/visual communication, or a video chat, telehealth can be much broader than that. Other forms such as store-and-forward and remote patient monitoring have existed alongside this two-way modality. Federal Medicaid policy supports the use of audioonly communications to deliver services, as noted in the toolkit link below. Telehealth may be a cost-effective alternative to the more traditional face-to-face way of providing medical care (e.g., face-to-face consultations or examinations between provider and patient)."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 4,
+          "page number": 13,
+          "bounding box": [
+            72.0,
+            513.044,
+            529.081,
+            553.933
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "The Rehabilitation Act of 1973 (Section 504), the Americans with Disabilities Act (ADA) and Section 1557 of the Affordable Care Act (ACA) prohibit discrimination in health care services. In 2016, the HHS Office for Civil Rights published Guidance and Resources for Electronic"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 5,
+          "page number": 13,
+          "bounding box": [
+            72.0,
+            471.644,
+            524.159,
+            512.533
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Information Technology: Ensuring Equal Access to All Health Services and Benefits Provided Through Electronic Means 3 reminding covered providers that inaccessibility to their services through electronic information and technology may constitute disability discrimination."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 6,
+          "page number": 13,
+          "bounding box": [
+            72.0,
+            360.404,
+            537.168,
+            456.493
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "When providing services via telehealth, providers should practice within the scope of their State Practice Act; some states have also enacted legislation that requires providers using telemedicine technology across state lines to have a valid state license in the state where the patient is located. States should follow their state plan regarding payment to qualified Medicaid providers for services provided via telehealth. States should also consider applicable federal and state privacy and consent laws and policies for services provided via telehealth. The CMS Medicaid & CHIP Telehealth toolkit may also be helpful in developing telehealth agreements between states."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 10,
+          "page number": 13,
+          "bounding box": [
+            72.0,
+            319.004,
+            538.187,
+            346.093
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "States may request enhanced federal financial participation for certain state systems expenditures to support telehealth, provided they meet the conditions under 42 CFR part 433 subpart C."
+        },
+        {
+          "type": "heading",
+          "pdfua_tag": "H2",
+          "id": 12,
+          "level": "Subtitle",
+          "page number": 13,
+          "bounding box": [
+            72.0,
+            286.763,
+            430.479,
+            302.311
+          ],
+          "heading level": 2,
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 14.04,
+          "text color": "[0.2]",
+          "content": "Electronic Health Records (EHR) and Data Interoperability"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 13,
+          "page number": 13,
+          "bounding box": [
+            72.0,
+            217.844,
+            536.976,
+            286.333
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "States should encourage both home state and out-of-state providers to use EHRs and other interoperability methods to automate access to and sharing of health information and to support other care-related activities directly or indirectly using various technology tools, as is consistent with sections 1945A(f)(2) and 1945A(i)(4)(B)(vi) (e.g., data sharing networks can provide care alerts regarding patients)."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 14,
+          "page number": 13,
+          "bounding box": [
+            72.0,
+            162.644,
+            528.48,
+            203.533
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Providers and states have identified EHRs as a useful way to easily access a beneficiary’s information, allowing home state and out-of-state providers to coordinate care in real time. An EHR is an electronic version of a beneficiary’s medical history that is maintained by a health"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 16,
+          "page number": 13,
+          "bounding box": [
+            72.0,
+            131.91,
+            455.783,
+            142.74
+          ],
+          "font": "Calibri",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 1.0]",
+          "content": "3 https://www.hhs.gov/sites/default/files/ocr-guidance-electronic-information-technology.pdf"
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "type": "text block",
+      "text": "",
+      "page": 14,
+      "bbox": [
+        14.675,
+        21.275,
+        595.225,
+        772.825
+      ],
+      "kids": [
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 1,
+          "page number": 14,
+          "bounding box": [
+            72.0,
+            69.958,
+            538.655,
+            104.035
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "The contents of this document do not have the force and effect of law and are not meant to bind the public in any way, unless specifically incorporated into a contract. This document is intended only to provide clarity to the public regarding existing requirements under the law."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 2,
+          "page number": 14,
+          "bounding box": [
+            300.96,
+            36.15,
+            311.049,
+            46.11
+          ],
+          "font": "Calibri-Light",
+          "font size": 9.96,
+          "text color": "[0.357, 0.608, 0.835]",
+          "content": "10"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 3,
+          "page number": 14,
+          "bounding box": [
+            72.0,
+            678.644,
+            535.92,
+            719.533
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "care provider over time, and it may include all of the key clinical data relevant to that person’s care from that particular provider, such as demographics, progress notes, problems, medications, vital signs, past medical history, immunizations, laboratory data, and radiology reports.4"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 4,
+          "page number": 14,
+          "bounding box": [
+            72.0,
+            568.244,
+            534.288,
+            664.333
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "An EHR automates access to information and has the potential to streamline the clinician’s workflow. An EHR also has the ability to support other care-related activities through various interfaces, including evidence-based decision support, quality management, and outcomes reporting. There are critical functionalities, data elements, and other requirements that should be present in health IT products to address health care needs specific to the care of children. More information can be found in the Pediatric Health Information Technology: Developer Informational Resource and corresponding resource for providers.5"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 5,
+          "page number": 14,
+          "bounding box": [
+            72.0,
+            361.244,
+            536.208,
+            553.933
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "The health home services listed in statute at section 1945A of the Act include “use of health [IT] to link services, as feasible and appropriate.” Thus, under the health home service delivery model, care coordination could include the sharing of centralized information to coordinate integrated care by multiple providers through the use of EHRs that can be shared among all providers on the child’s interdisciplinary care team. It is important that the data across the entire health care system is shared with all treating providers to ensure “whole person” care is provided. The use of EHRs allows the sharing of health information in real-time with the beneficiary and the interdisciplinary team to identify potential issues or gaps in treatment to promote wellness. States should encourage the use of certified electronic health record technology (CEHRT) that utilizes common technology standards to ensure information is seamlessly shared across different systems, including EHRs and other health IT tools. States may request enhanced federal financial participation for certain state Medicaid Enterprise Systems (MES) expenditures that support care coordination, provided they meet the conditions described in 42 CFR part 433 subpart C and 45 CFR part 95."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 6,
+          "page number": 14,
+          "bounding box": [
+            72.0,
+            292.244,
+            530.872,
+            346.933
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "An EHR is considered a type of electronic information technology that is required to be accessible under Section 504, the ADA, and Section 1557 of the ACA. An EHR must be accessible to people with disabilities in a way so that all patients are able to access their records and communicate effectively with their providers."
+        },
+        {
+          "type": "heading",
+          "pdfua_tag": "H2",
+          "id": 7,
+          "level": "Subtitle",
+          "page number": 14,
+          "bounding box": [
+            72.0,
+            262.283,
+            361.734,
+            277.831
+          ],
+          "heading level": 2,
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 14.04,
+          "text color": "[0.0]",
+          "content": "Economic and Efficient Provider Payment Rates"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 8,
+          "page number": 14,
+          "bounding box": [
+            72.0,
+            207.164,
+            537.84,
+            261.853
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "States must establish economic and efficient provider payment rates to ensure access to care and services available under the state plan and, under certain circumstances, provide coverage and payment when services are provided by out-of-state providers who serve children with medically complex conditions, consistent with section 1902(a)(30)(A) of the Act and 42 CFR"
+        },
+        {
+          "type": "list",
+          "pdfua_tag": "L",
+          "id": 11,
+          "level": "1",
+          "page number": 14,
+          "bounding box": [
+            72.0,
+            138.75,
+            537.891,
+            186.06
+          ],
+          "numbering style": "arabic numbers",
+          "number of list items": 2,
+          "list items": [
+            {
+              "type": "list item",
+              "pdfua_tag": "LI",
+              "page number": 14,
+              "bounding box": [
+                72.0,
+                150.868,
+                537.891,
+                186.06
+              ],
+              "font": "Calibri",
+              "font size": 9.96,
+              "text color": "[0.0]",
+              "content": "4 https://www.cms.gov/Medicare/EHealth/EHealthRecords#:~:text=An%20Electronic%20Health%20Record%20(EHR,progress%20notes%2C%20proble ms%2C%20medications%2C",
+              "kids": []
+            },
+            {
+              "type": "list item",
+              "pdfua_tag": "LI",
+              "page number": 14,
+              "bounding box": [
+                72.0,
+                138.75,
+                392.551,
+                149.58
+              ],
+              "font": "Calibri",
+              "font size": 9.96,
+              "text color": "[0.0]",
+              "content": "5 https://www.healthit.gov/topic/health-it-pediatric-care-and-practice-settings",
+              "kids": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "type": "text block",
+      "text": "",
+      "page": 15,
+      "bbox": [
+        14.675,
+        21.275,
+        595.225,
+        772.825
+      ],
+      "kids": [
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 1,
+          "page number": 15,
+          "bounding box": [
+            72.0,
+            69.958,
+            538.655,
+            104.035
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "The contents of this document do not have the force and effect of law and are not meant to bind the public in any way, unless specifically incorporated into a contract. This document is intended only to provide clarity to the public regarding existing requirements under the law."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 2,
+          "page number": 15,
+          "bounding box": [
+            300.96,
+            36.15,
+            311.049,
+            46.11
+          ],
+          "font": "Calibri-Light",
+          "font size": 9.96,
+          "text color": "[0.357, 0.608, 0.835]",
+          "content": "11"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 4,
+          "page number": 15,
+          "bounding box": [
+            72.0,
+            692.444,
+            535.68,
+            719.533
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "§ 431.52. States use a variety of payment methods to set rates paid to out-of-state providers and these methods should be clearly described in the Medicaid state plan."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 6,
+          "page number": 15,
+          "bounding box": [
+            72.0,
+            513.044,
+            539.446,
+            678.133
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "When establishing Medicaid payment rates, states must consider the impact on access to care for beneficiaries receiving care from out-of-state providers. Establishing economic and efficient rates ensures access to services provided by out-of-state providers who serve children with medically complex conditions. Federal regulations at 42 CFR § 431.52 require state Medicaid programs to cover out-of-state care for beneficiaries when medical services are needed because of a medical emergency, when medical services are needed and the beneficiary’s health would be endangered if he or she were required to travel to his or her state of residence, when the state determines on the basis of medical advice that needed medical services or necessary supplemental resources are more readily available in another state, or when it is general practice for beneficiaries in a particular locality to use medical resources in another state. In such circumstances, the Medicaid agency must pay for services furnished in another state to a beneficiary who is a resident of the state."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 7,
+          "page number": 15,
+          "bounding box": [
+            72.0,
+            416.444,
+            537.036,
+            498.733
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "States not only cover section 1905(a) benefits that are included in the state plan for children, but must also cover medically necessary screening and follow-up services for eligible children under age 21 under the EPSDT benefit, even if such services are not otherwise covered under the state plan (consistent with the definition of EPSDT at section 1905(r)). For example, the state would cover under EPSDT medically necessary services to correct or ameliorate health conditions including physical and mental illnesses discovered through screening."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 8,
+          "page number": 15,
+          "bounding box": [
+            72.0,
+            264.644,
+            535.548,
+            402.133
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "States might not be able to ensure that such children receive the full scope of coverage to which they are entitled unless states improve access to certain care and services offered by out-of-state providers. For example, if providers in the home state do not offer innovative specialty services a child needs, an out-of-state provider could provide those services, consistent with 42 CFR § 431.52. Additionally, when it is the general practice of beneficiaries in a particular locality to use medical resources in another state (as may occur when the locality closely borders another state), the out-of-state care must be covered to the same extent it would be within the boundaries of the state, consistent with 42 CFR § 431.52. And, if the state determines, based on medical advice, that a particular form of needed specialty care is more readily available in another state, the same regulation requires the state to cover the out-of-state care."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 9,
+          "page number": 15,
+          "bounding box": [
+            72.0,
+            168.044,
+            536.76,
+            250.333
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Under Medicaid managed care, 42 C.F.R. § 438.206(b)(4) provides that if the provider network of a managed care plan is unable to provide necessary services covered under the contract to an enrollee, the managed care plan must adequately and timely cover the services out-of-network for the enrollee for so long as the managed care plan’s network is unable to provide those services that includes the obligation to cover all but plan cost-sharing amounts, meaning the plan must pay the out of network provider a sufficient amount so there is no balance billing."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 11,
+          "page number": 15,
+          "bounding box": [
+            72.0,
+            126.644,
+            525.708,
+            153.733
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Consistent with section 1902(a)(30)(A) of the Act, states have the flexibility to negotiate rates that are economic and efficient with out-of-state providers, including through state agreements"
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "type": "text block",
+      "text": "",
+      "page": 16,
+      "bbox": [
+        14.675,
+        21.275,
+        595.225,
+        772.825
+      ],
+      "kids": [
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 1,
+          "page number": 16,
+          "bounding box": [
+            72.0,
+            69.958,
+            538.655,
+            104.035
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "The contents of this document do not have the force and effect of law and are not meant to bind the public in any way, unless specifically incorporated into a contract. This document is intended only to provide clarity to the public regarding existing requirements under the law."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 2,
+          "page number": 16,
+          "bounding box": [
+            300.96,
+            36.15,
+            311.049,
+            46.11
+          ],
+          "font": "Calibri-Light",
+          "font size": 9.96,
+          "text color": "[0.357, 0.608, 0.835]",
+          "content": "12"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 3,
+          "page number": 16,
+          "bounding box": [
+            72.0,
+            651.044,
+            530.159,
+            719.533
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "with other states and as set forth in the home states’ state plan. SMAs must include a comprehensive description of their rate-setting methodologies in their state plan including payment methodologies for out of state providers, which must ensure that payments under the plan are consistent with requirements under section 1902(a)(30)(A) of the Act to be economic, efficient, and consistent with quality of care, and to ensure sufficient beneficiary access to care."
+        },
+        {
+          "type": "heading",
+          "pdfua_tag": "H2",
+          "id": 4,
+          "level": "Subtitle",
+          "page number": 16,
+          "bounding box": [
+            72.0,
+            600.447,
+            491.305,
+            632.071
+          ],
+          "heading level": 2,
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 14.04,
+          "text color": "[0.0]",
+          "content": "II. OTHER IMPLEMENTATION CONSIDERATIONS FOR STATE MEDICAID PROGRAMS IDENTIFIED BY STAKEHOLDERS"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 5,
+          "page number": 16,
+          "bounding box": [
+            72.0,
+            490.004,
+            519.72,
+            586.093
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Commenters on the CMS RFI offered multiple suggestions and additional areas for states to consider when developing proposals for a section 1945A health home for children with medically complex conditions. In this section, CMS is sharing some of these suggestions for states’ consideration. States will not be required to report on their implementation of these suggestions as part of the report required under section 1945A(g)(2)(B). CMS expects to provide future guidance on implementing a health home for children with medically complex conditions to meet the statutory requirements in section 1945A of the Act."
+        },
+        {
+          "type": "heading",
+          "pdfua_tag": "H3",
+          "id": 6,
+          "level": "Subtitle",
+          "page number": 16,
+          "bounding box": [
+            72.0,
+            462.524,
+            273.708,
+            475.813
+          ],
+          "heading level": 3,
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Sharing Information with Stakeholders"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 8,
+          "page number": 16,
+          "bounding box": [
+            72.0,
+            421.124,
+            526.2,
+            448.213
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Commenters on the RFI also had the following suggestions about information that states could share with stakeholders:"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 9,
+          "page number": 16,
+          "bounding box": [
+            108.0,
+            269.324,
+            538.344,
+            406.813
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Contact Lists/ Registries States, themselves or through contracted Medicaid managed care plans, may want to develop lists with contact information of providers for caseworkers that are readily available to families of children with medically complex conditions, to allow caseworkers, families, and/or other team members to quickly locate specialists who know about their child’s specific conditions and rare diseases. Another idea commenters suggested was for the state to establish a registry of specialty out-of-state providers that would indicate in which states the provider is enrolled in Medicaid and in good standing. States should ensure that they compile any provider lists, registries, or networking resource materials in a fair and equitable manner."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 10,
+          "page number": 16,
+          "bounding box": [
+            108.0,
+            131.324,
+            539.882,
+            255.013
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Websites for Stakeholders States may want to consider making networking resources available on state websites for beneficiaries, providers, and other stakeholders, noting which providers are available in the home state or out-of-state. For example, states could provide newsletters for stakeholders and information about providers who serve rare and specialized conditions. This information might help identify specialty providers and the type of care provided. This might help providers and families to pre-plan for specific specialty care needs. As a reminder, states should ensure that they compile any provider lists, registries, or networking resource materials in a fair and equitable manner."
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "type": "text block",
+      "text": "",
+      "page": 17,
+      "bbox": [
+        14.675,
+        21.275,
+        595.225,
+        772.825
+      ],
+      "kids": [
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 1,
+          "page number": 17,
+          "bounding box": [
+            72.0,
+            69.958,
+            538.655,
+            104.035
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "The contents of this document do not have the force and effect of law and are not meant to bind the public in any way, unless specifically incorporated into a contract. This document is intended only to provide clarity to the public regarding existing requirements under the law."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 2,
+          "page number": 17,
+          "bounding box": [
+            300.96,
+            36.15,
+            311.049,
+            46.11
+          ],
+          "font": "Calibri-Light",
+          "font size": 9.96,
+          "text color": "[0.357, 0.608, 0.835]",
+          "content": "13"
+        },
+        {
+          "type": "heading",
+          "pdfua_tag": "H3",
+          "id": 3,
+          "level": "Subtitle",
+          "page number": 17,
+          "bounding box": [
+            72.0,
+            692.444,
+            170.988,
+            705.733
+          ],
+          "heading level": 3,
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Specialty Networks"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 5,
+          "page number": 17,
+          "bounding box": [
+            72.0,
+            540.644,
+            537.108,
+            678.133
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Commenters on the RFI noted that states may want to consider utilizing provider agencies that employ specialized hospital contracting teams to coordinate care from out-of-state providers when necessary for children with medically complex conditions. For example, commenters suggested that these types of specialty agencies could be identified by states as part of the designated health home team in the health home state plan amendment. In addition, commenters posited that these types of arrangements could help to provide children with medically complex conditions and their family members with access to the most appropriate out-of-state care, and help to provide them with follow-up care options, both in and out-of-state. Another suggestion was to establish a specialty care coordination program that identifies high-risk beneficiaries and tiered support based on medical and social complexity."
+        },
+        {
+          "type": "heading",
+          "pdfua_tag": "H3",
+          "id": 6,
+          "level": "Subtitle",
+          "page number": 17,
+          "bounding box": [
+            72.0,
+            513.044,
+            192.708,
+            526.333
+          ],
+          "heading level": 3,
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Social Service Supports"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 8,
+          "page number": 17,
+          "bounding box": [
+            72.0,
+            306.044,
+            539.076,
+            498.733
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Commenters on the RFI suggested that states coordinate with social service agencies to help families with planning out-of-state care. Specifically, commenters suggested that families help each other by sharing resources on travel costs, lodging, meals and forming connections with other parents who have a shared experience. In addition, they suggested that states may want to establish dedicated care coordinators as part of the care team under the section 1945A health home benefit, to connect families with hospital and community resources, such as counseling services, palliative care, pastoral and social services, financial services, and out-of-state medical care. Finally, commenters suggested that states establish travel protocols between states to determine arrangements related to, among other things, the equipment, vehicles, or staffing that may be needed when transporting children with medically complex conditions between states for their care. Commenters cited family-centered Navigator programs and federally-funded Familyto-Family Information Centers as models for the kind of support families of children with medically complex conditions would benefit from and stated that additional support for training would strengthen the benefits of these programs."
+        },
+        {
+          "type": "heading",
+          "pdfua_tag": "H3",
+          "id": 9,
+          "level": "Subtitle",
+          "page number": 17,
+          "bounding box": [
+            72.0,
+            278.444,
+            244.08,
+            291.733
+          ],
+          "heading level": 3,
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Most Integrated Setting/Olmstead"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 11,
+          "page number": 17,
+          "bounding box": [
+            72.0,
+            154.244,
+            534.72,
+            264.133
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "CMS reminds states that their Medicaid programs, including coverage of services for children with medically complex conditions, must comply with the integration mandate under Title II of the ADA and the Supreme Court’s decision in Olmstead v. L.C., 527 U.S. 581 (1999). Commenters on the RFI noted that the ADA integration mandate requires states to administer services, programs, and activities in the most integrated setting appropriate to the needs of qualified individuals with disabilities. Further, the Supreme Court has determined that systemic failures to develop an adequate array of community-based services, resulting in unnecessary and unwanted residential and institutional placements, may violate this mandate.6"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 13,
+          "page number": 17,
+          "bounding box": [
+            72.0,
+            118.326,
+            273.09,
+            129.734
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "6 Olmstead v. L.C., 527 U.S. 581, 605-606 (1999)."
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "type": "text block",
+      "text": "",
+      "page": 18,
+      "bbox": [
+        14.675,
+        21.275,
+        595.225,
+        772.825
+      ],
+      "kids": [
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 1,
+          "page number": 18,
+          "bounding box": [
+            72.0,
+            69.958,
+            538.655,
+            104.035
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "The contents of this document do not have the force and effect of law and are not meant to bind the public in any way, unless specifically incorporated into a contract. This document is intended only to provide clarity to the public regarding existing requirements under the law."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 2,
+          "page number": 18,
+          "bounding box": [
+            300.96,
+            36.15,
+            311.049,
+            46.11
+          ],
+          "font": "Calibri-Light",
+          "font size": 9.96,
+          "text color": "[0.357, 0.608, 0.835]",
+          "content": "14"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 3,
+          "page number": 18,
+          "bounding box": [
+            72.0,
+            651.044,
+            528.241,
+            705.733
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Commenters who raised this issue stressed that it is important not only to cover and coordinate needed acute services for children with medically complex conditions, which might require travel out of state, but it is also important to facilitate seamless return to local communities and to ensure that these individuals can receive services locally to the maximum extent feasible."
+        },
+        {
+          "type": "heading",
+          "pdfua_tag": "H3",
+          "id": 5,
+          "level": "Subtitle",
+          "page number": 18,
+          "bounding box": [
+            72.0,
+            623.444,
+            341.557,
+            636.733
+          ],
+          "heading level": 3,
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.2]",
+          "content": "Prescription Drugs and Durable Medical Equipment"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 9,
+          "page number": 18,
+          "bounding box": [
+            72.0,
+            499.244,
+            539.4,
+            609.133
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.2]",
+          "content": "Commenters on the RFI noted barriers to obtaining prescriptions from out of state providers for medications and durable medical equipment (DME). These include comments on the difficulty of maintaining and/or replacing DME when travelling or receiving care across state lines, as well as onerous prior authorization and other utilization management controls. States should engage in dialogue with families of children with medically complex conditions and related stakeholder groups to identify streamlined processes that help ensure continuity of care and expedite access to essential DME and prescription drugs across state lines, where appropriate (if the conditions in 42 CFR § 431.52 are met)."
+        },
+        {
+          "type": "heading",
+          "pdfua_tag": "H2",
+          "id": 17,
+          "level": "Subtitle",
+          "page number": 18,
+          "bounding box": [
+            72.0,
+            469.283,
+            139.076,
+            484.831
+          ],
+          "heading level": 2,
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 14.04,
+          "text color": "[0.0]",
+          "content": "Conclusion"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 18,
+          "page number": 18,
+          "bounding box": [
+            72.0,
+            370.484,
+            538.44,
+            452.773
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "CMS reviewed and considered all stakeholder input provided through the RFI comments when developing this guidance. CMS used the comments provided through the RFI process to identify and recommend best practices that are aligned with statute, CMS regulations, and agency policy. CMS expects that these recommended best practices will help SMAs develop protocols, procedures, and agreements that will help to ensure that children with medically complex conditions receive prompt, high-quality care from out-of-state providers when needed."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 19,
+          "page number": 18,
+          "bounding box": [
+            72.0,
+            273.884,
+            524.4,
+            356.173
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "CMS generally encourages states to take proactive steps to identify out-of-state providers who provide specialized services for children with medically complex conditions (as defined at section 1945A(i)(1) of the Act) and to develop guidelines and procedures for coordinating the care these providers furnish to children in their state in accordance with 42 CFR § 431.52. Additionally, CMS recommends the specific best practices discussed above and summarized below."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 20,
+          "page number": 18,
+          "bounding box": [
+            72.0,
+            218.684,
+            533.4,
+            259.573
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "States should explore streamlined and abbreviated provider screening and enrollment processes for out-of-state providers to help ensure that Medicaid-eligible children with medically complex conditions can access timely care from out-of-state providers."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 21,
+          "page number": 18,
+          "bounding box": [
+            72.0,
+            122.084,
+            536.507,
+            204.373
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "A person-centered service plan is recognized by CMS, based on comments on the RFI, as a best practice. Such a plan should accommodate patient preferences and be developed according to principles that support the incorporation into the service plan of all care providers and specialists who best meet the needs of the child, including out-of-state providers. To ensure that a child’s care team can readily access information in real-time, CMS also recommends that the care team use an interoperable EHR in service planning."
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "type": "text block",
+      "text": "",
+      "page": 19,
+      "bbox": [
+        14.675,
+        21.275,
+        595.225,
+        772.825
+      ],
+      "kids": [
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 1,
+          "page number": 19,
+          "bounding box": [
+            72.0,
+            69.958,
+            538.655,
+            104.035
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "The contents of this document do not have the force and effect of law and are not meant to bind the public in any way, unless specifically incorporated into a contract. This document is intended only to provide clarity to the public regarding existing requirements under the law."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 2,
+          "page number": 19,
+          "bounding box": [
+            300.96,
+            36.15,
+            311.049,
+            46.11
+          ],
+          "font": "Calibri-Light",
+          "font size": 9.96,
+          "text color": "[0.357, 0.608, 0.835]",
+          "content": "15"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 3,
+          "page number": 19,
+          "bounding box": [
+            72.0,
+            595.844,
+            538.476,
+            705.733
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Another best practice CMS recommends is developing and utilizing agreements between states that govern coverage and payment for services furnished to Medicaid-eligible children with medically complex conditions living in each state by providers screened and enrolled in the other state(s). These agreements could be used in developing each state’s guidelines regarding out-ofstate providers, and could include protocols for covering emergent and non-emergent care provided by out-of-state providers, payment rates for out-of-state providers, prior authorization for services provided by out-of-state providers, and clear guidelines for the coordination of care provided by out-of-state providers."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 4,
+          "page number": 19,
+          "bounding box": [
+            72.0,
+            526.844,
+            538.188,
+            581.533
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "CMS recommends as a best practice that states encourage both home state and out-of-state providers to use EHRs and other interoperability methods to automate access to and sharing of health information, and to support other care-related activities directly or indirectly using various technology tools."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 5,
+          "page number": 19,
+          "bounding box": [
+            72.0,
+            471.644,
+            526.08,
+            512.533
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "CMS recommends as a best practice that states leverage telehealth to facilitate access to Medicaid services furnished by out-of-state providers, thereby improving access to specialized services and enhancing care coordination for children with medically complex conditions."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 6,
+          "page number": 19,
+          "bounding box": [
+            72.0,
+            416.444,
+            517.548,
+            457.333
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Finally, establishing economic and efficient reimbursement rates for out-of-state providers is required under section 1902(a)(30)(A), and will help states improve access to specialized services provided by out-of-state providers for children with medically complex conditions."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 7,
+          "page number": 19,
+          "bounding box": [
+            72.0,
+            319.844,
+            534.348,
+            402.133
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "States that elect to offer a health home under section 1945A of the Act will need to report on their use of the best practices described in this guidance under section 1945A(g)(2)(B). Specifically, states will need to submit to CMS no later than 90 days after a state has an approved state plan amendment under section 1945A, and make publicly available on the state’s website, a report on how the state is implementing this guidance, including through any best practices adopted by the state."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 8,
+          "page number": 19,
+          "bounding box": [
+            72.0,
+            237.044,
+            523.846,
+            305.533
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "CMS expects to issue future guidance to states on the development of health homes serving children with medically complex conditions in accordance with section 1945A of the Act and will also be available to provide technical assistance to states. For technical assistance, please contact Sara Rhoades, Technical Director for the health homes program at sara.rhoades@cms.hhs.gov."
+        }
+      ]
+    }
+  ]
+}

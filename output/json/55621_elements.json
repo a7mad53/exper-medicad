@@ -1,0 +1,552 @@
+{
+  "id": "55621",
+  "elements": [
+    {
+      "id": 9,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        345.6,
+        692.76,
+        547.2,
+        773.4
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD091307_images/imageFile1.png"
+    },
+    {
+      "id": 10,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        710.079,
+        284.191,
+        755.67
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 11,
+      "type": "heading",
+      "text": "Center for Medicaid and State Operations",
+      "page": 1,
+      "bbox": [
+        72.0,
+        683.133,
+        291.346,
+        697.6
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "BookAntiqua-Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "SMDL #07-013",
+      "page": 1,
+      "bbox": [
+        432.0,
+        654.216,
+        508.32,
+        669.984
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "September 13, 2007 Dear State Medicaid Director: This letter is one of a series that provides guidance on the implementation of section 6087 of the Deficit Reduction Act of 2005, Public Law Number 109-171. Section 6087, Optional SelfDirection Personal Assistance Services (PAS) Program (Cash and Counseling), amends section 1915 of the Social Security Act (the Act) to add 1915(j) as a new subsection. Under section 1915(j), States have the option to amend their State plan to provide self-directed PAS to beneficiaries, without regard to the Medicaid requirements of comparability or statewideness. This provision was effective January 1, 2007. A State plan amendment (SPA) pre-print is enclosed with this letter to assist you in submitting an amendment. Scope of Coverage Prior to enactment of this legislation, when a State elected to provide self-directed PAS, they could pursue 1) a SPA to add some limited self-direction under the traditional personal care services optional benefit, 2) a section 1915(c) Home and Community-Based Services waiver, or",
+      "page": 1,
+      "bbox": [
+        72.0,
+        405.816,
+        534.214,
+        642.492
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "3) a section 1115 demonstration program. Many States currently offer some degree of selfdirected personal care through these options. This legislation permits States the flexibility to amend their State plans to offer a more comprehensive self-directed PAS program than under the traditional personal care services option and also relieves States of the administrative burden of submitting a waiver or demonstration proposal.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        336.816,
+        538.013,
+        407.784
+      ],
+      "pdfua_tag": "P",
+      "level": "1",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "Self-directed PAS is a service delivery model that States may offer as an alternative to traditional agency-delivered services. Under section 1915(j) of the Act, PAS include personal care and related services provided under the State plan, or Home and Community-Based Services provided under a section 1915(c) waiver. States have the discretion to determine whether to include State plan personal care services and/or section 1915(c) Home and Community-Based Services in the self-direction PAS SPA. The election of this service delivery model does not affect an individual’s Medicaid eligibility, including that of an individual whose Medicaid eligibility is attained through receipt of section 1915(c) waiver services.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        212.616,
+        538.86,
+        324.984
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "Prior to electing the self-directed PAS State plan option, States must have in place traditional personal care services through the State plan, or be operating a section 1915(c) Home and Community-Based Services waiver that includes the services to be self-directed under this State plan option. In this way, States that choose to amend their State plans to add the self-directed PAS service delivery option will have the traditional PAS delivery option available in the event that individuals voluntarily disenroll from, or are involuntarily disenrolled from, the self-directed PAS State plan option.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        102.276,
+        538.315,
+        200.784
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "The self-directed PAS State plan option permits individuals to hire, fire, supervise, and manage employees of their own choosing, including, at the State’s option, legally liable relatives, and to direct a budget from which they purchase their PAS.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        658.476,
+        531.866,
+        701.844
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "Payment Methodology Requirements States may use the same payment methodology for individuals self-directing their PAS under section 1915(j) as that approved for State plan personal care services as described in Attachment 4.19-B of the State plan, or for section 1915(c) Home and Community-Based waiver services as described in the section 1915(c) waiver. If States indicate that they will use the approved payment methodology, States need not submit revised State plan 4.19-B pages with the section 1915(j) SPA. However, if States will use a different payment methodology from that approved for State plan personal care services or section 1915(c) Home and Community-Based Services, the State must submit revised State plan 4.19-B pages to describe the new section 1915(j) payment methodology.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        506.676,
+        535.147,
+        646.752
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "Assurances The Centers for Medicare & Medicaid Services (CMS) requires States to assure that necessary safeguards have been taken to protect the health and welfare of Medicaid beneficiaries served under this State plan option and to assure the financial accountability for funds expended for self-directed services. Minimally, we require that participants have sufficient supports available to them to manage their workers and budgets and an individualized backup plan to address critical contingencies or incidents that would pose a risk of harm to the participant’s health or welfare.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        382.536,
+        534.172,
+        494.952
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "We require that States perform an evaluation of the need for personal care under the State plan or a section 1915(c) Home and Community-Based Services waiver. Individuals who are interested in the self-directed State plan option must be appropriately counseled and informed of the option and feasible alternatives to the self-directed PAS State plan option, prior to enrollment.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        313.536,
+        538.858,
+        370.704
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 23,
+      "type": "paragraph",
+      "text": "The CMS further requires that States provide a support system to individuals prior to enrollment, and, as requested, throughout the period of an individual’s enrollment, or when the State has determined that the individual is not effectively managing their services identified in their service plans or budgets. The support system is intended to inform, counsel, train, and assist participants with their employer-related responsibilities, including managing their workers and budgets and performing their fiscal and tax responsibilities. Individuals have discretion whether and to what extent they will avail themselves of these supports, although individuals not participating in the cash option will be utilizing financial management services.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        189.336,
+        537.532,
+        301.704
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "In accordance with the statute, we require that States submit an annual report to CMS reflecting the number of individuals served under the State plan option and total expenditures on their behalf.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        134.136,
+        531.254,
+        177.504
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "States also are required to conduct an evaluation every 3 years of the overall impact of the selfdirected State plan option on participants’ health and welfare as compared to non-participants. CMS has not yet defined the requirements of the evaluation, but will issue further guidance and offer technical assistance on a case-by-case basis to States that submit a State plan amendment for this option.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        51.336,
+        530.674,
+        122.304
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "Beneficiaries Subject to the Provision Self-directed PAS under this State plan option are not subject to the statewideness and comparability requirements (i.e., services may be provided in some but not all geographic regions of the State). States also may limit the population eligible to self-direct and the number of individuals self-directing.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        630.876,
+        530.933,
+        701.952
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "Self-directed State plan PAS are not available to individuals who reside in a home or property that is owned, operated, or controlled by a provider of services not related to the individuals by blood or marriage. If PAS are provided as part of a package of services within a congregate living arrangement (e.g., in an assisted living arrangement) the State plan PAS would not be available.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        548.076,
+        527.83,
+        619.044
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "Enrollment and Disenrollment The decision whether to enroll in the self-directed PAS State plan option must be voluntary and informed. With the implementation of this new State plan option, there could be multiple programs offering beneficiaries different vehicles through which to receive their services. It is important that beneficiaries be made aware of feasible alternatives, prior to electing this new self-directed State plan option. Furthermore, participants may elect to voluntarily disenroll from the self-directed State plan option. Finally, we are permitting States to determine the conditions under which an individual may be involuntarily disenrolled from the self-directed PAS State plan option. For all disenrollments, we require that the traditional delivery system for PAS be offered to the individuals, provided they still qualify for those services. We also require that States specify the safeguards that will be in place to ensure continuity of services during the transition to the traditional service delivery system, in order to assure health and welfare.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        368.736,
+        539.586,
+        536.352
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "Options The State may elect to permit individuals to choose to receive cash disbursements, on a prospective basis, with which to purchase the self-directed PAS identified in their self-directed service plan. If this option is made available by the State, individuals selecting the cash option are not required to utilize a fiscal management entity. Individuals must be given flexibility to determine the functions, if any, to be performed on their behalf by the fiscal management entity. For example, some individuals may want the fiscal management entity to perform all employerrelated tax functions, while they retain responsibility for paying their providers of PAS.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        244.536,
+        533.938,
+        357.012
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "Also, the State may elect to permit individuals to use their funds to acquire items that increase independence or substitute for human assistance, to the extent that expenditures would otherwise be made for the human assistance.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        189.336,
+        536.993,
+        232.704
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "Compliance with the Law States will be required to continue to comply with all other provisions of the Act in the administration of the State plan under title XIX. We especially note that section 1915(j) will not change or impact an individual’s eligibility for Medicaid benefits in the State, including eligibility for a section 1915(c) Home and Community-Based Services waiver. We further note that other provisions of the Act that include self-direction as a service delivery option are not impacted by this provision. States operating self-directed programs under the personal care services State plan option may continue to do so, under the parameters of existing guidance. States may also continue to offer self-directed home and community based services through the",
+      "page": 3,
+      "bbox": [
+        72.0,
+        51.336,
+        535.538,
+        177.612
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "section 1915(c) waiver authority. States wishing to offer self-directed PAS beyond these traditional models may do so through the enclosed State plan pre-print.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        672.276,
+        499.524,
+        701.844
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 35,
+      "type": "paragraph",
+      "text": "Submission Procedures As previously mentioned, this provision was effective January 1, 2007. State plans, may be approved retroactively to the first day of the quarter in which they are submitted and would be subject to the traditional State plan review process. Please submit your SPA electronically in a “pdf” file format to your regional office in order to implement these provisions.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        589.476,
+        528.002,
+        660.552
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 36,
+      "type": "paragraph",
+      "text": "The CMS contact for this new legislation is Ms. Gale Arden, Director, Disabled and Elderly Health Programs Group, who may be reached at 410-786-6810.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        548.076,
+        514.268,
+        577.644
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "Sincerely,",
+      "page": 4,
+      "bbox": [
+        288.0,
+        520.476,
+        336.36,
+        536.244
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "/s/ Dennis G. Smith Director",
+      "page": 4,
+      "bbox": [
+        288.0,
+        451.476,
+        368.28,
+        494.844
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "Enclosure cc: CMS Regional Administrators CMS Associate Regional Administrators,",
+      "page": 4,
+      "bbox": [
+        72.0,
+        357.936,
+        271.301,
+        439.644
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 40,
+      "type": "paragraph",
+      "text": "Division of Medicaid and Children’s Health",
+      "page": 4,
+      "bbox": [
+        86.966,
+        344.976,
+        298.757,
+        360.744
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "Martha Roherty Director, Health Policy Unit American Public Human Services Association",
+      "page": 4,
+      "bbox": [
+        72.0,
+        292.956,
+        294.695,
+        334.704
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "Joy Wilson Director, Health Committee National Conference of State Legislatures",
+      "page": 4,
+      "bbox": [
+        72.0,
+        240.936,
+        273.384,
+        282.744
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "Matt Salo Director of Health Legislation National Governors Association",
+      "page": 4,
+      "bbox": [
+        72.0,
+        188.976,
+        226.709,
+        230.724
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 44,
+      "type": "paragraph",
+      "text": "Jacalyn Bryan Garden Director of Policy and Programs Association of State and Territorial Health Officials",
+      "page": 4,
+      "bbox": [
+        72.0,
+        136.956,
+        321.254,
+        178.704
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "Christie Raniszewski Herrera Director, Health and Human Services Task Force American Legislative Exchange Council",
+      "page": 4,
+      "bbox": [
+        72.0,
+        84.936,
+        308.831,
+        126.744
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 47,
+      "type": "heading",
+      "text": "Debra Miller Director for Health Policy Council of State Governments",
+      "page": 5,
+      "bbox": [
+        72.0,
+        663.936,
+        217.63,
+        705.684
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    }
+  ]
+}

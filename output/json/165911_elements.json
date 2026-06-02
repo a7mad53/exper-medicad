@@ -1,0 +1,4246 @@
+{
+  "id": "165911",
+  "elements": [
+    {
+      "id": 76,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-01-16 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        661.774,
+        278.025,
+        719.91
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 84,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        378.35,
+        661.2,
+        519.55,
+        715.45
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib06142024_images/imageFile1.png"
+    },
+    {
+      "id": 77,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin DATE: June 14, 2024 FROM: Daniel Tsai, Deputy Administrator and Director",
+      "page": 1,
+      "bbox": [
+        72.0,
+        552.644,
+        374.436,
+        621.853
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 78,
+      "type": "paragraph",
+      "text": "Center for Medicaid and CHIP Services",
+      "page": 1,
+      "bbox": [
+        144.0,
+        538.844,
+        335.508,
+        552.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 79,
+      "type": "paragraph",
+      "text": "SUBJECT: Accessing Enhanced Federal Medicaid Matching Rates for State Information Technology Expenditures to Improve Access to Mental Health and Substance Use Disorder Treatment and Care Coordination",
+      "page": 1,
+      "bbox": [
+        72.0,
+        481.364,
+        539.687,
+        524.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 80,
+      "type": "paragraph",
+      "text": "The Center for Medicaid and CHIP Services (CMCS) is issuing this CMCS Informational Bulletin (CIB) to provide examples of state Medicaid information technology expenditures to improve access to and coordination of treatment and support services for Medicaid beneficiaries with mental health (MH) conditions and/or substance use disorders (SUDs) that may qualify for enhanced federal matching rates. This CIB also reminds state Medicaid agencies how to apply for enhanced Medicaid matching rates for these types of expenditures.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        380.084,
+        533.747,
+        467.773
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 81,
+      "type": "heading",
+      "text": "Background1",
+      "page": 1,
+      "bbox": [
+        72.0,
+        353.204,
+        139.08,
+        366.493
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 82,
+      "type": "paragraph",
+      "text": "Health information technology (IT) systems can increase access to MH and SUD services and support coordination with other types of health care and support services - both of which are key to efficiently, economically, and effectively delivering covered services to and improving outcomes for Medicaid enrollees. A high proportion of enrollees experience these conditions. In 2022, approximately 31.9 percent of Medicaid enrollees aged 18 or older had any mental illness in the past year, and 24.4 percent had an SUD in the past year.2 However, only 55.1 percent of adult Medicaid enrollees with past-year AMI received mental health treatment in the past year and only 9.6 percent of adult Medicaid enrollees overall received substance use treatment in the past year.3 Moreover, interactions between physical health and MH conditions and SUDs can complicate treatment and significantly drive up the overall costs of care. This dynamic demonstrates the need for improved care coordination.4 There are opportunities for state Medicaid agencies to receive enhanced federal matching rates for certain expenditures supporting implementation and operation of health IT aimed at increasing access to MH and SUD treatment and improving coordination of care for co-occurring physical health conditions among enrollees.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        117.764,
+        535.8,
+        339.613
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 83,
+      "type": "paragraph",
+      "text": "One way health IT can help increase access to MH and SUD services and improve care coordination is by supporting greater integration of MH and SUD treatment into primary care",
+      "page": 1,
+      "bbox": [
+        72.0,
+        80.084,
+        520.848,
+        108.253
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 87,
+      "type": "paragraph",
+      "text": "and other health care settings.5 Research studies show that integration of physical and MH and SUD treatment can improve access to care and also help control costs among individuals with these conditions including Medicaid enrollees.6 There are a variety of ways that technology can support integration of MH and SUD services in primary care and other health care settings. Examples noted by practitioners in the field include patient-facing technology (e.g., software applications, web services, text messaging that serve as practice extenders) and web-based platforms to support consultation with specialists, tele-mentoring, and provider education as well as telehealth to provide direct evaluation and therapy via virtual visits.7",
+      "page": 2,
+      "bbox": [
+        72.0,
+        601.964,
+        537.336,
+        720.565
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 88,
+      "type": "paragraph",
+      "text": "A number of these examples incorporate telehealth as a key technology that can support integration of MH and SUD. Telehealth has proven to be particularly effective at improving access to MH and SUD treatment.8 Health IT can be used to support increased availability of telehealth technology, improve access to existing MH and SUD treatment providers, and support integration as well as crisis response. CMCS has issued updated guidance and a toolkit to help state Medicaid agencies adopt telehealth coverage policies in their state’s Medicaid and Children’s Health Insurance Program (CHIP). In addition, health IT solutions, including electronic connections to health information exchanges (HIEs), can help improve coordination of care by practitioners addressing physical health with providers who specialize in treating MH conditions and SUDs.9",
+      "page": 2,
+      "bbox": [
+        72.0,
+        445.124,
+        538.476,
+        592.453
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 90,
+      "type": "paragraph",
+      "text": "Provider-to-provider consultations by MH and SUD treatment specialists are a key feature of highly effective integration models.10 The Health Resources and Services Administration’s Pediatric Mental Health Care Access and Screening and Treatment for Maternal Mental Health and Substance Use Disorders programs support states to implement these models of care. To increase Medicaid support for these models, CMCS clarified in guidance issued in January, 2023 that state Medicaid and CHIP programs may pay MH and SUD treatment specialists (as well as other types of providers) directly for interprofessional consultations that help primary care and other health care practitioners to provide MH and SUD treatment.11 Previous policy had stipulated that such payment had to be incorporated into the Medicaid payment for the treating provider who consulted with the specialist. Medicare also provides direct payment to specialists for inter-professional consultation services. Health IT solutions can support broader availability of these provider-to-provider consultations as well as tele-mentoring and some of the other innovations mentioned above that can increase access to care for MH conditions and SUDs.12",
+      "page": 2,
+      "bbox": [
+        72.0,
+        243.524,
+        537.36,
+        435.493
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 93,
+      "type": "paragraph",
+      "text": "In addition, health IT can promote increased availability of MH and SUD crisis services by supporting the new, national 988 tollfree hotline and connections to mobile crisis response providers.13 Callers to 988 may more quickly receive telephonic support and mobile crisis response through telehealth and health IT. These technologies can also connect crisis response providers to the broader emergency and health care system, including first responders and hospital emergency rooms as well as specialized MH and SUD treatment providers.14",
+      "page": 2,
+      "bbox": [
+        72.0,
+        146.204,
+        524.928,
+        233.893
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 94,
+      "type": "paragraph",
+      "text": "Unfortunately, MH and SUD treatment providers are far less likely to utilize health IT systems than most other types of health care providers: 13 percent of MH facilities and 8.5 percent of SUD facilities that accept Medicaid electronically share client data with other providers, and 6 percent of MH facilities and 28 percent of SUD facilities use electronic systems for basic clinical",
+      "page": 2,
+      "bbox": [
+        72.0,
+        78.644,
+        537.936,
+        136.573
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 96,
+      "type": "paragraph",
+      "text": "functions.15 The lack of utilization of health IT among MH and SUD providers contrasts sharply with physical health care providers and general health care systems. Among general health care providers, research shows utilization of health IT has led to significant improvements in quality.16 One often cited reason for this disparity is that MH and SUD treatment providers were generally not eligible for incentive payments for meaningful use of health IT authorized by Congress in 2009.17 As physical health care providers and general health care systems are increasingly moving to interoperable systems and electronic exchange of health care information, MH and SUD providers are likely to fall farther behind, thus exacerbating the existing challenges with care coordination between physical health care and MH and SUD treatment and with accessing MH and SUD treatment.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        572.204,
+        539.76,
+        720.565
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 97,
+      "type": "paragraph",
+      "text": "To increase utilization of health IT among MH and SUD providers, some states have developed Medicaid IT programs and systems that help to improve access to MH and SUD treatment and care coordination for Medicaid enrollees. State Medicaid agencies may qualify, under certain circumstances, for enhanced federal financial participation (FFP) of 90 percent for a state Medicaid agency’s expenditures for designing, developing, or installing (DDI) mechanized claims processing and information retrieval systems that make up the Medicaid Enterprise System (MES). States may also qualify for enhanced FFP of 75 percent for the state Medicaid agency’s expenditures for operating, including maintaining, the MES (referred to as expenditures for M&O).18 The following questions and answers clarify and provide examples of the types of state Medicaid agency expenditures that may qualify for enhanced federal matching rates for health IT and also address how state Medicaid agencies may apply for CMCS approval that those expenditures qualify for enhanced matching rates. In developing these programs, Medicaid agencies and providers should comply with the Health Insurance Portability and Accountability Act (HIPAA), 42 CFR Part 2 and applicable state regulatory requirements.19",
+      "page": 3,
+      "bbox": [
+        72.0,
+        355.724,
+        539.568,
+        562.573
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 98,
+      "type": "paragraph",
+      "text": "FREQUENTLY ASKED QUESTIONS Examples of State IT Spending that May Qualify for Enhanced Federal Medicaid Matching Rates",
+      "page": 3,
+      "bbox": [
+        97.8,
+        291.044,
+        514.152,
+        342.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 101,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        249.284,
+        503.447,
+        277.453
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            249.284,
+            503.447,
+            277.453
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Q1: What are some examples of state health IT expenditures that may be eligible for enhanced federal Medicaid matching rates?",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        109.964,
+        538.08,
+        233.653
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 112,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            109.964,
+            538.08,
+            233.653
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "A1: State Medicaid agency expenditures to design, develop, and install (DDI) IT innovations (including enhancements to existing systems) such as those listed below focused on improving care for Medicaid enrollees with MH conditions and/or SUDs may be eligible for enhanced federal Medicaid matching funds (assuming compliance with all applicable federal requirements, including those outlined below). In addition, state Medicaid agency expenditures for the maintenance and operation of these systems may qualify for a different enhanced federal Medicaid matching rate. Per section 1903(a)(3)(A) and (B) of the Social Security Act (the Act), the 90/10 matching rate for DDI and the 75/25 matching rate for M&O are available for systems operated by the state Medicaid agency.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "type": "paragraph",
+      "text": "This funding is not authorized for provider-owned system or technology solutions. To qualify for enhanced matching at the 90/10 rate for DDI and the 75/25 rate for M&O, state Medicaid agencies must show how these systems, enhancements, and technologies would benefit the Medicaid program.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        664.844,
+        538.596,
+        719.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 105,
+      "type": "paragraph",
+      "text": "Additionally, if these investments will benefit programs other than Medicaid, the state Medicaid agency must include a cost allocation plan (discussed below) in the request for approval. The same rules regarding cost allocation apply to both the 75/25 matching rate and the 90/10 matching rate. CMS approval and federal certification of the cost allocation plan may also be required.20",
+      "page": 4,
+      "bbox": [
+        72.0,
+        581.804,
+        533.88,
+        650.293
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 106,
+      "type": "paragraph",
+      "text": "Following is a non-exhaustive list of examples of health IT that may be eligible for enhanced Medicaid matching rates if all applicable federal requirements including regulations and laws protecting the privacy of the individuals receiving MH and/or SUD treatment or services are met:",
+      "page": 4,
+      "bbox": [
+        72.0,
+        524.324,
+        539.856,
+        567.373
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 107,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        90.0,
+        105.044,
+        539.878,
+        514.453
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 7,
+      "next list id": 109,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            487.364,
+            539.748,
+            514.453
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Technology to facilitate information exchange between MH and SUD treatment providers and schools, hospitals, primary care, and criminal justice settings,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            425.924,
+            527.148,
+            480.613
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Data-sharing capabilities between hospitals and community-based MH and SUD treatment providers such that an enrollee’s records regarding inpatient or residential treatment could be available to a community-based MH or SUD provider who provides treatment to that individual as well and vice versa,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            392.084,
+            488.16,
+            419.173
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Technology to make MH and SUD screening available in schools for Medicaid beneficiaries,21",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            344.444,
+            536.28,
+            385.333
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Smartphone applications that allow enrollees to access an educational/motivational video portal, relevant recovery supports and treatment services, a meeting locator, a sobriety calculator, an integrated wellness module, and/or a virtual recovery group functionality,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            283.124,
+            538.416,
+            337.813
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Public-facing websites that link enrollees to social networks, peer support groups, resource sharing, and other functions, and/or provide access to a private-facing portal that includes individual-driven content like weekly questionnaires, a recovery plan, and a recovery calendar,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            221.684,
+            539.878,
+            276.373
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Implementation and maintenance of an information exchange platform connecting Medicaid beneficiaries to a network of Medicaid-participating peer support specialists and substance use disorder treatment clinical staff who share resources and information to collectively support recovery through engagement and education,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            105.044,
+            533.16,
+            214.933
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Establishment of an eConsent Management System, i.e., software to manage enrollees’ consent to share health information, that could support exchange of MH and SUD treatment information using common health information exchange standards and application programming interfaces (APIs) to connect and support data exchange among users of an EHR system (potentially enabling providers to find information about an enrollee’s care team, treatment plan, appointments, problem list, medications, vitals, lab results, and other clinical documentation such as medication reviews and clinical assessments), and",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        90.0,
+        650.804,
+        532.488,
+        719.293
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 1,
+      "previous list id": 107,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.0,
+            650.804,
+            532.488,
+            719.293
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Creation of an email or other electronic alert system ensuring MH and SUD treatment providers receive information on admissions, discharge, or transfer (ADT) so that when an enrollee with serious mental illness (SMI) or serious emotional disturbance (SED) is being discharged from a hospital, that enrollee’s records regarding treatment could more easily be transferred to a community-based treatment provider including:",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        108.0,
+        535.604,
+        537.528,
+        644.053
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            108.0,
+            616.964,
+            537.528,
+            644.053
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Alerts triggered by an ADT event in a hospital information system sending a message to an HIE system,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            108.0,
+            583.244,
+            527.448,
+            610.333
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- The HIE system processing the message and transforming it into an alert sent to the MH or SUD provider, and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            108.0,
+            535.604,
+            522.6,
+            576.493
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Encouraging the physician, care manager, or care management team to initiate an intervention, thus improving the post-discharge transition and supporting access to care for enrollees with MH or SUD conditions.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "type": "heading",
+      "text": "Q2: Can States qualify for 90 and 75 percent federal matching rates for state expenditures in support of telepsychiatry and telehealth?",
+      "page": 5,
+      "bbox": [
+        72.0,
+        493.124,
+        533.388,
+        521.293
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 112,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        72.0,
+        76.844,
+        536.784,
+        479.533
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 102,
+      "next list id": 75,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            361.964,
+            536.784,
+            479.533
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "A2: As previously highlighted by CMCS, states could qualify for enhanced federal Medicaid matching rates for some of their expenditures for designing, developing, and implementing telehealth-enabling technology, including patient-facing technology, to be used by MH and SUD providers for planning, coordinating, monitoring, and assessing care for their patients who are Medicaid enrollees.22 This type of technology could, for example, improve enrollees’ access to MH and SUD treatment via virtual treatment centers and remote counseling. In addition, some state Medicaid agency expenditures supporting the availability of medication assisted treatment (MAT)23 via telehealth for Medicaid enrollees could qualify for enhanced matching rates.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 68,
+              "page number": 5,
+              "bounding box": [
+                72.0,
+                160.364,
+                537.756,
+                352.333
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "Furthermore, telehealth technology focused on connecting care teams, as in, for example, the Collaborative Care Model (CoCM), to improve integration of MH and SUD treatment and primary care, could qualify for the 90/10 and 75/25 matching rates as long as all applicable federal requirements, including the processes described below (Qs and As 5 through 9), are met. CoCM is an evidence-based care delivery model in which a treating practitioner (e.g., a primary care provider) provides treatment for patients’ MH conditions and SUDs while supported by a MH/SUD care manager and a psychiatric consultant.24 CMS has established codes for payment for CoCM,25 and CMCS recently clarified that a core component of CoCM, i.e., interprofessional consultations between the treating practitioner and the psychiatric consultant, may be directly covered by state Medicaid programs with the consultant being paid directly instead of through payment to the treating provider.26 Enhanced federal matching rates may be available for State-funded and operated technology facilitating this communication and care coordination between providers for Medicaid enrollees."
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 69,
+              "page number": 5,
+              "bounding box": [
+                72.0,
+                118.604,
+                535.847,
+                146.773
+              ],
+              "font": "TimesNewRomanPS-BoldMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "Q3: Are state IT costs for operating a 988 call center and mobile crisis response eligible for enhanced federal matching rates?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            76.844,
+            533.16,
+            105.013
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "A3: State Medicaid agency expenditures that may be eligible for enhanced federal Medicaid matching rates of 90 percent and 75 percent could include expenditures to support the following",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "type": "paragraph",
+      "text": "activities (assuming compliance with federal requirements, including those outlined below and laws and regulations protecting privacy):",
+      "page": 6,
+      "bbox": [
+        72.0,
+        691.364,
+        526.8,
+        719.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 115,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        90.0,
+        484.92,
+        537.121,
+        681.493
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 6,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            90.0,
+            654.404,
+            508.537,
+            681.493
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Systems supporting establishment of and/or improvements to crisis call centers that enable Medicaid enrollees to access mobile crisis teams,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            90.0,
+            633.96,
+            401.639,
+            647.653
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Systems integration activities in support of the 988 activities,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            90.0,
+            586.844,
+            521.196,
+            627.733
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Providing state-owned mobile devices including phones and tablet computers to statestaffed mobile crisis teams to facilitate telehealth services for Medicaid enrollees to receive services from a clinician at another location during a crisis intervention,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            90.0,
+            539.204,
+            537.121,
+            580.093
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Developing and implementing software applications to facilitate communication between crisis call centers and mobile crisis providers and supervisory clinicians with mobile crisis team staff,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            90.0,
+            505.364,
+            523.008,
+            532.453
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Implementing text and chat technologies that many enrollees, including youth, may be more comfortable using as part of the services offered by crisis call centers, and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            90.0,
+            484.92,
+            454.74,
+            499.645
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Implementing accessible technologies for individuals with disabilities.27",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "type": "paragraph",
+      "text": "More specifically, some state expenditures to develop and implement software applications and web-based portals to facilitate communication between call centers and mobile crisis providers and other clinicians may be eligible for enhanced federal Medicaid matching rates. For example, such software applications and web-based portals could include --",
+      "page": 6,
+      "bbox": [
+        72.0,
+        420.884,
+        538.439,
+        478.813
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 117,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        90.0,
+        131.204,
+        530.88,
+        411.013
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            90.0,
+            397.32,
+            323.736,
+            411.013
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• A call center web-based platform enabled to:",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 66,
+              "level": "4",
+              "page number": 6,
+              "bounding box": [
+                108.0,
+                314.16,
+                385.2,
+                387.853
+              ],
+              "numbering style": "unordered",
+              "number of list items": 4,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 6,
+                  "bounding box": [
+                    108.0,
+                    374.16,
+                    368.28,
+                    387.853
+                  ],
+                  "font": "Calibri",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "- Receive calls, texts, and chats via the 988 number,",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 6,
+                  "bounding box": [
+                    108.0,
+                    354.24,
+                    276.72,
+                    367.933
+                  ],
+                  "font": "Calibri",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "- Document the call information,",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 6,
+                  "bounding box": [
+                    108.0,
+                    334.2,
+                    385.2,
+                    347.893
+                  ],
+                  "font": "Calibri",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "- Share relevant information with a referral system, and",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 6,
+                  "bounding box": [
+                    108.0,
+                    314.16,
+                    245.16,
+                    327.853
+                  ],
+                  "font": "Calibri",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "- Create and share reports,",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            90.0,
+            286.32,
+            384.336,
+            300.013
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• A behavioral health integrated referral system enabled to:",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 67,
+              "level": "4",
+              "page number": 6,
+              "bounding box": [
+                108.0,
+                172.44,
+                532.8,
+                279.973
+              ],
+              "numbering style": "unordered",
+              "number of list items": 5,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 6,
+                  "bounding box": [
+                    108.0,
+                    266.28,
+                    445.2,
+                    279.973
+                  ],
+                  "font": "Calibri",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "- Establish connections (e.g., between 988 and regional crisis lines),",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 6,
+                  "bounding box": [
+                    108.0,
+                    232.964,
+                    532.8,
+                    260.053
+                  ],
+                  "font": "Calibri",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "- Support information sharing and coordination (e.g., between regional crisis lines and crisis responders and between crisis responders and other providers),",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 6,
+                  "bounding box": [
+                    108.0,
+                    212.52,
+                    442.8,
+                    226.213
+                  ],
+                  "font": "Calibri",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "- Coordinate with American Indian/Alaska Native Tribal providers,",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 6,
+                  "bounding box": [
+                    108.0,
+                    192.48,
+                    463.8,
+                    206.173
+                  ],
+                  "font": "Calibri",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "- Facilitate referrals (e.g., between crisis providers and other providers),",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 6,
+                  "bounding box": [
+                    108.0,
+                    172.44,
+                    442.2,
+                    186.133
+                  ],
+                  "font": "Calibri",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "- Collect and analyze data to produce reports (including outcomes),",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            90.0,
+            131.204,
+            530.88,
+            158.293
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• An interoperability platform to facilitate information exchange supporting the following activities:",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        108.0,
+        83.564,
+        530.376,
+        124.453
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "unordered",
+      "number of list items": 1,
+      "next list id": 120,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            108.0,
+            83.564,
+            530.376,
+            124.453
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Registries for bed availability including real-time information regarding bed availability and other information that can be used by regional crisis lines to support referrals, and",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "type": "list",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        108.0,
+        692.204,
+        525.528,
+        719.293
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "unordered",
+      "number of list items": 1,
+      "previous list id": 118,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            108.0,
+            692.204,
+            525.528,
+            719.293
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Provider resource directories including health, behavioral health, and social service information that both 988 and regional crisis lines can access.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "type": "paragraph",
+      "text": "Costs Not Eligible for Enhanced Federal Medicaid Matching Rates",
+      "page": 7,
+      "bbox": [
+        135.0,
+        666.404,
+        476.867,
+        679.693
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 123,
+      "type": "list",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        72.0,
+        624.644,
+        518.195,
+        652.813
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 135,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            624.644,
+            518.195,
+            652.813
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Q4: What are examples of health IT costs that are not eligible for the 90 and 75 percent enhanced federal Medicaid matching rates for certain Medicaid IT expenditures?",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 75,
+              "level": "2",
+              "page number": 7,
+              "bounding box": [
+                72.0,
+                354.404,
+                535.956,
+                608.173
+              ],
+              "numbering style": "arabic numbers",
+              "number of list items": 2,
+              "previous list id": 112,
+              "next list id": 136,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 7,
+                  "bounding box": [
+                    72.0,
+                    490.604,
+                    535.956,
+                    608.173
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "A4: States may not claim 90 or 75 percent matching rates for MH and SUD treatment providers’ costs of implementing EHR technology into their individual practices due to limitations in statutory authority. These enhanced matching rates are not authorized for provider-owned systems and technology solutions or for any work on a provider’s system. State Medicaid agencies are encouraged to reach out to their CMS Medicaid Enterprise Systems (MES) State Officer, and the Office of the National Coordinator for Health IT to discuss technologies that might be able to support Medicaid providers interested in implementing EHR technology and how such investments might be financed.",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 70,
+                      "page number": 7,
+                      "bounding box": [
+                        124.68,
+                        463.724,
+                        487.176,
+                        477.013
+                      ],
+                      "font": "TimesNewRomanPS-BoldMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "Payment Process for States’ Medicaid Administrative Costs in General"
+                    },
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 72,
+                      "page number": 7,
+                      "bounding box": [
+                        72.0,
+                        392.204,
+                        527.567,
+                        450.133
+                      ],
+                      "font": "TimesNewRomanPS-BoldMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "Q5: How can state Medicaid programs qualify for the regular administrative federal matching rate of 50 percent of costs associated with providing Medicaid coverage in their states (as opposed to enhanced matching rates for DDI and M&O of MES supporting mechanized claims processing and information retrieval)?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 7,
+                  "bounding box": [
+                    72.0,
+                    354.404,
+                    502.474,
+                    382.573
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "A5: Title XIX of the Act authorizes federal grants to states for expenditures necessary for administration of the state plan.",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "type": "paragraph",
+      "text": "Under section 1903(a)(7) of the Act, federal matching funds are available at a rate of 50 percent for amounts expended by a state, “as found necessary by the Secretary for the proper and efficient administration of the state plan.”28",
+      "page": 7,
+      "bbox": [
+        72.0,
+        301.724,
+        532.055,
+        344.773
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 125,
+      "type": "paragraph",
+      "text": "Certain administrative costs may be matched at higher federal financial participation (FFP) rates.29 Claims for Medicaid administrative FFP must come directly from the single state Medicaid agency.",
+      "page": 7,
+      "bbox": [
+        72.0,
+        249.044,
+        508.837,
+        292.093
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 126,
+      "type": "paragraph",
+      "text": "For Medicaid administrative expenditures to be claimed for federal matching funds, the following requirements must be met:",
+      "page": 7,
+      "bbox": [
+        72.0,
+        211.244,
+        491.928,
+        239.413
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 127,
+      "type": "list",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        90.0,
+        79.124,
+        523.536,
+        201.373
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "next list id": 129,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            90.0,
+            174.284,
+            504.468,
+            201.373
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Costs must be necessary for the “proper and efficient” administration of the state’s Medicaid state plan,30",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            90.0,
+            112.964,
+            523.536,
+            167.653
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Costs related to multiple programs must be allocated in accordance with the benefits received by each participating program31 (with a method to assign costs based on the relative benefit to the Medicaid program and the other government or non-government programs),",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            90.0,
+            79.124,
+            495.948,
+            106.213
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Costs must be supported by an allocation methodology that appears in the state’s approved Public Assistance Cost Allocation Plan (PACAP),32",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "type": "list",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        90.0,
+        515.804,
+        533.4,
+        719.293
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 5,
+      "previous list id": 127,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            90.0,
+            650.804,
+            533.4,
+            719.293
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Costs must not include funding for a portion of general public health initiatives that are made available to all persons, such as public health education campaigns, unless the activities related to assisting Medicaid-eligible individuals are specifically identified and the state develops a methodology that appropriately allocates a portion of costs for those activities benefiting the Medicaid-eligible individuals to the Medicaid program.33",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            90.0,
+            589.364,
+            517.01,
+            644.053
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Costs must not include the overhead costs of operating a provider facility, which are addressed instead through the provider’s service payment rate, unless that provider facility directs some fraction of its efforts to performing state program administrative activities, and accurately identifies that fraction,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            90.0,
+            555.644,
+            502.476,
+            582.733
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Costs must not duplicate payment for activities that are already paid through other programs,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            90.0,
+            535.2,
+            469.68,
+            548.893
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Costs may not supplant funding obligations from other federal sources, and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            90.0,
+            515.804,
+            406.62,
+            530.125
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Costs must be supported by adequate source documentation.34",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "type": "paragraph",
+      "text": "Moreover, to be eligible for federal administrative matching funds (including those paid at an enhanced matching rate), state Medicaid IT expenditures claimed may not reflect the cost of providing a direct medical or remedial service which should be claimed on Form CMS 64.9; for example, Medicaid IT cost claiming should exclude behavioral health counseling, clinical assessment, and case management services.",
+      "page": 8,
+      "bbox": [
+        72.0,
+        433.364,
+        532.596,
+        506.173
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 131,
+      "type": "paragraph",
+      "text": "Funding for end user/business user training for personnel not directly engaged in eligibility determinations is also available at the 50 percent administrative matching rate for training regarding Medicaid systems.35 Enhanced matching funds at the 90/10 rate for DDI are only available for expenditures for individuals directly involved in the design, development, or implementation of Medicaid Systems, and 75/25 percent for M&O is only available for expenditures for individuals directly involved in the operation of a Medicaid system.36",
+      "page": 8,
+      "bbox": [
+        72.0,
+        335.924,
+        510.6,
+        423.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 132,
+      "type": "paragraph",
+      "text": "Federal Requirements to Qualify for Enhanced Federal Matching Rates for Certain Medicaid IT Expenditures",
+      "page": 8,
+      "bbox": [
+        91.68,
+        294.164,
+        520.272,
+        322.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 135,
+      "type": "list",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        72.0,
+        237.524,
+        527.04,
+        280.573
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 123,
+      "next list id": 147,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            72.0,
+            237.524,
+            527.04,
+            280.573
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Q6: To qualify for enhanced federal Medicaid matching rates, what requirements must a state meet for DDI and/or M&O of Medicaid IT systems (including enhancements to existing systems)?",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "type": "list",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        72.0,
+        180.884,
+        537.84,
+        223.933
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 75,
+      "next list id": 148,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            72.0,
+            180.884,
+            537.84,
+            223.933
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "A6: State expenditures must meet all of the conditions specified in 42 CFR 433.112(b) to qualify for enhanced federal Medicaid matching rates of 90/10 for DDI.37 These conditions include but are not limited to the following:",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 137,
+      "type": "list",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        90.0,
+        96.284,
+        530.52,
+        171.013
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "next list id": 139,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            90.0,
+            130.124,
+            524.988,
+            171.013
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• The system is compatible with the claims processing and information retrieval systems used in the administration of Medicare for prompt eligibility verification and for processing claims for persons eligible for both programs;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            90.0,
+            96.284,
+            530.52,
+            123.373
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• The State owns any software that is designed, developed, installed, or improved with 90 percent FFP;",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 139,
+      "type": "list",
+      "text": "",
+      "page": 9,
+      "bbox": [
+        90.0,
+        214.724,
+        539.076,
+        719.293
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 9,
+      "previous list id": 137,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            90.0,
+            664.604,
+            539.076,
+            719.293
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• The Department of Health and Human Services has a royalty free, non-exclusive, and irrevocable license to reproduce, publish, or otherwise use and authorize others to use, for federal government purposes, software, modifications to software, and documentation that is designed, developed, installed, or enhanced with 90 percent FFP;38",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            90.0,
+            603.164,
+            535.836,
+            657.853
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• The technology uses a modular, flexible approach to systems development, including the use of open interfaces and exposed application programming interfaces, the separation of business rules from core programming, available in both human and machine-readable formats;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            90.0,
+            569.444,
+            486.456,
+            596.533
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• The technology aligns to, and advances increasingly, in Medicaid Information Technology Architecture (MITA) maturity for business, architecture, and data;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            90.0,
+            452.804,
+            538.56,
+            562.693
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• The agency ensures alignment with, and incorporation of, industry standards adopted by the Office of the National Coordinator for Health IT in accordance with 45 CFR part 170, subpart B, the HIPAA privacy, security and transaction standards, accessibility standards established under section 508 of the Rehabilitation Act (or standards that provide greater accessibility for individuals with disabilities and compliance with Federal civil rights laws), standards adopted by the Secretary under section 1104 of the Affordable Care Act, and standards and protocols adopted by the Secretary under section 1561 of the Affordable Care Act;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            90.0,
+            418.964,
+            512.52,
+            446.053
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• The technology promotes sharing, leverage, and reuse of Medicaid technologies and systems within and among States;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            90.0,
+            371.324,
+            536.28,
+            412.213
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• The technology produces transaction data, reports, and performance information that would contribute to program evaluation, continuous improvement in business operations, and transparency and accountability;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            90.0,
+            309.884,
+            516.764,
+            364.573
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• The system supports seamless coordination and integration with the Marketplace, the Federal Data Services Hub, and allows interoperability with health information exchanges, public health agencies, human services programs, and community organizations providing outreach and enrollment assistance services as applicable;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            90.0,
+            262.244,
+            516.288,
+            303.133
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Systems and modules developed, installed, or improved with 90 percent match must include documentation of components and procedures such that the systems could be operated by a variety of contractors or other users; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            90.0,
+            214.724,
+            537.84,
+            255.613
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• For software systems and modules developed, installed, or improved with 90 percent match, the State must consider strategies to minimize the costs and difficulty of operating the software on alternate hardware or operating systems.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "type": "paragraph",
+      "text": "In order to qualify for federal Medicaid enhanced match of 75/25 for M&O, the state must comply with all of the conditions at 42 CFR 433.116. These conditions include but are not limited to the following:",
+      "page": 9,
+      "bbox": [
+        72.0,
+        165.044,
+        505.896,
+        208.213
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 141,
+      "type": "list",
+      "text": "",
+      "page": 9,
+      "bbox": [
+        90.0,
+        80.564,
+        533.616,
+        156.325
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "next list id": 143,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            90.0,
+            114.404,
+            533.616,
+            156.325
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• The State must obtain prior written approval39 from CMS when it plans to acquire automatic data processing or ADP40 equipment or hardware, when it anticipates the total acquisition costs will exceed thresholds;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            90.0,
+            80.564,
+            522.948,
+            107.653
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• The system must have been operating continuously during the period for which FFP is claimed;",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 143,
+      "type": "list",
+      "text": "",
+      "page": 10,
+      "bbox": [
+        90.0,
+        513.764,
+        539.076,
+        719.293
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 4,
+      "previous list id": 141,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            90.0,
+            692.204,
+            539.076,
+            719.293
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• The system must provide individual notices, within forty-five (45) days of the payment of claims, to all or a sample group of the persons who received services under the plan;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            90.0,
+            616.964,
+            529.968,
+            685.453
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• The notice required must specify the service furnished, the name of the provider furnishing the service, the date on which the service was furnished, and the amount of the payment made under the plan for the service, and must not specify confidential services (as defined by the State) and must not be sent if the only service furnished was confidential;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            90.0,
+            583.244,
+            537.72,
+            610.333
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• The system must provide both patient and provider profiles for program management and utilization review purposes; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            90.0,
+            513.764,
+            538.056,
+            568.453
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• If the State has a Medicaid fraud control unit certified under section 1903(q) of the Social Security Act and 42 CFR 455.300, the Medicaid agency must have procedures to assure that information on probable fraud or abuse that is obtained from, or developed by, the system is made available to that unit.41",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 144,
+      "type": "paragraph",
+      "text": "Application Process to Qualify for Enhanced Federal Matching Rates for Certain Medicaid IT Expenditures",
+      "page": 10,
+      "bbox": [
+        72.48,
+        471.044,
+        539.471,
+        499.213
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 147,
+      "type": "list",
+      "text": "",
+      "page": 10,
+      "bbox": [
+        72.0,
+        429.284,
+        508.368,
+        457.453
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 135,
+      "next list id": 158,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            72.0,
+            429.284,
+            508.368,
+            457.453
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Q7: What additional requirements must state Medicaid agencies meet in applying for enhanced federal Medicaid matching rates for certain Medicaid IT expenditures?",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 148,
+      "type": "list",
+      "text": "",
+      "page": 10,
+      "bbox": [
+        72.0,
+        283.244,
+        534.528,
+        415.693
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 136,
+      "next list id": 159,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            72.0,
+            283.244,
+            534.528,
+            415.693
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "A7: Approval for enhanced match for IT requires the submission of an Advanced Planning Document (APD).42 A state may submit an APD requesting approval for a 90 percent enhanced federal match for the DDI of MES initiatives. Interested states should refer to 45 CFR Part 95, Subpart F – Automatic Data Processing Equipment and Services - Conditions for FFP, for the specifics related to APD submission. States may also request a 75 percent enhanced federal matching rate for the M&O of CMS approved systems. Interested states should refer to 42 CFR Part 433 Subpart C – Mechanized Claims Processing and Information Retrieval Systems, for the specifics related to systems approval. If there are questions related to these topics, CMS encourages states to contact their MES State Officer.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 149,
+      "type": "paragraph",
+      "text": "In general, administrative expenditure claims, including those for enhanced Medicaid matching rates, must not duplicate costs that have been, or should have been, paid through another source, including through claims for covered services matched at the applicable Federal medical assistance percentage (FMAP).",
+      "page": 10,
+      "bbox": [
+        72.0,
+        215.684,
+        534.24,
+        273.613
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 150,
+      "type": "paragraph",
+      "text": "An administrative cost must be related to a covered Medicaid service to be eligible for Medicaid matching funds. The State Medicaid Manual, Section 11276.9 provides that --",
+      "page": 10,
+      "bbox": [
+        72.0,
+        172.964,
+        534.716,
+        200.053
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 152,
+      "type": "paragraph",
+      "text": "“Only direct costs allocable to the development or operation of an MMIS [Medicaid Management Information System] are eligible for reimbursement at enhanced FFP rates. Such costs include utilities, rent, telephone service, etc., necessitated by either the development or operation of an MMIS.”",
+      "page": 10,
+      "bbox": [
+        108.0,
+        103.844,
+        533.516,
+        158.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 154,
+      "type": "paragraph",
+      "text": "“Costs which cannot be specifically identified with the development or operation of an MMIS are matched at the 50 percent FFP rate. Such costs are usually indirect costs including the staff costs associated with agency-wide functions such as accounting, budgeting, legal affairs, general administration, etc.” Moreover, Medicaid expenditures must be reasonable, allowable, and allocable.43",
+      "page": 11,
+      "bbox": [
+        108.0,
+        646.724,
+        529.788,
+        719.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 155,
+      "type": "paragraph",
+      "text": "Allowable costs must also be allocated in accordance with the relative benefits received by the Medicaid program,44 e.g., Medicaid can support crisis call response functions only to the extent and proportion that these functions serve Medicaid enrollees.",
+      "page": 11,
+      "bbox": [
+        72.0,
+        594.044,
+        530.856,
+        637.093
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 156,
+      "type": "paragraph",
+      "text": "CMS will review state allocation methodology proposals using existing administrative claiming criteria, as well as federal cost allocation principles.45",
+      "page": 11,
+      "bbox": [
+        72.0,
+        556.244,
+        531.964,
+        584.413
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 157,
+      "type": "paragraph",
+      "text": "In addition, states must have a methodology to identify and allocate costs for Medicaid beneficiaries that are not covered by or duplicative of other fundings sources.",
+      "page": 11,
+      "bbox": [
+        72.0,
+        518.444,
+        489.24,
+        546.613
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 158,
+      "type": "list",
+      "text": "",
+      "page": 11,
+      "bbox": [
+        72.0,
+        476.684,
+        502.367,
+        504.853
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 147,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 11,
+          "bounding box": [
+            72.0,
+            476.684,
+            502.367,
+            504.853
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Q8: How should states allocate costs of MH and SUD IT investments to demonstrate eligibility for enhanced federal Medicaid matching rates?",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 159,
+      "type": "list",
+      "text": "",
+      "page": 11,
+      "bbox": [
+        72.0,
+        405.044,
+        535.32,
+        463.093
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 148,
+      "next list id": 177,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 11,
+          "bounding box": [
+            72.0,
+            405.044,
+            535.32,
+            463.093
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "A8: The principles of cost allocation for state administered technology to facilitate, for example, information exchange, data-sharing, coordinating care, referral to other providers, access to treatment-related information, and linkages to treatment-related resources for providers and/or patients are consistent with the principles described in CMS and OMB guidance.46",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 160,
+      "type": "paragraph",
+      "text": "Steps for determining the amount that may be claimed include identifying all costs incurred (direct and indirect) and applying an allocation ratio.",
+      "page": 11,
+      "bbox": [
+        72.0,
+        367.364,
+        511.44,
+        395.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 161,
+      "type": "paragraph",
+      "text": "45 CFR 75.413 defines direct costs as “those costs that can be identified specifically with a particular final cost objective, such as a federal award, or other internally or externally funded activity, or that can be directly assigned to such activities relatively easily with a high degree of accuracy.” Examples of direct costs include but are not limited to salaries and benefits, equipment, and depreciation. Direct costs must be reduced by “applicable credits” which are those receipts or reduction-of-expenditure-type transactions that offset or reduce expense items allocable to the Federal award, to arrive at total direct costs.",
+      "page": 11,
+      "bbox": [
+        72.0,
+        255.044,
+        530.796,
+        357.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 162,
+      "type": "paragraph",
+      "text": "45 CFR 75.2 defines indirect costs as those, “incurred for a common or joint purpose benefiting more than one cost objective, and not readily assignable to the cost objectives specifically benefitted, without effort disproportionate to the result achieved.” Examples of indirect costs include but are not limited to budgeting, accounting, janitorial, clerical, equipment, and depreciation.",
+      "page": 11,
+      "bbox": [
+        72.0,
+        172.604,
+        531.6,
+        245.413
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 163,
+      "type": "paragraph",
+      "text": "When claiming for allowable administrative activities for a population consisting of both Medicaid-eligibles and non-eligibles, administrative expenditures may only be claimed for the portion of costs attributable to Medicaid-eligible individuals; for example, to claim a portion of the cost of administering a 988 MH and SUD crisis hotline –",
+      "page": 11,
+      "bbox": [
+        72.0,
+        108.284,
+        529.236,
+        162.973
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 165,
+      "type": "list",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        90.0,
+        636.764,
+        532.68,
+        719.293
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 12,
+          "bounding box": [
+            90.0,
+            678.404,
+            532.68,
+            719.293
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• States must demonstrate the proportion of activities that are for Medicaid enrollees (e.g., the proportional share of Medicaid enrollees to the total number of callers) - also known as the Medicaid eligibility rate (MER), Medicaid percentage, or discount ratio;47 and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 12,
+          "bounding box": [
+            90.0,
+            636.764,
+            523.908,
+            663.853
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• States could determine an appropriate allocation of costs for a 988 MH and SUD crisis hotline to Medicaid by using, for example, a ratio with --",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 166,
+      "type": "list",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        108.0,
+        484.364,
+        535.176,
+        622.333
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 12,
+          "bounding box": [
+            108.0,
+            581.444,
+            534.456,
+            622.333
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- The total number of Medicaid beneficiaries in the state as the numerator and the total number of state residents as the denominator (assuming all residents can use the hotline),",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 12,
+          "bounding box": [
+            108.0,
+            539.804,
+            532.56,
+            566.893
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- The total number of Medicaid beneficiaries in the state with a MH or SUD condition over the total state residents with a MH or SUD condition, or",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 12,
+          "bounding box": [
+            108.0,
+            484.364,
+            535.176,
+            525.253
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- The number of Medicaid beneficiaries going to emergency departments for treatment for MH or SUD conditions as the numerator and number of total residents going to emergency departments for MH or SUD conditions as the denominator.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 167,
+      "type": "paragraph",
+      "text": "Documentation must clearly demonstrate that the activities support the administration of the Medicaid program. In addition, section 42 CFR 433.32(a) requires that states maintain an accounting system and supporting fiscal records to ensure that claims for Federal funds are in accord with applicable federal requirements. Furthermore, subsections (b) and (c) of 42 CFR 433.32 require that states retain records for three years from the date of submission of a final expenditure report, and likewise retain records beyond the three-year period if audit findings have not been resolved.",
+      "page": 12,
+      "bbox": [
+        72.0,
+        373.964,
+        520.56,
+        470.053
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 168,
+      "type": "paragraph",
+      "text": "States interested in claiming enhanced federal administrative matching rates for DDI of certain Medicaid IT systems must identify the proposed cost allocation methodology within an APD for CMS review and prior approval (45 CFR 95.631). Documentation should include a narrative section, tables or spreadsheets with calculations, and any other documentation needed by CMS to make a determination on the approvability of the APD. Approval is contingent upon CMS determining the methodology is consistent with all applicable federal requirements, including those in 45 CFR Part 95, and approval determines the effective date.48",
+      "page": 12,
+      "bbox": [
+        72.0,
+        263.564,
+        539.52,
+        359.653
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 169,
+      "type": "paragraph",
+      "text": "States interested in claiming enhanced federal administrative matching rates for M&O of certain Medicaid IT systems must submit Medicaid Administrative Claiming Methodologies to CMS as well as their Public Assistance Cost Allocation Plans discussing all their program costs and methodologies to the U.S. Department of Health and Human Services’ Program Support Center’s Division of Cost Allocation Services.49 Documentation should include a narrative section and tables or spreadsheets with calculations, and any other documentation needed by CMS to make a determination on the approvability. Approval is contingent upon CMS and CAS determining the PACAP is consistent with all applicable federal requirements, including those in 45 CFR Part 95, and this approval determines the effective date.",
+      "page": 12,
+      "bbox": [
+        72.0,
+        125.564,
+        539.748,
+        249.253
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 170,
+      "type": "paragraph",
+      "text": "States must include, as part of their APD submission requesting enhanced funding, an estimated total project cost and a prospective State and Federal cost allocation/distribution, including",
+      "page": 12,
+      "bbox": [
+        72.0,
+        84.164,
+        532.8,
+        111.253
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 172,
+      "type": "paragraph",
+      "text": "planning and implementation. In addition, for implementation APDs, states must, include an estimate of the prospective cost allocation/distribution to the various State and Federal funding sources and the proposed procedures for distributing costs.50 HHS regulations governing this process are at 45 CFR Part 75 and 45 CFR Part 95.",
+      "page": 13,
+      "bbox": [
+        72.0,
+        664.844,
+        527.16,
+        719.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 173,
+      "type": "paragraph",
+      "text": "States are required to provide data to support their proposed cost allocation methodologies; for example, it might be appropriate to cost-allocate for a state administered information exchange platform that supports care coordination based on percentage of Medicaid providers who would leverage the proposed technology.51",
+      "page": 13,
+      "bbox": [
+        72.0,
+        592.604,
+        531.12,
+        650.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 174,
+      "type": "paragraph",
+      "text": "Except where otherwise authorized by statute and regulations, costs must meet the following general criteria in order to be allowable under federal awards:",
+      "page": 13,
+      "bbox": [
+        72.0,
+        549.884,
+        516.96,
+        576.973
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 175,
+      "type": "list",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        90.0,
+        314.403,
+        538.476,
+        535.864
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 7,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 13,
+          "bounding box": [
+            90.0,
+            507.404,
+            513.166,
+            535.864
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Necessary and reasonable for the performance of the Federal award and be allocable thereto under these principles,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 13,
+          "bounding box": [
+            90.0,
+            472.964,
+            517.176,
+            501.424
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Conform to any limitations or exclusions set forth in these principles or in the federal award as to types or amount of cost items,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 13,
+          "bounding box": [
+            90.0,
+            438.524,
+            527.4,
+            466.984
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Consistent with policies and procedures that apply uniformly to both federally financed and other activities of the non-Federal entity,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 13,
+          "bounding box": [
+            90.0,
+            390.284,
+            534.708,
+            432.544
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Accorded consistent treatment, meaning a cost may not be assigned to a federal award as a direct cost if any other cost incurred for the same purpose in like circumstances has been allocated to the Federal award as an indirect cost,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 13,
+          "bounding box": [
+            90.0,
+            369.483,
+            503.52,
+            384.184
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Determined in accordance with generally accepted accounting principles (GAAP),",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 13,
+          "bounding box": [
+            90.0,
+            335.084,
+            538.476,
+            363.664
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Not included as a cost or used to meet cost sharing or matching requirements of any other federally financed program in either the current or a prior period, and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 13,
+          "bounding box": [
+            90.0,
+            314.403,
+            249.66,
+            329.104
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Be adequately documented.52",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 176,
+      "type": "heading",
+      "text": "Q9: Can states weight cost allocation for resource intensive Medicaid enrollees?",
+      "page": 13,
+      "bbox": [
+        72.0,
+        286.844,
+        479.16,
+        300.133
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 177,
+      "type": "list",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        72.0,
+        161.444,
+        536.568,
+        271.213
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 159,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 13,
+          "bounding box": [
+            72.0,
+            161.444,
+            536.568,
+            271.213
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "A9: Yes. In the interest of accurate cost allocations, it would be appropriate to account for the greater amount of time spent coordinating care for high-need Medicaid enrollees as long as there is published data supporting the greater level of effort needed to coordinate care for patients with, for example, a MH and/or SUD diagnosis, lack of social support, and/or experiencing homelessness.53 States must provide data demonstrating the added level of effort needed to coordinate care for Medicaid enrollees with multiple chronic conditions, including MH conditions and SUDs, in order to support weighting the cost allocation to reflect the higher level of effort for this population.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 178,
+      "type": "paragraph",
+      "text": "Furthermore, members of the public with a variety of payers and those who are uninsured may have complex diagnoses, SUDs, lack social supports, lack housing, lack adequate nutrition, and/or access to other needed services and supports. Therefore, these factors must also be considered and applied to individuals who are not enrolled in Medicaid when allocating costs to Medicaid; for example, if a multiplier is applied to the numerator to reflect the proportion of",
+      "page": 13,
+      "bbox": [
+        72.0,
+        78.404,
+        532.56,
+        146.893
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 180,
+      "type": "paragraph",
+      "text": "Medicaid enrollees with these intensifying factors, an analogous multiplier needs to be constructed and applied to the denominator to reflect the proportion of the broader population to whom these factors apply. A cost allocation plan and methodology must be approved by the HHS Program Support Center-Cost Allocation Services.",
+      "page": 14,
+      "bbox": [
+        72.0,
+        664.844,
+        533.88,
+        719.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 183,
+      "type": "paragraph",
+      "text": "As noted in the regulations on factors affecting allowability of costs, and also noted above, except where otherwise authorized by statute, costs must meet the following general criteria in order to be allowable under Federal awards:",
+      "page": 14,
+      "bbox": [
+        72.0,
+        609.404,
+        525.72,
+        650.293
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 184,
+      "type": "list",
+      "text": "",
+      "page": 14,
+      "bbox": [
+        90.0,
+        402.603,
+        538.476,
+        603.424
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 6,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 14,
+          "bounding box": [
+            90.0,
+            574.964,
+            510.528,
+            603.424
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Necessary and reasonable for the performance of the federal award and be allocable thereto under these principles,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 14,
+          "bounding box": [
+            90.0,
+            540.524,
+            527.4,
+            568.984
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Consistent with policies and procedures that apply uniformly to both federally financed and other activities of the non-Federal entity,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 14,
+          "bounding box": [
+            90.0,
+            492.284,
+            534.708,
+            534.544
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Accorded consistent treatment, meaning a cost may not be assigned to a federal award as a direct cost if any other cost incurred for the same purpose in like circumstances has been allocated to the Federal award as an indirect cost,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 14,
+          "bounding box": [
+            90.0,
+            457.844,
+            508.2,
+            486.304
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Determined in accordance with GAAP, except, for state and local governments and Indian tribes only, as otherwise provided for in this part,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 14,
+          "bounding box": [
+            90.0,
+            423.404,
+            538.476,
+            451.864
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Not included as a cost or used to meet cost sharing or matching requirements of any other federally-financed program in either the current or a prior period,54 and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 14,
+          "bounding box": [
+            90.0,
+            402.603,
+            249.66,
+            417.304
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Be adequately documented.55",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 185,
+      "type": "heading",
+      "text": "For Additional Information",
+      "page": 14,
+      "bbox": [
+        72.0,
+        376.844,
+        214.032,
+        390.133
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 187,
+      "type": "paragraph",
+      "text": "For additional information on these Medicaid authorities and opportunities, state Medicaid agencies should contact their CMS MES State Officer.",
+      "page": 14,
+      "bbox": [
+        72.0,
+        335.444,
+        506.76,
+        362.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 189,
+      "type": "list",
+      "text": "",
+      "page": 14,
+      "bbox": [
+        71.973,
+        146.766,
+        539.682,
+        308.174
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "next list id": 193,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 14,
+          "bounding box": [
+            71.973,
+            227.743,
+            539.682,
+            308.174
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "1 NOTE: This document contains links to non-United States Government websites. We are providing these links because they contain additional information relevant to the topic(s) discussed in this document or that otherwise may be useful to the reader. We cannot attest to the accuracy of information provided on the cited third-party websites or any other linked third-party site. We are providing these links for reference only; linking to a non-United States Government website does not constitute an endorsement by CMS, HHS, or any of their employees of the sponsors or the information and/or any products presented on the website. Also, please be aware that the privacy protections generally provided by United States Government websites do not apply to third-party sites.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 14,
+          "bounding box": [
+            71.973,
+            164.27,
+            537.563,
+            221.654
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "2 Saunders H, Rudowitz R. Demographics and Health Insurance Coverage of Nonelderly Adults with Mental Illness and Substance Use Disorders in 2020. Kaiser Family Foundation. June 6, 2022. https://www.kff.org/medicaid/issuebrief/demographics-and-health-insurance-coverage-of-nonelderly-adults-with-mental-illness-and-substance-usedisorders-in2020/#:~:text=As%20of%202020%2C%20an%20estimated,privately%20insured%20people%20(16%25)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 14,
+          "bounding box": [
+            72.0,
+            146.766,
+            534.441,
+            158.174
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "3 Substance Abuse and Mental Health Services Administration, Center for Behavioral Health Statistics and Quality.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 190,
+      "type": "paragraph",
+      "text": "(2023). 2022 National Survey on Drug Use and Health (NSDUH) Detailed Tables. https://www.samhsa.gov/data/report/2022-nsduh-detailed-tables.",
+      "page": 14,
+      "bbox": [
+        72.003,
+        123.718,
+        370.983,
+        146.272
+      ],
+      "pdfua_tag": "P",
+      "level": "4",
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.96,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 193,
+      "type": "list",
+      "text": "",
+      "page": 15,
+      "bbox": [
+        71.993,
+        127.678,
+        540.123,
+        706.454
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 10,
+      "previous list id": 189,
+      "next list id": 197,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 15,
+          "bounding box": [
+            72.0,
+            671.998,
+            530.34,
+            706.454
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "4 Davenport S, Gray TJ, Melek S. How do individuals with behavioral health conditions contribute to physical and total healthcare spending?\" Milliman Research Report. Aug 13 2020. https://www.milliman.com//media/milliman/pdfs/articles/milliman-high-cost-patient-study-2020.ashx",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 15,
+          "bounding box": [
+            72.0,
+            631.558,
+            504.259,
+            666.014
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "5 Bipartisan Policy Center. Tackling American’s Mental Health and Addiction Crisis Through Primary Care Integration: Task Force Recommendations. March 2021. https://bipartisanpolicy.org/download/?file=/wpcontent/uploads/2021/03/BPC_Behavioral-Health-Integration-report_R03.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 15,
+          "bounding box": [
+            72.0,
+            568.086,
+            534.76,
+            625.454
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "6 Woltmann E, Grogan-Kaylor A, Perron B, Georges H, Kilbourne AM, Bauer MS. Comparative effectiveness of collaborative chronic care models for mental health conditions across primary, specialty, and behavioral health care settings: systematic review and meta-analysis. Am J Psychiatry. 2012 Aug;169(8):790-804; Bipartisan Policy Center, “Tackling America’s Mental Health and Addiction Crisis Through Primary Care Integration,” March 2021. See pp. 20-21. https://bipartisanpolicy.org/report/behavioral-health-2021/.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 15,
+          "bounding box": [
+            72.0,
+            488.526,
+            538.185,
+            561.974
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "7 Raney L, Bergman D, Torous J, et al. Digitally driven integrated primary care and behavioral health: how technology can expand access to effective treatment. Curr Psychiatry Rep. 2017; 19(11): 1-8. https://link.springer.com/epdf/10.1007/s11920-017-0838y?author_access_token=LVSZZR2qruMwKicXAMC7r_e4RwlQNchNByi7wbcMAY7fcLL67iNgbWVSyRITUIpA Blv_Ke5EHvDf3MLfpxh2EBNtHgaKQinVKNt5074yPJuUT4GJNRszy9ax5IIPXRQ1wZzetGqHIimV77hh0K58A%3D%3D",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 15,
+          "bounding box": [
+            71.993,
+            399.103,
+            540.123,
+            479.534
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "8 Mace S, Boccanelli A, Dormond M: The Use of Telehealth within Behavioral Health Settings: Utilization, Opportunities, and Challenges. Behavioral Health Workforce Research Center, University of Michigan, (March 2018). https://behavioralhealthworkforce.org/wp-content/uploads/2018/05/Telehealth-Full-Paper_5.17.18-clean.pdf ; Bashshur RL, Shannon GW, Bashshur N, Yellowlees PM: The empirical evidence for telemedicine interventions in mental disorders. Telemed J E Health, 22(2): 7-113 (Jan. 2016); Lin L, Casteel D, Shigekawa E, et al.: Telemedicine-delivered treatment interventions for substance use disorders: A systematic review. Journal of Substance Abuse Treatment, 101: 38-49 (June 2019).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 15,
+          "bounding box": [
+            71.993,
+            358.558,
+            509.614,
+            393.014
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "9 Lardiere, Michael R. \"Unlocking and Sharing Behavioral Health Records: Movement Emerges to Exchange Sensitive Records through HIEs\" Journal of AHIMA 84, no.4 (April 2013): 36-40. https://library.ahima.org/doc?oid=106320",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 15,
+          "bounding box": [
+            71.996,
+            318.118,
+            536.836,
+            352.574
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "10 AIMS Center (Advancing Integrated Mental Health Solutions). Collaborative Care Evidence Base. Available at: https://aims.uw.edu/collaborative-care/evidence-base; Counts N, Coleman A. How Changes in Medicaid Can Help Primary Care Providers Treat Patients with Behavioral Health Conditions. The Commonwealth Fund Blog. May 17,",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 47,
+              "level": "4",
+              "page number": 15,
+              "bounding box": [
+                71.976,
+                283.666,
+                520.744,
+                317.624
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 9.96,
+              "text color": "[0.0]",
+              "content": "2023. https://www.commonwealthfund.org/blog/2023/how-changes-medicaid-can-help-primary-care-providerstreat-patients-behavioralhealth?utm_source=alert&utm_medium=email&utm_campaign=Behavioral+Health+Month"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 15,
+          "bounding box": [
+            71.996,
+            243.118,
+            538.207,
+            277.574
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "11 Center for Medicaid and CHIP Services. State Health Official Letter, “Coverage and Payment of Interprofessional Consultation in Medicaid and the Children’s Health Insurance Program (CHIP) (SHO #23-001) Jan. 5, 2023. https://www.medicaid.gov/sites/default/files/2023-01/sho23001_0.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 15,
+          "bounding box": [
+            71.996,
+            168.106,
+            538.18,
+            237.014
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "12 Raney L, Bergman D, Torous J, et al. Digitally driven integrated primary care and behavioral health: how technology can expand access to effective treatment. Curr Psychiatry Rep. 2017; 19(11): 1-8. https://link.springer.com/epdf/10.1007/s11920-017-0838y?author_access_token=LVSZZR2qruMwKicXAMC7r_e4RwlQNchNByi7wbcMAY7fcLL67iNgbWVSyRITUIpA Blv_Ke5EHvDf3MLfpxh2EBNtHgaKQinVKNt5074yPJuUT4GJNRszy9ax5IIPXRQ1wZzetGqHIimV77hh0K58A%3D%3D",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 15,
+          "bounding box": [
+            71.996,
+            127.678,
+            496.153,
+            162.014
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "13 For additional information on 988 and crisis services see Substance Abuse and Mental Health Services Administration’s National Guidelines for Crisis Care at https://www.samhsa.gov/find-help/implementingbehavioral-health-crisis-care.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 197,
+      "type": "list",
+      "text": "",
+      "page": 16,
+      "bbox": [
+        71.976,
+        93.126,
+        539.806,
+        706.454
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 17,
+      "previous list id": 193,
+      "next list id": 200,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 16,
+          "bounding box": [
+            71.996,
+            671.998,
+            537.557,
+            706.454
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "14 Neylon KA. Using Technology to Improve the Delivery of Behavioral Health Crisis Services in the United States. National Association of State Mental Health Program Directors Issue Brief in Series on Beyond Beds: Crisis Services. August 2020. https://www.nasmhpd.org/sites/default/files/2020paper3.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 16,
+          "bounding box": [
+            71.996,
+            631.558,
+            534.962,
+            666.014
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "15 Medicaid and CHIP Payment and Access Commission. Report to Congress on Medicaid and CHIP Chapter Four: Integrating Clinical Care through Greater Use of Electronic Health Records for Behavioral Health. June 2021. https://www.macpac.gov/wp-content/uploads/2021/06/June-2021-Report-to-Congress-on-Medicaid-and-CHIP.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 16,
+          "bounding box": [
+            71.996,
+            602.522,
+            539.59,
+            625.454
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "16 Uslu A, Stausberg J. Value of the Electronic Medical Record for Hospital Care: Update from the Literature. J Med Internet Res. 2021 Dec 23;23(12). https://www.jmir.org/2021/12/e26323/",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 16,
+          "bounding box": [
+            72.0,
+            573.602,
+            536.587,
+            596.534
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "17 See 42 CFR 495.304; Shrank WH, Hunter CH, Lynch AL. Close the Behavioral Health EMR Gap. Health Affairs Forefront. June 26, 2023. https://www.healthaffairs.org/content/forefront/6-26-shrank-piece",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 16,
+          "bounding box": [
+            72.0,
+            556.086,
+            216.45,
+            567.494
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "18 See section 1903(a)(3) of the Act.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 16,
+          "bounding box": [
+            71.996,
+            527.042,
+            536.767,
+            549.974
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "19 See Office of the National Coordinator for Health IT webpage with resources on Privacy, Security, and HIPAA at https://www.healthit.gov/topic/privacy-security-and-hipaa.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 16,
+          "bounding box": [
+            71.976,
+            440.623,
+            537.535,
+            521.054
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "20 Center for Medicaid and CHIP Services. State Medicaid Director Letter, “Updated Medicaid information Technology Systems Guidance: Streamlined Modular Certification for Medicaid Enterprise Systems” (SMD # 22001). April 14, 2022. https://www.medicaid.gov/sites/default/files/2023-06/smd22001.pdf; CMCS Informational Bulletin “Medicaid Enterprise Systems Compliance and Reapproval Process for State Systems with Operational Costs Claimed at the 75 Percent Federal Match Rate”. May 24, 2023. https://www.medicaid.gov/sites/default/files/2023-05/cib052423.pdf; CMCS State Medicaid Director Letter, “Mechanized Claims Processing and Information Retrieval Systems-Enhanced Funding” (SMD#16-004). March 31,",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 48,
+              "level": "4",
+              "page number": 16,
+              "bounding box": [
+                71.966,
+                429.099,
+                491.451,
+                440.129
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 9.96,
+              "text color": "[0.0]",
+              "content": "2016. https://www.medicaid.gov/sites/default/files/federal-policy-guidance/downloads/SMD16004.pdf."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 16,
+          "bounding box": [
+            71.996,
+            388.558,
+            526.275,
+            423.014
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "21 Examples included in State Medicaid Director Letter on “Opportunities to Design Innovative Service Delivery Systems for Adults with a Serious Mental Illness or Children with a Serious Emotional Disturbance” (SMD # 18011). https://www.medicaid.gov/federal-policy-guidance/downloads/smd18011.pdf.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 16,
+          "bounding box": [
+            71.986,
+            348.118,
+            521.509,
+            382.454
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "22 Center for Medicaid and CHIP Services, State Medicaid Director Letter “Leveraging Medicaid Technology to Address the Opioid Crisis” (SMD # 18-006). https://www.medicaid.gov/sites/default/files/federal-policyguidance/downloads/smd18006.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 16,
+          "bounding box": [
+            71.986,
+            284.63,
+            523.975,
+            342.014
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "23 Center for Medicaid and CHIP Services. State Medicaid Director Letter, “Leveraging Medicaid Technology to Address the Opioid Crisis” (SMD # 18-006). https://www.medicaid.gov/sites/default/files/federal-policyguidance/downloads/smd18006.pdf; and State Medicaid Director Letter (SMD # 18-011) on “Opportunities to Design Innovative Service Delivery Systems for Adults with a Serious Mental Illness or Children with a Serious Emotional Disturbance”. https://www.medicaid.gov/federal-policy-guidance/downloads/smd18011.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 16,
+          "bounding box": [
+            71.996,
+            255.602,
+            476.506,
+            278.534
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "24 AIMS Center (Advancing Integrated Mental Health Solutions). Collaborative Care Evidence Base. https://aims.uw.edu/collaborative-care/evidence-base",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 16,
+          "bounding box": [
+            71.996,
+            226.562,
+            439.506,
+            249.494
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "25 CMS, MLN Booklet: Behavioral Health Integration Services. May 2023. https://www.cms.gov/files/document/mln909432-behavioral-health-integration-services.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 16,
+          "bounding box": [
+            71.986,
+            186.118,
+            538.207,
+            220.574
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "26 Center for Medicaid and CHIP Services. State Health Official Letter, “Coverage and Payment of Interprofessional Consultation in Medicaid and the Children’s Health Insurance Program (CHIP)” (SHO #23-001) Jan. 5, 2023. https://www.medicaid.gov/sites/default/files/2023-01/sho23001_0.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 16,
+          "bounding box": [
+            71.986,
+            145.558,
+            539.806,
+            180.014
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "27 As CMCS clarified in the State Health Official Letter (SHO #21-008) on “Medicaid Guidance on the Scope of and Payments for Qualifying Community-Based Mobile Crisis Intervention Services”. https://www.medicaid.gov/federal-policy-guidance/downloads/sho21008.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 16,
+          "bounding box": [
+            72.0,
+            128.046,
+            185.248,
+            139.454
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "28 See 42 CFR 433.15(b)(7).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 16,
+          "bounding box": [
+            72.0,
+            110.646,
+            297.447,
+            122.054
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "29 See section 1903(a) of the Act and 42 CFR 433.15(b).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 16,
+          "bounding box": [
+            72.0,
+            93.126,
+            216.446,
+            104.534
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "30 See section 1903(a)(7) of the Act.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 200,
+      "type": "list",
+      "text": "",
+      "page": 17,
+      "bbox": [
+        71.986,
+        100.566,
+        537.412,
+        706.454
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 11,
+      "previous list id": 197,
+      "next list id": 203,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 17,
+          "bounding box": [
+            71.986,
+            683.522,
+            525.546,
+            706.454
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "31 See 45 CFR 95.501, Cost Allocation Plans. https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part95/subpart-E.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 17,
+          "bounding box": [
+            72.0,
+            666.006,
+            161.968,
+            677.414
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "32 See 42 CFR 433.34.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 17,
+          "bounding box": [
+            71.996,
+            625.566,
+            521.599,
+            660.014
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "33 Center for Medicaid and CHIP Services. State Medicaid Director Letter on Administrative Claiming, Dec. 20, 1994, https://downloads.cms.gov/cmsgov/archived-downloads/SMDL/downloads/SMD122094.pdf,; 42 CFR 433.112 (DDI) and 42 CFR 433.116 (M&O).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 17,
+          "bounding box": [
+            71.986,
+            573.594,
+            527.099,
+            619.454
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "34 Center for Medicaid and CHIP Services. State Medicaid Director Letter, “Mechanized Claims Processing and Information Retrieval Systems – APD Requirements” (SMD # 16-009). https://www.hhs.gov/guidance/sites/default/files/hhs-guidance-documents/smd16009.pdf; 42 CFR 433.112 (DDI) and 42 CFR 433.116 (M&O).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 17,
+          "bounding box": [
+            71.996,
+            533.038,
+            529.544,
+            567.494
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "35 See State Medicaid Manual Section 11276.5, Training of Users (of Medicaid systems); and Center for Medicaid and CHIP Services, State Medicaid Director Letter, “Mechanized Claims Processing and Information Retrieval Systems-Enhanced Funding”, Appendix B (SMDL # 16-004).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 17,
+          "bounding box": [
+            71.986,
+            492.598,
+            520.2,
+            527.054
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "36 Center for Medicaid and CHIP Services. State Medicaid Director Letter, “Mechanized Claims Processing and Information Retrieval Systems – Enhanced Funding” (SMD #16-004). March 31, 2016. https://www.medicaid.gov/sites/default/files/federal-policy-guidance/downloads/SMD16004.pdf.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 17,
+          "bounding box": [
+            72.0,
+            475.086,
+            250.527,
+            486.494
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "37 See 42 CFR § 433.112(b)(1) through (22).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 17,
+          "bounding box": [
+            71.995,
+            388.566,
+            537.412,
+            468.974
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "38 See Center for Medicaid and CHIP Services. State Health Official Letter, “Implementation of the CMS Interoperability and Patient Access Final Rule and Compliance with the ONC 21st Century Cures Act Final Rule” (SHO # 20-003). August 14, 2020. https://www.medicaid.gov/sites/default/files/2020-08/sho20003_0.pdf; Office of the National Coordinator for Health Information Technology. “21st Century Cures Act: Interoperability, Information Blocking, and the ONC Health IT Certification Program” Final Rule. 85 FR 25642. May 1, 2020. https://www.federalregister.gov/documents/2020/05/01/2020-07419/21st-century-cures-act-interoperabilityinformation-blocking-and-the-onc-health-it-certification.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 17,
+          "bounding box": [
+            72.0,
+            371.046,
+            434.729,
+            382.454
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "39 See 45 CFR 95.611(a) for requirements specifically regarding prior approval conditions.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 17,
+          "bounding box": [
+            72.0,
+            330.598,
+            534.935,
+            365.054
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "40 Automated Data Processing or ADP Equipment or Hardware is defined in 45 CFR 95.605 as “automatic equipment that accepts and stores data, performs calculations and other processing steps, and produces information. This includes -",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 53,
+              "level": "4",
+              "page number": 17,
+              "bounding box": [
+                71.986,
+                273.099,
+                383.963,
+                330.104
+              ],
+              "numbering style": "english letters",
+              "number of list items": 4,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 17,
+                  "bounding box": [
+                    72.006,
+                    319.074,
+                    201.327,
+                    330.104
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "(a) Electronic digital computers,",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 17,
+                  "bounding box": [
+                    71.996,
+                    307.551,
+                    383.963,
+                    318.581
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "(b) Peripheral or auxiliary equipment used in support of electronic computers,",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 17,
+                  "bounding box": [
+                    71.996,
+                    296.146,
+                    301.126,
+                    307.176
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "(c) Data transmission or communications equipment, and",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 17,
+                  "bounding box": [
+                    71.986,
+                    273.099,
+                    321.424,
+                    295.653
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "(d) Data input equipment. Automatic Data Processing Services or ADP Services means -",
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 54,
+              "level": "4",
+              "page number": 17,
+              "bounding box": [
+                71.976,
+                204.076,
+                522.123,
+                272.605
+              ],
+              "numbering style": "english letters",
+              "number of list items": 2,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 17,
+                  "bounding box": [
+                    71.986,
+                    250.052,
+                    517.398,
+                    272.605
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "(a) Services to operate ADP equipment, either by agency, or by State or local organizations other than the State agency, and/or",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 17,
+                  "bounding box": [
+                    71.976,
+                    204.076,
+                    522.123,
+                    249.558
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "(b) Services provided by private sources or by employees of the State agency or by State and local organizations other than the State agency to perform such tasks as feasibility studies, system studies, system design efforts, development of system specifications, system analysis, programming, system conversion and system implementation and include, for example, the following:",
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 55,
+              "level": "5",
+              "page number": 17,
+              "bounding box": [
+                71.926,
+                112.006,
+                539.396,
+                203.582
+              ],
+              "numbering style": "arabic numbers",
+              "number of list items": 5,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 17,
+                  "bounding box": [
+                    71.976,
+                    192.553,
+                    159.057,
+                    203.582
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "(1) Systems Training,",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 17,
+                  "bounding box": [
+                    71.966,
+                    181.029,
+                    178.487,
+                    192.059
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "(2) Systems Development,",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 17,
+                  "bounding box": [
+                    71.956,
+                    169.505,
+                    152.794,
+                    180.535
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "(3) Site Preparation,",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 17,
+                  "bounding box": [
+                    71.956,
+                    158.101,
+                    149.175,
+                    169.131
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "(4) Data Entry, and",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 17,
+                  "bounding box": [
+                    71.926,
+                    112.006,
+                    539.396,
+                    157.607
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "(5) Personal services related to automated systems development and operations that are specifically identified as part of a Planning ADP or Implementation ADP. As an example, a personal service would be the service of an expert individual to provide advice on the use of ADP software or hardware in developing a State automated management information system.",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 17,
+          "bounding box": [
+            72.0,
+            100.566,
+            375.696,
+            111.974
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "41 See 42 CFR 455.21, Cooperation with State Medicaid fraud control units.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 203,
+      "type": "list",
+      "text": "",
+      "page": 18,
+      "bbox": [
+        71.986,
+        226.086,
+        539.827,
+        706.454
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 14,
+      "previous list id": 200,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 18,
+          "bounding box": [
+            71.996,
+            671.998,
+            533.108,
+            706.454
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "42 45 CFR 95.610, Submission of Advanced Planning Documents; 42 CFR 433.112, FFP for design, development, installation or enhancement of mechanized processing and information retrieval systems; 42 CFR 433.116, FFP for operation of mechanized claims processing and information retrieval systems.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 18,
+          "bounding box": [
+            71.996,
+            643.082,
+            516.68,
+            666.014
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "43 See Section 11276.9, State Medicaid Manual, Chapter 11, Medicaid Management Information System. https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/Paper-Based-Manuals-Items/CMS02192 .",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 18,
+          "bounding box": [
+            71.996,
+            614.042,
+            520.203,
+            636.974
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "44 See 45 CFR 75.405(d); Instructions on Cost Allocation Plans can be found at 45 CFR Part 95 Subpart E, Cost Allocation Plans.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 18,
+          "bounding box": [
+            71.99,
+            550.558,
+            519.474,
+            608.054
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "45 45 CFR 75 et seq; 45 CFR 95.611; State Medicaid Manual (SMM) Chapter 11, Sections 265 and 276 at https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/Paper-Based-Manuals-Items/CMS021927; Center for Medicaid and CHIP Services. State Medicaid Director Letter, “Mechanized Claims Processing and Information Retrieval Systems – Enhanced Funding” (SMD # 16-004). March 31, 2016. https://www.medicaid.gov/sites/default/files/federal-policy-guidance/downloads/SMD16004.pdf.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 18,
+          "bounding box": [
+            72.0,
+            533.046,
+            496.279,
+            544.454
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "46 Instructions on Cost Allocation Plans can be found at 45 CFR Part 95 Subpart E, Cost Allocation Plans.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 18,
+          "bounding box": [
+            71.986,
+            481.086,
+            527.099,
+            527.054
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "47 Center for Medicaid and CHIP Services. State Medicaid Director Letter, “Mechanized Claims Processing and Information Retrieval Systems – APD Requirements” (SMD #16-009). June 27, 2016. https://www.hhs.gov/guidance/sites/default/files/hhs-guidance-documents/smd16009.pdf; 42 CFR 433.112 (DDI) and 42 CFR 433.116 (M&O).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 18,
+          "bounding box": [
+            71.996,
+            429.126,
+            539.827,
+            474.974
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "48 45 CFR 95.610, APD Submissions; 45 CFR 95.611, Prior Approval Requirements; Center for Medicaid and CHIP Services. State Medicaid Director Letter, “Mechanized Claims Processing and Information Retrieval Systems – APD Requirements” (SMD #16-009). June 27, 2016. https://www.hhs.gov/guidance/sites/default/files/hhs-guidancedocuments/smd16009.pdf; 42 CFR 433.112 (DDI) and 42 CFR 433.116 (M&O).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 18,
+          "bounding box": [
+            71.996,
+            400.082,
+            535.767,
+            423.014
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "49 See 45 CFR 95.610, APD Submissions; 45 CFR 95.611, Prior Approval Requirements; Center for Medicaid and CHIP Services. State Medicaid Director Letter, “Mechanized Claims Processing and Information Retrieval Systems",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 61,
+              "level": "5",
+              "page number": 18,
+              "bounding box": [
+                71.996,
+                377.046,
+                507.666,
+                399.588
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 9.96,
+              "text color": "[0.0]",
+              "content": "– APD Requirements” (SMD #16-009). June 27, 2016. https://www.hhs.gov/guidance/sites/default/files/hhsguidance-documents/smd16009.pdf; 42 CFR 433.112 (DDI) and 42 CFR 433.116 (M&O)."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 18,
+          "bounding box": [
+            72.0,
+            359.526,
+            427.476,
+            370.934
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "50 See 45 CFR 95.610, APD Submissions; 45 CFR 95.611, Prior Approval Requirements",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 18,
+          "bounding box": [
+            71.986,
+            307.566,
+            529.911,
+            353.534
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "51 Center for Medicaid and CHIP Services. State Medicaid Director Letter, “Mechanized Claims Processing and Information Retrieval Systems – APD Requirements” (SMD #16-009). June 27, 2016. https://www.hhs.gov/guidance/sites/default/files/hhs-guidance-documents/smd16009.pdf; 42 CFR 433.112 (DDI); 42 CFR 433.116 (M&O); 45 CFR 95.501, Cost Allocation Plans.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 18,
+          "bounding box": [
+            72.0,
+            290.046,
+            327.688,
+            301.454
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "52 See 45 CFR 75.403; See also 45 CFR 75.300 through 75.309.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 18,
+          "bounding box": [
+            71.996,
+            261.122,
+            497.136,
+            284.054
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "53 “Time and effort in care coordination for patients with complex health and social needs: Lessons from a community-based intervention”. https://www.sciencedirect.com/science/article/pii/S2405452618302027.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 18,
+          "bounding box": [
+            72.0,
+            243.606,
+            204.569,
+            255.014
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "54 See 45 CFR 75.306(b) and (g).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 18,
+          "bounding box": [
+            72.0,
+            226.086,
+            327.688,
+            237.494
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "55 See 45 CFR 75.403; See also 45 CFR 75.300 through 75.309.",
+          "kids": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": "57376",
+  "elements": [
+    {
+      "id": 1,
+      "type": "caption",
+      "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        702.613,
+        293.767,
+        753.96
+      ],
+      "linked content id": 2,
+      "font": "Calibri",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 3,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        404.2,
+        705.5,
+        535.0,
+        757.7
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib120618_images/imageFile1.png"
+    },
+    {
+      "id": 2,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        74.5,
+        678.1,
+        537.5,
+        686.15
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib120618_images/imageFile2.png"
+    },
+    {
+      "id": 4,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        72.0,
+        655.7,
+        271.031,
+        677.071
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 15.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 5,
+      "type": "paragraph",
+      "text": "DATE: December 6, 2018 FROM: Mary Mayhew, Deputy Administrator and Director",
+      "page": 1,
+      "bbox": [
+        72.0,
+        599.784,
+        389.916,
+        644.472
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 6,
+      "type": "paragraph",
+      "text": "Center for Medicaid & CHIP Services",
+      "page": 1,
+      "bbox": [
+        144.0,
+        585.756,
+        327.468,
+        601.92
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 7,
+      "type": "heading",
+      "text": "SUBJECT: Nursing Facility Case-Mix Payment Changes",
+      "page": 1,
+      "bbox": [
+        72.0,
+        556.944,
+        374.628,
+        573.552
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 8,
+      "type": "paragraph",
+      "text": "This informational bulletin informs states of two changes that may impact states’ payments for Medicaid beneficiaries in the nursing home setting.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        489.756,
+        526.836,
+        521.88
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 9,
+      "type": "paragraph",
+      "text": "Effective October 1, 2019, CMS will replace the existing Resource Utilization Group (RUG), Version 4 case-mix methodology that is used to classify Skilled Nursing Facility (SNF) patients in a covered Part A stay for payment purposes under the SNF Prospective Payment System with a new case-mix classification model, the Patient Driven Payment Model (PDPM).",
+      "page": 1,
+      "bbox": [
+        72.0,
+        416.316,
+        533.52,
+        480.12
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 10,
+      "type": "paragraph",
+      "text": "On October 1, 2020 CMS will no longer support RUG-III and RUG-IV case-mix methodologies via the Minimum Data Set (MDS).",
+      "page": 1,
+      "bbox": [
+        72.0,
+        374.556,
+        534.708,
+        406.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 11,
+      "type": "paragraph",
+      "text": "PDPM utilizes a streamlined assessment schedule compared to RUG-III and RUG-IV by eliminating all current scheduled assessments, except the 5-day, and all unscheduled assessments (i.e., Other Medicare-Required Assessments). For States that rely on these assessments for calculating their case-mix group, CMS has created an optional assessment so that Medicaid payment is not adversely impacted when PDPM is implemented on October 1, 2019. States will have some flexibility in crafting policies associated with this assessment. The optional assessment will be effective from October 1, 2019 through September 30, 2020.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        253.476,
+        538.188,
+        364.92
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "Finally, in an effort to reduce provider burden, improve quality of care, and standardize data elements across provider settings, CMS will be removing several MDS data elements over the next few years. Many MDS data elements used in RUG-III and RUG-IV are no longer required for Federal purposes. With the removal of data elements, RUG-III and RUG-IV will no longer be functional. States that continue to use RUG-III or RUG-IV after October 1, 2020 will need to implement a new process to gather the needed data.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        148.356,
+        536.88,
+        243.84
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "CMS will communicate updates regarding these changes as more information becomes available. Any questions regarding these changes can be sent to OSAMedicaidinfo@cms.hhs.gov.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        96.516,
+        539.279,
+        138.6
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

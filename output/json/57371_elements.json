@@ -1,0 +1,615 @@
+{
+  "id": "57371",
+  "elements": [
+    {
+      "id": 10,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        712.168,
+        284.139,
+        757.767
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 25,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        392.5,
+        703.316,
+        533.7,
+        757.566
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib112018_images/imageFile1.png"
+    },
+    {
+      "id": 11,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        72.0,
+        654.426,
+        271.225,
+        675.877
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 16.02,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "DATE: November 20, 2018 FROM: Mary Mayhew, Deputy Administrator and Director Center for Medicaid & CHIP Services",
+      "page": 1,
+      "bbox": [
+        72.0,
+        584.376,
+        376.414,
+        643.332
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "SUBJECT: 2019 Updates to the Child and Adult Core Health Care Quality Measurement Sets",
+      "page": 1,
+      "bbox": [
+        72.0,
+        541.884,
+        533.077,
+        572.292
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "This informational bulletin describes the 2019 updates to the core set of children’s health care quality measures for Medicaid and the Children’s Health Insurance Program (CHIP) (the Child Core Set) and the core set of health care quality measures for adults enrolled in Medicaid (the Adult Core Set).",
+      "page": 1,
+      "bbox": [
+        72.0,
+        472.356,
+        528.54,
+        529.92
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "Background The Center for Medicaid & CHIP Services (CMCS) has worked with stakeholders to identify two core sets of health care quality measures that can be used to assess the quality of health care provided to children and adults enrolled in Medicaid and CHIP (see https://www.medicaid.gov/medicaid/quality-of-care/performance-measurement/index.html).",
+      "page": 1,
+      "bbox": [
+        72.0,
+        374.196,
+        533.863,
+        460.14
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "The core sets are tools states can use to monitor and improve the quality of health care provided to Medicaid and CHIP beneficiaries. Currently, by statute, state reporting on these measure sets is voluntary.1,2 The goals of this effort are to encourage national reporting by states on a uniform set of measures and to support states in using these measures to drive quality improvement.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        290.556,
+        533.507,
+        361.92
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "Part of implementing an effective quality measures reporting program, as required by statute, is to periodically reassess the measures that comprise it since many factors, such as changes in clinical guidelines and experiences with reporting and performance rates, may warrant modifying the measure set. In addition, CMCS continues to prioritize working with federal partners to promote quality measurement alignment across programs (e.g., Core Quality Measure Collaborative), recognizing that this reduces burden and helps to drive quality improvement across payers and programs.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        179.376,
+        539.82,
+        278.34
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "For the 2019 updates to the Child and Adult Core Sets, CMCS worked with the National Quality Forum’s (NQF) Measure Applications Partnership (MAP),3 a public-private expert body comprised of state Medicaid representatives, health care providers, health plans, and patient",
+      "page": 1,
+      "bbox": [
+        72.0,
+        123.396,
+        536.28,
+        167.16
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 22,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.0,
+        58.844,
+        479.614,
+        100.481
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "next list id": 38,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            86.984,
+            302.925,
+            100.481
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1https://www.ssa.gov/OP_Home/ssact/title11/1139A.htm.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            72.584,
+            303.058,
+            87.461
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2 https://www.ssa.gov/OP_Home/ssact/title11/1139B.htm",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            58.844,
+            479.614,
+            72.341
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "3 http://www.qualityforum.org/Setting_Priorities/Partnership/Measure_Applications_Partnership.aspx",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "advocates that reviews measures for potential use in federal public reporting and identifies ways to improve the core sets. CMS obtains additional input from state Medicaid agencies through Quality Technical Advisory Group (QTAG). This extensive stakeholder outreach helps to ensure that the Core Set measures are evidence-based and promotes measure alignment across CMS since NQF also reviews measures for other CMS reporting programs.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        658.296,
+        533.568,
+        729.66
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "Since the core sets were established in 2010 and 2012, states have made significant progress reporting on the core measures. All states and the District of Columbia (DC) voluntarily reported at least one Child Core Set measure for FFY 2017, with 45 states reporting at least half",
+      "page": 2,
+      "bbox": [
+        72.0,
+        602.256,
+        532.596,
+        646.02
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "(13) of the measures. States reported a median of 18 child core set measures for FFY 2017 which was consistent with the median for FFY 2016. Notably, 21 states reported more Child Core Set measures for FFY 2017 than for FFY 2016. For the Adult Core Set, the number of states reporting measures has increased steadily from 30 states in FFY 2013 to 43 states for FFY",
+      "page": 2,
+      "bbox": [
+        72.0,
+        547.056,
+        535.223,
+        604.62
+      ],
+      "pdfua_tag": "P",
+      "level": "2",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "2017. The median number of Adult Core Set measures reported by states is 18 measures for FFY 2017, up from 17 measures reported in FFY 2016. Thirty-two states reported at least 15 of the 30 Adult Core Set measures for FFY 2017. In addition, 30 states reported more Adult Core Set measures for FFY 2017 than for FFY 2016, including two states reporting for the first time for FFY 2017.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        478.116,
+        533.616,
+        549.48
+      ],
+      "pdfua_tag": "P",
+      "level": "3",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "2019 Child Core Set Since the release of the initial Child Core Set in 2010, CMCS has collaborated with state Medicaid and CHIP agencies to voluntarily collect, report, and use the measures to drive quality improvements. Section 1139A of the Social Security Act, as amended by Section 401(a) of the Children’s Health Insurance Reauthorization Act (CHIPRA) of 2009, provides that, beginning annually in January 2013, the Secretary shall publish recommended changes to the core measures.4",
+      "page": 2,
+      "bbox": [
+        72.0,
+        366.516,
+        533.94,
+        465.84
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 33,
+      "type": "paragraph",
+      "text": "For the 2019 update, CMCS will maintain the current measures on the Child Core Set. We will neither add nor retire any measures for 2019.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        324.276,
+        530.856,
+        354.24
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "Additional information about the 2018 Child Core Set MAP review process and their recommendations to CMCS can be found at: https://www.medicaid.gov/medicaid/quality-ofcare/performance-measurement/child-core-set/index.html.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        268.296,
+        518.256,
+        312.06
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 38,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.0,
+        198.641,
+        528.131,
+        223.661
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 22,
+      "next list id": 62,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            198.641,
+            528.131,
+            223.661
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "4 The first update was issued via a State Health Official Letter “2013 Children’s Core Set of Health Care Quality Measures,” SHO #13-002. http://www.medicaid.gov/Federal-Policy-Guidance/downloads/SHO-13-002.pdf . The",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.0,
+        105.944,
+        537.569,
+        200.681
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 64,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            105.944,
+            537.569,
+            200.681
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2014 update was issued via a CMCS Informational Bulletin “2014 Updates to the Child and Adult Core Health Care Quality Measurement Sets” http://medicaid.gov/Federal-Policy-Guidance/Downloads/CIB-12-19-13.pdf as was the “2015 Updates to the Child and Adult Health Care Quality Measurements Sets” http://www.medicaid.gov/federalpolicy-guidance/downloads/cib-12-30-2014.pdf, “2016 Updates to the Child and Adult Core Health Care Quality Measurement Sets” https://www.medicaid.gov/federal-policy-guidance/downloads/cib-12-11-15.pdf,, “2017 Updates to the Child and Adult Core Health Care Quality Measures Sets” https://www.medicaid.gov/federal-policyguidance/downloads/cib120516.pdf and the “2018 Updates to the Child and Adult Core Health Care Quality Measurement Sets” https://www.medicaid.gov/federal-policy-guidance/downloads/cib111417.pdf.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "type": "paragraph",
+      "text": "2019 Adult Core Set",
+      "page": 3,
+      "bbox": [
+        72.0,
+        713.496,
+        171.036,
+        729.66
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 51,
+      "type": "paragraph",
+      "text": "In January 2012, CMCS released its initial Adult Core Set. Section 1139B of the Social Security Act, as amended by Section 2701 of the Affordable Care Act, notes that the Secretary shall issue updates to the Adult Core Set beginning in January 2014 and annually thereafter.5",
+      "page": 3,
+      "bbox": [
+        72.0,
+        657.456,
+        538.08,
+        701.22
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 52,
+      "type": "paragraph",
+      "text": "For the 2019 update, CMS will add no measures to the Adult Core Set. Based on the recommendation from the MAP and other stakeholders, CMCS will retire the Antenatal Steroids (PC-03) measure from the Adult Core Set. This is the second consecutive year this measure was recommended for removal. The majority of states surveyed supported removing this measure from the Adult Core Set.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        573.876,
+        535.609,
+        645.24
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 53,
+      "type": "paragraph",
+      "text": "Additional information about the 2018 Adult Core Set MAP review process and their recommendations to CMCS can be found at: https://www.medicaid.gov/medicaid/quality-ofcare/performance-measurement/adult-core-set/index.html",
+      "page": 3,
+      "bbox": [
+        72.0,
+        522.456,
+        518.256,
+        566.22
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 56,
+      "type": "paragraph",
+      "text": "Next Steps The 2019 updates to the Core Sets will take effect in the FFY 2019 reporting cycle, which will begin in the early fall of 2019. To support states, CMCS will release updated technical specifications for both Core Sets in spring 2019 and make them available at: https://www.medicaid.gov/medicaid/quality-of-care/index.html. States with questions or that need further assistance with reporting and quality improvement regarding the Child and Adult Core Sets can submit questions or requests to: MACQualityTA@cms.hhs.gov. If you have questions about this bulletin, please contact Karen Matsuoka, PhD at karen.matsuoka@cms.hhs.gov, or call (410)786-9726.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        354.516,
+        525.874,
+        510.24
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 62,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        150.821,
+        539.479,
+        175.841
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 38,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            150.821,
+            539.479,
+            175.841
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "5 The first update was issued via a CMCS Informational Bulletin “2014 Updates to the Child and Adult Core Health Care Quality Measurement Sets.” http://medicaid.gov/Federal-Policy-Guidance/Downloads/CIB-12-19-13.pdf . The",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        58.841,
+        537.555,
+        152.801
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 4,
+      "previous list id": 40,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            127.841,
+            537.555,
+            152.801
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2015 update was issued via a CMCS Informational Bulletin “2015 Updates to the Child and Adult Core Health Care Quality Measurement Sets.”http://www.medicaid.gov/federal-policy-guidance/downloads/cib-12-30-2014.pdf. The",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            104.801,
+            531.916,
+            129.821
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2016 update was issued via a CMCS Information Bulletin “2016 Updates to the Child and Adult Core Health Care Quality Measurement Sets.” https://www.medicaid.gov/federal-policy-guidance/downloads/cib-12-11-15.pdf. The",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            81.821,
+            530.364,
+            106.841
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2017 update was issued via a CMCS Information Bulletin “2017 Updates to the Child and Adult Core Health Care Quality Measurement Sets.” https://www.medicaid.gov/federal-policy-guidance/downloads/cib120516.pdf. The",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            58.841,
+            530.365,
+            83.801
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2018 update was issued via a CMCS Information Bulletin “2018 Updates to the Child and Adult Core Health Care Quality Measurement Sets.” https://www.medicaid.gov/federal-policy-guidance/downloads/cib111417.pdf.",
+          "kids": []
+        }
+      ]
+    }
+  ]
+}

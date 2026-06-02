@@ -1,0 +1,5024 @@
+{
+  "id": "54091",
+  "elements": [
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.024,
+        674.72,
+        283.965,
+        720.39
+      ],
+      "pdfua_tag": "P",
+      "font": "Book Antiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 15,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        421.75,
+        665.85,
+        562.95,
+        720.1
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile1.png"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "Center for Medicaid and CHIP Services",
+      "page": 1,
+      "bbox": [
+        72.024,
+        647.833,
+        279.312,
+        662.3
+      ],
+      "pdfua_tag": "P",
+      "font": "Book Antiqua,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "SMDL# 12-002 ICM# 2",
+      "page": 1,
+      "bbox": [
+        396.072,
+        606.868,
+        473.736,
+        631.264
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "RE: Policy Considerations for Integrated Care Models",
+      "page": 1,
+      "bbox": [
+        396.07,
+        551.908,
+        526.294,
+        576.616
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "July 10, 2012 Dear State Medicaid Director: This letter is the second in a series that provides states with guidance on designing and implementing care delivery and payment reforms that improve health, improve care, and reduce costs within Medicaid programs. The first letter is SMD # 12-001. Catalyzed by new opportunities in the Affordable Care Act, payers and providers are embarking on ambitious delivery system reforms that move from volume-based, fee-for-service (FFS) reimbursement to integrated care models with financial incentives to improve beneficiary health outcomes. We believe that the information provided in this letter on the flexibility of federal authorities can help facilitate state innovation goals through Medicaid care models that place beneficiary health at the center of delivery systems. By placing the beneficiary’s needs and outcomes first, we can work together to ensure that our systems of care are better designed to meet the needs of the millions of beneficiaries that we currently serve. For purposes of this letter and future communications on payment and service delivery reform, we are using the term Integrated Care Models (ICMs) to describe these initiatives, which may include (but are not limited to) medical/health homes1, Accountable Care Organizations (ACOs), ACO-like models, and other health care delivery and financing models. Such care models emphasize person-centered, continuous, coordinated, and comprehensive care (see Attachment 3 for further description). The primary purpose of this guidance is to describe policy considerations and relevant statutory authorities for implementing ICMs. We are also introducing a state plan option to facilitate the efforts of states that wish to pay for quality improvement in FFS programs without a waiver. Many of the concepts describing this state plan option, however, could also apply to capitated programs. We plan to issue future guidance specifically addressing ICM implementation within risk-bearing managed care contracts. We encourage states to refer to our guidance when exploring avenues to implement ICMs within, and outside of, the bounds of policies discussed in this letter. The discussion in this letter and associated attachments is not intended to be all-encompassing or limiting; rather, this is an",
+      "page": 1,
+      "bbox": [
+        72.024,
+        110.228,
+        539.388,
+        535.186
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 22,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.024,
+        72.273,
+        513.433,
+        96.084
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 33,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.024,
+            72.273,
+            513.433,
+            96.084
+          ],
+          "font": "Calibri",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "1 We are using the terms “health home” and “medical home” to generally refer to coordinated care models in a primary care setting.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "Page 2 – State Medicaid Director effort to share the results of our initial interactions with states that have engaged us on authorities for new care models. As we approve ICMs in State Medicaid programs, we will develop resource materials and summary documents of state-based efforts that will be available on our website at: http://www.medicaid.gov.",
+      "page": 2,
+      "bbox": [
+        72.024,
+        636.028,
+        539.102,
+        718.313
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 26,
+      "type": "heading",
+      "text": "I. PATHWAYS TO ICMs",
+      "page": 2,
+      "bbox": [
+        72.024,
+        608.188,
+        207.576,
+        618.904
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "To implement ICMs within Medicaid programs, states may seek to explore new initiatives or enhance existing efforts under a Medicaid state plan, or use demonstration or waiver authority. Existing Medicaid authorities allow states the opportunity to implement ICMs on a statewide basis or through a more limited approach based on geographic area, individual needs, or through selective provider contracts.",
+      "page": 2,
+      "bbox": [
+        72.024,
+        525.598,
+        534.96,
+        591.736
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "The information below is an overview that describes potential ICM pathways, but as a quick reference, we include an “Examples of ICM Arrangements and Authorities” as Attachment 1 to this letter. The design and scope of a state’s ICM will inform the appropriate pathway.",
+      "page": 2,
+      "bbox": [
+        72.024,
+        470.394,
+        530.288,
+        508.906
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 29,
+      "type": "heading",
+      "text": "Implementing ICMs as a State Plan Option",
+      "page": 2,
+      "bbox": [
+        72.024,
+        442.558,
+        286.056,
+        453.274
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "Times New Roman,BoldItalic",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "Historically, in an effort to formally coordinate a Medicaid beneficiary’s care while still paying providers fee-for-service, states have implemented primary care case management (PCCM) programs that limit a beneficiary’s “free choice of providers.” Because free choice of providers is limited, states generally must operate these programs under one of the Medicaid managed care authorities2 (which means a PCCM program is considered a “managed care program” even though service payments are not capitated), or a waiver/demonstration authority under section 1115 of the Social Security Act (the Act). Under these PCCM programs, states offer additional reimbursement through contracts with primary care managers who agree to coordinate, locate, and monitor health care services above and beyond what is expected from FFS primary care providers.",
+      "page": 2,
+      "bbox": [
+        72.024,
+        290.978,
+        536.7,
+        428.483
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "More recently, we have discussed with states their option to implement ICMs that align financial incentives such as care coordination payments and/or shared savings under the Medicaid state plan without restricting beneficiary free choice of providers. After reviewing the statutory options for an appropriate pathway for ICMs, CMS is providing states the opportunity to implement ICMs furnishing services authorized under sections 1905(a)(25) and, by reference, 1905(t)(1) of the Act. These models are consistent with the statutory description of optional Medicaid state plan PCCM services. States may use the authority under section 1905(t)(1) of the Act to offer coordinating, locating and monitoring activities broadly and create incentive payments for providers who demonstrate improved performance on quality and cost measures. Under this authority, states may opt to reimburse providers through a “per member per month” (PMPM) arrangement and/or create quality incentive payments that could be calculated as a",
+      "page": 2,
+      "bbox": [
+        72.024,
+        125.468,
+        538.416,
+        274.286
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 33,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.024,
+        72.273,
+        511.589,
+        106.52
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 22,
+      "next list id": 45,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.024,
+            72.273,
+            511.589,
+            106.52
+          ],
+          "font": "Calibri",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "2 Section 1905(a)(25) of the Act authorizes federal financial participation (FFP) for PCCM services. Specific requirements for implementing PCCM contracts are described in section 1932 of the Act and implementing regulations at 42 CFR 438, the rules governing managed care.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "type": "paragraph",
+      "text": "percentage of demonstrable program savings and shared with participating providers either directly or through umbrella provider network arrangements, also known as “shared savings” (i.e., ACO or ACO-like programs).",
+      "page": 3,
+      "bbox": [
+        72.024,
+        663.628,
+        519.202,
+        702.136
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 36,
+      "type": "heading",
+      "text": "Implementing ICMs through Medicaid Demonstrations and Waivers",
+      "page": 3,
+      "bbox": [
+        72.024,
+        635.788,
+        410.616,
+        646.504
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Times New Roman,BoldItalic",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "Depending on features of the model, some proposals for ICMs will require a combination of state plan and waiver authority. The Social Security Act requires a Medicaid state plan to include important safeguards for beneficiaries which, among other things, ensure services are comparable for all individuals eligible under the plan and that care be received by any qualified and participating provider.3 States that seek to test models in specific geographical areas, limit freedom of choice, and/or vary the amount, duration, and scope of services amongst different populations may need to seek authority for a demonstration under section 1115(a) of the Act or a waiver program under section 1915(b) of the Act. A state that selectively contracts with a defined set of providers, among a broader pool of qualified providers, may do so under waiver authority of section 1915(b)(4) of the Act. State plan authority for Targeted Case Management under sections 1902(a)(19) and 1915(g) of the Act, or the state plan option for Health Homes under section 1945 of the Act (as enacted by section 2703 of the Affordable Care Act) are also potential pathways for ICMs. These options are open to states that may not be ready to adopt models on a statewide basis, but are interested in evaluating approaches on a smaller scale to integrating care before fully investing across the state to all eligible individuals. States that are interested in implementing ICMs under the state plan must take the necessary steps to issue public notice, conduct tribal consultation, and follow all other Medicaid requirements described in federal statute and regulations.",
+      "page": 3,
+      "bbox": [
+        72.024,
+        373.798,
+        539.902,
+        619.336
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 38,
+      "type": "heading",
+      "text": "II. POLICY CONSIDERATIONS UNIQUE TO ICMs AS A STATE PLAN OPTION UNDER SECTION 1905(t)(1) OF THE ACT",
+      "page": 3,
+      "bbox": [
+        72.024,
+        332.138,
+        511.186,
+        356.654
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "The following sections are considerations unique to implementing ICMs as an optional state plan service using the authority at 1905(t)(1).",
+      "page": 3,
+      "bbox": [
+        72.024,
+        290.978,
+        538.32,
+        315.686
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 40,
+      "type": "caption",
+      "text": "Provider Qualifications and Service Definitions: ICMs may be implemented as a state plan option under authority at section 1905(t)(1) of the Act. Under this option, the state may identify reasonable qualifications for the case managers and related providers. Provider options for an ICM consistent with this section of the Act include:",
+      "page": 3,
+      "bbox": [
+        72.024,
+        221.978,
+        534.168,
+        274.298
+      ],
+      "linked content id": 41,
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 41,
+      "type": "image",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        90.024,
+        193.22,
+        101.064,
+        207.98
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile2.png"
+    },
+    {
+      "id": 43,
+      "type": "image",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        90.024,
+        160.7,
+        101.064,
+        175.46
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile3.png"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "An individual practitioner, physicians, nurse practitioners, certified nurse-midwives, or physician assistants; Physician group practices, or entities employing or having arrangements with physicians to provide such services.",
+      "page": 3,
+      "bbox": [
+        108.02,
+        144.908,
+        533.438,
+        204.296
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 45,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.024,
+        72.273,
+        530.028,
+        119.0
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 33,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.024,
+            72.273,
+            530.028,
+            119.0
+          ],
+          "font": "Calibri",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "3 Federal regulations at 42 CFR 440.240 require that the Medicaid state plan “provide that the services available to any categorically needy recipient under the plan are not less in amount, duration, and scope than those services available to a medically needy recipient.” Under 42 CFR 431.51, Medicaid state plans must provide that a beneficiary may obtain services from any willing and qualified service provider.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "type": "paragraph",
+      "text": "ICMs using section 1905(t)(1) of the Act must comply with statutory requirements that care managers are responsible for locating, coordinating, and monitoring primary care services. But, the statute does not limit care managers to coordination of primary care. To fully achieve ICM objectives, care managers could coordinate a full range of services beyond primary care to include integration of primary, acute, and behavioral health care, as well as long-term services and supports (see Attachment 3).",
+      "page": 4,
+      "bbox": [
+        72.024,
+        622.228,
+        532.956,
+        702.136
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 48,
+      "type": "paragraph",
+      "text": "ICMs using this authority must also satisfy statutory requirements that services must include twenty-four hour availability of information, referral and treatment in emergencies and the capability to arrange for, or refer to, a sufficient number of providers for the population served.",
+      "page": 4,
+      "bbox": [
+        72.024,
+        567.028,
+        528.372,
+        605.536
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 49,
+      "type": "paragraph",
+      "text": "Comparability and Freedom of Choice: As with any state plan benefit under this authority, ICMs must include comparable services for all Medicaid populations and allow for any provider that meets defined qualifications to participate. States can, however, set forth standards that address populations or circumstances for which primary care case management is appropriate, based on medical necessity, and set payment levels stratified to distinguish patients with high case management needs from those with low case management needs. As noted above, a state seeking to target services in other ways incompatible with state plan authority may need to pursue a demonstration or waiver.",
+      "page": 4,
+      "bbox": [
+        72.024,
+        442.798,
+        534.78,
+        550.348
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "Beneficiary Protections Under the Statute: When a state implements ICMs under section 1905(t)(1) of the Act, the regulations at 42 CFR 438 will not apply, although some of the provisions of those regulations merely reflect applicable statutory beneficiary protections at section 1905(t)(3) of the Act. These statutory provisions contain important beneficiary protections concerning quality and access to care. States should take care to ensure ICMs align with these access to care provisions, as well as the access requirements at section 1902(a)(30)(A) of the Act.",
+      "page": 4,
+      "bbox": [
+        72.024,
+        332.378,
+        538.116,
+        426.118
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 51,
+      "type": "paragraph",
+      "text": "Specifically, depending on the complexity of the integrated care model, states will need to consider the following as part of an ICM proposal:",
+      "page": 4,
+      "bbox": [
+        72.024,
+        290.978,
+        504.862,
+        315.686
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 52,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        108.02,
+        97.868,
+        536.818,
+        288.086
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            108.02,
+            249.578,
+            536.818,
+            288.086
+          ],
+          "font": "Times New Roman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "1) Any marketing and/or other activities must not result in selective recruitment and enrollment of individuals with more favorable health status. Section 1905(t)(3)(D) of the Act prohibits discrimination based on health status, marketing activities included.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            108.02,
+            166.748,
+            528.164,
+            246.686
+          ],
+          "font": "Times New Roman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "2) When there is assignment or attribution for purposes of payment calculation (see below), the state will be required to notify beneficiaries of the program, describe how personal information will be used, and disclose any correlative payment arrangements (e.g., incentives). Sections 1905(t)(3)(E) and 1905(t)(3)(F) of the Act refer to section 1932 of the Act, which allows the Centers for Medicare & Medicaid Services (CMS) to enforce this provision without applying the general 42 CFR Part 438 regulations.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            108.02,
+            97.868,
+            524.036,
+            163.856
+          ],
+          "font": "Times New Roman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "3) States should examine the role of ICMs in ensuring beneficiary access to Medicaid services under the State plan. Specifically, section 1902(a)(30)(A) of the Act requires that services under the plan are available to beneficiaries at least to the extent they are available to the general population. The ICM model must be designed to be consistent with this basic statutory requirement.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "type": "paragraph",
+      "text": "We specified these provisions because they will require consideration by the state Medicaid Agency in program design. The goal of any successful and approvable ICM, regardless of authority, is not to lower costs through the reduction of services or access to care, but through improvement in the quality of the beneficiary experience.",
+      "page": 5,
+      "bbox": [
+        72.024,
+        649.828,
+        521.64,
+        702.136
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 55,
+      "type": "paragraph",
+      "text": "Reimbursing ICMs Under a State Plan Option: States should decide whether reimbursement will be for a particular set of activities (what a provider “does”) or particular practice characteristics and incremental improvements in practice behavior (what a provider “is” or how the provider performs). (See Attachment 3 for examples.) For state plan amendments that reimburse for a particular set of activities, a state should clearly define a minimum expectation of activities that a provider would perform for each enrolled beneficiary within a defined period (e.g., a quarter). States may vary payments to providers based on the level of activity/service that will occur within a quarter and/or variations in the costs of delivering the care coordination activities.",
+      "page": 5,
+      "bbox": [
+        72.024,
+        511.798,
+        539.27,
+        633.148
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 56,
+      "type": "paragraph",
+      "text": "State plan amendments that reimburse based on the characteristics of a provider will require a detailed description of the characteristics that trigger payments and any variations in payment levels associated with provider care coordination capabilities. For instance, since the objectives of ICMs are largely measured in quality and health outcomes, a state could implement a tiered rate methodology that pays one rate for providers who maintain a staff of care coordinators, report process-based outcome measures, and routinely use electronic health records systems, and a higher rate to providers who meet all of the first tier criteria and additionally report outcome based quality measures, offer 24 hour care, provide a free nurse hotline, etc. Payments may also be based on performance on quality metrics, achievement of savings targets (shared savings), and other indicators of high quality care.",
+      "page": 5,
+      "bbox": [
+        72.024,
+        359.978,
+        536.87,
+        495.106
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 57,
+      "type": "paragraph",
+      "text": "Per member per month (PMPM) Care Coordination Payment: While states have the option to define ICM services as a package of discrete care coordination activities to manage beneficiaries and reimburse through traditional fee-for-service payment methods, states may find that PMPM payment structures are conducive to the types of activities provided through ICMs. PMPM rates need not require an administrative action by the provider for every coordinating event or a direct contact with a beneficiary, but may reimburse providers for direct and indirect actions (e.g. monitoring patient treatment gaps or offering extended hours of operation) that aim to improve health and outcomes for all beneficiaries.",
+      "page": 5,
+      "bbox": [
+        72.024,
+        235.778,
+        536.124,
+        343.298
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 58,
+      "type": "caption",
+      "text": "To take this option, states must submit a comprehensive state plan reimbursement methodology that explains how the state constructs payment rates. The construction of PMPM rates for state plan ICM services will largely depend on:",
+      "page": 5,
+      "bbox": [
+        72.024,
+        180.548,
+        531.202,
+        219.086
+      ],
+      "linked content id": 59,
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 59,
+      "type": "image",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        126.02,
+        165.62,
+        137.06,
+        180.38
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile4.png"
+    },
+    {
+      "id": 60,
+      "type": "paragraph",
+      "text": "State service definitions and associated service activities; The qualified providers eligible to receive ICM payments; The extent to which providers require support in coordinating care for Medicaid beneficiaries; and The specific needs of the individuals who will benefit from the coordination activities.",
+      "page": 5,
+      "bbox": [
+        144.02,
+        94.392,
+        528.032,
+        176.696
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 61,
+      "type": "image",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        126.02,
+        150.98,
+        137.06,
+        165.74
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile5.png"
+    },
+    {
+      "id": 62,
+      "type": "image",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        126.02,
+        136.34,
+        137.06,
+        151.1
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile6.png"
+    },
+    {
+      "id": 63,
+      "type": "image",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        126.02,
+        107.9,
+        137.06,
+        122.66
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile7.png"
+    },
+    {
+      "id": 65,
+      "type": "paragraph",
+      "text": "Rates must be economical and efficient in accordance with section 1902(a)(30)(A) of the Act, which means the costs used to calculate rates are appropriately tied to the provider activities and allocated to the Medicaid program (if the costs are not exclusive to the Medicaid program). States must consider costs associated with providing ICM services (i.e., salaries, fringe benefits, supplies, equipment, and overhead) which may vary based on the qualifications of providers and the needs of beneficiaries.",
+      "page": 6,
+      "bbox": [
+        72.024,
+        622.228,
+        535.248,
+        702.136
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 66,
+      "type": "caption",
+      "text": "CMS may consider the rates economical and efficient if the included costs are:",
+      "page": 6,
+      "bbox": [
+        72.024,
+        594.628,
+        449.616,
+        605.536
+      ],
+      "linked content id": 67,
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 67,
+      "type": "image",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        126.02,
+        565.9,
+        137.06,
+        580.66
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile8.png"
+    },
+    {
+      "id": 69,
+      "type": "image",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        126.02,
+        551.26,
+        137.06,
+        566.02
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile9.png"
+    },
+    {
+      "id": 70,
+      "type": "image",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        126.02,
+        536.59,
+        137.06,
+        551.35
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile10.png"
+    },
+    {
+      "id": 71,
+      "type": "image",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        126.02,
+        508.15,
+        137.06,
+        522.91
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile11.png"
+    },
+    {
+      "id": 68,
+      "type": "paragraph",
+      "text": "In line with the nature of the care coordination activities; Generally reasonable; Appropriately allocated across beneficiaries who gain from the care coordination activities (regardless of payer); and Not prohibited under the Medicaid program.",
+      "page": 6,
+      "bbox": [
+        144.02,
+        508.318,
+        532.796,
+        576.976
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 72,
+      "type": "caption",
+      "text": "We note that PMPMs in the context of this state plan option are restricted to care coordination services and may not include cost considerations for other Medicaid services categories. As part of ongoing oversight, the state plan methodology should explain the state’s process for reviewing the rates for economy and efficiency based on cost and other applicable information and rebasing the rates as necessary.",
+      "page": 6,
+      "bbox": [
+        72.024,
+        425.638,
+        539.206,
+        491.746
+      ],
+      "linked content id": 71,
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 73,
+      "type": "paragraph",
+      "text": "Payment for Quality Improvement and Shared Program Savings: An additional approach to reimbursing ICMs under this state plan option is through payments to the ICM provider for improvements in health care quality. States may offer these payments as the base reimbursement methodology for the ICM provider, or as deferred compensation to a care coordination base rate. There are numerous quality measures available for states to adopt as part of payment models for quality improvement and CMS is interested in partnering with states to reward providers for quality improvement and achievement (e.g., improving patient care, focusing on person centered care, and using electronic health records). As discussed above, States could offer payments that are tiered based on a provider’s improvement in process-based or outcome based measure, or both. In addition, states may calculate a payment based on shared savings and reward providers for the quality improvements or outcomes. Regardless of the outcomes or quality objectives a state promotes through the payment, the basic State Plan Amendment requirements are the same.",
+      "page": 6,
+      "bbox": [
+        72.024,
+        246.218,
+        538.656,
+        408.958
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 74,
+      "type": "paragraph",
+      "text": "The State plan must comprehensively describe: Any eligibility restrictions for ICM providers to receive the payment; How incentives do not discourage the provision of medically necessary care; The specific method used to calculate the payment (including the quality measures that the State will use as the payment basis); and The timeframe and method to distribute the payments.",
+      "page": 6,
+      "bbox": [
+        72.024,
+        145.988,
+        512.372,
+        229.526
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 75,
+      "type": "image",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        126.02,
+        203.69,
+        137.06,
+        218.45
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile12.png"
+    },
+    {
+      "id": 76,
+      "type": "image",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        126.02,
+        189.02,
+        137.06,
+        203.78
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile13.png"
+    },
+    {
+      "id": 77,
+      "type": "image",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        126.02,
+        174.26,
+        137.06,
+        189.02
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile14.png"
+    },
+    {
+      "id": 78,
+      "type": "image",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        126.02,
+        145.82,
+        137.06,
+        160.58
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile15.png"
+    },
+    {
+      "id": 79,
+      "type": "caption",
+      "text": "Accountability of PMPM activities: Though monthly ICM payments need not be directly tied to a distinct activity to a beneficiary under this payment arrangement, there is an expectation that practice transformation will have a positive impact on the overall care provided to, and health of, Medicaid beneficiaries. States must have a transparent process in place to review evidence of",
+      "page": 6,
+      "bbox": [
+        72.024,
+        77.112,
+        537.252,
+        129.428
+      ],
+      "linked content id": 78,
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 81,
+      "type": "paragraph",
+      "text": "these activities and the resulting benefit, such as regular reviews of quality measure results, provider reporting systems, and other means that demonstrate tangible benefits to the Medicaid program and beneficiaries. While states transition to reliable outcomes measurement, an intermediary process may include evaluation of documentation, audits, or submission of related claims (with or without value) in order to establish accountability of provider activities.",
+      "page": 7,
+      "bbox": [
+        72.024,
+        636.028,
+        530.748,
+        702.136
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 82,
+      "type": "heading",
+      "text": "III. POLICY CONSIDERATIONS IN DEVELOPING ICMs UNDER ALL AUTHORITIES",
+      "page": 7,
+      "bbox": [
+        72.024,
+        594.388,
+        459.588,
+        618.904
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 83,
+      "type": "paragraph",
+      "text": "In selecting the appropriate pathway for an ICM, a state should consider the goals of the model and its core features. Based on our initial discussions with states, we have developed a list of considerations we believe could generally apply to all models. The questions in Attachment 2 are intended to generate ideas among states that are considering developing ICMs and help states anticipate some of the issues CMS may raise in reviewing ICM proposals. The policy topics and discussion below provide context to the attached list of questions and outline some of the programmatic boundaries that exist within each pathway. Policy continues to evolve as we move forward on these topics.",
+      "page": 7,
+      "bbox": [
+        72.024,
+        470.398,
+        537.924,
+        577.936
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 84,
+      "type": "paragraph",
+      "text": "Provider Designation: Designation is a mechanism by which a beneficiary formally establishes a relationship with a provider or practice site that, in the case of an ICM, could serve as the beneficiary’s primary care medical/health home. Because the nature of ICM activities (locating, coordinating, and monitoring care) is considered long-range endeavors, States may be interested in formalizing the relationship between Medicaid beneficiaries and providers by ensuring that the beneficiary selects an ICM provider. To be effective, ICMs generally rely upon such an established and continuous relationship between beneficiary and provider. This relationship encourages providers to develop care plans that address person-centered short and long-term needs and goals, maintain continuous outcome and quality data, and allows for payment continuity to reward efforts. It builds trust between a beneficiary and provider, which is key to coordinating effective care.",
+      "page": 7,
+      "bbox": [
+        72.024,
+        304.778,
+        539.796,
+        453.718
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 85,
+      "type": "paragraph",
+      "text": "When considering provider designation policies, states should be cognizant of the “free choice of provider” regulation at 42 CFR 431.51. This requires that a Medicaid eligible individual may seek care from any willing and qualified service provider as defined under the state plan. To ensure freedom of choice within an ICM as a state plan option, states must have an effective optout process for beneficiaries who no longer wish to participate in the ICM program or who wish to switch ICM providers. States also need to ensure that the designated relationship does not inhibit free choice within any Medicaid service. For instance, a primary care physician who serves as a primary care medical or health home cannot restrict the beneficiary’s ability to make an appointment with any other physician who is qualified and willing to provide care. Should a state seek to limit beneficiaries’ enrollment or care from a particular ICM provider or program, it would need to pair the ICM state plan benefit with an authority that limits the beneficiary’s choice of providers through a waiver or demonstration authority, as discussed in Section I of this letter.",
+      "page": 7,
+      "bbox": [
+        72.024,
+        111.668,
+        538.486,
+        290.463
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 87,
+      "type": "paragraph",
+      "text": "Provider Attribution Methodology: An attribution method is a calculation that appropriately rewards providers for care coordination efforts based upon an estimation of the patients for whom he or she is most directly responsible. Attribution is particularly important in models that offer financial incentives to providers for quality achievements and methods that share program savings. When designing an ICM, states should consider the method used to attribute provider activities to outcomes that result from measures used to evaluate the model. In other words, the state should employ a method that gives reasonable assurance a provider’s intervention can be connected to improved health care outcomes. Attribution methodologies must account for the possibility of beneficiaries changing care coordination providers using their free choice during designated periods in which quality achievements, and/or shared savings, are calculated.",
+      "page": 8,
+      "bbox": [
+        72.024,
+        567.028,
+        535.152,
+        702.148
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 88,
+      "type": "paragraph",
+      "text": "Connecting Incentives to Outcomes Improvement: As states move forward with care coordination models, careful consideration should be given to appropriate financial incentives that drive change and promote quality and lower costs, regardless of whether authorized by a State plan amendment or waiver. Depending upon the state’s ICM concept and the capability of providers to organize within the care coordination model, it may be in a state’s interest to consider a variety of payment arrangements to encourage improvement. All methods that propose to share Medicaid savings under the ICMs (regardless of authority) will be reviewed in collaboration with our partners in the Office of the Actuary. In Attachment 4, we provide a reference to several payment methods that could be applied to state ICMs.",
+      "page": 8,
+      "bbox": [
+        72.024,
+        428.998,
+        534.502,
+        550.348
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 89,
+      "type": "paragraph",
+      "text": "Patient Engagement: States should explain how ICMs will notify its patients of participation in an ICM and the impact of that participation on the patient’s care. Such notification should include a description of any incentive payments included in the state’s ICM model.",
+      "page": 8,
+      "bbox": [
+        72.024,
+        373.794,
+        529.544,
+        412.318
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 90,
+      "type": "heading",
+      "text": "IV. COORDINATION WITH OTHER CMS INITIATIVES",
+      "page": 8,
+      "bbox": [
+        72.024,
+        345.938,
+        383.126,
+        356.654
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 91,
+      "type": "paragraph",
+      "text": "A state’s attribution method should be consistent with other state and CMS initiatives providing services to all eligible beneficiaries. Such methods must avoid duplication in payments and ensure Medicaid, and other CMS-funded initiatives, provides for seamless coordination while incentivizing providers to minimize or eliminate program overlap.",
+      "page": 8,
+      "bbox": [
+        72.024,
+        277.178,
+        532.31,
+        331.863
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 92,
+      "type": "paragraph",
+      "text": "To the extent states are operating other care coordination or quality incentive programs through federal initiatives (e.g., the Comprehensive Primary Care Initiative, Financial Alignment Models to Integrate Care for Medicare-Medicaid Enrollees, or Health Homes for Individuals with Chronic Conditions), states should ensure programs complement each other without duplication of payment and allow for the unique impact of each intervention to be evaluated independently of any other. Additionally, federal funds may not be used to fund the state share for Medicaid payments made under ICMs or any other Medicaid service category.",
+      "page": 8,
+      "bbox": [
+        72.024,
+        166.748,
+        536.83,
+        260.486
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 93,
+      "type": "paragraph",
+      "text": "We are committed to working with states to ensure states coordinate with and supplement efforts funded through other federal initiatives that aim to improve care and quality for Medicaid beneficiaries.",
+      "page": 8,
+      "bbox": [
+        72.024,
+        111.668,
+        537.096,
+        150.056
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 95,
+      "type": "heading",
+      "text": "V. CONCLUSION",
+      "page": 9,
+      "bbox": [
+        72.024,
+        690.988,
+        168.0,
+        701.704
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 96,
+      "type": "paragraph",
+      "text": "We look forward to working with states, individually and collectively, to provide assistance and facilitate collaboration in developing and implementing ICMs within the Medicaid program. As you continue to consider and implement transformational efforts, we are available to provide assistance in navigating the policy options and the tools available to you. If you have any questions, please contact Ms. Dianne Heffron, Director of the Financial Management Group, at 410-786-3247.",
+      "page": 9,
+      "bbox": [
+        72.024,
+        594.628,
+        534.68,
+        674.536
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 98,
+      "type": "paragraph",
+      "text": "Enclosures",
+      "page": 9,
+      "bbox": [
+        72.024,
+        428.998,
+        124.572,
+        439.906
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 97,
+      "type": "paragraph",
+      "text": "Sincerely, /s/ Cindy Mann Director",
+      "page": 9,
+      "bbox": [
+        288.048,
+        456.598,
+        348.264,
+        536.506
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 99,
+      "type": "paragraph",
+      "text": "Page 10 - State Medicaid Director cc: CMS Regional Administrators CMS Associate Regional Administrators Division of Medicaid and Children’s Health Matt Salo Executive Director National Association of Medicaid Directors Alan R. Weil, J.D., M.P.P. Executive Director National Academy for State Health Policy Ron Smith Director of Legislative Affairs American Public Human Services Association Tracey Wareing Executive Director American Public Human Services Association Joy Wilson Director, Health Committee National Conference of State Legislatures Heather Hogsett Director of Health Legislation National Governors Association Debra Miller Director for Health Policy Council of State Governments Christopher Gould Director, Government Relations Association of State and Territorial Health Official",
+      "page": 10,
+      "bbox": [
+        72.024,
+        178.508,
+        316.586,
+        729.756
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 100,
+      "type": "heading",
+      "text": "Attachment 1: Examples of ICM Arrangements and Authorities",
+      "page": 11,
+      "bbox": [
+        72.024,
+        718.604,
+        399.624,
+        731.893
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "Times,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 101,
+      "type": "table",
+      "text": "",
+      "page": 11,
+      "bbox": [
+        66.384,
+        370.73,
+        545.74,
+        718.44
+      ],
+      "pdfua_tag": "Table",
+      "level": "3",
+      "number of rows": 5,
+      "number of columns": 4,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 11,
+              "bounding box": [
+                66.864,
+                690.1,
+                176.422,
+                717.962
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 11,
+                  "bounding box": [
+                    109.82,
+                    704.304,
+                    133.184,
+                    717.593
+                  ],
+                  "font": "Times,Bold",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Tool"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 11,
+              "bounding box": [
+                176.422,
+                690.1,
+                277.125,
+                717.962
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 11,
+                  "bounding box": [
+                    201.05,
+                    690.504,
+                    252.302,
+                    717.593
+                  ],
+                  "font": "Times,Bold",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Statutory Reference"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 11,
+              "bounding box": [
+                277.125,
+                690.1,
+                398.83,
+                717.962
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 3,
+                  "page number": 11,
+                  "bounding box": [
+                    316.85,
+                    704.304,
+                    358.742,
+                    717.593
+                  ],
+                  "font": "Times,Bold",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Purpose"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 11,
+              "bounding box": [
+                398.83,
+                690.1,
+                545.255,
+                717.962
+              ],
+              "row number": 1,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 11,
+                  "bounding box": [
+                    418.51,
+                    704.304,
+                    525.322,
+                    717.593
+                  ],
+                  "font": "Times,Bold",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Policy Consideration"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 11,
+              "bounding box": [
+                66.864,
+                593.135,
+                176.422,
+                690.1
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 11,
+                  "bounding box": [
+                    72.024,
+                    662.664,
+                    164.34,
+                    689.753
+                  ],
+                  "font": "Times",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "ICM State Plan Amendment (SPA)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 11,
+              "bounding box": [
+                176.422,
+                593.135,
+                277.125,
+                690.1
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 11,
+                  "bounding box": [
+                    181.82,
+                    662.664,
+                    270.032,
+                    689.753
+                  ],
+                  "font": "Times",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Section 1905(t)(1) 42 CFR 440.168"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 11,
+              "bounding box": [
+                277.125,
+                593.135,
+                398.83,
+                690.1
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 7,
+                  "page number": 11,
+                  "bounding box": [
+                    282.53,
+                    593.784,
+                    391.046,
+                    689.753
+                  ],
+                  "font": "Times",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Option to provide integrated care models to all individuals under the State plan. Ability to incentivize quality and share savings."
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 11,
+              "bounding box": [
+                398.83,
+                593.135,
+                545.255,
+                690.1
+              ],
+              "row number": 2,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 8,
+                  "page number": 11,
+                  "bounding box": [
+                    404.47,
+                    676.42,
+                    414.55,
+                    689.98
+                  ],
+                  "source": "SMD-12-002_images/imageFile16.png"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 11,
+                  "bounding box": [
+                    422.47,
+                    648.1,
+                    523.828,
+                    687.22
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "Statewide All Eligible Participants All Qualified Providers"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 10,
+                  "page number": 11,
+                  "bounding box": [
+                    404.47,
+                    662.38,
+                    414.55,
+                    675.94
+                  ],
+                  "source": "SMD-12-002_images/imageFile17.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 11,
+                  "page number": 11,
+                  "bounding box": [
+                    404.47,
+                    648.34,
+                    414.55,
+                    661.9
+                  ],
+                  "source": "SMD-12-002_images/imageFile18.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 11,
+              "bounding box": [
+                66.864,
+                482.23,
+                176.422,
+                593.135
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 12,
+                  "page number": 11,
+                  "bounding box": [
+                    72.024,
+                    551.904,
+                    162.48,
+                    592.793
+                  ],
+                  "font": "Times",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Primary Care Case Management (PCCM) Contract"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 11,
+              "bounding box": [
+                176.422,
+                482.23,
+                277.125,
+                593.135
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 13,
+                  "page number": 11,
+                  "bounding box": [
+                    181.82,
+                    551.904,
+                    249.488,
+                    592.793
+                  ],
+                  "font": "Times",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Section 1905(a)(25) 42 CFR 438.6"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 11,
+              "bounding box": [
+                277.125,
+                482.23,
+                398.83,
+                593.135
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 14,
+                  "page number": 11,
+                  "bounding box": [
+                    282.53,
+                    482.874,
+                    392.606,
+                    592.793
+                  ],
+                  "font": "Times",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Utilize existing PCCM contracts to reward quality. Limits providers eligible to offer services through contract. Ability to incentivize quality and share savings."
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 11,
+              "bounding box": [
+                398.83,
+                482.23,
+                545.255,
+                593.135
+              ],
+              "row number": 3,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 15,
+                  "page number": 11,
+                  "bounding box": [
+                    402.91,
+                    579.46,
+                    412.99,
+                    593.02
+                  ],
+                  "source": "SMD-12-002_images/imageFile19.png"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 16,
+                  "page number": 11,
+                  "bounding box": [
+                    420.91,
+                    565.78,
+                    528.274,
+                    590.26
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "Requirements at 42 CFR 438.6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 11,
+              "bounding box": [
+                66.864,
+                426.672,
+                176.422,
+                482.23
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 17,
+                  "page number": 11,
+                  "bounding box": [
+                    72.024,
+                    454.794,
+                    160.164,
+                    481.883
+                  ],
+                  "font": "Times",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Selective Contract Waiver"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 11,
+              "bounding box": [
+                176.422,
+                426.672,
+                277.125,
+                482.23
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 18,
+                  "page number": 11,
+                  "bounding box": [
+                    181.82,
+                    454.794,
+                    233.732,
+                    481.883
+                  ],
+                  "font": "Times",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Section 1915(b)(4)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 11,
+              "bounding box": [
+                277.125,
+                426.672,
+                398.83,
+                482.23
+              ],
+              "row number": 4,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 19,
+                  "page number": 11,
+                  "bounding box": [
+                    282.53,
+                    427.314,
+                    381.11,
+                    481.883
+                  ],
+                  "font": "Times",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Limit the number of providers eligible to offer services within the model."
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 11,
+              "bounding box": [
+                398.83,
+                426.672,
+                545.255,
+                482.23
+              ],
+              "row number": 4,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 20,
+                  "page number": 11,
+                  "bounding box": [
+                    402.91,
+                    468.55,
+                    412.99,
+                    482.11
+                  ],
+                  "source": "SMD-12-002_images/imageFile20.png"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 21,
+                  "page number": 11,
+                  "bounding box": [
+                    420.91,
+                    454.87,
+                    537.448,
+                    479.35
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "Test for cost effectiveness and efficiency"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 11,
+              "bounding box": [
+                66.864,
+                371.21,
+                176.422,
+                426.672
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 22,
+                  "page number": 11,
+                  "bounding box": [
+                    72.024,
+                    412.914,
+                    170.28,
+                    426.203
+                  ],
+                  "font": "Times",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "1115 Demonstration"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 11,
+              "bounding box": [
+                176.422,
+                371.21,
+                277.125,
+                426.672
+              ],
+              "row number": 5,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 23,
+                  "page number": 11,
+                  "bounding box": [
+                    181.82,
+                    412.914,
+                    244.796,
+                    426.203
+                  ],
+                  "font": "Times",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Section 1115"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 11,
+              "bounding box": [
+                277.125,
+                371.21,
+                398.83,
+                426.672
+              ],
+              "row number": 5,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 24,
+                  "page number": 11,
+                  "bounding box": [
+                    282.53,
+                    371.634,
+                    375.722,
+                    426.203
+                  ],
+                  "font": "Times",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Target populations, limit geographic scope, reach target populations."
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 11,
+              "bounding box": [
+                398.83,
+                371.21,
+                545.255,
+                426.672
+              ],
+              "row number": 5,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 25,
+                  "page number": 11,
+                  "bounding box": [
+                    404.47,
+                    412.87,
+                    414.55,
+                    426.43
+                  ],
+                  "source": "SMD-12-002_images/imageFile21.png"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 26,
+                  "page number": 11,
+                  "bounding box": [
+                    422.47,
+                    398.71,
+                    500.412,
+                    423.67
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "Budget neutrality Time limited"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 27,
+                  "page number": 11,
+                  "bounding box": [
+                    404.47,
+                    398.95,
+                    414.55,
+                    412.51
+                  ],
+                  "source": "SMD-12-002_images/imageFile22.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "type": "list",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        72.024,
+        692.788,
+        367.656,
+        717.084
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 12,
+          "bounding box": [
+            72.024,
+            692.788,
+            367.656,
+            717.084
+          ],
+          "font": "Times New Roman,Bold",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Attachment 2: Questions to Consider in Developing ICMs General Program Description",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "type": "image",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        90.024,
+        677.86,
+        101.064,
+        692.62
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile23.png"
+    },
+    {
+      "id": 106,
+      "type": "paragraph",
+      "text": "Is the State building off of an existing PCCM or 1115(a) demonstration program or will the model be a new Medicaid initiative?",
+      "page": 12,
+      "bbox": [
+        108.02,
+        662.188,
+        529.186,
+        688.936
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 107,
+      "type": "image",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        90.024,
+        635.26,
+        101.064,
+        650.02
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile24.png"
+    },
+    {
+      "id": 108,
+      "type": "paragraph",
+      "text": "How will the model support better care for individuals, better health for populations and lower cost through improvement?",
+      "page": 12,
+      "bbox": [
+        108.02,
+        619.588,
+        531.284,
+        646.336
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 109,
+      "type": "image",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        90.024,
+        592.66,
+        101.064,
+        607.42
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile25.png"
+    },
+    {
+      "id": 111,
+      "type": "image",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        90.024,
+        565.9,
+        101.064,
+        580.66
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile26.png"
+    },
+    {
+      "id": 112,
+      "type": "image",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        90.024,
+        523.27,
+        101.064,
+        538.03
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile27.png"
+    },
+    {
+      "id": 110,
+      "type": "paragraph",
+      "text": "What are the provider qualifications for the model? Will any provider that meets the established provider qualifications be able to be designated as a qualified provider? How do incentives from other payers support the same objectives?",
+      "page": 12,
+      "bbox": [
+        108.02,
+        523.438,
+        495.14,
+        603.736
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 113,
+      "type": "caption",
+      "text": "Eligible Participants Will the model be implemented on a statewide basis? If no, what are the limiting criteria?",
+      "page": 12,
+      "bbox": [
+        72.024,
+        467.038,
+        498.784,
+        508.666
+      ],
+      "linked content id": 112,
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 115,
+      "type": "image",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        90.024,
+        482.83,
+        101.064,
+        497.59
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile28.png"
+    },
+    {
+      "id": 116,
+      "type": "image",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        90.024,
+        440.23,
+        101.064,
+        454.99
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile29.png"
+    },
+    {
+      "id": 117,
+      "type": "paragraph",
+      "text": "May all State plan eligible beneficiaries (including those dually eligible for Medicaid and Medicare) enroll within the model?",
+      "page": 12,
+      "bbox": [
+        108.02,
+        424.438,
+        537.152,
+        451.306
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 118,
+      "type": "image",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        90.024,
+        397.63,
+        101.064,
+        412.39
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile30.png"
+    },
+    {
+      "id": 119,
+      "type": "paragraph",
+      "text": "Are there other federally funded programs within the State serving clients with special needs who may be (or become) eligible for the expanded range of services under an Integrated Care Model?",
+      "page": 12,
+      "bbox": [
+        108.02,
+        365.978,
+        531.454,
+        408.706
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 120,
+      "type": "paragraph",
+      "text": "Model Services and Activities Which delivery systems will the model impact (e.g. primary care, long-term care, behavioral health, etc.)?",
+      "page": 12,
+      "bbox": [
+        72.024,
+        309.578,
+        498.884,
+        351.086
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 122,
+      "type": "image",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        90.024,
+        325.25,
+        101.064,
+        340.01
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile31.png"
+    },
+    {
+      "id": 123,
+      "type": "image",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        90.024,
+        282.65,
+        101.064,
+        297.41
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile32.png"
+    },
+    {
+      "id": 125,
+      "type": "image",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        90.024,
+        256.01,
+        101.064,
+        270.77
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile33.png"
+    },
+    {
+      "id": 126,
+      "type": "image",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        90.024,
+        229.25,
+        101.064,
+        244.01
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile34.png"
+    },
+    {
+      "id": 127,
+      "type": "image",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        90.024,
+        186.62,
+        101.064,
+        201.38
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile35.png"
+    },
+    {
+      "id": 124,
+      "type": "paragraph",
+      "text": "What services/activities will the model providers conduct through the model? What services will be considered for coordination in the model? Do these services go above and beyond any current care coordination within the State plan or waiver programs? What key characteristics must the providers possess or strive to achieve that are integral to implementing the model?",
+      "page": 12,
+      "bbox": [
+        108.02,
+        170.828,
+        530.266,
+        293.726
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 128,
+      "type": "paragraph",
+      "text": "Beneficiary Notification How will beneficiaries be notified that they are enrolled within the model? What is included in the notification – what will be communicated to beneficiaries? How can beneficiaries get more information about the program?",
+      "page": 12,
+      "bbox": [
+        72.024,
+        76.872,
+        504.434,
+        156.056
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 130,
+      "type": "image",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        90.024,
+        130.22,
+        101.064,
+        144.98
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile36.png"
+    },
+    {
+      "id": 131,
+      "type": "image",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        90.024,
+        103.46,
+        101.064,
+        118.22
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile37.png"
+    },
+    {
+      "id": 132,
+      "type": "image",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        90.024,
+        76.704,
+        101.064,
+        91.464
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile38.png"
+    },
+    {
+      "id": 133,
+      "type": "paragraph",
+      "text": "Assignment and Attribution How does the program assign and attribute beneficiaries to providers? Are assigned beneficiaries able to opt-out of the program voluntarily? What waiver authority will form the basis for that request?",
+      "page": 13,
+      "bbox": [
+        72.024,
+        649.228,
+        507.478,
+        717.516
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 135,
+      "type": "image",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        90.024,
+        691.66,
+        101.064,
+        706.42
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile39.png"
+    },
+    {
+      "id": 136,
+      "type": "image",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        90.024,
+        664.9,
+        101.064,
+        679.66
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile40.png"
+    },
+    {
+      "id": 137,
+      "type": "paragraph",
+      "text": "Quality Metrics What data measures will be used to ensure that providers are transforming their method of care delivery?",
+      "page": 13,
+      "bbox": [
+        72.024,
+        592.828,
+        528.272,
+        634.336
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 139,
+      "type": "image",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        90.024,
+        608.5,
+        101.064,
+        623.26
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile41.png"
+    },
+    {
+      "id": 140,
+      "type": "image",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        90.024,
+        560.02,
+        101.064,
+        574.78
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile42.png"
+    },
+    {
+      "id": 141,
+      "type": "paragraph",
+      "text": "What quality measures are proposed? Are these measures the most relevant to and measure most accurately the care coordination and quality improvements anticipated from the model?",
+      "page": 13,
+      "bbox": [
+        108.02,
+        528.478,
+        514.772,
+        571.096
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 142,
+      "type": "image",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        90.024,
+        495.67,
+        101.064,
+        510.43
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile43.png"
+    },
+    {
+      "id": 143,
+      "type": "paragraph",
+      "text": "How do the proposed quality measures relate to other care coordination initiatives in the State (e.g. Health Homes, Medicare-Medicaid Financial Alignment Demonstrations, etc.)?",
+      "page": 13,
+      "bbox": [
+        108.02,
+        464.158,
+        531.572,
+        506.746
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 144,
+      "type": "image",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        90.024,
+        431.35,
+        101.064,
+        446.11
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile44.png"
+    },
+    {
+      "id": 145,
+      "type": "paragraph",
+      "text": "What thresholds or improvements must be shown for a provider to meet the criteria for a quality based payment (if applicable)?",
+      "page": 13,
+      "bbox": [
+        108.02,
+        415.678,
+        533.48,
+        442.426
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 146,
+      "type": "paragraph",
+      "text": "Program Oversight and Accountability What evaluative methods will the State use to assess whether the model is effective?",
+      "page": 13,
+      "bbox": [
+        72.024,
+        375.118,
+        513.224,
+        400.786
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 148,
+      "type": "image",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        90.024,
+        374.95,
+        101.064,
+        389.71
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile45.png"
+    },
+    {
+      "id": 149,
+      "type": "image",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        90.024,
+        342.29,
+        101.064,
+        357.05
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile46.png"
+    },
+    {
+      "id": 150,
+      "type": "paragraph",
+      "text": "What oversight functions will the State Medicaid agency have in place to ensure that ongoing payments are effecting better care coordination, practice transformation and quality improvement?",
+      "page": 13,
+      "bbox": [
+        108.02,
+        310.778,
+        514.7,
+        353.366
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 151,
+      "type": "paragraph",
+      "text": "Payment Methodology Will the State reimburse providers a regular payment for care coordination activities? Is the payment level tiered based on provider activities, provider characteristics, or outcomes? What factors did the State use to determine the appropriate payment amount to reimburse provider activities under the model?",
+      "page": 13,
+      "bbox": [
+        72.024,
+        185.828,
+        536.84,
+        295.886
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 153,
+      "type": "image",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        90.024,
+        270.05,
+        101.064,
+        284.81
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile47.png"
+    },
+    {
+      "id": 154,
+      "type": "image",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        90.024,
+        241.61,
+        101.064,
+        256.37
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile48.png"
+    },
+    {
+      "id": 155,
+      "type": "image",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        90.024,
+        199.34,
+        101.064,
+        214.1
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile49.png"
+    },
+    {
+      "id": 156,
+      "type": "image",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        90.024,
+        143.3,
+        101.064,
+        158.06
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile50.png"
+    },
+    {
+      "id": 158,
+      "type": "image",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        90.024,
+        114.86,
+        101.064,
+        129.62
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile51.png"
+    },
+    {
+      "id": 157,
+      "type": "paragraph",
+      "text": "Does the State propose to offer supplemental provider payments under the model? What criteria will the State use to determine provider eligibility for a supplemental payment?",
+      "page": 13,
+      "bbox": [
+        108.02,
+        101.228,
+        504.944,
+        154.376
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 159,
+      "type": "image",
+      "text": "",
+      "page": 14,
+      "bbox": [
+        90.024,
+        705.48,
+        101.064,
+        720.24
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile52.png"
+    },
+    {
+      "id": 160,
+      "type": "paragraph",
+      "text": "Does the State propose shared program savings as the methodology to determine supplemental provider payments?",
+      "page": 14,
+      "bbox": [
+        108.02,
+        691.948,
+        495.44,
+        716.556
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 161,
+      "type": "image",
+      "text": "",
+      "page": 14,
+      "bbox": [
+        90.024,
+        663.22,
+        101.064,
+        677.98
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-12-002_images/imageFile53.png"
+    },
+    {
+      "id": 162,
+      "type": "paragraph",
+      "text": "Did the State conduct an actuarial analysis to assess the validity of the shared savings structure?",
+      "page": 14,
+      "bbox": [
+        108.02,
+        649.708,
+        517.784,
+        674.296
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 163,
+      "type": "heading",
+      "text": "Attachment 3: Hypothetical Integrated Care Models",
+      "page": 15,
+      "bbox": [
+        72.024,
+        758.049,
+        295.367,
+        766.943
+      ],
+      "pdfua_tag": "H3",
+      "level": "Subtitle",
+      "heading level": 3,
+      "font": "Times New Roman,Bold",
+      "font size": 9.96,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 165,
+      "type": "table",
+      "text": "",
+      "page": 15,
+      "bbox": [
+        66.384,
+        332.45,
+        558.34,
+        744.24
+      ],
+      "pdfua_tag": "Table",
+      "level": "5",
+      "number of rows": 4,
+      "number of columns": 4,
+      "next table id": 166,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                66.864,
+                685.9,
+                136.822,
+                743.762
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 15,
+                  "bounding box": [
+                    72.024,
+                    732.609,
+                    98.159,
+                    741.662
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "Model"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                136.822,
+                685.9,
+                275.205,
+                743.762
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 3,
+                  "page number": 15,
+                  "bounding box": [
+                    142.22,
+                    732.369,
+                    266.76,
+                    741.263
+                  ],
+                  "font": "Times New Roman,Bold",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "Primary Care Medical Home"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                275.205,
+                685.9,
+                418.63,
+                743.762
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 15,
+                  "bounding box": [
+                    280.61,
+                    697.789,
+                    403.885,
+                    741.263
+                  ],
+                  "font": "Times New Roman,Bold",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "Network Supported Primary Care Medical Home (e.g. network of PCMHs working together)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                418.63,
+                685.9,
+                557.855,
+                743.762
+              ],
+              "row number": 1,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 15,
+                  "bounding box": [
+                    423.91,
+                    720.849,
+                    500.722,
+                    741.263
+                  ],
+                  "font": "Times New Roman,Bold",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "Accountable Care Organization"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                66.864,
+                627.94,
+                136.822,
+                685.9
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 15,
+                  "bounding box": [
+                    72.024,
+                    674.509,
+                    110.4,
+                    683.562
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "Providers"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                136.822,
+                627.94,
+                275.205,
+                685.9
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 15,
+                  "bounding box": [
+                    142.22,
+                    662.989,
+                    256.336,
+                    683.562
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "Physicians, Physician Directed"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 15,
+                  "bounding box": [
+                    142.22,
+                    628.549,
+                    268.443,
+                    660.642
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "Team, Other Designated Primary Care Provider."
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                275.205,
+                627.94,
+                418.63,
+                685.9
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "page number": 15,
+                  "bounding box": [
+                    280.61,
+                    628.549,
+                    393.746,
+                    683.562
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "Physician Groups, Network, Collaborative, and/or Partnership Organizations Composed of Individual Practices."
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                418.63,
+                627.94,
+                557.855,
+                685.9
+              ],
+              "row number": 2,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 11,
+                  "page number": 15,
+                  "bounding box": [
+                    423.91,
+                    640.069,
+                    545.392,
+                    683.562
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "ACOs (adopted Medicare definition or State defined and authorized through risk-based contract)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                66.864,
+                546.94,
+                136.822,
+                627.94
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 12,
+                  "page number": 15,
+                  "bounding box": [
+                    72.024,
+                    593.509,
+                    107.531,
+                    625.602
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "Potential Payment Models"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                136.822,
+                546.94,
+                275.205,
+                627.94
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 16,
+                  "page number": 15,
+                  "bounding box": [
+                    142.22,
+                    547.549,
+                    254.862,
+                    625.602
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "PMPM Stage One: Process-Based Quality Incentive. Stage Two: Outcome-Based Quality Incentive."
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                275.205,
+                546.94,
+                418.63,
+                627.94
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 17,
+                  "page number": 15,
+                  "bounding box": [
+                    280.61,
+                    547.549,
+                    392.402,
+                    625.602
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "PMPM Tier One - Process-Based Quality Incentive. Tier Two – Outcome-Based Quality Incentive."
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                418.63,
+                546.94,
+                557.855,
+                627.94
+              ],
+              "row number": 3,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 18,
+                  "page number": 15,
+                  "bounding box": [
+                    423.91,
+                    581.989,
+                    550.741,
+                    625.602
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "Shares Savings and Distributes Savings to Partnering Providers Based on State plan Methodology."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                66.864,
+                332.93,
+                136.822,
+                546.94
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 19,
+                  "page number": 15,
+                  "bounding box": [
+                    72.024,
+                    535.519,
+                    110.788,
+                    544.572
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "Activities"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                136.822,
+                332.93,
+                275.205,
+                546.94
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 21,
+                  "page number": 15,
+                  "bounding box": [
+                    145.82,
+                    534.67,
+                    154.94,
+                    546.91
+                  ],
+                  "source": "SMD-12-002_images/imageFile54.png"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 22,
+                  "page number": 15,
+                  "bounding box": [
+                    163.82,
+                    379.519,
+                    266.298,
+                    543.852
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "Referral Management Care Coordination Care Management Use of Care Plan Beneficiary Outreach and Advocacy Clinical Data Management Individual and Family Supports Development and Maintenance of Care Plans Quality Reporting"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 23,
+                  "page number": 15,
+                  "bounding box": [
+                    145.82,
+                    522.43,
+                    154.94,
+                    534.67
+                  ],
+                  "source": "SMD-12-002_images/imageFile55.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 24,
+                  "page number": 15,
+                  "bounding box": [
+                    145.82,
+                    510.19,
+                    154.94,
+                    522.43
+                  ],
+                  "source": "SMD-12-002_images/imageFile56.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 25,
+                  "page number": 15,
+                  "bounding box": [
+                    145.82,
+                    498.07,
+                    154.94,
+                    510.31
+                  ],
+                  "source": "SMD-12-002_images/imageFile57.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 26,
+                  "page number": 15,
+                  "bounding box": [
+                    145.82,
+                    485.83,
+                    154.94,
+                    498.07
+                  ],
+                  "source": "SMD-12-002_images/imageFile58.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 27,
+                  "page number": 15,
+                  "bounding box": [
+                    145.82,
+                    462.07,
+                    154.94,
+                    474.31
+                  ],
+                  "source": "SMD-12-002_images/imageFile59.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 28,
+                  "page number": 15,
+                  "bounding box": [
+                    145.82,
+                    438.31,
+                    154.94,
+                    450.55
+                  ],
+                  "source": "SMD-12-002_images/imageFile60.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 29,
+                  "page number": 15,
+                  "bounding box": [
+                    145.82,
+                    414.67,
+                    154.94,
+                    426.91
+                  ],
+                  "source": "SMD-12-002_images/imageFile61.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 30,
+                  "page number": 15,
+                  "bounding box": [
+                    145.82,
+                    379.39,
+                    154.94,
+                    391.63
+                  ],
+                  "source": "SMD-12-002_images/imageFile62.png"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                275.205,
+                332.93,
+                418.63,
+                546.94
+              ],
+              "row number": 4,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "caption",
+                  "id": 31,
+                  "page number": 15,
+                  "bounding box": [
+                    284.21,
+                    523.999,
+                    379.288,
+                    544.572
+                  ],
+                  "linked content id": 32,
+                  "font": "Times New Roman",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "All activities under first column, plus:"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 32,
+                  "page number": 15,
+                  "bounding box": [
+                    284.21,
+                    511.63,
+                    293.33,
+                    523.87
+                  ],
+                  "source": "SMD-12-002_images/imageFile63.png"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 33,
+                  "page number": 15,
+                  "bounding box": [
+                    302.21,
+                    356.579,
+                    410.386,
+                    520.812
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "Staff Training Health Promotion Quality Management Practice Support Promotion of EvidenceBased Medicine Promotion of Patient Engagement Infrastructure for Quality and Cost Measure Reporting Promotion Coordination of Care Quality Reporting"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 34,
+                  "page number": 15,
+                  "bounding box": [
+                    284.21,
+                    499.51,
+                    293.33,
+                    511.75
+                  ],
+                  "source": "SMD-12-002_images/imageFile64.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 35,
+                  "page number": 15,
+                  "bounding box": [
+                    284.21,
+                    487.27,
+                    293.33,
+                    499.51
+                  ],
+                  "source": "SMD-12-002_images/imageFile65.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 36,
+                  "page number": 15,
+                  "bounding box": [
+                    284.21,
+                    475.03,
+                    293.33,
+                    487.27
+                  ],
+                  "source": "SMD-12-002_images/imageFile66.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 37,
+                  "page number": 15,
+                  "bounding box": [
+                    284.21,
+                    462.79,
+                    293.33,
+                    475.03
+                  ],
+                  "source": "SMD-12-002_images/imageFile67.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 38,
+                  "page number": 15,
+                  "bounding box": [
+                    284.21,
+                    439.03,
+                    293.33,
+                    451.27
+                  ],
+                  "source": "SMD-12-002_images/imageFile68.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 39,
+                  "page number": 15,
+                  "bounding box": [
+                    284.21,
+                    415.39,
+                    293.33,
+                    427.63
+                  ],
+                  "source": "SMD-12-002_images/imageFile69.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 40,
+                  "page number": 15,
+                  "bounding box": [
+                    284.21,
+                    380.11,
+                    293.33,
+                    392.35
+                  ],
+                  "source": "SMD-12-002_images/imageFile70.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 41,
+                  "page number": 15,
+                  "bounding box": [
+                    284.21,
+                    356.45,
+                    293.33,
+                    368.69
+                  ],
+                  "source": "SMD-12-002_images/imageFile71.png"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                418.63,
+                332.93,
+                557.855,
+                546.94
+              ],
+              "row number": 4,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "caption",
+                  "id": 42,
+                  "page number": 15,
+                  "bounding box": [
+                    427.51,
+                    523.999,
+                    522.588,
+                    544.572
+                  ],
+                  "linked content id": 43,
+                  "font": "Times New Roman",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "All activities under first column, plus:"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 43,
+                  "page number": 15,
+                  "bounding box": [
+                    427.51,
+                    511.63,
+                    436.63,
+                    523.87
+                  ],
+                  "source": "SMD-12-002_images/imageFile72.png"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 44,
+                  "page number": 15,
+                  "bounding box": [
+                    445.51,
+                    356.579,
+                    546.465,
+                    520.812
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "Staff Training Health Promotion Quality Management Practice Support Promotion of EvidenceBased Medicine Promotion of Patient Engagement Infrastructure for Quality and Cost Measure Reporting Promotion Coordination of Care Quality Reporting"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 45,
+                  "page number": 15,
+                  "bounding box": [
+                    427.51,
+                    499.51,
+                    436.63,
+                    511.75
+                  ],
+                  "source": "SMD-12-002_images/imageFile73.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 46,
+                  "page number": 15,
+                  "bounding box": [
+                    427.51,
+                    487.27,
+                    436.63,
+                    499.51
+                  ],
+                  "source": "SMD-12-002_images/imageFile74.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 47,
+                  "page number": 15,
+                  "bounding box": [
+                    427.51,
+                    475.03,
+                    436.63,
+                    487.27
+                  ],
+                  "source": "SMD-12-002_images/imageFile75.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 48,
+                  "page number": 15,
+                  "bounding box": [
+                    427.51,
+                    462.79,
+                    436.63,
+                    475.03
+                  ],
+                  "source": "SMD-12-002_images/imageFile76.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 49,
+                  "page number": 15,
+                  "bounding box": [
+                    427.51,
+                    439.03,
+                    436.63,
+                    451.27
+                  ],
+                  "source": "SMD-12-002_images/imageFile77.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 50,
+                  "page number": 15,
+                  "bounding box": [
+                    427.51,
+                    415.39,
+                    436.63,
+                    427.63
+                  ],
+                  "source": "SMD-12-002_images/imageFile78.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 51,
+                  "page number": 15,
+                  "bounding box": [
+                    427.51,
+                    380.11,
+                    436.63,
+                    392.35
+                  ],
+                  "source": "SMD-12-002_images/imageFile79.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 52,
+                  "page number": 15,
+                  "bounding box": [
+                    427.51,
+                    356.45,
+                    436.63,
+                    368.69
+                  ],
+                  "source": "SMD-12-002_images/imageFile80.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 166,
+      "type": "table",
+      "text": "",
+      "page": 16,
+      "bbox": [
+        66.384,
+        263.69,
+        558.34,
+        769.44
+      ],
+      "pdfua_tag": "Table",
+      "level": "5",
+      "number of rows": 2,
+      "number of columns": 4,
+      "previous table id": 165,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 16,
+              "bounding box": [
+                66.864,
+                711.24,
+                136.822,
+                768.96
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 16,
+                  "bounding box": [
+                    72.024,
+                    757.809,
+                    98.159,
+                    766.862
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "Model"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 16,
+              "bounding box": [
+                136.822,
+                711.24,
+                275.205,
+                768.96
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 3,
+                  "page number": 16,
+                  "bounding box": [
+                    142.22,
+                    757.569,
+                    266.76,
+                    766.463
+                  ],
+                  "font": "Times New Roman,Bold",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "Primary Care Medical Home"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 16,
+              "bounding box": [
+                275.205,
+                711.24,
+                418.63,
+                768.96
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 16,
+                  "bounding box": [
+                    280.61,
+                    723.129,
+                    403.885,
+                    766.463
+                  ],
+                  "font": "Times New Roman,Bold",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "Network Supported Primary Care Medical Home (e.g. network of PCMHs working together)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 16,
+              "bounding box": [
+                418.63,
+                711.24,
+                557.855,
+                768.96
+              ],
+              "row number": 1,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 16,
+                  "bounding box": [
+                    423.91,
+                    746.169,
+                    500.722,
+                    766.463
+                  ],
+                  "font": "Times New Roman,Bold",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "Accountable Care Organization"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 16,
+              "bounding box": [
+                66.864,
+                264.17,
+                136.822,
+                711.24
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 16,
+                  "bounding box": [
+                    72.024,
+                    699.829,
+                    131.306,
+                    708.882
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "Characteristics"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 16,
+              "bounding box": [
+                136.822,
+                264.17,
+                275.205,
+                711.24
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 8,
+                  "page number": 16,
+                  "bounding box": [
+                    145.82,
+                    698.98,
+                    154.94,
+                    711.22
+                  ],
+                  "source": "SMD-12-002_images/imageFile81.png"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 16,
+                  "bounding box": [
+                    159.38,
+                    510.799,
+                    266.659,
+                    708.162
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "Offers Extended Care Hours Designates Hours for Patient Telephone Consultation Ability to Report Process Quality Measures Ability to Report Outcome Quality Measures Demonstrates Defined Improvement in Process Measures Meets National or State Defined Medical Home Certification Standards Has a functional certified EHR"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 10,
+                  "page number": 16,
+                  "bounding box": [
+                    145.82,
+                    675.22,
+                    154.94,
+                    687.46
+                  ],
+                  "source": "SMD-12-002_images/imageFile82.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 11,
+                  "page number": 16,
+                  "bounding box": [
+                    145.82,
+                    640.06,
+                    154.94,
+                    652.3
+                  ],
+                  "source": "SMD-12-002_images/imageFile83.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 12,
+                  "page number": 16,
+                  "bounding box": [
+                    145.82,
+                    616.3,
+                    154.94,
+                    628.54
+                  ],
+                  "source": "SMD-12-002_images/imageFile84.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 13,
+                  "page number": 16,
+                  "bounding box": [
+                    145.82,
+                    592.66,
+                    154.94,
+                    604.9
+                  ],
+                  "source": "SMD-12-002_images/imageFile85.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 14,
+                  "page number": 16,
+                  "bounding box": [
+                    145.82,
+                    557.38,
+                    154.94,
+                    569.62
+                  ],
+                  "source": "SMD-12-002_images/imageFile86.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 15,
+                  "page number": 16,
+                  "bounding box": [
+                    145.82,
+                    522.19,
+                    154.94,
+                    534.43
+                  ],
+                  "source": "SMD-12-002_images/imageFile87.png"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 16,
+              "bounding box": [
+                275.205,
+                264.17,
+                418.63,
+                711.24
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "caption",
+                  "id": 16,
+                  "page number": 16,
+                  "bounding box": [
+                    280.61,
+                    688.309,
+                    410.75,
+                    708.882
+                  ],
+                  "linked content id": 17,
+                  "font": "Times New Roman",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "All activities under first column, plus:"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 17,
+                  "page number": 16,
+                  "bounding box": [
+                    284.21,
+                    675.94,
+                    293.33,
+                    688.18
+                  ],
+                  "source": "SMD-12-002_images/imageFile88.png"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 18,
+                  "page number": 16,
+                  "bounding box": [
+                    298.13,
+                    605.629,
+                    396.863,
+                    685.122
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "Offers 24 hour Nurse Advice Lines Conducts Quarterly staff training on care coordination practices Collects and Analyzes Practice Quality Data"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 19,
+                  "page number": 16,
+                  "bounding box": [
+                    284.21,
+                    652.3,
+                    293.33,
+                    664.54
+                  ],
+                  "source": "SMD-12-002_images/imageFile89.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 20,
+                  "page number": 16,
+                  "bounding box": [
+                    284.21,
+                    617.02,
+                    293.33,
+                    629.26
+                  ],
+                  "source": "SMD-12-002_images/imageFile90.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 21,
+                  "page number": 16,
+                  "bounding box": [
+                    284.21,
+                    590.86,
+                    295.25,
+                    605.62
+                  ],
+                  "source": "SMD-12-002_images/imageFile91.png"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 22,
+                  "page number": 16,
+                  "bounding box": [
+                    298.13,
+                    264.539,
+                    411.349,
+                    600.522
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "Meets National or State Defined Medical Home Certification Standards Partners with Network of Certified Medical and Health Home Providers Process for evaluating the health needs of the population served Partners with community stakeholders Communicates clinical knowledge/evidence-based medicine to beneficiaries in a way that is understandable to them Has written standards in place for beneficiary access and communication, and a process in place for beneficiaries to access their medical record Engages and shares decision-making that takes into account the beneficiaries' unique needs, preferences, values, and priorities"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 23,
+                  "page number": 16,
+                  "bounding box": [
+                    284.21,
+                    553.54,
+                    295.25,
+                    568.3
+                  ],
+                  "source": "SMD-12-002_images/imageFile92.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 24,
+                  "page number": 16,
+                  "bounding box": [
+                    284.21,
+                    516.31,
+                    295.25,
+                    531.07
+                  ],
+                  "source": "SMD-12-002_images/imageFile93.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 25,
+                  "page number": 16,
+                  "bounding box": [
+                    284.21,
+                    479.11,
+                    295.25,
+                    493.87
+                  ],
+                  "source": "SMD-12-002_images/imageFile94.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 26,
+                  "page number": 16,
+                  "bounding box": [
+                    284.21,
+                    453.43,
+                    295.25,
+                    468.19
+                  ],
+                  "source": "SMD-12-002_images/imageFile95.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 27,
+                  "page number": 16,
+                  "bounding box": [
+                    284.21,
+                    393.19,
+                    295.25,
+                    407.95
+                  ],
+                  "source": "SMD-12-002_images/imageFile96.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 28,
+                  "page number": 16,
+                  "bounding box": [
+                    284.21,
+                    321.41,
+                    295.25,
+                    336.17
+                  ],
+                  "source": "SMD-12-002_images/imageFile97.png"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 16,
+              "bounding box": [
+                418.63,
+                264.17,
+                557.855,
+                711.24
+              ],
+              "row number": 2,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "caption",
+                  "id": 29,
+                  "page number": 16,
+                  "bounding box": [
+                    423.91,
+                    688.309,
+                    519.1,
+                    708.882
+                  ],
+                  "linked content id": 30,
+                  "font": "Times New Roman",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "All activities under first column, plus:"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 30,
+                  "page number": 16,
+                  "bounding box": [
+                    427.51,
+                    675.94,
+                    436.63,
+                    688.18
+                  ],
+                  "source": "SMD-12-002_images/imageFile98.png"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 31,
+                  "page number": 16,
+                  "bounding box": [
+                    441.43,
+                    605.629,
+                    540.163,
+                    685.122
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "Offers 24 hour Nurse Advice Lines Conducts Quarterly staff training on care coordination practices Collects and Analyzes Practice Quality Data"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 32,
+                  "page number": 16,
+                  "bounding box": [
+                    427.51,
+                    652.3,
+                    436.63,
+                    664.54
+                  ],
+                  "source": "SMD-12-002_images/imageFile99.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 33,
+                  "page number": 16,
+                  "bounding box": [
+                    427.51,
+                    617.02,
+                    436.63,
+                    629.26
+                  ],
+                  "source": "SMD-12-002_images/imageFile100.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 34,
+                  "page number": 16,
+                  "bounding box": [
+                    427.51,
+                    590.86,
+                    438.55,
+                    605.62
+                  ],
+                  "source": "SMD-12-002_images/imageFile101.png"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 35,
+                  "page number": 16,
+                  "bounding box": [
+                    441.43,
+                    264.539,
+                    552.056,
+                    600.522
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 9.96,
+                  "text color": "[0.0]",
+                  "content": "Meets National or State Defined Medical Home Certification Standards Partners with Network of Certified Medical and Health Home Providers Process for evaluating the health needs of the population served Partners with community stakeholders Communicates clinical knowledge/evidence-based medicine to beneficiaries in a way that is understandable to them Has written standards in place for beneficiary access and communication, and a process in place for beneficiaries to access their medical record Engages and shares decision-making that takes into account the beneficiaries' unique needs, preferences, values, and priorities"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 36,
+                  "page number": 16,
+                  "bounding box": [
+                    427.51,
+                    553.54,
+                    438.55,
+                    568.3
+                  ],
+                  "source": "SMD-12-002_images/imageFile102.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 37,
+                  "page number": 16,
+                  "bounding box": [
+                    427.51,
+                    516.31,
+                    438.55,
+                    531.07
+                  ],
+                  "source": "SMD-12-002_images/imageFile103.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 38,
+                  "page number": 16,
+                  "bounding box": [
+                    427.51,
+                    479.11,
+                    438.55,
+                    493.87
+                  ],
+                  "source": "SMD-12-002_images/imageFile104.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 39,
+                  "page number": 16,
+                  "bounding box": [
+                    427.51,
+                    453.43,
+                    438.55,
+                    468.19
+                  ],
+                  "source": "SMD-12-002_images/imageFile105.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 40,
+                  "page number": 16,
+                  "bounding box": [
+                    427.51,
+                    393.19,
+                    438.55,
+                    407.95
+                  ],
+                  "source": "SMD-12-002_images/imageFile106.png"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 41,
+                  "page number": 16,
+                  "bounding box": [
+                    427.51,
+                    321.41,
+                    438.55,
+                    336.17
+                  ],
+                  "source": "SMD-12-002_images/imageFile107.png"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 167,
+      "type": "heading",
+      "text": "Attachment 4: Potential Payment Approaches for State Plan ICM",
+      "page": 17,
+      "bbox": [
+        72.024,
+        742.128,
+        408.598,
+        752.844
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 169,
+      "type": "table",
+      "text": "",
+      "page": 17,
+      "bbox": [
+        66.384,
+        546.22,
+        540.34,
+        741.96
+      ],
+      "pdfua_tag": "Table",
+      "level": "6",
+      "number of rows": 4,
+      "number of columns": 3,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 17,
+              "bounding box": [
+                66.864,
+                727.322,
+                186.382,
+                741.48
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 17,
+                  "bounding box": [
+                    72.024,
+                    727.728,
+                    171.528,
+                    738.444
+                  ],
+                  "font": "Times New Roman,Bold",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Payment Approach"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 17,
+              "bounding box": [
+                186.382,
+                727.322,
+                306.045,
+                741.48
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 17,
+                  "bounding box": [
+                    191.66,
+                    727.728,
+                    284.888,
+                    738.444
+                  ],
+                  "font": "Times New Roman,Bold",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Basis for Payment"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 17,
+              "bounding box": [
+                306.045,
+                727.322,
+                539.86,
+                741.48
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 3,
+                  "page number": 17,
+                  "bounding box": [
+                    311.45,
+                    727.728,
+                    447.818,
+                    738.444
+                  ],
+                  "font": "Times New Roman,Bold",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Methodology Expectations"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 17,
+              "bounding box": [
+                66.864,
+                671.62,
+                186.382,
+                727.322
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 17,
+                  "bounding box": [
+                    72.024,
+                    713.688,
+                    124.908,
+                    724.596
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Base Rates"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 17,
+              "bounding box": [
+                186.382,
+                671.62,
+                306.045,
+                727.322
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 17,
+                  "bounding box": [
+                    191.66,
+                    699.868,
+                    264.872,
+                    724.596
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "PMPMs Fee for Service"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 17,
+              "bounding box": [
+                306.045,
+                671.62,
+                539.86,
+                727.322
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 17,
+                  "bounding box": [
+                    311.45,
+                    672.268,
+                    532.61,
+                    724.596
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Comprehensive description of: general rate construction, effective date language, location of rate schedule, tiered payment levels, acuity adjustments."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 17,
+              "bounding box": [
+                66.864,
+                615.94,
+                186.382,
+                671.62
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 7,
+                  "page number": 17,
+                  "bounding box": [
+                    72.024,
+                    644.188,
+                    178.56,
+                    668.896
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Incentive Payment for Quality Improvement"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 17,
+              "bounding box": [
+                186.382,
+                615.94,
+                306.045,
+                671.62
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 17,
+                  "bounding box": [
+                    191.66,
+                    657.988,
+                    290.564,
+                    668.896
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Annual performance"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 17,
+              "bounding box": [
+                306.045,
+                615.94,
+                539.86,
+                671.62
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 17,
+                  "bounding box": [
+                    311.45,
+                    616.588,
+                    533.234,
+                    668.896
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Definition of quality measures and scoring criteria. Eligibility requirements for receiving payment. Methodology for calculating and distributing payment."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 17,
+              "bounding box": [
+                66.864,
+                546.7,
+                186.382,
+                615.94
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "page number": 17,
+                  "bounding box": [
+                    72.024,
+                    588.508,
+                    154.908,
+                    613.216
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Medicaid Shared Savings Payment"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 17,
+              "bounding box": [
+                186.382,
+                546.7,
+                306.045,
+                615.94
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 11,
+                  "page number": 17,
+                  "bounding box": [
+                    191.66,
+                    602.308,
+                    290.564,
+                    613.216
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Annual performance"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 17,
+              "bounding box": [
+                306.045,
+                546.7,
+                539.86,
+                615.94
+              ],
+              "row number": 4,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 12,
+                  "page number": 17,
+                  "bounding box": [
+                    311.45,
+                    547.108,
+                    527.918,
+                    613.216
+                  ],
+                  "font": "Times New Roman",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Definition of quality measures and scoring criteria. Methodology for calculating and distributing payments. Specific service costs included in the calculation. Validation from CMS actuaries."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3377 @@
+{
+  "id": "155256",
+  "elements": [
+    {
+      "id": 57,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        78.0,
+        712.1,
+        219.07,
+        766.3
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib11072023_images/imageFile1.png"
+    },
+    {
+      "id": 44,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES",
+      "page": 1,
+      "bbox": [
+        219.17,
+        709.52,
+        431.084,
+        720.37
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "Centers for Medicare & Medicaid Services 7500 Security Boulevard Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        78.024,
+        657.2,
+        210.828,
+        708.01
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 46,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        78.024,
+        632.943,
+        252.429,
+        648.491
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 47,
+      "type": "paragraph",
+      "text": "DATE: November 7, 2023 FROM: Daniel Tsai, Deputy Administrator and Director SUBJECT: Medicaid and CHIP Managed Care Monitoring and Oversight Tools",
+      "page": 1,
+      "bbox": [
+        72.024,
+        540.474,
+        471.848,
+        608.993
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 48,
+      "type": "paragraph",
+      "text": "The purpose of this Center for Medicaid and CHIP Services (CMCS) Informational Bulletin (CIB) is to provide additional tools for States and the Centers for Medicare & Medicaid Services (CMS) to improve the monitoring and oversight of managed care in Medicaid and the Children’s Health Insurance Program (CHIP).",
+      "page": 1,
+      "bbox": [
+        72.024,
+        457.674,
+        537.244,
+        512.363
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 49,
+      "type": "heading",
+      "text": "Introduction",
+      "page": 1,
+      "bbox": [
+        72.024,
+        428.154,
+        137.352,
+        441.443
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "To improve monitoring and oversight of States’ Medicaid and CHIP programs, we have released two CIBs that included reporting templates and toolkits. This CIB is the third in this series.",
+      "page": 1,
+      "bbox": [
+        72.024,
+        386.514,
+        536.596,
+        413.603
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 51,
+      "type": "paragraph",
+      "text": "On June 28, 2021, CMS released the first CIB1 that introduced a reporting template for the Managed Care Program Annual Report (MCPAR), announced the development of a web-based reporting portal for the collection of all required managed care reports, and announced release of two technical assistance toolkits for State use on behavioral health access and the Medicaid and CHIP managed care quality strategy. In this guidance, CMS committed to developing additional tools for monitoring and oversight of managed care.",
+      "page": 1,
+      "bbox": [
+        72.024,
+        289.654,
+        536.866,
+        372.975
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 52,
+      "type": "paragraph",
+      "text": "On July 6, 2022, CMS published the second CIB2 that provided an update on the web-based reporting portal and introduced two additional reporting templates for the Medical Loss Ratio (MLR) Report and the Network Adequacy and Access Assurances Report (NAAAR). Additionally, this guidance announced release of a new technical assistance toolkit for States on managed long-term services and supports (MLTSS) and published initial recommended practices and strategies for ensuring timely and accurate payment to Indian health care providers.",
+      "page": 1,
+      "bbox": [
+        72.024,
+        193.024,
+        538.534,
+        276.375
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 53,
+      "type": "paragraph",
+      "text": "Today, CMS is releasing the third CIB that provides additional updates and reminders on the web-based reporting portal and the reporting requirements for managed care programs. This guidance also provides an update on CMS’ process for review and approval of managed care contracts, rate certifications, and State directed payments, and announces the release of several new technical assistance toolkits.",
+      "page": 1,
+      "bbox": [
+        72.024,
+        110.224,
+        526.852,
+        178.713
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 55,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.024,
+        71.91,
+        399.075,
+        94.838
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "next list id": 67,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.024,
+            83.43,
+            399.075,
+            94.838
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "1 https://www.medicaid.gov/federal-policy-guidance/downloads/cib06282021.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.024,
+            71.91,
+            399.075,
+            83.318
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "2 https://www.medicaid.gov/federal-policy-guidance/downloads/cib07062022.pdf",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "type": "paragraph",
+      "text": "Required Managed Care Reporting The managed care regulations require States to submit reports to CMS about their managed care programs on an annual or periodic basis, including: the MCPAR required in 42 CFR § 438.66(e) for Medicaid only, the MLR Summary Report required in 42 CFR §§ 438.74(a) and 457.1203(e) for Medicaid and CHIP respectively, and the NAAAR required in 42 CFR §§ 438.207(d) and 457.1230(b), respectively. Specific information on each of these reports is available on Medicaid.gov.3",
+      "page": 2,
+      "bbox": [
+        72.024,
+        607.584,
+        535.564,
+        703.673
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 61,
+      "type": "paragraph",
+      "text": "CMS previously published Excel templates for each report. However, CMS has since launched a web-based submission portal, known as the Medicaid Data Collection Tool for Managed Care Reporting (MDCT-MCR), which can now collect both MCPAR and MLR reports from States. For both reports, the MDCT-MCR collects the same information included in the Excel templates, creating a single submission process and repository for these State reporting requirements. CMS expects to incorporate all required managed care reports into the MDCT-MCR system over time. The structured data captured by this system will allow CMS to generate and analyze Statespecific and nationwide data across all managed care programs and requirements. CMS will use these data to identify areas that need improvement and target technical assistance to help States improve their managed care programs and comply with managed care statutory and regulatory requirements.",
+      "page": 2,
+      "bbox": [
+        72.024,
+        442.074,
+        539.74,
+        593.273
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 62,
+      "type": "paragraph",
+      "text": "Medical Loss Ratio (MLR) Summary Reporting in the MDCT-MCR Federal regulations at 42 CFR §§ 438.74(a) and 457.1203(e) require that States submit annually (with their rate certification required in 42 CFR § 438.7 for Medicaid) a summary description of the MLR report(s) received from the managed care organizations (MCOs), prepaid inpatient health plans (PIHPs), and prepaid ambulatory health plans (PAHPs) under contract with the State. CMS released the Excel template for this reporting as part of the CIB published on July 6, 2022.",
+      "page": 2,
+      "bbox": [
+        72.024,
+        329.614,
+        537.142,
+        425.723
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 64,
+      "type": "paragraph",
+      "text": "CMS is pleased to announce that the MLR Summary Report is now available for States to submit through the MDCT-MCR. States that are ready to submit their MLR Summary Reports through the online portal can begin immediately. MLR Summary Reports required as part of the rate certification submission for rating periods beginning on or after July 1, 2024, must be submitted through the MDCT-MCR.",
+      "page": 2,
+      "bbox": [
+        72.024,
+        246.814,
+        539.35,
+        315.303
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 65,
+      "type": "paragraph",
+      "text": "MDCT-MCR access is limited to State employees authorized by their State leadership. CMS has been in contact with each State’s representative to the Managed Care Technical Advisory Group (MC-TAG) to explain the process to authorize and apply for access. Each State must follow the instructions to gain access to the system.4 While States can still use the Excel template internally to gather the necessary information, States must enter and submit the report through the MDCTMCR by the deadline outlined above.",
+      "page": 2,
+      "bbox": [
+        72.024,
+        150.184,
+        539.116,
+        232.503
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 67,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.024,
+        71.91,
+        502.977,
+        117.754
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 55,
+      "next list id": 83,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.024,
+            94.95,
+            461.457,
+            117.754
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "3 https://www.medicaid.gov/medicaid/managed-care/guidance/medicaid-and-chip-managed-carereporting/index.html",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.024,
+            71.91,
+            502.977,
+            94.838
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "4 Instructions for gaining access to MCDT-MCR are located here: https://www.medicaid.gov/resources-forstates/medicaid-and-chip-program-portal/medicaid-data-collection-tool-mdct-portal/index.html#MCR",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "type": "paragraph",
+      "text": "Managed Care Reporting Reminders CMS would also like to remind States of the submission requirements for the MCPAR and NAAAR.",
+      "page": 3,
+      "bbox": [
+        72.024,
+        678.624,
+        508.006,
+        719.513
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 73,
+      "type": "paragraph",
+      "text": "Managed Care Annual Program Report (MCPAR) Federal regulations at 42 CFR § 438.66(e) require States to submit a MCPAR. Each State must submit to CMS, no later than 180 days after each contract year, a report on each Medicaid managed care program administered by the State. The report is collected through the MDCTMCR. The requirement to submit the annual report was triggered by the CIB published on June 28, 2021, and the deadline for State submission is dependent upon the contract year of each managed care program. The due dates for the next round of reports are listed below and reports are required each year thereafter.",
+      "page": 3,
+      "bbox": [
+        72.024,
+        552.384,
+        533.002,
+        662.273
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 74,
+      "type": "table",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.024,
+        424.15,
+        540.1,
+        538.51
+      ],
+      "pdfua_tag": "Table",
+      "level": "2",
+      "number of rows": 7,
+      "number of columns": 3,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                72.504,
+                510.19,
+                228.047,
+                538.03
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 3,
+                  "bounding box": [
+                    87.504,
+                    510.474,
+                    212.772,
+                    537.563
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Contract Year of the Managed Care Program"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                228.047,
+                510.19,
+                383.95,
+                538.03
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 3,
+                  "bounding box": [
+                    264.53,
+                    510.474,
+                    347.366,
+                    537.563
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Contract Period of Next Report"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                383.95,
+                510.19,
+                539.615,
+                538.03
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 3,
+                  "bounding box": [
+                    418.51,
+                    524.274,
+                    505.084,
+                    537.563
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Next Report Due"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                72.504,
+                495.91,
+                228.047,
+                510.19
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 3,
+                  "bounding box": [
+                    77.664,
+                    496.194,
+                    162.984,
+                    509.483
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "July through June"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                228.047,
+                495.91,
+                383.95,
+                510.19
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "page number": 3,
+                  "bounding box": [
+                    254.33,
+                    496.194,
+                    357.79,
+                    509.483
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "7/1/2022 – 6/30/2023"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                383.95,
+                495.91,
+                539.615,
+                510.19
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 11,
+                  "page number": 3,
+                  "bounding box": [
+                    414.67,
+                    496.194,
+                    508.9,
+                    509.483
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "December 27, 2023"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                72.504,
+                481.63,
+                228.047,
+                495.91
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 12,
+                  "page number": 3,
+                  "bounding box": [
+                    77.664,
+                    481.914,
+                    206.94,
+                    495.203
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "September through August"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                228.047,
+                481.63,
+                383.95,
+                495.91
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 13,
+                  "page number": 3,
+                  "bounding box": [
+                    254.33,
+                    481.914,
+                    357.79,
+                    495.203
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "9/1/2022 – 8/31/2023"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                383.95,
+                481.63,
+                539.615,
+                495.91
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 14,
+                  "page number": 3,
+                  "bounding box": [
+                    417.67,
+                    481.914,
+                    505.9,
+                    495.203
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "February 27, 2024"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                72.504,
+                467.35,
+                228.047,
+                481.63
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 15,
+                  "page number": 3,
+                  "bounding box": [
+                    77.664,
+                    467.634,
+                    210.864,
+                    480.923
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "October through September"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                228.047,
+                467.35,
+                383.95,
+                481.63
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 16,
+                  "page number": 3,
+                  "bounding box": [
+                    251.33,
+                    467.634,
+                    360.79,
+                    480.923
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "10/1/2022 – 9/30/2023"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                383.95,
+                467.35,
+                539.615,
+                481.63
+              ],
+              "row number": 4,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 17,
+                  "page number": 3,
+                  "bounding box": [
+                    423.67,
+                    467.634,
+                    499.9,
+                    480.923
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "March 28, 2024"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                72.504,
+                453.07,
+                228.047,
+                467.35
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 18,
+                  "page number": 3,
+                  "bounding box": [
+                    77.664,
+                    453.354,
+                    207.504,
+                    466.643
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "January through December"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                228.047,
+                453.07,
+                383.95,
+                467.35
+              ],
+              "row number": 5,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 19,
+                  "page number": 3,
+                  "bounding box": [
+                    251.33,
+                    453.354,
+                    360.79,
+                    466.643
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "1/1/2023 – 12/31/2023"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                383.95,
+                453.07,
+                539.615,
+                467.35
+              ],
+              "row number": 5,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 20,
+                  "page number": 3,
+                  "bounding box": [
+                    428.35,
+                    453.354,
+                    495.46,
+                    466.643
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "June 28, 2024"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 6,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                72.504,
+                438.79,
+                228.047,
+                453.07
+              ],
+              "row number": 6,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 21,
+                  "page number": 3,
+                  "bounding box": [
+                    77.664,
+                    439.074,
+                    201.564,
+                    452.363
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "February through January"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                228.047,
+                438.79,
+                383.95,
+                453.07
+              ],
+              "row number": 6,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 22,
+                  "page number": 3,
+                  "bounding box": [
+                    254.33,
+                    439.074,
+                    357.79,
+                    452.363
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "2/1/2023 – 1/31/2024"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                383.95,
+                438.79,
+                539.615,
+                453.07
+              ],
+              "row number": 6,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 23,
+                  "page number": 3,
+                  "bounding box": [
+                    429.31,
+                    439.074,
+                    494.26,
+                    452.363
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "July 29, 2024"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 7,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                72.504,
+                424.63,
+                228.047,
+                438.79
+              ],
+              "row number": 7,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 24,
+                  "page number": 3,
+                  "bounding box": [
+                    77.664,
+                    424.674,
+                    177.48,
+                    437.963
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "April through March"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                228.047,
+                424.63,
+                383.95,
+                438.79
+              ],
+              "row number": 7,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 25,
+                  "page number": 3,
+                  "bounding box": [
+                    254.33,
+                    424.674,
+                    357.79,
+                    437.963
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "4/1/2023 – 3/31/2024"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                383.95,
+                424.63,
+                539.615,
+                438.79
+              ],
+              "row number": 7,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 26,
+                  "page number": 3,
+                  "bounding box": [
+                    413.71,
+                    424.674,
+                    509.98,
+                    437.963
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "September 27, 2024"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "type": "caption",
+      "text": "Network Adequacy and Access Assurances Report (NAAAR) Federal regulations at 42 CFR §§ 438.207(d) and 457.1230(b) require that States must:",
+      "page": 3,
+      "bbox": [
+        72.024,
+        378.834,
+        489.37,
+        407.963
+      ],
+      "linked content id": 74,
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 76,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        90.024,
+        321.934,
+        532.604,
+        378.834
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.024,
+            350.374,
+            532.604,
+            378.834
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Submit an assurance of compliance to CMS that each MCO, PIHP, and PAHP meets the State’s requirement for availability of services; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.024,
+            321.934,
+            528.88,
+            350.394
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Include documentation of an analysis that supports the assurance of the adequacy of the network for each contracted MCO, PIHP, or PAHP related to its provider network.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "type": "paragraph",
+      "text": "The information is required to be submitted:",
+      "page": 3,
+      "bbox": [
+        72.024,
+        292.294,
+        284.592,
+        305.583
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 78,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        90.024,
+        234.454,
+        536.036,
+        292.314
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.024,
+            277.613,
+            474.796,
+            292.314
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• At the time the State enters into a contract with each MCO, PIHP, or PAHP;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.024,
+            262.973,
+            222.62,
+            277.674
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• On an annual basis; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.024,
+            234.454,
+            536.036,
+            263.034
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Any time there is a significant change in the operations that would affect the adequacy of capacity and services of an MCO, PIHP, or PAHP.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "type": "paragraph",
+      "text": "Note: CMS recommends that the report be submitted at the same time a State submits the associated managed care contract to CMS for review and approval, including a new contract, a renewal, or an amendment.",
+      "page": 3,
+      "bbox": [
+        90.024,
+        193.024,
+        536.026,
+        233.943
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 80,
+      "type": "paragraph",
+      "text": "The CIB published on July 6, 2022, announced the release of the Excel template5 for the NAAAR. In the future, this report will be collected through the MDCT-MCR, though this reporting functionality is not yet available. CMS will notify States when the web-based NAAAR form is available. Until that time, States are required to submit the Excel template of the report to MCGDMCOActions@cms.hhs.gov.",
+      "page": 3,
+      "bbox": [
+        72.024,
+        110.344,
+        539.572,
+        179.745
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 83,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.024,
+        71.91,
+        461.457,
+        94.838
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 67,
+      "next list id": 95,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.024,
+            71.91,
+            461.457,
+            94.838
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "5 https://www.medicaid.gov/medicaid/managed-care/guidance/medicaid-and-chip-managed-carereporting/index.html",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "type": "paragraph",
+      "text": "Comprehensive information about all managed care reporting requirements is available on Medicaid.gov.6",
+      "page": 4,
+      "bbox": [
+        72.024,
+        678.624,
+        505.716,
+        705.713
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 88,
+      "type": "heading",
+      "text": "CMS Review of Managed Care Contracts, Rate Certifications, and State Directed Payments",
+      "page": 4,
+      "bbox": [
+        72.024,
+        635.184,
+        489.322,
+        662.273
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 89,
+      "type": "paragraph",
+      "text": "Federal regulations at 42 CFR §§ 438.3, 438.4, and 438.7 require CMS to review and approve States’ Medicaid managed care contracts and rate certifications. Regulations at 42 CFR § 457.1201(a) require CMS to review separate CHIP managed care contracts. In accordance with 42 CFR § 438.6(c), most State directed payments in Medicaid also require prior CMS approval through a preprint form. Medicaid and CHIP capitation rates must be documented in executed MCO, PIHP, and PAHP contracts as required at 42 CFR §§ 438.3(c)(1)(ii) and 457.1201(c), and any changes to the capitation rates must be documented in executed contract amendments. State directed payments must also be documented in executed Medicaid managed care contracts and incorporated into Medicaid rate certifications.",
+      "page": 4,
+      "bbox": [
+        72.024,
+        497.154,
+        535.368,
+        620.873
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 90,
+      "type": "paragraph",
+      "text": "In a CIB published on November 8, 2019,7 CMS outlined process improvements to CMS’ review of managed care contracts and rate certifications and included a tip sheet for a complete contract action submission. CMS has published several pieces of guidance on State directed payments, including SMD# 21-001 on January 8, 2021, which released a revised preprint template.89 On November 23, 2021, CMS published a CIB outlining revisions to the submission process for managed care contracts, rate certifications, and State directed payment preprints.10",
+      "page": 4,
+      "bbox": [
+        72.024,
+        400.674,
+        539.402,
+        483.995
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 91,
+      "type": "paragraph",
+      "text": "CMS continues to experience delays in State submission of complete Medicaid managed care contract actions, rate certifications, and State directed payment preprints; these delays prevent timely CMS review of these actions. Therefore, CMS is publishing this guidance on the components of a complete submission. CMS will not begin formal review of contracts, rate certifications, and State directed payment preprints until we receive a complete submission of the contracts, rate certifications, and State directed payment preprints. Below we outline the process for each of these.",
+      "page": 4,
+      "bbox": [
+        72.024,
+        290.254,
+        539.15,
+        386.343
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 92,
+      "type": "paragraph",
+      "text": "Managed Care Plan Contracts A complete managed care plan11 contract action submission includes many components, including contract actions signed and dated by all parties which include all pages, appendices, and attachments, as well as any documents that are incorporated into the contract by reference,12 and additional required documentation, when applicable, such as rate certifications, MLR",
+      "page": 4,
+      "bbox": [
+        72.024,
+        205.384,
+        534.88,
+        273.903
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 95,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        72.024,
+        71.91,
+        530.385,
+        186.754
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 7,
+      "previous list id": 83,
+      "next list id": 104,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.024,
+            163.946,
+            461.457,
+            186.754
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "6 https://www.medicaid.gov/medicaid/managed-care/guidance/medicaid-and-chip-managed-carereporting/index.html",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.024,
+            152.426,
+            389.016,
+            163.834
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "7 https://www.medicaid.gov/federal-policy-guidance/downloads/cib110819.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.024,
+            140.906,
+            395.74,
+            152.314
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "8 https://www.medicaid.gov/Federal-Policy-Guidance/Downloads/smd21001.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.024,
+            129.386,
+            467.455,
+            140.794
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "9 https://www.medicaid.gov/sites/default/files/2022-12/sdp-4386c-preprint-template-12192022.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.024,
+            117.866,
+            392.256,
+            129.274
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "10 https://www.medicaid.gov/federal-policy-guidance/downloads/cib112321.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.024,
+            106.346,
+            470.986,
+            117.754
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "11 The term “managed care plan” refers to MCOs, PIHPs, PAHPs and PCCM entities when utilized.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.024,
+            71.91,
+            530.385,
+            106.354
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "12 States may choose to utilize additional documentation outside of managed care plan contracts to apply standards and provide guidance on what the contract requires; however, any new requirements or those that make changes to payment, or the work performed under the contract should be included in the managed care plan contract.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "type": "paragraph",
+      "text": "Summary Reports, etc. See Appendix 1 for details on the components of a complete managed care plan contract submission. This appendix has been updated from the addendum included in the CIB published on November 8, 2019, to provide additional clarity to States.",
+      "page": 5,
+      "bbox": [
+        72.024,
+        678.624,
+        530.75,
+        719.513
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 98,
+      "type": "paragraph",
+      "text": "Historically, CMS has begun its review of managed care plan contracts once it is received, even in cases where components of the managed care plan contract were missing or other key documents such as rate certifications were absent. This approach has led to inefficiencies in our review process and resulted in increasingly long review times. For example, in some cases, CMS has asked States questions regarding an incomplete contract submission that were then subsequently answered in missing contractual documentation; these questions could have been avoided if the States submitted all relevant documentation concurrently. We are concerned about the unnecessary administrative burden that this causes for both States and CMS. We are also concerned that these inefficiencies appear to be growing. In 2020, CMS waited an average of 79 days between receiving States’ initial submissions and complete contract packages. By 2023, that number had increased substantially to 232 days.",
+      "page": 5,
+      "bbox": [
+        72.024,
+        514.194,
+        537.012,
+        665.513
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 99,
+      "type": "paragraph",
+      "text": "We believe it is vital for States to submit complete managed care plan contracts in a timely and efficient manner to CMS for our review and approval of these contracts as required in 42 CFR §§ 438.3 and 457.1201(a), and consistent with authority in section 1902(a)(4) of the Social Security Act to establish methods for proper and efficient operation in Medicaid and section 2101(a) of the Act for establishing efficient and effective health assistance in CHIP. Therefore, CMS is now outlining the minimum documentation standards that must be met within a managed care plan contract submission before CMS will begin review. CMS is implementing this new requirement in two phases, to allow States time to make internal operational changes, if necessary, to comply with these documentation standards. Phase 1 will begin for any managed care plan contract effective on or after July 1, 2024, and Phase 2 will begin for managed care contracts effective on or after July 1, 2025. See Appendix 2 for further details on this approach. With the recent reorganization in CMCS to create the Managed Care Group, the current mailbox that States are expected to submit managed care contracts to has changed. States should submit all managed care plan contracts to CMCS at: MCGDMCOActions@cms.hhs.gov. Additionally, States should continue to submit all State contract actions with Medicaid managed care plans, including associated rate certifications, to the MMCratesetting@cms.hhs.gov mailbox to ensure timely review of Medicaid managed care rate development. Medicaid Rate Certifications If a contract submission is for a risk-based managed care plan contract and includes a rate certification, the rate certification must meet certain documentation standards to be considered complete before CMS will begin review of the rate certification. The rate certification must be signed by an actuary meeting the qualifications in 42 CFR § 438.2 and developed in accordance with the rate development standards and documentation expectations outlined in the Medicaid Managed Care Rate Development Guide.13 As noted in this guide, the rate certification must include both the letter or attestation from the actuary that specifically certifies that the capitation rates or rate ranges are actuarially sound and meets applicable Federal requirements, and all supporting documentation that relates to the letter or attestation, including the actuarial report,",
+      "page": 5,
+      "bbox": [
+        72.024,
+        98.104,
+        539.596,
+        499.883
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 104,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        72.024,
+        71.91,
+        483.862,
+        83.318
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 95,
+      "next list id": 116,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.024,
+            71.91,
+            483.862,
+            83.318
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "13 https://www.medicaid.gov/medicaid/managed-care/guidance/rate-review-and-rate-guides/index.html",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "type": "paragraph",
+      "text": "other reports, letters, memorandums, other communications, and other workbooks or data.",
+      "page": 6,
+      "bbox": [
+        72.024,
+        706.224,
+        504.94,
+        719.513
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 108,
+      "type": "paragraph",
+      "text": "Medicaid State Directed Payments For those State directed payments that require written prior approval, CMS must receive a complete preprint before CMS will begin review. A complete State directed payment preprint submission requires a State directed payments preprint form14 as well as the preprint addendum tables15 in an Excel workbook, as necessary. State directed payments granted prior written approval on or after February 1, 2023, pursuant to 42 CFR § 438.6(c), are published on Medicaid.gov.16 As such, all preprint submissions must comply with Section 508 of the Rehabilitation Act (Section 508) and the preprint has been made compliant to enable timely posting.",
+      "page": 6,
+      "bbox": [
+        72.024,
+        566.184,
+        530.182,
+        689.873
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 110,
+      "type": "paragraph",
+      "text": "The preprint must be completed in full, and all information must be provided only in the fillable sections of the preprint and the addendum tables. No additions or markings, including comments, are permitted in order to maintain Section 508 compliance. When possible, the State should use the addendum tables, rather than provide separate supporting documentation. The preprint, addendum tables, and any other supporting documents must be submitted as separate files, without merging or reformatting.",
+      "page": 6,
+      "bbox": [
+        72.024,
+        469.674,
+        534.868,
+        551.843
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 111,
+      "type": "paragraph",
+      "text": "For those State directed payments that require written prior approval, CMS strongly recommends that States submit preprints to CMS at least 90 calendar days before the start of the applicable rating period. To request technical assistance or submit a State directed payment preprint for review, States should use the following mailbox: StateDirectedPayment@cms.hhs.gov.",
+      "page": 6,
+      "bbox": [
+        72.024,
+        400.674,
+        538.772,
+        455.363
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 113,
+      "type": "paragraph",
+      "text": "Additionally, for each State directed payment, the risk-based managed care plan contracts must include a description of providers entitled to the payment, how it is authorized, how the State is directing the plans to pay the providers, and any reporting requirements the managed care plans must meet to show they have met those requirements. Requirements for each payment should be sufficiently detailed in the contracts to enable the plans to consistently operationalize each payment arrangement in alignment with CMS approval of the State directed payment preprint(s).",
+      "page": 6,
+      "bbox": [
+        72.024,
+        304.054,
+        537.976,
+        386.343
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 114,
+      "type": "paragraph",
+      "text": "Technical Assistance Toolkits for States17 In the CIB published June 28, 2021, CMS committed to developing a series of technical assistance toolkits to assist States in complying with various managed care standards and regulations and to help improve State monitoring and oversight of their managed care programs. Today, CMS is releasing several new toolkits, described below.",
+      "page": 6,
+      "bbox": [
+        72.024,
+        219.214,
+        534.518,
+        288.135
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 116,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        72.024,
+        71.91,
+        529.817,
+        163.834
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 4,
+      "previous list id": 104,
+      "next list id": 127,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.024,
+            152.426,
+            470.695,
+            163.834
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "14 https://www.medicaid.gov/sites/default/files/2022-12/sdp-4386c-preprint-template-12192022.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.024,
+            129.386,
+            529.817,
+            152.314
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "15 The preprint addendum is an Excel document, entitled “Section 438.6(c) Preprint Addendum Tables” which can be downloaded from here.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.024,
+            106.346,
+            523.137,
+            129.274
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "16 https://www.medicaid.gov/medicaid/managed-care/guidance/state-directed-payments/approved-state-directedpayment-preprints",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.024,
+            71.91,
+            524.988,
+            106.354
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "17 Most toolkits can be found at the CMS Medicaid and CHIP Managed Care Monitoring and Oversight Initiative webpage: https://www.medicaid.gov/medicaid/managed-care/guidance/medicaid-and-chip-managed-caremonitoring-and-oversight-initiative/index.html",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "type": "paragraph",
+      "text": "Medicaid Managed Care Plan Transitions Today, CMS is releasing a toolkit entitled, “Medicaid Managed Care Plan Transitions: A Toolkit for States on Promoting Continuity of Care When Plans Enter, Leave, or Merge or are Acquired.” As the MCOs, PIHPs, and PAHPs operating in States’ Medicaid managed care programs change, States and plans must ensure there are no disruptions in enrollees’ access to care. States can mitigate the risk of disruption through planning, implementation, and monitoring of plan transitions, as well as developing associated managed care contractual requirements. This toolkit provides steps that States can take during each phase of a transition to support successful movement of enrollees from one plan to another, clear communications with enrollees about the impact of a transition and their rights and options, and facilitation of continuity of care with established and new providers. The toolkit is available on Medicaid.gov.18",
+      "page": 7,
+      "bbox": [
+        72.024,
+        554.424,
+        537.566,
+        719.513
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 122,
+      "type": "paragraph",
+      "text": "Tribal Protections in Medicaid and CHIP Managed Care Today, CMS is releasing a toolkit entitled, “Tribal Protections in Medicaid and CHIP Managed Care Oversight.” To assist states in complying with the statutory and regulatory Indian managed care protections, CMS met with States, Tribes, Indian health care providers (IHCPs), and managed care plans to identify and resolve implementation and compliance issues on a State-byState basis. To address implementation of the Indian managed care protections from a national perspective, the National Indian Health Board (NIHB) and CMS convened a Tribal Medicaid Managed Care Virtual Roundtable in May 2021. The Roundtable panelists included Tribal health directors, State Medicaid staff, and managed care plan staff who gathered to discuss strategies and identify recommended practices and resources that could be used to aid States and managed care plans in implementing the statutory and regulatory Indian Medicaid managed care protections. In July 2022, NIHB produced a Roundtable Report that memorialized the recommended practices and strategies for addressing Medicaid and CHIP managed care issues in Indian Country.19 This toolkit builds upon the Roundtable Report by providing more detail on these recommendations. The toolkit provides an overview of the Indian health delivery system, statutory and regulatory protections, and recommended implementation practices. The toolkit is available on Medicaid.gov.20",
+      "page": 7,
+      "bbox": [
+        72.024,
+        304.054,
+        537.56,
+        538.043
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 124,
+      "type": "paragraph",
+      "text": "Validating Medicaid Managed Care Encounter Data In August 2019, CMS published a toolkit, entitled “Validating Medicaid Managed Care Encounter Data,” that provides practical information States can use to validate and improve the Medicaid encounter data they receive from their managed care plans. The toolkit describes activities that all States should perform to ensure high quality data, and includes examples of current State practices, checklists to assist State staff who conduct validation, and resources that provide helpful tips and tools. We have updated this toolkit to incorporate guidance about the periodic audit process for encounter data, as required at 42 CFR § 438.602(e). This toolkit provides techniques to help states ensure robust audits of their encounter data validation processes to assess the accuracy, truthfulness, and completeness of their encounter data and the sufficiency of their validation processes. The toolkit is available on Medicaid.gov.21",
+      "page": 7,
+      "bbox": [
+        72.024,
+        136.384,
+        532.668,
+        287.703
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 127,
+      "type": "list",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        72.024,
+        71.91,
+        511.223,
+        117.754
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 4,
+      "previous list id": 116,
+      "next list id": 137,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.024,
+            106.346,
+            401.752,
+            117.754
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "18 https://www.medicaid.gov/sites/default/files/2023-10/mmcp-transtons-tolkit.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.024,
+            94.95,
+            495.695,
+            106.354
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "19 https://www.nihb.org/docs/phrc-uploads/08152022/medicaid-managed-care-report_final_08102022.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.024,
+            83.43,
+            511.223,
+            94.838
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "20 https://www.medicaid.gov/sites/default/files/2023-10/trbl-protcns-medcd-chip-mngd-care-ovrsght-tolkt.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.024,
+            71.91,
+            410.032,
+            83.318
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "21 https://www.medicaid.gov/sites/default/files/2023-10/mmce-data-valdtn-tolkit.pdf",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "type": "paragraph",
+      "text": "Program Integrity On November 1, 2023, CMS released four program integrity toolkits to provide States and managed care plans with guidance on optimizing program accountability and transparency. The topics for these toolkits were identified as the most pressing challenges for States based on 42 CFR 438 Subpart H (adopted in CHIP via cross-reference at 42 CFR § 457.1285) regulatory requirements, State technical assistance requests raised in the Fraud, Waste, and Abuse Technical Advisory Group, and State educational requests in Medicaid Integrity Institute (MII) trainings.22 These program integrity toolkits provide information and examples regarding oversight practices that States should consider to ensure that effective program integrity measures are in place. The program integrity toolkits are described below.",
+      "page": 8,
+      "bbox": [
+        72.024,
+        566.184,
+        533.948,
+        703.673
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 132,
+      "type": "paragraph",
+      "text": "Compliance Program Requirements The Compliance Program Requirements toolkit discusses the compliance program requirements that States must follow when entering into contracts with managed care plans. Specifically, CMS regulations at 42 CFR § 438.608(a)(1) require that States, through contracts with managed care plans, must require managed care plans to implement and maintain arrangements or procedures designed to detect and prevent fraud, waste, and abuse. These arrangements or procedures must include a compliance program that meets several minimum elements. The toolkit is available on Medicaid.gov.23",
+      "page": 8,
+      "bbox": [
+        72.024,
+        440.034,
+        533.488,
+        549.923
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 133,
+      "type": "paragraph",
+      "text": "Prompt Referrals of Potential Fraud, Waste, or Abuse The Prompt Referrals of Potential Fraud, Waste, or Abuse toolkit outlines the requirements of managed care plans to promptly report and establish clear timelines for referrals of potential fraud, waste, or abuse to the State Medicaid Program Integrity (PI) Unit or Medicaid Fraud Control Unit (MFCU), as required in 42 CFR § 438.608(a)(7). When referring potential fraud, waste, or abuse, States have the discretion to stipulate the ways managed care plans can report potential fraud. The toolkit is available on Medicaid.gov.24",
+      "page": 8,
+      "bbox": [
+        72.024,
+        327.574,
+        526.462,
+        423.683
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 134,
+      "type": "paragraph",
+      "text": "Treatment of Overpayments and Recoveries The Treatment of Overpayments and Recoveries toolkit discusses how recoveries of network provider overpayments may be treated under requirements found in 42 CFR §§ 438.608(d) and (a)(2). These regulations provide States with flexibility on how to handle recoveries made by managed care plans to create incentives for managed care plans to proactively oversee network provider billing practices and identify fraud, waste, and abuse. The toolkit is available on Medicaid.gov. 25",
+      "page": 8,
+      "bbox": [
+        72.024,
+        215.254,
+        528.046,
+        311.343
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 135,
+      "type": "paragraph",
+      "text": "Payment Suspensions Based on Credible Allegations of Fraud This Payment Suspensions Based on Credible Allegations of Fraud toolkit discusses managed care-related payment suspensions and the procedures in place to suspend payment when there is",
+      "page": 8,
+      "bbox": [
+        72.024,
+        157.984,
+        532.644,
+        198.873
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 137,
+      "type": "list",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        72.024,
+        96.87,
+        422.8,
+        143.914
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 4,
+      "previous list id": 127,
+      "next list id": 144,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            72.024,
+            132.506,
+            422.8,
+            143.914
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "22 Learn more about MII trainings at: https://www.cms.gov/medicaid-integrity-institute.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            72.024,
+            120.986,
+            352.861,
+            132.394
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "23 https://www.cms.gov/files/document/managed-care-compliance.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            72.024,
+            109.466,
+            360.658,
+            120.874
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "24 https://www.cms.gov/files/document/managed-care-fraud-referral.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            72.024,
+            96.87,
+            403.762,
+            108.2
+          ],
+          "font": "Calibri",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "25 https://www.cms.gov/files/document/managed-care-overpayment-recoveries.pdf",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "type": "paragraph",
+      "text": "a credible allegation of fraud, consistent with requirements found in 42 CFR § 438.608(a)(8). States have an important oversight responsibility when implementing payment suspensions for network providers, and CMS encourages States and managed care plans to collaborate throughout this process. The toolkit is available on Medicaid.gov.26",
+      "page": 9,
+      "bbox": [
+        72.024,
+        664.824,
+        526.628,
+        719.513
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 141,
+      "type": "paragraph",
+      "text": "Closing CMS is committed to strengthening the monitoring and oversight of Medicaid and CHIP managed care programs and looks forward to continuing to collaborate with States on the implementation of these tools. CMS anticipates issuing additional tools in the future to improve monitoring and oversight activities in Medicaid and CHIP managed care. If you have any questions or need additional information, please contact ManagedCareTA@cms.hhs.gov.",
+      "page": 9,
+      "bbox": [
+        72.024,
+        566.184,
+        534.268,
+        648.473
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 144,
+      "type": "list",
+      "text": "",
+      "page": 9,
+      "bbox": [
+        72.024,
+        71.91,
+        392.365,
+        83.318
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 137,
+      "next list id": 153,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            72.024,
+            71.91,
+            392.365,
+            83.318
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "26 https://www.cms.gov/files/document/managed-care-payment-suspensions.pdf",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 147,
+      "type": "heading",
+      "text": "Appendix 1: Components of a Complete Managed Care Plan Contract Submission",
+      "page": 10,
+      "bbox": [
+        72.024,
+        706.224,
+        493.486,
+        719.513
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 148,
+      "type": "paragraph",
+      "text": "Before CMS can approve Medicaid managed care plan contracts in accordance with 42 CFR § 438.3(a) and finalize our review of CHIP managed care contracts in accordance with § 457.1201(a), all contract submission packages must include:",
+      "page": 10,
+      "bbox": [
+        72.024,
+        651.024,
+        524.964,
+        691.913
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 149,
+      "type": "list",
+      "text": "",
+      "page": 10,
+      "bbox": [
+        90.024,
+        568.224,
+        520.982,
+        636.713
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            90.024,
+            595.824,
+            520.982,
+            636.713
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "1. Contract action(s) signed and dated by all parties which include all pages, appendices, and attachments, as well as any documents that are incorporated into the contract by reference, and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            90.024,
+            568.224,
+            458.708,
+            581.513
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "2. The following additional documentation, as described in the chart below.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 150,
+      "type": "table",
+      "text": "",
+      "page": 10,
+      "bbox": [
+        67.224,
+        290.33,
+        549.34,
+        555.58
+      ],
+      "pdfua_tag": "Table",
+      "level": "3",
+      "number of rows": 5,
+      "number of columns": 3,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 10,
+              "bounding box": [
+                67.704,
+                527.23,
+                274.607,
+                555.097
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 10,
+                  "bounding box": [
+                    72.864,
+                    541.314,
+                    212.508,
+                    554.603
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "When the Contract Action:"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 10,
+              "bounding box": [
+                274.607,
+                527.23,
+                418.63,
+                555.097
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 10,
+                  "bounding box": [
+                    279.89,
+                    527.514,
+                    409.49,
+                    554.603
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Additional Documentation Required"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 10,
+              "bounding box": [
+                418.63,
+                527.23,
+                548.855,
+                555.097
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 7,
+                  "page number": 10,
+                  "bounding box": [
+                    423.91,
+                    541.314,
+                    535.39,
+                    554.603
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Regulatory Reference"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 10,
+              "bounding box": [
+                67.704,
+                485.23,
+                274.607,
+                527.23
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 10,
+                  "bounding box": [
+                    72.864,
+                    499.314,
+                    230.396,
+                    526.403
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Implements or amends Medicaid capitation rates27"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 10,
+              "bounding box": [
+                274.607,
+                485.23,
+                418.63,
+                527.23
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 10,
+                  "bounding box": [
+                    279.89,
+                    485.514,
+                    408.506,
+                    526.403
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Rate certification and all supporting documentation, when required28"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 10,
+              "bounding box": [
+                418.63,
+                485.23,
+                548.855,
+                527.23
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "page number": 10,
+                  "bounding box": [
+                    423.91,
+                    513.114,
+                    511.516,
+                    526.403
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Medicaid: § 438.7"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 10,
+              "bounding box": [
+                67.704,
+                457.152,
+                274.607,
+                485.23
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 12,
+                  "page number": 10,
+                  "bounding box": [
+                    72.864,
+                    457.434,
+                    239.988,
+                    484.523
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Implements capitation rates for the state’s annual rating period"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 10,
+              "bounding box": [
+                274.607,
+                457.152,
+                418.63,
+                485.23
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 13,
+                  "page number": 10,
+                  "bounding box": [
+                    279.89,
+                    471.234,
+                    404.05,
+                    485.555
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "MLR Summary Reports29"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 10,
+              "bounding box": [
+                418.63,
+                457.152,
+                548.855,
+                485.23
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 14,
+                  "page number": 10,
+                  "bounding box": [
+                    423.91,
+                    457.434,
+                    530.776,
+                    484.523
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Medicaid: § 438.74(a) CHIP: § 457.1203(e)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 10,
+              "bounding box": [
+                67.704,
+                373.85,
+                274.607,
+                457.152
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 17,
+                  "page number": 10,
+                  "bounding box": [
+                    72.864,
+                    374.134,
+                    265.62,
+                    456.443
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Provides any services to MCO enrollees using a delivery system other than the MCO and there is (1) a change in benefits provided by the MCO, PIHP, PAHP, or FFS is occurring; or (2) the State is contracting with a new MCO(s)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 10,
+              "bounding box": [
+                274.607,
+                373.85,
+                418.63,
+                457.152
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 18,
+                  "page number": 10,
+                  "bounding box": [
+                    279.89,
+                    415.554,
+                    398.098,
+                    456.443
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Parity analysis in mental health and substance use disorder (SUD) benefits"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 10,
+              "bounding box": [
+                418.63,
+                373.85,
+                548.855,
+                457.152
+              ],
+              "row number": 4,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 19,
+                  "page number": 10,
+                  "bounding box": [
+                    423.91,
+                    401.754,
+                    541.138,
+                    456.443
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Medicaid: §§ 438.3(n)(2) and 438.920 CHIP: §§ 457.496(f) and 457.1201(l)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 10,
+              "bounding box": [
+                67.704,
+                290.81,
+                274.607,
+                373.85
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 22,
+                  "page number": 10,
+                  "bounding box": [
+                    72.864,
+                    290.854,
+                    248.412,
+                    373.143
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Implements in Medicaid (1) a new managed care program; (2) a new managed care plan not previously contracted with the State; or (3) the provision of covered benefits to new eligibility groups."
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 10,
+              "bounding box": [
+                274.607,
+                290.81,
+                418.63,
+                373.85
+              ],
+              "row number": 5,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 23,
+                  "page number": 10,
+                  "bounding box": [
+                    279.89,
+                    359.854,
+                    398.402,
+                    373.143
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Readiness review results"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 10,
+              "bounding box": [
+                418.63,
+                290.81,
+                548.855,
+                373.85
+              ],
+              "row number": 5,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 24,
+                  "page number": 10,
+                  "bounding box": [
+                    423.91,
+                    346.054,
+                    502.858,
+                    373.143
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Medicaid: § 438.66(d)(2)(iii)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 151,
+      "type": "caption",
+      "text": "Additionally, CMS recommends that the NAAAR be submitted when a State submits the associated managed care plan contract to CMS. See the section entitled, Required Managed Care Reporting, for further details.",
+      "page": 10,
+      "bbox": [
+        72.024,
+        235.174,
+        539.818,
+        276.063
+      ],
+      "linked content id": 150,
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 153,
+      "type": "list",
+      "text": "",
+      "page": 10,
+      "bbox": [
+        72.024,
+        83.43,
+        532.253,
+        198.274
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "previous list id": 144,
+      "next list id": 162,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            72.024,
+            152.426,
+            532.253,
+            198.274
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "27 The only exception is when States are permitted to either use the rate range option under 42 CFR §§ 438.4(c)(1) or use the de minimis rate adjustment under 438.7(c)(3), but States are not permitted to use both mechanisms in combination. Note that CMS’ documentation expectations for these State flexibilities are outlined in Section I.1 of the Medicaid Managed Care Rate Development Guide.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            72.024,
+            129.386,
+            516.824,
+            152.314
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "28 Rate development standards and CMS’s documentation expectations for rate certifications are outlined in the Medicaid Managed Care Rate Development Guide.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            72.024,
+            83.43,
+            532.043,
+            129.274
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "29 As outlined in the section entitled, Medical Loss Ratio (MLR) Summary Reporting in the MDCT-MCR, States will be expected to submit these reports within MDCT-MCR by the outlined deadline. As such, a State should confirm that it completed this respective submission in MDCT-MCR when a State submits the associated managed care plan contract action via email to the respective mailboxes outlined above.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 155,
+      "type": "heading",
+      "text": "Appendix 2: CMS Process for Reviewing Managed Care Plan Contracts",
+      "page": 11,
+      "bbox": [
+        72.024,
+        706.224,
+        440.338,
+        719.513
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 156,
+      "type": "paragraph",
+      "text": "As outlined in the chart below, CMS will not begin review of managed care plan contracts submitted by States until minimum documentation standards are met as outlined in the below chart. These changes to CMS’ review process will occur in two phases to allow States time to make internal operational changes. CMS strongly encourages States to submit contract actions consistent with all applicable documentation standards before the effective date of the managed care plan contract to facilitate timely and efficient review by CMS.",
+      "page": 11,
+      "bbox": [
+        72.024,
+        609.624,
+        532.126,
+        691.913
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 157,
+      "type": "caption",
+      "text": "Minimum Documentation Standards Necessary for CMS to Begin Review of Managed Care Plan Contracts",
+      "page": 11,
+      "bbox": [
+        72.024,
+        568.552,
+        525.912,
+        593.378
+      ],
+      "linked content id": 160,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 11.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 160,
+      "type": "table",
+      "text": "",
+      "page": 11,
+      "bbox": [
+        67.224,
+        180.5,
+        549.34,
+        554.74
+      ],
+      "pdfua_tag": "Table",
+      "level": "3",
+      "number of rows": 2,
+      "number of columns": 2,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 11,
+              "bounding box": [
+                67.704,
+                526.27,
+                288.047,
+                554.257
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 11,
+                  "bounding box": [
+                    75.024,
+                    526.554,
+                    280.262,
+                    553.643
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Phase 1: Contract actions with an effective date on or after 7/1/2024"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 11,
+              "bounding box": [
+                288.047,
+                526.27,
+                548.86,
+                554.257
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 11,
+                  "bounding box": [
+                    296.81,
+                    526.554,
+                    540.022,
+                    553.643
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Phase 2: Contract actions with an effective date on or after 7/1/2025"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 11,
+              "bounding box": [
+                67.704,
+                180.98,
+                288.047,
+                526.27
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "list",
+                  "pdfua_tag": "L",
+                  "id": 7,
+                  "level": "1",
+                  "page number": 11,
+                  "bounding box": [
+                    72.864,
+                    415.674,
+                    269.028,
+                    525.563
+                  ],
+                  "numbering style": "arabic numbers",
+                  "number of list items": 3,
+                  "list items": [
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 11,
+                      "bounding box": [
+                        72.864,
+                        470.874,
+                        265.364,
+                        525.563
+                      ],
+                      "font": "TimesNewRomanPSMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "1. Base contract(s) or contract amendment(s) (during Phase 1 these can be unsigned, but should include final language);",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 11,
+                      "bounding box": [
+                        72.864,
+                        429.474,
+                        269.028,
+                        470.363
+                      ],
+                      "font": "TimesNewRomanPSMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "2. All appendices, attachments and any documents incorporated by reference into the contract; and",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 11,
+                      "bounding box": [
+                        72.864,
+                        415.674,
+                        239.4,
+                        428.963
+                      ],
+                      "font": "TimesNewRomanPSMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "3. Rate certification, if applicable",
+                      "kids": []
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 11,
+                  "bounding box": [
+                    72.864,
+                    277.654,
+                    281.618,
+                    387.543
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "CMS also recommends that States submit a complete contract inclusive of prior amendments highlighting all current changes. This additional documentation will likely result in fewer CMS questions and any submission that includes this detail will be prioritized for more expeditious review."
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 11,
+              "bounding box": [
+                288.047,
+                180.98,
+                548.86,
+                526.27
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "list",
+                  "pdfua_tag": "L",
+                  "id": 9,
+                  "level": "1",
+                  "page number": 11,
+                  "bounding box": [
+                    293.45,
+                    291.454,
+                    538.31,
+                    525.563
+                  ],
+                  "numbering style": "arabic numbers",
+                  "number of list items": 7,
+                  "list items": [
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 11,
+                      "bounding box": [
+                        293.45,
+                        498.474,
+                        535.036,
+                        525.563
+                      ],
+                      "font": "TimesNewRomanPSMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "1. Executed base contract(s) or contract amendment(s), signed and dated by all parties;",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 11,
+                      "bounding box": [
+                        293.45,
+                        457.074,
+                        529.108,
+                        497.963
+                      ],
+                      "font": "TimesNewRomanPSMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "2. All appendices, attachments, and any documents incorporated by reference into the contract;",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 11,
+                      "bounding box": [
+                        293.45,
+                        415.674,
+                        459.986,
+                        456.563
+                      ],
+                      "font": "TimesNewRomanPSMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "3. Rate certification, if applicable And, when applicable:",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 11,
+                      "bounding box": [
+                        293.45,
+                        401.874,
+                        426.046,
+                        415.163
+                      ],
+                      "font": "TimesNewRomanPSMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "4. MLR Summary Report;",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 11,
+                      "bounding box": [
+                        293.45,
+                        374.254,
+                        509.27,
+                        401.363
+                      ],
+                      "font": "TimesNewRomanPSMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "5. Parity analysis in mental health and SUD benefits;",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 11,
+                      "bounding box": [
+                        293.45,
+                        360.454,
+                        453.67,
+                        373.743
+                      ],
+                      "font": "TimesNewRomanPSMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "6. Readiness review results; and",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 11,
+                      "bounding box": [
+                        293.45,
+                        291.454,
+                        538.31,
+                        359.943
+                      ],
+                      "font": "TimesNewRomanPSMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "7. Submission of associated Medicaid/CHIP authority (e.g., State plan amendment, waiver under sections 1915(b) or 1915(c) of the Social Security Act, State directed payment preprint) for applicable contractual requirements.30",
+                      "kids": []
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "page number": 11,
+                  "bounding box": [
+                    293.45,
+                    181.144,
+                    528.218,
+                    277.143
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "CMS also recommends that States submit a complete contract inclusive of prior amendments highlighting all current changes. This additional documentation will likely result in fewer CMS questions and any submission that includes this detail will be prioritized for more expeditious review."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 162,
+      "type": "list",
+      "text": "",
+      "page": 11,
+      "bbox": [
+        72.024,
+        71.91,
+        536.987,
+        140.794
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 153,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 11,
+          "bounding box": [
+            72.024,
+            71.91,
+            536.987,
+            140.794
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "30 As a reminder for States, CMS will not approve managed care plan contracts until all necessary Medicaid authority is approved that is associated with the contractual requirements. For example, if a contract action includes a programmatic change to require a managed care plan to deliver a new Medicaid benefit to Medicaid managed care enrollees, the associated Medicaid State plan or waiver authority must be approved before CMS can consider the managed care plan contract action for approval. As such, we believe that these necessary Medicaid authorities should at least be submitted to CMS before CMS will begin review of the associated managed care plan contracts.",
+          "kids": []
+        }
+      ]
+    }
+  ]
+}

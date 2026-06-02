@@ -1,0 +1,595 @@
+{
+  "id": "57046",
+  "elements": [
+    {
+      "id": 11,
+      "type": "caption",
+      "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        713.991,
+        287.229,
+        757.2
+      ],
+      "linked content id": 12,
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 13,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        404.2,
+        705.5,
+        535.0,
+        757.7
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib011317_images/imageFile1.png"
+    },
+    {
+      "id": 12,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        74.5,
+        689.65,
+        537.5,
+        697.7
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib011317_images/imageFile2.png"
+    },
+    {
+      "id": 14,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin DATE: January 13, 2017 FROM: Vikki Wachino, Director",
+      "page": 1,
+      "bbox": [
+        72.0,
+        611.064,
+        263.556,
+        674.904
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "Center for Medicaid and CHIP Services Tim Engelhardt, Director Medicare-Medicaid Coordination Office",
+      "page": 1,
+      "bbox": [
+        144.0,
+        556.116,
+        338.568,
+        613.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "SUBJECT: Strategies to Support Dual Eligible Beneficiaries’ Access to Durable Medical",
+      "page": 1,
+      "bbox": [
+        72.0,
+        528.264,
+        515.496,
+        544.872
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "Equipment, Prosthetics, Orthotics, and Supplies",
+      "page": 1,
+      "bbox": [
+        144.0,
+        514.716,
+        373.668,
+        530.88
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "The purpose of this Informational Bulletin is to provide examples of effective strategies for states to better support timely access to durable medical equipment, prosthetics, orthotics, and supplies (DMEPOS) for beneficiaries dually eligible for Medicaid and Medicare (“Medicare-Medicaid enrollees” or “dual eligible beneficiaries”). Both Medicare and Medicaid cover DMEPOS, which can be essential to Medicare-Medicaid enrollees’ mobility, health status, independence in the community, and overall quality of life. However, the programs’ different eligibility, coverage, and supplier rules can impact access to medically appropriate DMEPOS and repairs of existing equipment for the population enrolled in both benefits. This Informational Bulletin describes strategies to promote timely access to needed DMEPOS while fulfilling states’ obligations to ensure Medicaid is payer of last resort.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        352.956,
+        539.868,
+        493.32
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 19,
+      "type": "heading",
+      "text": "Background",
+      "page": 1,
+      "bbox": [
+        72.0,
+        330.624,
+        135.432,
+        347.232
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "According to stakeholders,1 a common barrier to DMEPOS access stems from conflicting approval processes among Medicare and Medicaid that can leave suppliers uncertain about whether and how either program will cover items. Because suppliers lack assurance regarding how Medicare or Medicaid will cover DMEPOS at the point of sale2 – and dual eligible beneficiaries (the majority of whom have incomes under 100 percent of the federal poverty level) generally cannot afford to pay out-of-pocket up front – suppliers may refuse to provide needed DMEPOS.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        220.716,
+        539.676,
+        320.122
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "Medicare is the primary payer for DMEPOS and other medical benefits covered by both programs, but limits DME to use in the home. Medicare generally only processes claims after the",
+      "page": 1,
+      "bbox": [
+        72.0,
+        179.316,
+        538.848,
+        209.28
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 23,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.0,
+        71.462,
+        536.094,
+        153.878
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "next list id": 38,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            94.382,
+            536.094,
+            153.878
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1 See 2016 responses to Request for Comment on Access to DME (https://www.regulations.gov/docket?D=CMS2016-0107) and 2011 comments submitted in response to Federal Register Request for Comment on Opportunities for Alignment under Medicaid and Medicare (http://www.regulations.gov/docket?dct=FR%25252BPR%25252BN%25252BO%25252BSR%25252BPS&rpp=25 &po=0&D=CMS-2011-0080)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            71.462,
+            529.029,
+            96.398
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2 See 2013 CMCS Informational Bulletin: https://www.medicaid.gov/federal-policy-guidance/downloads/CIB-0802-2013.pdf",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "equipment is delivered. Many of the Medicare requirements related to DMEPOS, including the definition and scope of the benefits, are mandated by federal statute.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        691.716,
+        528.528,
+        721.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "Medicaid typically covers Medicare cost-sharing amounts and may cover DMEPOS that Medicare does not, including certain specialized equipment that promotes independent living outside the home. Section 1902(a)(25) of the Social Security Act (the Act) requires each state, under its State Medicaid Plan, to take all reasonable measures to ensure that other payers pay to the limit of their legal liability before any Medicaid payment is available. Therefore, Medicaid pays secondary to most other legally liable payers, including Medicare.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        595.116,
+        530.88,
+        680.28
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "The strategies below address ways states can address the barriers described above while still ensuring they meeting obligations to be payer of last resort.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        553.716,
+        514.896,
+        583.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 30,
+      "type": "heading",
+      "text": "Offer Medicaid Prior Authorization of DMEPOS for Dual Eligible Beneficiaries",
+      "page": 2,
+      "bbox": [
+        72.0,
+        525.624,
+        481.068,
+        542.232
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "CMS encourages states to offer a process for suppliers to request prior authorization of more costly DMEPOS for dual eligible beneficiaries. Many states have already instituted Medicaid prior authorization processes, but often exclude dual eligible beneficiaries, or require a Medicare denial first before Medicaid prior authorization can be requested. As noted above, suppliers may be unwilling to deliver an item if the provider is uncertain whether the beneficiary meets Medicare coverage criteria. One strategy used by some states is to prior authorize an item but still require a supplier to submit the claim to Medicare first and obtain a denial before submitting to Medicaid for payment. This provides suppliers with confidence of Medicaid payment if the Medicare claim is denied and promotes more timely delivery of needed DMEPOS.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        392.796,
+        537.24,
+        519.36
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "Ensure DMEPOS Claims for Dual Eligible Beneficiaries are Assessed against Medicaid’s Broader Criteria",
+      "page": 2,
+      "bbox": [
+        72.0,
+        356.784,
+        526.068,
+        387.192
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 33,
+      "type": "paragraph",
+      "text": "On February 2, 2016, CMS issued updated regulations at 42 CFR §440.70 codifying longstanding policy that Medicaid must cover appropriate medical supplies, equipment and appliances suitable for use in any setting in which normal life activities take place, other than inpatient settings. In other words, coverage cannot be limited to the home setting, as long as the other coverage requirements are met. The regulation3 was effective July 1, 2016 but will take effect in certain states up to two years later, depending on state legislative cycles.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        266.436,
+        530.808,
+        351.6
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "The regulation means that Medicaid may not use Medicare coverage as a complete proxy for Medicaid coverage of medical supplies, equipment and appliances for dual eligible beneficiaries. As noted above, Medicaid coverage of medical supplies, equipment and appliances is broader than Medicare’s, so it is critical that states assess claims for medical supplies, equipment, and appliances for dual eligible beneficiaries against these broader criteria.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        189.516,
+        537.36,
+        260.88
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 35,
+      "type": "heading",
+      "text": "Medicare Prior Authorizations",
+      "page": 2,
+      "bbox": [
+        72.0,
+        167.184,
+        230.628,
+        183.792
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 36,
+      "type": "paragraph",
+      "text": "If a supplier requests Medicare prior authorization, a non-affirmed prior authorization decision is sufficient for meeting states’ obligation to pursue other coverage before considering Medicaid coverage.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        118.236,
+        537.588,
+        162.0
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 38,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.0,
+        71.462,
+        524.358,
+        96.398
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 23,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            71.462,
+            524.358,
+            96.398
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "3 See regulation: https://www.federalregister.gov/documents/2016/02/02/2016-01585/medicaid-program-face-toface-requirements-for-home-health-services-policy-changes-and",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "The scope of the Medicare prior authorization program for DMEPOS has been limited to date. On September 1, 2012, CMS began the Prior Authorization of Power Mobility Devices (PMDs) Demonstration. The demonstration is currently active in 19 states and will continue through August 31, 2018. The DMEPOS codes for which prior authorization applies may be found here: https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/MedicareFFS-Compliance-Programs/Medical-Review/PADemo.html.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        636.276,
+        533.136,
+        721.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "More recently, CMS issued a new regulation that establishes a prior authorization process for certain DMEPOS items subject to unnecessary utilization. See 42 CFR § 414.234. This regulation became effective on February 29, 2016. In the federal register published on December 19, 2016, CMS announced the selection of two items of durable medical equipment to be subject to required prior authorization in Illinois, Missouri, New York, and West Virginia beginning on March 19, 2017:",
+      "page": 3,
+      "bbox": [
+        72.0,
+        545.316,
+        537.394,
+        630.48
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 53,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        90.0,
+        473.076,
+        539.856,
+        534.72
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            503.676,
+            539.856,
+            534.72
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• K0856: Power wheelchair, group 3 std., single power option, sling/solid seat/back, patient weight capacity up to and including 300 pounds",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            473.076,
+            515.52,
+            504.12
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• K0861: Power wheelchair, group 3 std., multiple power option, sling/solid seat/back, patient weight capacity up to and including 300 pounds",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "type": "paragraph",
+      "text": "CMS also announced its intent to expand the prior authorization process for codes K0856 and K0861 nationwide in July 2017. Further information on these codes can be found here: https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/MedicareFFS-Compliance-Programs/Prior-Authorization-Initiatives/Prior-Authorization-Process-forCertain-Durable-Medical-Equipment-Prosthetic-Orthotics-Supplies-Items.html. Please refer to this same link for any future updates.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        360.876,
+        526.2,
+        451.44
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.020004577934741974, 0.38800641894340515, 0.7570000886917114]"
+    },
+    {
+      "id": 59,
+      "type": "paragraph",
+      "text": "States should be careful to only require a Medicare non-affirmed prior authorization decision for the specific items for which Medicare offers prior authorization. For example, in the Power Mobility Device demonstration, prior authorization is not offered for Group 4 wheelchairs, as they are excluded from Medicare coverage itself by Local Coverage Determination L33789.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        296.676,
+        535.596,
+        354.24
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.2, 0.2, 0.2]"
+    },
+    {
+      "id": 60,
+      "type": "heading",
+      "text": "Applying These Strategies to Medicaid Managed Care Organizations (MCOs)",
+      "page": 3,
+      "bbox": [
+        72.0,
+        274.344,
+        470.075,
+        290.952
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.2, 0.2, 0.2]"
+    },
+    {
+      "id": 61,
+      "type": "paragraph",
+      "text": "States should consider incorporating these requirements and strategies into their contracts with Medicaid MCOs, Prepaid Inpatient Health Plans (PIHPs), and Prepaid Ambulatory Health Plans (PAHPs) when contracting with them to deliver Medicaid DMEPOS to dual eligible beneficiaries.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        211.596,
+        534.228,
+        269.16
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.2, 0.2, 0.2]"
+    },
+    {
+      "id": 62,
+      "type": "paragraph",
+      "text": "For more information please contact Kristen Zycherman (Kristen.Zycherman@cms.hhs.gov) in the Medicare-Medicaid Coordination Office or Cathy Sturgill (Cathy.Sturgill@cms.hhs.gov) in the Center for Medicaid and CHIP Services.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        147.984,
+        510.168,
+        205.992
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.2, 0.2, 0.2]"
+    }
+  ]
+}

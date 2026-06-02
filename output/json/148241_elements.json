@@ -1,0 +1,1472 @@
+{
+  "id": "148241",
+  "elements": [
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        675.223,
+        283.955,
+        719.67
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 38,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        410.5,
+        665.05,
+        551.57,
+        719.25
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib052423_images/imageFile1.png"
+    },
+    {
+      "id": 25,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        72.0,
+        624.683,
+        244.334,
+        640.231
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "DATE: May 24, 2023 FROM: Daniel Tsai, Deputy Administrator and Director",
+      "page": 1,
+      "bbox": [
+        72.0,
+        560.204,
+        374.436,
+        601.093
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "Center for Medicaid and CHIP Services",
+      "page": 1,
+      "bbox": [
+        144.0,
+        546.404,
+        335.508,
+        559.693
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "SUBJECT: Medicaid Enterprise Systems Compliance and Reapproval Process for State",
+      "page": 1,
+      "bbox": [
+        72.0,
+        518.804,
+        500.928,
+        532.093
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "Systems with Operational Costs Claimed at the 75 Percent Federal Match Rate Introduction",
+      "page": 1,
+      "bbox": [
+        72.0,
+        477.404,
+        514.848,
+        518.293
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "This CMCS Informational Bulletin (CIB) provides guidance specific to state compliance with regulatory requirements for Medicaid Enterprise System (MES) modules and solutions for which states are claiming a 75 percent Federal match rate for ongoing operational costs, pursuant to section 1903(a)(3)(B) of the Social Security Act (the Act) and 42 CFR § 433.116. Regulations at 42 CFR § 433.119 note CMS may periodically review and reapprove each operational system to validate all federal requirements continue to be met, and thereby requalify the MES module for the 75 percent Federal match rate for system operations.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        367.124,
+        538.2,
+        463.213
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "This informational bulletin outlines CMS’s reapproval process for MES modules, state development of corrective action plans for systems CMS determines non-compliant, penalties for ongoing system non-compliance, and state submission of a reapproval request following resolution of outstanding MES issues.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        298.124,
+        539.196,
+        352.813
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 32,
+      "type": "heading",
+      "text": "Background",
+      "page": 1,
+      "bbox": [
+        72.0,
+        270.524,
+        132.36,
+        283.813
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 33,
+      "type": "paragraph",
+      "text": "In accordance with section 1903(a)(3)(B) of the Act and 42 CFR § 433.116, Federal matching funds are available at a rate of 75 percent for state expenditures for operation of an MES module or component approved by CMS.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        215.324,
+        535.488,
+        256.213
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "States obtain CMS approval for an MES module following the streamlined modular certification process described in State Medicaid Director Letter (SMDL) #22-0011 and the supporting Streamlined Modular Certification (SMC) for MES Guidance (Certification Guidance) document,2 which provides a detailed description of the certification process and the regulatory citations for all certification requirements. The SMC process for MES is structured around the three elements:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        118.724,
+        535.201,
+        201.013
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 36,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.0,
+        72.006,
+        467.34,
+        94.934
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "next list id": 44,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            83.526,
+            388.629,
+            94.934
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "1 https://www.medicaid.gov/federal-policy-guidance/downloads/smd22001.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            72.006,
+            467.34,
+            83.414
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "2 https://www.medicaid.gov/medicaid/data-and-systems/downloads/smc-certification-guidance.pdf",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.0,
+        331.124,
+        538.8,
+        706.264
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            622.604,
+            538.8,
+            706.264
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Conditions for Enhanced Funding – As a condition of receiving the enhanced federal matching rate for state expenditures on MES operations, states must ensure the system complies with federal Medicaid conditions for enhanced funding for design, development, and installation (DDI) as provided in 42 CFR § 433.112(b)(1) through (22), and the system remains compliant with federal Medicaid conditions for the enhanced federal matching rate specific to operations as provided in 42 CFR § 433.116.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            538.964,
+            533.386,
+            608.824
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Outcomes – Outcomes describe the measurable improvements to a state’s Medicaid program resulting from the delivery of a new module or enhancement to an existing module. Outcomes should support Medicaid program priorities, be directly enabled by the state’s IT project, and be clearly stated in the Advance Planning Document (APD) as required under 45 CFR part 95, subpart F.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            331.124,
+            531.6,
+            525.184
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Metrics – Metrics provide evidence confirming whether the intended outcomes are achieved through the delivery of a new module or enhancement to an existing module. States must submit operational reports to CMS containing metrics in support of a state’s annual Operational Advanced Planning Document (OAPD) request for an MES module or solution.3 CMS may determine states must report some metrics more frequently.4,5 In accordance with 42 CFR §§ 433.112(b)(15) and 433.116(b), (c), and (i), states must be capable of producing data, reports, and performance information from and about their MES modules to facilitate evaluation, continuous improvement in business operations, and transparency and accountability, as a condition for receiving enhanced federal matching for MES expenditures. Reporting metrics enhances transparency and accountability of IT solutions, helping ensure the MES and its modules are meeting statutory and regulatory requirements, as well as the state’s program goals. State reporting also gives states and CMS early and ongoing insight into program evaluation and opportunities for continuous improvement.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "Evidence from metrics the state collects and reports are continually evaluated by CMS to determine whether the system is achieving the identified outcomes. To ascertain the continued success and compliance of MES solutions, CMS will coordinate with states to use existing data sources and reporting systems, such as Transformed Medicaid Statistical Information System (T-",
+      "page": 2,
+      "bbox": [
+        72.0,
+        262.124,
+        537.876,
+        316.813
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 44,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        71.993,
+        84.594,
+        539.31,
+        234.014
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "previous list id": 36,
+      "next list id": 52,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            71.993,
+            176.63,
+            539.31,
+            234.014
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "3 Per 42 CFR § 433.116(i), Federal financial participation (FFP) is available at 75 percent of state expenditures for operation of an MES module if the system meets conditions required at 42 CFR § 433.112(b)(10) through (b)(16), including production of transaction data, reports, and performance information that would contribute to program evaluation, continuous improvement in business operations, and transparency and accountability pursuant to 42 CFR § 433.112(b)(15), and as further described in SMDL # 22-001 and the associated Certification Guidance document.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            130.674,
+            536.033,
+            176.534
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "4 In accordance with 45 CFR § 95.615, the state must allow the Department of Health and Human Services (DHHS) access to the system in all of its aspects, including operational records at such intervals as are deemed necessary by the Department to determine whether the conditions for approval are being met and to determine the efficiency, economy and effectiveness of the system.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            84.594,
+            525.16,
+            130.574
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "5 For example, CMS could require a state to submit monthly or quarterly metrics to demonstrate compliance with timely claims processing requirements at 42 CFR § 447.45, or timely eligibility determinations per 42 CFR § 435.911, if other evidence calls into question the state’s ability to perform these key Medicaid program administrative functions within the time limits specified by regulation.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "MSIS) and Medicaid and Children’s Health Insurance Program (CHIP) Performance Indicators,6 to avoid redundancy and minimize administrative burden whenever possible.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        692.444,
+        536.7,
+        720.565
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 47,
+      "type": "heading",
+      "text": "CMS Periodic Review and Reapproval of State Systems",
+      "page": 3,
+      "bbox": [
+        72.0,
+        664.844,
+        339.346,
+        678.133
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 48,
+      "type": "paragraph",
+      "text": "Per regulations at 42 CFR § 433.119, CMS periodically reviews and reapproves each system initially approved under 42 CFR § 433.114 for 75 percent Federal financial participation (FFP) in state expenditures for the system’s ongoing operations. CMS may review a state’s entire MES, focus on a particular module or solution, or examine other specific, discrete components of a system. However, at a minimum, CMS reviews under 42 CFR § 433.119 will look to validate the system is operating in alignment with all pertinent federal requirements, and may give particular attention to regulatory reapproval conditions for which the system or module demonstrated weakness in previous reviews. Furthermore, CMS may prioritize for reapproval review those MES modules that state operational reporting and metrics indicate may not be meeting applicable federal and state requirements, including the conditions for enhanced federal matching rates and continuous achievement of outcomes. In general, the reapproval process will be consistent with the Streamlined Modular Certification (SMC) process outlined in SMDL # 22001.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        471.644,
+        539.76,
+        650.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 49,
+      "type": "heading",
+      "text": "Operational Reporting and Metrics as Evidence of System Success",
+      "page": 3,
+      "bbox": [
+        72.0,
+        444.044,
+        399.948,
+        457.333
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "To effectively demonstrate ongoing, successful system operations, states must submit operational reports to CMS4 containing metric data3, verification of compliance with the conditions for enhanced federal matching rates required under 42 CFR §§ 433.112 and 433.116 (i.e., the conditions for enhanced funding, per SMC guidance), and other evidence MES modules meet all applicable requirements for the state’s claimed federal matching funds, in accordance with regulations at 45 CFR § 95.615 allowing CMS access to a state’s Medicaid system in all aspects, including operations records, and 42 CFR § 433.116(i), which incorporates the reporting condition (42 CFR § 433.112(b)(15)) an MES module must meet for the state to claim 75 percent FFP for associated operational expenditures. The operational reporting requirement is further described in SMDL # 22-001 and the Certification Guidance document. State operational reporting enables monitoring of system performance and functionality, and provides ongoing demonstration of continuous achievement of required outcomes. States must meet all other federal reporting requirements, such as T-MSIS7 and Performance Indicator8 data, and must",
+      "page": 3,
+      "bbox": [
+        72.0,
+        250.844,
+        539.856,
+        429.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 52,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        84.591,
+        533.979,
+        234.014
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "previous list id": 44,
+      "next list id": 61,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            199.686,
+            513.714,
+            234.014
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "6 See the CMCS Informational Bulletin dated January 24, 2013, for information on Performance Indicators for Medicaid and CHIP Business Functions, available at: https://www.medicaid.gov/Federal-PolicyGuidance/downloads/CIB-01-24-13.pdf.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            142.19,
+            533.979,
+            199.574
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "7 Section 4735 of the Balanced Budget Act of 1997 amended section 1903(r) of the Social Security Act to include a statutory requirement for states to submit claims data, enrollee encounter data, and supporting information. Section 6504 of the Affordable Care Act strengthened this provision by requiring states to include data elements the Secretary of DHHS determines necessary for program integrity, program oversight, and administration. CMS has operationalized these statutory state reporting requirements as the T-MSIS initiative.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            84.591,
+            531.913,
+            142.094
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "8 CMS noted in two final rules that it would collect business process performance indicators for all Medicaid and CHIP programs in association with the development of new information technology systems: “Federal Funding for Medicaid Eligibility Determination and Enrollment Activities” (75 FR 21950) and “Eligibility Changes under the Affordable Care Act of 2010” (77 FR 17144). Final rule requirements specific to state production of performance indicator data are found in regulation at 42 CFR § 433.112(b)(15) and 42 CFR § 435.912(c)(2)(iii).",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "type": "paragraph",
+      "text": "continuously meet T-MSIS data quality standards9 outlined by CMS for reporting of this data. States should submit operational reports in support of the annual OAPD submission required by regulation at 45 CFR § 95.610. However, CMS may require more frequent reporting for key operational metrics,3,4 such as those measuring state compliance with regulatory requirements specific to timely eligibility determinations or claims payment, wherein early detection for noncompliance is critical.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        623.444,
+        532.32,
+        720.565
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 55,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        72.0,
+        513.044,
+        531.457,
+        609.133
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "english letters",
+      "number of list items": 1,
+      "next list id": 66,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            513.044,
+            531.457,
+            609.133
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "As state operational reports provide recurring insight into system performance, they will inform CMS’s selection and prioritization of MES modules for reapproval review. In conjunction with other evidence (e.g., Independent Verification and Validation [IV&V] contractor reports) and state-reported data (including T-MSIS), operational reporting facilitates CMS’s monitoring of state MES compliance with the conditions for enhanced federal matching rates, metrics corresponding to the agreed-upon outcomes listed in the APD for the MES module, and other requirements.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "type": "paragraph",
+      "text": "CMS will not approve state OAPDs requesting 75 percent FFP for system operational expenditures if the state does not submit the required operational reporting, metric data, and/or other evidence demonstrating successful system performance,10 ongoing attainment of outcomes,11 and compliance with federal and state requirements.12",
+      "page": 4,
+      "bbox": [
+        72.0,
+        444.044,
+        526.236,
+        498.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 57,
+      "type": "paragraph",
+      "text": "For previously certified systems, those operating as a system of record, and/or those for which the state is claiming enhanced federal matching rates for DDI or operations, the state should work with their CMS State Officer to plan and coordinate submissions of operational reports with their next annual OAPDs.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        375.044,
+        524.4,
+        429.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 58,
+      "type": "heading",
+      "text": "Corrective Action Plan Requirements for System Issues Identified in Operational Reporting and/or a Reapproval Review",
+      "page": 4,
+      "bbox": [
+        72.0,
+        333.644,
+        524.88,
+        360.733
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 59,
+      "type": "paragraph",
+      "text": "Following a reapproval review per 42 CFR § 433.119, if CMS determines a state’s MES module",
+      "page": 4,
+      "bbox": [
+        72.0,
+        306.044,
+        535.608,
+        319.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 61,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        71.996,
+        84.594,
+        533.827,
+        268.574
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 4,
+      "previous list id": 52,
+      "next list id": 69,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            257.166,
+            389.11,
+            268.574
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "9 https://www.medicaid.gov/federal-policy-guidance/downloads/cib031819.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            176.623,
+            533.827,
+            257.054
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "10 Per 42 CFR § 433.116(c), FFP is available at 75 percent of state expenditures for operation of an MES module if the system meets conditions required under 42 CFR § 433.112(b)(1) through (b)(22), including supporting accurate and timely processing and adjudications/eligibility determinations and effective communications with providers, beneficiaries, and the public per 42 CFR § 433.112(b)(14). and supporting seamless coordination and integration with the Marketplace, the Federal Data Services Hub, and allowing interoperability with health information exchanges, public health agencies, human services programs, and community organizations providing outreach and enrollment assistance as applicable, pursuant to 42 CFR § 433.112(b)(16).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            71.996,
+            130.674,
+            532.03,
+            176.534
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "11 Per 42 CFR § 433.116(c), FFP is available at 75 percent of state expenditures for operation of an MES module if the system meets conditions required under 42 CFR § 433.112(b)(1) through (b)(22), including that the system is likely to provide more efficient, economical, and effective administration of the State plan pursuant to 42 CFR § 433.112(b)(1).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            71.996,
+            84.594,
+            532.031,
+            130.574
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "12 Per 42 CFR § 433.116(c), FFP is available at 75 percent of state expenditures for operation of an MES module if the system meets conditions required under 42 CFR § 433.112(b)(1) through (b)(22), including production of transaction data, reports, and performance information that would contribute to program evaluation, continuous improvement in business operations, and transparency and accountability pursuant to 42 CFR § 433.112(b)(15).",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "type": "paragraph",
+      "text": "or solution is no longer compliant with the conditions of enhanced matching,13 CMS will issue a letter requiring the state to submit a corrective action plan within 30 days of the date of the letter. The state’s corrective action plan must identify the issue(s) preventing the system from attaining compliance with applicable federal requirements, as well as the state’s plan and proposed timeline for meeting the conditions of reapproval. The state will coordinate with their CMS State Officer as necessary during development of the corrective action plan and timeline for remediation of the MES module. Upon finalizing the corrective action plan, the state will submit it to the Director of the Division of State Systems (DSS) as an APD-Update via the correct CMS APD mailbox.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        595.844,
+        538.079,
+        720.565
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 64,
+      "type": "paragraph",
+      "text": "If needed, the state can request 90 percent FFP for system modifications and enhancements via the APD process to bring the MES module into alignment with the conditions for enhanced matching for system operations, and to facilitate achievement of outcomes. The state should provide their CMS State Officer with ongoing monthly status updates on the work to resolve outstanding issues with the system, allowing the State Officer to monitor project progress against the corrective action plan schedule. The state’s progress on implementing the corrective action plan should be tracked in monthly project status reports submitted to the State Officer.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        485.444,
+        538.416,
+        581.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 65,
+      "type": "heading",
+      "text": "Reduction in FFP for Ongoing Operations of a Non-Compliant System",
+      "page": 5,
+      "bbox": [
+        72.0,
+        457.844,
+        423.816,
+        471.133
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 66,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        72.0,
+        347.444,
+        537.48,
+        443.533
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "english letters",
+      "number of list items": 1,
+      "previous list id": 55,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            347.444,
+            537.48,
+            443.533
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "At the end of the agreed-upon corrective action plan schedule (e.g., six months), if the state’s MES module has still not attained compliance with the conditions for enhanced federal matching as noted in the state’s corrective action plan, CMS will determine the state’s corrective actions did not enable the system to meet the conditions for reapproval in 42 CFR § 433.119,14 and will issue a letter reducing FFP from 75 percent to 50 percent for expenditures related to the operations of non-compliant functionality or system components, pursuant to 42 CFR § 433.120. The compliance letter will include:",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        90.0,
+        181.844,
+        526.668,
+        333.133
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.0,
+            264.644,
+            526.668,
+            333.133
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "1) CMS's decision to reduce FFP for system operations from 75 percent to 50 percent of expenditures, beginning with the first day of the first calendar quarter after CMS issues the written notice to the state.15 The FFP reduction will be effectuated through an adjustment to the module’s Medicaid Detailed Budget Table (MDBT), which will be included as an attachment to the compliance letter.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.0,
+            250.844,
+            403.08,
+            264.133
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "2) The findings of fact upon which the determination was made.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.0,
+            209.444,
+            513.575,
+            250.333
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "3) A statement that state claims in excess of the reduced FFP rate will lead to a deferral action and/or a disallowance action, and that any such disallowance action will be appealable to the HHS Departmental Appeals Board.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.0,
+            181.844,
+            502.512,
+            208.933
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "4) A description of the process by which the state can request reapproval of the MES module once the documented issues have been resolved.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        71.996,
+        72.002,
+        539.234,
+        152.414
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "previous list id": 61,
+      "next list id": 79,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            71.996,
+            117.958,
+            539.234,
+            152.414
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "13 A state must ensure its MES module complies with all of the conditions for enhanced funding as provided in 42 CFR § 433.112(b)(1) through (b)(22), and that the system remains compliant with federal Medicaid requirements for enhanced operations matching once it is in operation per 42 CFR § 433.116.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            95.046,
+            533.114,
+            117.854
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "14 42 CFR § 433.119 Conditions for reapproval; notice of decision – available at https://www.ecfr.gov/current/title42/chapter-IV/subchapter-C/part-433/subpart-C.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            71.996,
+            72.002,
+            532.35,
+            94.934
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "15 Per 42 CFR § 433.120(b), CMS may reduce FFP from 75 to 50 percent for expenditures related to the operations of non-compliant functionality or system components.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "type": "heading",
+      "text": "Returning to Compliance and Requesting Reapproval",
+      "page": 6,
+      "bbox": [
+        72.0,
+        706.244,
+        336.936,
+        719.533
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 72,
+      "type": "paragraph",
+      "text": "Upon correcting the system deficiencies identified in CMS’s compliance letter, the state can initiate a reapproval request. To do so, the state must submit a reapproval request letter to CMS, including:",
+      "page": 6,
+      "bbox": [
+        72.0,
+        649.964,
+        532.8,
+        690.853
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 73,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        90.0,
+        539.564,
+        504.72,
+        635.653
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            90.0,
+            608.564,
+            499.188,
+            635.653
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "1) The date the state remediated outstanding issues and the system once again meets the conditions for reapproval;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            90.0,
+            553.364,
+            504.72,
+            608.053
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "2) An operational report and any other applicable data demonstrating system compliance with the reapproval conditions for enhanced federal matching required under 42 CFR §§ 433.119, as well as metrics and related evidence demonstrating achievement of outcomes;16,17 and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            90.0,
+            539.564,
+            343.44,
+            552.853
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "3) A proposed timeframe for the reapproval review.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "type": "paragraph",
+      "text": "The state’s reapproval request letter, metrics, and underlying data and explanatory or contextual information should be sent to the CMS State Officer and to MES@cms.hhs.gov. The state and CMS State Officer will agree upon a schedule for the review. The reapproval review will focus on metrics and other evidence (such as a system demonstration) establishing the MES module meets the conditions for reapproval.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        456.764,
+        532.414,
+        525.253
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 76,
+      "type": "paragraph",
+      "text": "Following the review in which CMS determines the state has resolved previously identified issues and the MES module now meets the conditions for reapproval, CMS will issue a letter confirming the system now complies with the conditions for enhanced federal matching. Pursuant to regulation at 42 CFR § 433.122(a), the CMS approval letter will verify the state is eligible for 75 percent FFP in expenditures for system operations beginning with the calendar quarter following CMS’ review determination that the MES module again meets the conditions of reapproval. The state can then submit an OAPD to request the 75 percent federal match for operations of the MES module retroactively from that quarter forward.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        332.564,
+        529.308,
+        442.453
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 77,
+      "type": "paragraph",
+      "text": "Per 42 CFR § 433.122(b), CMS may retroactively waive a reduction of FFP in expenditures for system operations if CMS determines that the waiver could improve the administration of the State Medicaid plan. However, CMS cannot waive this reduction for any quarter before the fourth quarter immediately preceding the quarter in which CMS issues the determination (as part of the review process) stating that the system is reapproved.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        249.764,
+        536.856,
+        318.253
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 79,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        71.986,
+        84.598,
+        530.958,
+        165.014
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 69,
+      "next list id": 85,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            71.996,
+            119.154,
+            530.958,
+            165.014
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "16 In accordance with 45 CFR § 95.615, the state must allow the Department of Health and Human Services access to the system in all of its aspects, including operational records at such intervals as are deemed necessary by the Department to determine whether the conditions for approval are being met and to determine the efficiency, economy and effectiveness of the system.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            71.986,
+            84.598,
+            528.067,
+            119.054
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "17 Evidence demonstrating achievement of outcomes can include testing results and/or demonstrations of system functionality verifying that the previously-identified system issues have been resolved and the MES module again meets federal requirements.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "type": "text block",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        65.16,
+        305.76,
+        546.84,
+        719.88
+      ],
+      "kids": [
+        {
+          "type": "heading",
+          "pdfua_tag": "H2",
+          "id": 1,
+          "level": "Subtitle",
+          "page number": 7,
+          "bounding box": [
+            175.8,
+            703.724,
+            436.368,
+            717.013
+          ],
+          "heading level": 2,
+          "font": "TimesNewRomanPS-BoldItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Applying the Compliance Process: T-MSIS Example"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 4,
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            550.844,
+            531.48,
+            689.365
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "On August 10, 2018, CMS issued State Health Official (SHO) Letter # 18-008,18 outlining TMSIS data reporting requirements for state Medicaid and CHIP programs. Per the SHO Letter, ongoing access to enhanced federal matching for MES operational expenditures is contingent upon the state’s continued ability to meet T-MSIS requirements of complete, accurate, and timely data reporting. As addressed in the CMCS Informational Bulletin (CIB) dated March 18, 201919 and subsequent T-MSIS guidance, states are required to maintain monthly production submissions of T-MSIS data files and continue to resolve T-MSIS data issues. To support this work, in each APD approval letter responding to a state’s request for enhanced FFP for system development or operations, CMS provides a T-MSIS data submission currency report and data quality assessment for the state, based upon the most recent T-MSIS reporting period."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 16,
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            440.444,
+            537.239,
+            536.533
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "However, if CMS determines a state’s MES module is no longer compliant with T-MSIS reporting or data quality requirements per the conditions for enhanced funding at 42 CFR §§ 433.112(b)(15) and 433.116(b), (c), and (i), CMS can require the state to submit a corrective action plan within 30 days of the date of the corresponding APD approval letter.20 In line with the previously-described compliance process, the state must then submit a corrective action plan identifying the issue(s) preventing the system from meeting T-MSIS reporting or data quality requirements, as well as the state’s plan and timeline for correcting the identified T-MSIS issues."
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 25,
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            316.244,
+            535.68,
+            426.133
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "At the end of the agreed-upon corrective action plan schedule, if the state still has not resolved the system defects preventing the MES module from meeting T-MSIS reporting and data quality requirements, then CMS will follow the process detailed above and issue a written notice to the state reducing FFP for system operations from 75 percent to 50 percent of expenditures, beginning with the first day of the first calendar quarter after CMS issues the letter establishing the FFP reduction. As previously noted, once the state has remedied the outstanding T-MSIS reporting and/or data quality issues, it can initiate a reapproval request for FFP at the 75 percent rate for system operations."
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "type": "heading",
+      "text": "If states have questions about this informational bulletin or need technical assistance regarding MES reporting related to system operational expenditure federal matching, please contact Edward L. Dolly, Director of the Division of State Systems at Edward.Dolly@cms.hhs.gov.",
+      "page": 7,
+      "bbox": [
+        72.0,
+        248.444,
+        526.68,
+        291.493
+      ],
+      "pdfua_tag": "H3",
+      "level": "Subtitle",
+      "heading level": 3,
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 85,
+      "type": "list",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        72.0,
+        71.998,
+        533.821,
+        129.374
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "previous list id": 79,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            117.966,
+            389.109,
+            129.374
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "18 https://www.medicaid.gov/federal-policy-guidance/downloads/sho18008.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            106.446,
+            392.35,
+            117.854
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "19 https://www.medicaid.gov/federal-policy-guidance/downloads/cib031819.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            71.998,
+            533.821,
+            106.454
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "20 CMS is not initiating FFP reductions due to state T-MSIS data quality issues for up to 14 months from the month states begin their redetermination process per SHO Letter # 23-002, which is available at https://www.medicaid.gov/federal-policy-guidance/downloads/sho23002.pdf",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "type": "heading",
+      "text": "MES Compliance and Reapproval Process – Frequently Asked Questions",
+      "page": 8,
+      "bbox": [
+        72.0,
+        692.444,
+        440.268,
+        705.733
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 89,
+      "type": "list",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        72.0,
+        623.444,
+        531.468,
+        678.133
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            72.0,
+            623.444,
+            531.468,
+            678.133
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Q1: If CMS determines after the reapproval review the system no longer meets the conditions for reapproval, CMS will reduce FFP for related expenditures for system operations. What does CMS mean by related operational expenditures? Is there a predefined list, or is this determined on a case-by-case basis?",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 16,
+              "level": "3",
+              "page number": 8,
+              "bounding box": [
+                72.0,
+                430.244,
+                539.796,
+                609.133
+              ],
+              "numbering style": "arabic numbers",
+              "number of list items": 2,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 8,
+                  "bounding box": [
+                    72.0,
+                    568.244,
+                    512.016,
+                    609.133
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "A1: CMS will assess on a case-by-case basis the extent to which the state's system is noncompliant and will target reduction of FFP for specific system operation costs, which might include one or more module(s).",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 15,
+                      "page number": 8,
+                      "bounding box": [
+                        72.0,
+                        526.844,
+                        539.352,
+                        553.933
+                      ],
+                      "font": "TimesNewRomanPSMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "Q2: States are prioritizing funds and resources to ensure successful unwinding efforts. Will CMS extend any flexibility on enforcement of compliance during the unwinding period?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 8,
+                  "bounding box": [
+                    72.0,
+                    430.244,
+                    539.796,
+                    512.533
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "A2: CMS understands that states must devote significant resources to the “unwinding” effort from the public health emergency for COVID-19 and generally expects to adopt a flexible enforcement policy for up to 14 months from the month states begin their COVID-19 unwindingrelated redetermination process. In general, we would not expect to prioritize reductions in the federal matching rate for MES operational expenditures during this time of increased strain on state administrative resources.",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

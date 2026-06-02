@@ -1,0 +1,6737 @@
+{
+  "id": "168461",
+  "elements": [
+    {
+      "id": 140,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        668.061,
+        261.508,
+        719.992
+      ],
+      "pdfua_tag": "P",
+      "font": "SegoeUIHistoric",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 154,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        398.8,
+        665.2,
+        540.0,
+        719.45
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile1.png"
+    },
+    {
+      "id": 141,
+      "type": "paragraph",
+      "text": "CMCS Informational Bulletin DATE: August 19, 2024 FROM: Daniel Tsai, Deputy Administrator and Director",
+      "page": 1,
+      "bbox": [
+        72.0,
+        569.204,
+        372.877,
+        636.973
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 142,
+      "type": "paragraph",
+      "text": "Center for Medicaid and CHIP Services",
+      "page": 1,
+      "bbox": [
+        144.0,
+        555.404,
+        335.206,
+        568.693
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 145,
+      "type": "heading",
+      "text": "SUBJECT: Ensuring Continuity of Coverage for Individuals Receiving Home and Community-Based Services (HCBS)",
+      "page": 1,
+      "bbox": [
+        72.0,
+        514.004,
+        492.444,
+        541.093
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 17,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 146,
+      "type": "paragraph",
+      "text": "The purpose of this CMCS Informational Bulletin (CIB) is to highlight federal renewal requirements and available flexibilities to promote continuity of coverage for individuals eligible for Home and Community-Based Services (HCBS) through Medicaid. HCBS is a cornerstone of long-term services and supports (LTSS) in the Medicaid program, enabling certain Medicaid enrollees to live and receive care and services in their home or the community rather than an institution and in such a way that promotes individual choice, control, and access to services. The loss of HCBS can pose a risk to beneficiaries’ health or result in institutionalization. In 2021, 86% of people who used Medicaid LTSS were exclusively served in home and community-based settings through 250 HCBS programs across 50 states.1 States have an ongoing obligation to conduct periodic renewals of eligibility in Medicaid consistent with federal regulations at 42 CFR § 435.9162 and to facilitate continued access to HCBS for those who remain eligible.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        348.404,
+        539.811,
+        499.693
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 148,
+      "type": "paragraph",
+      "text": "The Social Security Act (the Act) authorizes state Medicaid agencies to provide HCBS to Medicaid beneficiaries through a number of pathways. These include waivers under section 1915(c), state plan amendments under sections 1915(i) and (k), and demonstrations authorized under section 1115(a) of the Act. This CIB outlines relevant federal Medicaid renewal requirements for individuals receiving HCBS through any of these authorities and highlights an",
+      "page": 1,
+      "bbox": [
+        72.0,
+        265.604,
+        530.64,
+        334.093
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 150,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.0,
+        83.498,
+        538.953,
+        232.874
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "next list id": 160,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            187.013,
+            525.119,
+            232.874
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "1 Wysocki, Andrea, Caitlin Murray, Aparna Kachalia, Alexandra Carpenter, and Cara Stepanczuk. “Trends in the Use of and Spending for Home and Community-Based Services as a Share of Total LTSS Use and Spending in Medicaid, 2019–2021.” Mathematica, July 24, 2024. https://www.medicaid.gov/medicaid/long-term-servicessupports/reports-evaluations/index.html",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            83.498,
+            538.953,
+            186.914
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "2 “Medicaid Program; Streamlining the Medicaid, Children’s Health Insurance Program, and Basic Health Program Application, Eligibility Determination, and Renewal Processes” final rule (89 FR 22836) available at: https://www.federalregister.gov/d/2024-06566 makes changes to federal renewal requirements, including aligning renewal requirements for individuals eligible based Modified Adjusted Gross Income (MAGI) and non-MAGI methodologies. The final rule is effective June 3, 2024, at which time requirements related to renewals and redeterminations based on changes in circumstances described at 42 CFR § 435.916 are redesignated within 42 CFR §§ 435.916 and at 435.919. States have up to 36 months from the effective date of the final rule to implement certain provisions related to renewal requirements. For additional information on the implementation timeline of this final rule, see 89 FR 22836.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 156,
+      "type": "paragraph",
+      "text": "array of available strategies and approaches that states may implement to facilitate continued enrollment of eligible individuals with access to HCBS.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        692.384,
+        517.859,
+        719.473
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 157,
+      "type": "paragraph",
+      "text": "Federal Medicaid Renewal Requirements CMS has been working closely with states and other stakeholders to ensure that renewals of Medicaid eligibility are conducted in accordance with regulations at 42 CFR § 435.916. CMS has also worked with states to implement policies and strategies that minimize state and beneficiary burden and promote continuity of coverage for eligible individuals. An individual receiving HCBS may be eligible for Medicaid based on either Modified Adjusted Gross Income (MAGI) or non-MAGI methodologies. In general, all Medicaid renewal requirements apply to individuals receiving HCBS. Further, states must ensure that renewal practices and systems are accessible for individuals with disabilities, including by providing support, information, communication technology, and auxiliary aids and services at no cost to the individual. In addition, states must take reasonable steps to provide meaningful access to individuals with limited English proficiency (LEP).3",
+      "page": 2,
+      "bbox": [
+        72.0,
+        512.984,
+        532.308,
+        678.073
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 159,
+      "type": "paragraph",
+      "text": "CMS has previously provided states with information on federal renewal requirements, including in the CMCS Informational Bulletin (CIB), “Medicaid and Children’s Health Insurance Program (CHIP) Renewal Requirements” (Renewal CIB).4 While this CIB provides a general overview of the renewal requirements, states should refer to the federal requirements at 42 CFR § 435.916 and the final rule “Medicaid Program; Streamlining the Medicaid, Children’s Health Insurance Program, and Basic Health Program Application, Eligibility Determination, Enrollment and Renewal Processes” (CMS-2421-F2) that appeared in the Federal Register on April 2, 2024 for a complete explanation of current federal renewal requirements. The final rule was effective June",
+      "page": 2,
+      "bbox": [
+        72.0,
+        381.164,
+        538.62,
+        498.673
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 160,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.0,
+        351.404,
+        525.288,
+        379.573
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 150,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            351.404,
+            525.288,
+            379.573
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "3, 2024, and compliance with each provision will be phased-in over 36 months. Many of these key requirements are described below.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 161,
+      "type": "paragraph",
+      "text": "Per the regulations at 42 CFR § 435.916, states must conduct periodic renewals of eligibility for all Medicaid beneficiaries.5 At renewal, states are required to first attempt to renew eligibility for all MAGI and non-MAGI beneficiaries based on reliable information available to the state agency without requiring information from the individual. Such renewals are referred to as ex parte renewals.6 Recognizing that many individuals receiving HCBS are enrolled on a nonMAGI basis in eligibility groups that require an asset test, we want to remind states of the requirement to use information from the state’s Asset Verification System (AVS) to verify financial assets at renewal as set forth in in section 1940(b) of the Act. Because states are required to attempt an ex parte renewal for all beneficiaries using all reliable information contained in the individual's account or other more current information available to the agency,",
+      "page": 2,
+      "bbox": [
+        72.0,
+        200.324,
+        538.354,
+        337.753
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 163,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.0,
+        71.993,
+        539.316,
+        176.294
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 4,
+      "next list id": 169,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            164.873,
+            329.688,
+            176.294
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "3 42 CFR §§ 435.905(b); 435.907(g); 435.916(e); 435.917(a)(2).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            140.99,
+            524.294,
+            163.934
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "4 CMS, CIB, “Medicaid and Children’s Health Insurance Program (CHIP) Renewal Requirements,” December 4, 2020, available at https://www.medicaid.gov/federal-policy-guidance/downloads/cib120420.pdf.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            83.501,
+            539.316,
+            140.894
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "5 Most states conduct renewals of eligibility only once every 12 months. Some states may conduct renewals of eligibility more frequently than once every 12 months for some or all non-MAGI beneficiaries until the state implements provisions in CMS-2421-F2 that require states to align certain renewal requirements for MAGI and nonMAGI beneficiaries. States have 36 months from the final rule effective date of June 3, 2024 to implement this requirement for non-MAGI beneficiaries.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            71.993,
+            500.442,
+            83.414
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "6 An ex parte renewal is sometimes referred to as auto renewal, passive renewal, or administrative renewal.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 165,
+      "type": "paragraph",
+      "text": "including for beneficiaries subject to an asset test, use of the AVS is a required part of the ex parte renewal process. If the agency can renew eligibility based on available reliable information, the agency must provide notice of the determination and basis for eligibility, and the individual must not be required to sign and return the notice if all information is accurate.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        664.784,
+        539.148,
+        719.473
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 166,
+      "type": "paragraph",
+      "text": "If information is insufficient to renew or redetermine eligibility on an ex parte basis, the state Medicaid agency must send a renewal form and request only the information necessary to redetermine eligibility. The agency must provide clear instructions for all beneficiaries on how to complete the form and correct any inaccurate information, how the form and other documentation can be returned, and the timeframe in which the individual must respond.7 Renewal forms and notices must be accessible to individuals with LEP and persons with disabilities.8 All beneficiaries, MAGI and non-MAGI, must be allowed to submit their renewal form through all modalities required at application as specified at 42 CFR § 435.907(a) (i.e., online, by phone, by mail, in person or through other electronic means). Renewal forms must be signed under penalty of perjury. Telephonic and electronic signatures, as well as handwritten signatures submitted electronically, must be accepted. An individual must be allowed to designate a person or organization of their choosing as their authorized representative as described in regulation at 42 CFR § 435.923 to complete and submit the renewal form on their behalf.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        457.784,
+        538.199,
+        650.473
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 167,
+      "type": "paragraph",
+      "text": "The state must consider all other bases of eligibility prior to determining an individual is ineligible for Medicaid. The agency must continue to furnish Medicaid to beneficiaries who have returned their renewal form and all requested documentation unless and until they are determined to be ineligible.9 If an individual is no longer eligible or is eligible with increased cost-sharing or fewer services, the state must provide a minimum of 10-days advance notice of adverse action. The advance notice must include the beneficiary’s right to a Medicaid fair hearing. If the individual requests the fair hearing prior to the date of the action, the individual has the right to continue to receive benefits pending the fair hearing decision.10 If an individual is disenrolled for failure to return their renewal form or requested information, the state must reconsider the individual’s eligibility without requiring the individual to complete a new application if the individual returns their renewal form or missing information within 90 days from the date of termination (or longer, at the state’s option).11",
+      "page": 3,
+      "bbox": [
+        72.0,
+        278.444,
+        539.579,
+        443.473
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 169,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        71.994,
+        71.984,
+        538.616,
+        232.874
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 5,
+      "previous list id": 163,
+      "next list id": 181,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            71.994,
+            175.481,
+            531.237,
+            232.874
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "7 As described in CMS-2421-F2, 42 CFR § 435.916 requires states to provide all beneficiaries with a renewal form that is prepopulated with available information needed to renew eligibility and a minimum of 30 days to return the renewal form, which was previously a state option for non-MAGI beneficiaries. States have 36 months from the final rule effective date of June 3, 2024 to implement the requirement to provide both MAGI and non-MAGI beneficiaries with a prepopulated renewal form and a minimum of 30 days to return the form.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            140.993,
+            516.074,
+            175.394
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "8 42 CFR §§ 435.905(b) and 457.340; CMS, CIB, “Medicaid and Children’s Health Insurance Program (CHIP) Renewal Requirements,” December 4, 2020, available at https://www.medicaid.gov/federal-policyguidance/downloads/cib120420.pdf.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            129.473,
+            163.314,
+            140.894
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "9 42 CFR § 435.930(b)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            118.013,
+            154.896,
+            129.434
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "10 42 CFR § 431.230",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            71.997,
+            71.984,
+            538.616,
+            117.914
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "11 Some states may not offer a reconsideration period or provide a minimum 90-day reconsideration for non-MAGI beneficiaries until the state implements provisions in CMS-2421-F2 that require states to align renewal requirements for MAGI and non-MAGI beneficiaries. States have 36 months from the final rule effective date of June 3, 2024 to implement a minimum 90 day reconsideration period for non-MAGI beneficiaries.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 171,
+      "type": "paragraph",
+      "text": "Renewing Eligibility for Individuals Enrolled in HCBS As noted above, whether a state covers HCBS under a section 1915(c) waiver, under its state plan, or through a section 1115 demonstration (subject to approved Special Terms and Conditions), federal eligibility and renewal requirements apply.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        664.784,
+        517.064,
+        719.473
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 173,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        90.0,
+        552.704,
+        539.496,
+        664.804
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            636.344,
+            539.496,
+            664.804
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Individuals receiving HCBS must be included in an eligibility group that is covered under the Medicaid state plan.",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 128,
+              "level": "2",
+              "page number": 4,
+              "bounding box": [
+                126.0,
+                581.144,
+                536.04,
+                635.833
+              ],
+              "numbering style": "unordered",
+              "number of list items": 2,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 4,
+                  "bounding box": [
+                    126.0,
+                    608.744,
+                    516.59,
+                    635.833
+                  ],
+                  "font": "CourierNewPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "o If an eligibility group is not included in the Medicaid state plan, it may not be included in the HCBS program.",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 4,
+                  "bounding box": [
+                    126.0,
+                    581.144,
+                    536.04,
+                    608.233
+                  ],
+                  "font": "CourierNewPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "o If an eligibility group is included in the Medicaid state plan, a state has the option to include the eligibility group in the HCBS program.",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            552.704,
+            532.224,
+            581.164
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Individuals enrolled in HCBS under the special income level group described at 42 CFR § 435.217 must also require an institutional level of care12 and receive a waiver service.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 174,
+      "type": "paragraph",
+      "text": "For individuals who are enrolled in an HCBS waiver and whose Medicaid eligibility is unrelated to receipt of HCBS services (i.e., not enrolled under 42 CFR § 435.217 as described above), the redetermination of financial eligibility at renewal is separate from the annual service plan update and level of care (LOC) evaluation.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        483.704,
+        536.202,
+        538.393
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 175,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        90.0,
+        399.164,
+        522.66,
+        483.724
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            455.204,
+            515.016,
+            483.724
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• States must not require a service plan be updated, nor confirmation that a person still receives HCBS for the state to complete the redetermination of eligibility.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            399.164,
+            522.66,
+            455.224
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• States may align the timing of the annual renewal process with the annual service plan and LOC evaluations; however, the redetermination of Medicaid eligibility must be conducted irrespective of the timing of the annual service plan and LOC evaluation, unless the beneficiary is enrolled under 42 CFR § 435.217.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 176,
+      "type": "paragraph",
+      "text": "Existing Flexibilities Available to States to Facilitate Continued Coverage/Access to HCBS Access to HCBS can mean the difference between an individual’s ability to continue receiving services and supports in their home or community setting and institutionalization. CMS strongly encourages states to adopt flexibilities and strategies that facilitate ongoing coverage for individuals receiving HCBS. State Medicaid agencies have employed a range of practices to support continued coverage and access, and CMS is available to provide technical assistance to states as needed to implement such practices. With further explanation below, these practices include:",
+      "page": 4,
+      "bbox": [
+        72.0,
+        274.964,
+        537.36,
+        384.853
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 178,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        90.0,
+        189.584,
+        533.46,
+        261.184
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            246.483,
+            413.916,
+            261.184
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Considering assets as stable and reliable in an ex parte renewal;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            218.084,
+            533.46,
+            246.544
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Disregarding income, assets, or both at application and renewal for individuals receiving HCBS;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            189.584,
+            524.448,
+            218.104
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Adopting temporary section 1902(e)(14)(A) flexibilities when applicable13 to facilitate continued coverage:",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 179,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        108.0,
+        134.384,
+        517.596,
+        189.073
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            108.0,
+            148.184,
+            517.596,
+            189.073
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Verify income using other human services benefit programs, including the Supplemental Nutrition Assistance Program (SNAP) or Temporary Assistance for Needy Families (TANF)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            108.0,
+            134.384,
+            405.349,
+            147.673
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Conduct ex parte renewals for individuals with $0 income",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 181,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        71.997,
+        71.99,
+        486.269,
+        106.394
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 169,
+      "next list id": 192,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            94.973,
+            476.563,
+            106.394
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "12 See CMS HCBS Technical Guide section B-4-b: Medicaid Eligibility Groups Served in the Waiver",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            71.997,
+            71.99,
+            486.269,
+            94.934
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "13 CMCS Informational Bulletin, Extension of Temporary Unwinding-Related Flexibilities, available at https://www.medicaid.gov/federal-policy-guidance/downloads/cib050924-e14.pdf",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 184,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        108.0,
+        609.584,
+        538.487,
+        719.473
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 6,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            108.0,
+            692.384,
+            525.244,
+            719.473
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Renew eligibility for certain individuals with income at or below 100% of FPL and for whom no information is returned from financial data sources",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            108.0,
+            678.584,
+            450.649,
+            691.873
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Renew eligibility for individuals with certain stable income sources",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            108.0,
+            664.784,
+            479.028,
+            678.073
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Renew eligibility without regard to asset test for non-MAGI beneficiaries",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            108.0,
+            637.184,
+            501.768,
+            664.273
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Permit Managed Long-Term Services and Supports (MLTSS) plans to provide renewal support",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            108.0,
+            623.384,
+            455.458,
+            636.673
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Partner with MLTSS plans to update beneficiary contact information",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            108.0,
+            609.584,
+            538.487,
+            622.873
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Allow applicants/beneficiaries to designate an authorized representative via telephone",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 185,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        90.0,
+        552.704,
+        537.888,
+        609.604
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.0,
+            581.144,
+            537.888,
+            609.604
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Partnering with local agencies to enhance “No Wrong Door” systems to assist individuals with maintaining Medicaid enrollment.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.0,
+            552.704,
+            530.507,
+            581.164
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Performing level of care evaluation and person-centered service plan review prior to the financial eligibility renewal",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 186,
+      "type": "paragraph",
+      "text": "Strategies to Help Eligible Individuals Retain Coverage",
+      "page": 5,
+      "bbox": [
+        72.0,
+        525.104,
+        340.608,
+        538.393
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 187,
+      "type": "paragraph",
+      "text": "1. Consider assets as stable and reliable in an ex parte renewal States must attempt to verify financial assets for non-MAGI beneficiaries subject to an asset test using the state’s AVS during the renewal process.14 States have discretion to determine that the value of certain asset types is unlikely to increase so that the state can rely on the previously verified value of such assets rather than reverify the asset with the individual.15 This strategy can help facilitate renewals on an ex parte basis and support continuity of coverage for non-MAGI beneficiaries. If the state has information that indicates financial assets are at or below the applicable resource16 standard, and no other sources of asset information are available, states may consider assets verified if:",
+      "page": 5,
+      "bbox": [
+        90.0,
+        387.104,
+        533.136,
+        510.793
+      ],
+      "pdfua_tag": "P",
+      "level": "3",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 188,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        162.0,
+        304.304,
+        539.938,
+        386.593
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "english letters",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            162.0,
+            359.504,
+            522.516,
+            386.593
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "a) The beneficiary did not have any countable non-financial assets at their last full determination, or",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            162.0,
+            304.304,
+            539.938,
+            358.993
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "b) The beneficiary only has non-financial assets that are stable (i.e., not likely to change in value) and the value of assets returned by the AVS plus the value of the beneficiary’s other assets is at or below the applicable resource standard.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 189,
+      "type": "paragraph",
+      "text": "If other asset information in addition to what is verified through AVS is available, states may consider assets verified if: the value of financial assets returned by the AVS plus the value of assets verified through other available sources plus the value of the beneficiary’s other stable assets is at or below the applicable resource standard, and the beneficiary does not have other countable assets whose value is subject to change.",
+      "page": 5,
+      "bbox": [
+        108.0,
+        235.304,
+        536.928,
+        303.793
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 190,
+      "type": "paragraph",
+      "text": "Action: To implement this option, states should clearly document the asset types that are unlikely to appreciate or depreciate in value over time in state verification policies and procedures.",
+      "page": 5,
+      "bbox": [
+        108.0,
+        180.104,
+        534.408,
+        220.993
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 192,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        71.997,
+        71.993,
+        534.897,
+        152.414
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "previous list id": 181,
+      "next list id": 211,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            71.997,
+            118.007,
+            521.779,
+            152.414
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "14 States must verify assets of individuals excepted from MAGI-based methodologies and subject to an asset test using the state’s Asset Verification System under section 1940 of the Social Security Act. Also see 42 CFR § 435.916",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            71.997,
+            83.513,
+            534.897,
+            117.914
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "15 See “COVID-19 Public Health Emergency Unwinding Frequently Asked Questions for State Medicaid and CHIP Agencies” October 17, 2022 (question 9) available at https://www.medicaid.gov/sites/default/files/2022-10/covid19-unwinding-faqs-oct-2022.pdf.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            71.993,
+            369.161,
+            83.414
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "16 In this document, the terms resource and asset are used interchangeably.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 195,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        90.0,
+        430.184,
+        530.981,
+        719.473
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            90.0,
+            595.784,
+            529.921,
+            719.473
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "2. Disregard income, assets, or both at application and renewal for individuals receiving HCBS. Section 1902(r)(2)(A) of the Act permits states to disregard income, assets or both, that are otherwise countable in a non-MAGI eligibility determination. States have the additional authority to target such disregards at individuals who need HCBS authorized under section 1915(c), (i) and (k) of the Act, or comparable HCBS benefits available under a section 1115 demonstration.17 A state could utilize this authority for a set period of time to disregard all or some countable income, assets, or both (e.g., increase asset limits) at the renewals of individuals who are receiving coverage for HCBS.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 127,
+              "page number": 6,
+              "bounding box": [
+                108.0,
+                554.384,
+                532.116,
+                581.473
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "Action: To elect this option, states must submit a request to amend their HCBS program authority.18"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            90.0,
+            430.184,
+            530.981,
+            540.073
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "3. Adopt section 1902(e)(14)(A) waiver flexibilities to facilitate continued coverage of eligible individuals Separate from the authority described above, states have the option to request authority under section 1902(e)(14)(A) of the Act to temporarily implement strategies that protect beneficiaries by alleviating administrative demands that may lead to fewer procedural terminations.19 Some of these strategies facilitate renewal for individuals likely to be eligible for Medicaid without requiring additional information from the individual (ex parte renewals).",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 196,
+      "type": "paragraph",
+      "text": "In May 2024, CMS issued additional guidance related to whether and when states may use a section 1902(e)(14) waiver strategy more than once for the same individual. States should review the CIB, “Extension of Temporary Unwinding-Related Flexibilities”20 as they consider these strategies. Further, CMS is available to provide technical assistance to states interested in implementing any of these strategies:",
+      "page": 6,
+      "bbox": [
+        108.0,
+        347.444,
+        534.823,
+        415.873
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 198,
+      "type": "paragraph",
+      "text": "a. Verify income for individuals whose eligibility is not based on MAGI (Non-MAGI individuals) using income from SNAP or TANF eligibility determinations (Targeted SNAP or TANF strategy (Non-MAGI)) In general, states leverage information from programs like SNAP or TANF to verify eligibility and facilitate renewals in a manner that minimizes beneficiary burden. States may also use verified information from other state and federal programs to verify the financial eligibility of an individual. Ordinarily, states use these sources of information about an individual’s income while applying relevant Medicaid rules related to income counting to determine eligibility. Under this temporary flexibility, states may redetermine financial eligibility for Medicaid for individuals whose SNAP or TANF gross income and assets, as applicable, are below",
+      "page": 6,
+      "bbox": [
+        162.0,
+        168.044,
+        539.231,
+        333.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 211,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        71.997,
+        71.993,
+        520.593,
+        152.414
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 4,
+      "previous list id": 192,
+      "next list id": 244,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            140.993,
+            406.667,
+            152.414
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "17 Sustaining Excellence in Medicaid Act of 2019, Pub. L. No. 116-39, section 3(b).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            71.997,
+            106.487,
+            520.593,
+            140.894
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "18 See SMD #21-004 “State Flexibilities to Determine Financial Eligibility for Individuals in Need of Home and Community-Based Services” available at https://www.medicaid.gov/Federal-PolicyGuidance/Downloads/smd21004.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            71.997,
+            83.51,
+            485.308,
+            106.394
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "19 CMCS Informational Bulletin, Extension of Temporary Unwinding-Related Flexibilities, available at https://www.medicaid.gov/federal-policy-guidance/downloads/cib050924-e14.pdf.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            71.993,
+            411.946,
+            83.414
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "20 https://www.medicaid.gov/federal-policy-guidance/downloads/cib050924-e14.pdf.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 215,
+      "type": "paragraph",
+      "text": "applicable Medicaid limits, despite the differences in household composition and income-counting rules between programs.",
+      "page": 7,
+      "bbox": [
+        180.0,
+        692.384,
+        486.42,
+        719.473
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 219,
+      "type": "list",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        162.0,
+        112.844,
+        536.257,
+        678.073
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "english letters",
+      "number of list items": 4,
+      "next list id": 228,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            162.0,
+            512.984,
+            535.236,
+            678.073
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "b. Renew Medicaid eligibility for individuals with no income and no data returned on an ex parte basis ($0 income strategy) States may use this authority for households whose most recent income determination prior to the beginning of the state’s unwinding period was no earlier than March 2019 (or within the last 12 months for any state that receives approval to use this flexibility after the unwinding period) and verified a household income of $0; and for whom the state checks appropriate electronic financial data sources at renewal, and no information is received or returned. In order to complete the ex parte renewal, the state must take appropriate steps to review the non-financial components of eligibility consistent with the requirements at 42 CFR §§ 435.916 and 435.956.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            162.0,
+            319.844,
+            536.257,
+            498.673
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "c. Renew Medicaid eligibility for individuals with income at or below 100% of FPL and no data returned (100% income strategy) States may complete a Medicaid income determination at renewal without requesting additional information or documentation if: (1) the most recent income determination prior to the beginning of the COVID-19 Public Health Emergency (PHE) was no earlier than March 2019 (or within the last 12 months for any state that receives approval to use this flexibility after the unwinding period) and was based on verified income at or below 100% FPL; and (2) the state has checked financial data sources in accordance with its verification plan and no information is received. This strategy may be especially beneficial to improve ex parte rates for individuals who are self-employed, especially in states not using tax data as part of an ex parte determination.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            162.0,
+            154.244,
+            533.7,
+            305.533
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "d. Streamline income determinations/renew eligibility based on available data for income not likely to change (Stable income renewal) States may rely on information which the state determines is highly unlikely to change and complete an ex parte income determination at renewal without requesting additional information or documentation of income if: (1) the most recent income documentation was no earlier than 12 months prior to the beginning of the PHE (i.e., March 2019), or within the last 12 months for any state that receives approval to use this flexibility after the unwinding period; and (2) the beneficiary only had Title II Social Security or other stable income at the most recent determination.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            162.0,
+            112.844,
+            533.676,
+            139.933
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "e. Renew Medicaid eligibility without regard to the asset test for Non-MAGI beneficiaries subject to an asset test",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 228,
+      "type": "list",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        162.0,
+        195.644,
+        536.856,
+        719.473
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "english letters",
+      "number of list items": 4,
+      "previous list id": 219,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "id": 223,
+          "page number": 8,
+          "bounding box": [
+            180.0,
+            678.584,
+            536.856,
+            719.473
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "States may modify asset requirements for all or reasonable subsets of nonMAGI beneficiaries subject to an asset test. States may complete an ex parte renewal process without re-verification of assets.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            162.0,
+            499.184,
+            532.26,
+            664.273
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "f. Permit MLTSS plans to assist enrollees in the renewal process (MCO renewal support) This strategy would permit Medicaid managed care plans to voluntarily assist their enrollees in completing the Medicaid renewal process, including completing certain parts of renewal forms. Managed care plans must limit their renewal form assistance to completing fields in the renewal forms with information provided by the enrollee, excluding any fields associated with managed care plan selection or the enrollee’s signature. Managed care plans must not provide choice counseling (defined at 42 CFR § 438.2) services to their enrollees. State payment to managed care plans for work of this type conducted on behalf of the state must be separate from the actuarially sound capitation payments to plans.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            162.0,
+            292.244,
+            536.58,
+            484.873
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "g. Partner with MLTSS plans to update beneficiary contact information (MCO beneficiary contact updates) States generally are required to contact the beneficiary to confirm the accuracy of updated contact information received from a health plan and to provide a reasonable period for the beneficiary to dispute the information provided by the plan, prior to updating the beneficiary record. States may request authority to temporarily accept updated enrollee contact information from managed care plans without additional confirmation with the individual where doing so would serve to protect beneficiaries in the aggregate. Under this temporary waiver authority, states may treat updated contact information received from the plan as reliable and update the beneficiary record with the new contact information without first sending a notice to the address on file with the state.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            162.0,
+            195.644,
+            536.808,
+            277.933
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "h. Allow applicants to designate an authorized representative over the phone with verbal authorization of that designation (Authorized representative designation) This strategy can maximize the effectiveness of assistors and other community partners who are assisting beneficiaries in completing their renewal forms.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 235,
+      "type": "paragraph",
+      "text": "Action: States that are interested in any of the section 1902(e)(14)(A) waiver flexibilities described above and have not received prior approval, must submit a letter to CMS requesting approval for such authority. States that were previously approved to use any of the section 1902(e)(14)(A) waiver flexibilities described above may continue to use for individuals who are due for a renewal through June 30, 2025, as long as the state meets the conditions outlined in CMCS Informational Bulletin, “Extension of Temporary",
+      "page": 8,
+      "bbox": [
+        108.0,
+        99.044,
+        539.917,
+        181.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 237,
+      "type": "paragraph",
+      "text": "Unwinding-Related Flexibilities”.21 CMS is available to provide additional information and technical assistance as needed.",
+      "page": 9,
+      "bbox": [
+        108.0,
+        692.384,
+        531.24,
+        720.391
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 239,
+      "type": "list",
+      "text": "",
+      "page": 9,
+      "bbox": [
+        90.0,
+        278.444,
+        538.08,
+        678.073
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            90.0,
+            554.384,
+            536.136,
+            678.073
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "4. Partner with local agencies to enhance \"No Wrong Door” systems to assist individuals with maintaining Medicaid enrollment Building on the strength of existing entities such as Aging and Disability Resource Centers (ADRC), Area Agencies on Aging (AAA), and Centers for Independent Living (CILs), No Wrong Door systems provide the opportunity for states to partner with local agencies to create a single, coordinated system to access information and receive one-onone counseling regarding LTSS including HCBS. The expenses for conducting certain partnership building and collaboration activities may be claimed as an administrative expense.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 59,
+              "page number": 9,
+              "bounding box": [
+                108.0,
+                457.784,
+                539.76,
+                540.073
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "Action: To elect this option, states should review CMS guidance on methods for claiming federal matching funds for Medicaid administrative activities performed through No Wrong Door systems and for ensuring non-duplication for any such claims available at: https://www.medicaid.gov/medicaid/downloads/no-wrong-door-guidance.pdf. Additional No Wrong Door resources from the Administration for Community Living (ACL) are available here: https://nwd.acl.gov/sustaining-a-nwd-system.html."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            90.0,
+            278.444,
+            538.08,
+            443.473
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "5. Perform LOC evaluation and person-centered service plan review prior to the financial eligibility renewal For individuals to retain coverage in HCBS programs, a valid level of care determination and person-centered service plan review (with appropriate updates) are required annually. For individuals eligible under 42 CFR §435.217 a valid level of care determination must be completed for the individual to be Medicaid eligible. The level of care determination and annual person-centered service plan review do not need to occur at the same time as financial eligibility renewal. Completing the level of care evaluation and annual personcentered service plan review in the month prior to the month in which financial eligibility renewal is due avoids potential disruptions of services to HCBS enrollees. For individuals eligible under 42 CFR §435.217, this ensures that a level of care determination is in place so that individuals can maintain Medicaid eligibility.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 240,
+      "type": "paragraph",
+      "text": "Action: Implement policies and procedures to perform the level of care evaluations and person-centered service plan reviews/updates prior to the financial eligibility renewal month.",
+      "page": 9,
+      "bbox": [
+        108.0,
+        223.244,
+        532.134,
+        264.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 241,
+      "type": "paragraph",
+      "text": "Strategies to Facilitate Reenrollment of Eligible Individuals in HCBS Programs",
+      "page": 9,
+      "bbox": [
+        72.0,
+        195.644,
+        455.388,
+        208.933
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 242,
+      "type": "paragraph",
+      "text": "In some states, a significant number of individuals lose coverage due to administrative processes (i.e., procedural disenrollments) even though they continue to meet Medicaid’s substantive eligibility criteria. While states may have procedures in place to reinstate eligible individuals in",
+      "page": 9,
+      "bbox": [
+        72.0,
+        138.224,
+        535.908,
+        181.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 244,
+      "type": "list",
+      "text": "",
+      "page": 9,
+      "bbox": [
+        71.997,
+        94.97,
+        485.308,
+        117.914
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 211,
+      "next list id": 250,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            71.997,
+            94.97,
+            485.308,
+            117.914
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "21 CMCS Informational Bulletin, Extension of Temporary Unwinding-Related Flexibilities, available at https://www.medicaid.gov/federal-policy-guidance/downloads/cib050924-e14.pdf.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 247,
+      "type": "paragraph",
+      "text": "coverage, those individuals previously enrolled in HCBS may have difficulties re-enrolling in their HCBS programs, despite meeting eligibility requirements. States may need to evaluate their renewal approach and their process for reinstating coverage for eligible individuals whose coverage was terminated. This is uniquely challenging for individuals receiving HCBS and states should consider implementing the following strategies to help eligible individuals reenroll.",
+      "page": 10,
+      "bbox": [
+        72.0,
+        646.604,
+        537.241,
+        719.473
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 248,
+      "type": "list",
+      "text": "",
+      "page": 10,
+      "bbox": [
+        90.0,
+        150.584,
+        538.882,
+        619.213
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            90.0,
+            495.524,
+            538.882,
+            619.213
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "1. Reserve HCBS waiver capacity States may limit the number of eligible individuals who may be enrolled in HCBS waiver programs. For states with a limited number of individuals who can be enrolled at a given time, an individual’s access to services is contingent not only on meeting the level of care and other eligibility criteria, but also on the availability of a “slot” in the waiver group. A state may reserve a portion of the waiver’s capacity (i.e., hold a limited number of waiver slots open) for specified purposes.22 States may choose to set aside a certain number of waiver slots on a priority basis to accommodate the return of eligible individuals who have lost coverage.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 49,
+              "page number": 10,
+              "bounding box": [
+                108.0,
+                454.124,
+                532.116,
+                481.213
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "Action: To elect this option, states must submit a request to amend their HCBS program authority, i.e., section 1915(c) waiver or section 1115 demonstration."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            90.0,
+            288.584,
+            537.3,
+            439.813
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "2. Prioritize entrance to the HCBS waiver The state’s limit on the number of individuals who participate in a HCBS waiver may result in a waiting list for waiver services (i.e., entrance to the waiver of otherwise eligible applicants must be deferred until capacity becomes available, either as a result of turnover or the appropriation of funding by the state’s legislature for additional slots). Instead of serving applicants on a “first come, first serve” basis, states may prioritize entry to the waiver if they have policies that govern the selection of individuals for entrance when capacity becomes available.23 With this strategy, states may prioritize individuals who experienced a gap in coverage (i.e., lost coverage for HCBS) but reapply within a specified period of time (e.g., 90 days). States’ policies should be based on objective criteria and applied consistently in all geographic areas served by the waiver.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 50,
+              "page number": 10,
+              "bounding box": [
+                108.0,
+                247.184,
+                532.116,
+                274.273
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "Action: To elect this option, states must submit a request to amend their HCBS program authority, i.e., section 1915(c) waiver or section 1115 demonstration."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            90.0,
+            150.584,
+            534.214,
+            232.873
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "3. Allow “provisional” service plans CMS may allow a provisional person-centered service plan which identifies the essential Medicaid services that will be provided in the next 60 days, while a fuller service plan is being developed and implemented. This will help expedite initiation of waiver services for individuals who reenroll. A comprehensive person-centered service plan must be in place in order for services to continue beyond the 60 days.24",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 250,
+      "type": "list",
+      "text": "",
+      "page": 10,
+      "bbox": [
+        72.0,
+        71.993,
+        398.799,
+        106.394
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "previous list id": 244,
+      "next list id": 258,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            72.0,
+            94.973,
+            366.267,
+            106.394
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "22 CMS HCBS Technical Guide section B-3-c: Reserved Waiver Capacity",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            72.0,
+            83.513,
+            398.799,
+            94.934
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "23 CMS HCBS Technical Guide section B-3-f: Selection of Entrants to the Waiver",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            72.0,
+            71.993,
+            306.52,
+            83.414
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "24 State Medicaid Director Letter - Olmstead Update No: 3",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 253,
+      "type": "paragraph",
+      "text": "Action: To elect this option, states must submit a request to amend their HCBS program authority.",
+      "page": 11,
+      "bbox": [
+        108.0,
+        692.384,
+        532.116,
+        719.473
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 254,
+      "type": "list",
+      "text": "",
+      "page": 11,
+      "bbox": [
+        90.0,
+        278.444,
+        539.58,
+        678.073
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 11,
+          "bounding box": [
+            90.0,
+            485.384,
+            539.58,
+            678.073
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "4. Level of Care For individuals enrolled in an HCBS section 1915(c) waiver or section 1915(k) state plan program, states must determine that the individual continues to meet an institutional LOC. Individuals receiving services authorized under section 1915(i) must meet the state’s established needs-based criteria, any applicable targeting criteria, and Medicaid financial eligibility. The LOC must be re-evaluated at least annually.25 To help eligible individuals who lost coverage, if an individual had a LOC re-evaluation completed within the past 12 months, that LOC determination will suffice for determining eligibility for the section 1915(c) waiver or section 1915(k) program, and a new determination will not be required to reinstate section 1915(c) waiver or section 1915(k) services. For section 1915(i) eligibility, the same applies for assessing individuals against the needs-based criteria, any applicable targeting criteria, and Medicaid financial eligibility.26 Action: To elect this option, states may need to update their internal procedures.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 11,
+          "bounding box": [
+            90.0,
+            278.444,
+            535.488,
+            471.073
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "5. Conduct additional outreach on the renewal process and fair hearing process States communicate regularly and proactively with internal and external stakeholders who work closely with individuals receiving HCBS. These stakeholders include ombudsman offices, legal services providers, health care providers, and social and community service organizations. Stakeholders can be instrumental in reminding individuals to anticipate when they will need to complete the renewal process. For individuals whose coverage has been terminated, stakeholders can assist in the appeal process and remind individuals they may request that services continue while a fair hearing is being pursued.27 States may also update notices to clarify fair hearing rights and provide additional information about community resources available to help with the appeal process. This strategy will protect individuals’ due process rights and assist them in maintaining coverage. Action: To elect this option, states may need to update internal procedures.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 255,
+      "type": "paragraph",
+      "text": "Conclusion Access to HCBS through Medicaid is critical for millions of eligible individuals who are elderly or disabled. Sustaining these benefits is crucial as states redetermine Medicaid eligibility. States should review their policies, operations, and systems to ensure they are complying with the requirements described above. In addition, states are strongly encouraged to adopt strategies and flexibilities that may assist eligible individuals receiving HCBS to keep those services, remain in the community, and receive support that promotes individual choice, control, and access to",
+      "page": 11,
+      "bbox": [
+        72.0,
+        168.044,
+        538.14,
+        264.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 258,
+      "type": "list",
+      "text": "",
+      "page": 11,
+      "bbox": [
+        72.0,
+        94.973,
+        524.613,
+        152.414
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "previous list id": 250,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 11,
+          "bounding box": [
+            72.0,
+            129.47,
+            524.613,
+            152.414
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "25 The state may elect to permanently waive the annual recertification required under 1915(k) for an individual in accordance with specific benefit flexibilities under 42 CFR § 441.510(c)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 11,
+          "bounding box": [
+            72.0,
+            118.013,
+            260.082,
+            129.434
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "26 See 42 CFR §§441.302(c)(2) and 441.715(e)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 11,
+          "bounding box": [
+            72.0,
+            94.973,
+            454.781,
+            117.914
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "27 Understanding Medicaid Fair Hearings, available at https://www.medicaid.gov/resources-forstates/downloads/mdcid-fair-hrings-prtnr-rsurce.pdf.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 262,
+      "type": "heading",
+      "text": "services. CMS is available to provide technical assistance on the strategies outlined in this Bulletin. For additional information about this Bulletin or technical assistance, please contact your CMCS state lead.",
+      "page": 12,
+      "bbox": [
+        72.0,
+        678.584,
+        522.637,
+        719.473
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 18,
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 264,
+      "type": "image",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        12.0,
+        450.0,
+        220.86,
+        522.0
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile2.png"
+    },
+    {
+      "id": 266,
+      "type": "heading",
+      "text": "Ensuring Continuity of Coverage for Individuals Receiving Home and Community-Based Services (HCBS) August 2024",
+      "page": 13,
+      "bbox": [
+        99.67,
+        340.591,
+        620.458,
+        415.591
+      ],
+      "pdfua_tag": "H6",
+      "level": "Subtitle",
+      "heading level": 6,
+      "font": "Calibri-Bold",
+      "font size": 22.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 267,
+      "type": "image",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        0.0,
+        55.44,
+        720.0,
+        295.92
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile3.png"
+    },
+    {
+      "id": 268,
+      "type": "caption",
+      "text": "This communication was printed, published, or produced and disseminated at U.S. taxpayer expense. The information provided in this document is intended only to be a general informal summary of technical legal standards. It is not intended to take the place of the statutes, regulations, or formal policy guidance that it is based upon. This document summarizes current policy and operations as of the date it was presented. We encourage readers to refer to the applicable statutes, regulations, and other interpretive materials for complete and current information. 1",
+      "page": 13,
+      "bbox": [
+        40.474,
+        8.1,
+        707.888,
+        49.82
+      ],
+      "linked content id": 267,
+      "font": "Calibri",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 271,
+      "type": "heading",
+      "text": "Objectives",
+      "page": 14,
+      "bbox": [
+        28.8,
+        484.935,
+        185.641,
+        520.935
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "Calibri-Bold",
+      "font size": 36.0,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 274,
+      "type": "paragraph",
+      "text": "The objective of this slide deck is to highlight federal renewal requirements and available flexibilities to promote continuity of coverage for individuals eligible for Home and Community-Based Services (HCBS) through Medicaid.",
+      "page": 14,
+      "bbox": [
+        122.34,
+        321.604,
+        702.266,
+        385.792
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 18.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 275,
+      "type": "paragraph",
+      "text": "These slides are a companion to the CMCS Informational Bulletin:",
+      "page": 14,
+      "bbox": [
+        122.34,
+        267.37,
+        600.787,
+        285.37
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 18.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 276,
+      "type": "paragraph",
+      "text": "Ensuring Continuity of Coverage for Individuals receiving Home and CommunityBased Services (HCBS).",
+      "page": 14,
+      "bbox": [
+        122.34,
+        213.118,
+        704.622,
+        254.284
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Italic",
+      "font size": 18.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 281,
+      "type": "heading",
+      "text": "Overview",
+      "page": 15,
+      "bbox": [
+        288.413,
+        461.88,
+        431.466,
+        497.88
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "Calibri-Bold",
+      "font size": 36.0,
+      "text color": "[0.031, 0.29, 0.612]"
+    },
+    {
+      "id": 282,
+      "type": "image",
+      "text": "",
+      "page": 15,
+      "bbox": [
+        8.58,
+        7.702,
+        349.076,
+        415.14
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile4.png"
+    },
+    {
+      "id": 283,
+      "type": "list",
+      "text": "",
+      "page": 15,
+      "bbox": [
+        364.457,
+        90.486,
+        680.058,
+        378.455
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 15,
+          "bounding box": [
+            364.457,
+            219.42,
+            680.058,
+            378.455
+          ],
+          "font": "ArialMT",
+          "font size": 18.0,
+          "text color": "[0.0]",
+          "content": "• HCBS is a cornerstone of long-term services and supports (LTSS) in the Medicaid program, enabling certain Medicaid enrollees to live and receive care and services in their home or the community rather than an institution and in such a way that promotes individual choice, control, and access to services.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 15,
+          "bounding box": [
+            364.457,
+            90.486,
+            679.666,
+            214.961
+          ],
+          "font": "ArialMT",
+          "font size": 18.0,
+          "text color": "[0.0]",
+          "content": "• States have an ongoing obligation to conduct periodic renewals of eligibility in Medicaid consistent with federal regulations at 42 CFR §435.916 and facilitate continued access to HCBS for those who remain eligible and continue to meet the criteria to receive HCBS.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 286,
+      "type": "heading",
+      "text": "HCBS Program Eligibility",
+      "page": 16,
+      "bbox": [
+        162.773,
+        458.395,
+        522.553,
+        494.395
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "Calibri-Bold",
+      "font size": 36.0,
+      "text color": "[0.031, 0.29, 0.612]"
+    },
+    {
+      "id": 295,
+      "type": "list",
+      "text": "",
+      "page": 16,
+      "bbox": [
+        333.406,
+        62.698,
+        693.847,
+        395.901
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 16,
+          "bounding box": [
+            333.406,
+            305.824,
+            690.061,
+            395.901
+          ],
+          "font": "ArialMT",
+          "font size": 18.0,
+          "text color": "[0.0]",
+          "content": "• Individuals receiving HCBS may be eligible for Medicaid based on either Modified Adjusted Gross Income (MAGI) or non-MAGI methodologies.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 16,
+          "bounding box": [
+            333.406,
+            184.27,
+            692.776,
+            297.441
+          ],
+          "font": "ArialMT",
+          "font size": 18.0,
+          "text color": "[0.0]",
+          "content": "• States may provide HCBS only to individuals otherwise eligible under the state plan. If an eligibility group is not included in the Medicaid state plan, it may not be included in the HCBS program.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 16,
+          "bounding box": [
+            333.406,
+            62.698,
+            693.847,
+            175.941
+          ],
+          "font": "ArialMT",
+          "font size": 18.0,
+          "text color": "[0.0]",
+          "content": "• Individuals enrolled in HCBS under the special income level group described at 42 CFR §435.217 must also require an institutional level of care and receive a waiver service in order to be eligible.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 288,
+      "type": "heading",
+      "text": "The Social Security Act authorizes state Medicaid agencies to provide HCBS through several pathways:",
+      "page": 16,
+      "bbox": [
+        50.473,
+        294.591,
+        263.995,
+        379.546
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 9,
+      "font": "Calibri",
+      "font size": 19.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 290,
+      "type": "paragraph",
+      "text": "Waivers under section 1915(c)",
+      "page": 16,
+      "bbox": [
+        80.645,
+        232.987,
+        233.852,
+        268.441
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 16.98,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 292,
+      "type": "paragraph",
+      "text": "State plan amendments under sections 1915(i) and (k)",
+      "page": 16,
+      "bbox": [
+        54.479,
+        154.045,
+        260.008,
+        189.499
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 16.98,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 294,
+      "type": "paragraph",
+      "text": "Demonstrations authorized under section 1115(a)",
+      "page": 16,
+      "bbox": [
+        63.003,
+        75.103,
+        251.416,
+        110.558
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 16.98,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 297,
+      "type": "image",
+      "text": "",
+      "page": 17,
+      "bbox": [
+        0.0,
+        0.0,
+        724.976,
+        540.0
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile5.png"
+    },
+    {
+      "id": 299,
+      "type": "heading",
+      "text": "Renewing Eligibility for Individuals Enrolled in HCBS",
+      "page": 17,
+      "bbox": [
+        104.783,
+        163.398,
+        620.17,
+        242.598
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "Calibri-Bold",
+      "font size": 36.0,
+      "text color": "[0.031, 0.29, 0.612]"
+    },
+    {
+      "id": 302,
+      "type": "heading",
+      "text": "Federal Medicaid Renewal Requirements",
+      "page": 18,
+      "bbox": [
+        52.67,
+        479.28,
+        667.212,
+        515.28
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "Calibri-Bold",
+      "font size": 36.0,
+      "text color": "[0.031, 0.29, 0.612]"
+    },
+    {
+      "id": 303,
+      "type": "heading",
+      "text": "States must conduct renewals of eligibility for individuals receiving HCBS in accordance with the federal renewal requirements listed below. 1,2",
+      "page": 18,
+      "bbox": [
+        64.312,
+        413.915,
+        691.638,
+        448.175
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 14,
+      "font": "Calibri",
+      "font size": 15.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 304,
+      "type": "image",
+      "text": "",
+      "page": 18,
+      "bbox": [
+        15.36,
+        353.88,
+        219.0,
+        412.26
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile6.png"
+    },
+    {
+      "id": 305,
+      "type": "image",
+      "text": "",
+      "page": 18,
+      "bbox": [
+        52.68,
+        364.02,
+        181.62,
+        399.54
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile7.png"
+    },
+    {
+      "id": 307,
+      "type": "paragraph",
+      "text": "Ex Parte Renewals Beginindividual.the renewal process for all beneficiaries without requiring information from the",
+      "page": 18,
+      "bbox": [
+        64.168,
+        372.266,
+        650.528,
+        397.226
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 309,
+      "type": "image",
+      "text": "",
+      "page": 18,
+      "bbox": [
+        15.36,
+        302.22,
+        220.68,
+        360.54
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile8.png"
+    },
+    {
+      "id": 314,
+      "type": "paragraph",
+      "text": "Send a renewal form and request only information needed to determine eligibility when eligibility cannot be renewed ex parte. This form must be prepopulated for MAGI beneficiaries.",
+      "page": 18,
+      "bbox": [
+        235.607,
+        314.815,
+        663.407,
+        352.735
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 310,
+      "type": "image",
+      "text": "",
+      "page": 18,
+      "bbox": [
+        65.1,
+        312.36,
+        170.94,
+        347.88
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile9.png"
+    },
+    {
+      "id": 312,
+      "type": "paragraph",
+      "text": "Renewal Form",
+      "page": 18,
+      "bbox": [
+        76.56,
+        326.041,
+        159.438,
+        340.021
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Bold",
+      "font size": 13.98,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 315,
+      "type": "image",
+      "text": "",
+      "page": 18,
+      "bbox": [
+        15.36,
+        250.56,
+        222.36,
+        308.88
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile10.png"
+    },
+    {
+      "id": 316,
+      "type": "image",
+      "text": "",
+      "page": 18,
+      "bbox": [
+        28.32,
+        253.14,
+        212.52,
+        303.78
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile11.png"
+    },
+    {
+      "id": 320,
+      "type": "paragraph",
+      "text": "Provide a minimum of 30 days to return the renewal form and any requested information for MAGI beneficiaries. Beneficiaries must be allowed to return their renewal form online, by phone, by mail, or in-person.",
+      "page": 18,
+      "bbox": [
+        237.302,
+        261.048,
+        674.338,
+        298.968
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 318,
+      "type": "paragraph",
+      "text": "Reasonable Timeframe and Modalities to Return Form",
+      "page": 18,
+      "bbox": [
+        39.755,
+        266.805,
+        197.937,
+        295.911
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Bold",
+      "font size": 13.98,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 321,
+      "type": "image",
+      "text": "",
+      "page": 18,
+      "bbox": [
+        15.36,
+        198.9,
+        222.36,
+        257.22
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile12.png"
+    },
+    {
+      "id": 322,
+      "type": "image",
+      "text": "",
+      "page": 18,
+      "bbox": [
+        29.88,
+        201.48,
+        211.14,
+        252.12
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile13.png"
+    },
+    {
+      "id": 324,
+      "type": "heading",
+      "text": "Determine Eligibility on All Bases",
+      "page": 18,
+      "bbox": [
+        41.314,
+        215.135,
+        196.383,
+        244.241
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 15,
+      "font": "Calibri-Bold",
+      "font size": 13.98,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 326,
+      "type": "paragraph",
+      "text": "Consider all bases of Medicaid eligibility prior to determining an individual is ineligible for Medicaid and terminating coverage.",
+      "page": 18,
+      "bbox": [
+        237.304,
+        216.557,
+        671.145,
+        241.517
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 327,
+      "type": "image",
+      "text": "",
+      "page": 18,
+      "bbox": [
+        15.36,
+        147.24,
+        222.36,
+        205.56
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile14.png"
+    },
+    {
+      "id": 328,
+      "type": "image",
+      "text": "",
+      "page": 18,
+      "bbox": [
+        49.5,
+        149.76,
+        244.5,
+        200.4
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile15.png"
+    },
+    {
+      "id": 330,
+      "type": "heading",
+      "text": "Advance Notice and Fair Hearing Rights",
+      "page": 18,
+      "bbox": [
+        60.932,
+        163.465,
+        176.746,
+        192.571
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 15,
+      "font": "Calibri-Bold",
+      "font size": 13.98,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 332,
+      "type": "paragraph",
+      "text": "Provide a minimum of 10 days’ advance notice and fair hearing rights prior to terminating Medicaid eligibility or reducing benefits/increasing cost sharing.",
+      "page": 18,
+      "bbox": [
+        237.302,
+        166.285,
+        672.549,
+        191.245
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 333,
+      "type": "image",
+      "text": "",
+      "page": 18,
+      "bbox": [
+        15.36,
+        95.58,
+        225.78,
+        153.9
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile16.png"
+    },
+    {
+      "id": 338,
+      "type": "paragraph",
+      "text": "Determine potential eligibility for other insurance affordability programs and timely transfer the beneficiary’s electronic account to such program for beneficiaries who are determined ineligible for Medicaid.",
+      "page": 18,
+      "bbox": [
+        240.691,
+        107.436,
+        660.427,
+        145.356
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 334,
+      "type": "image",
+      "text": "",
+      "page": 18,
+      "bbox": [
+        57.66,
+        105.66,
+        183.48,
+        141.18
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile17.png"
+    },
+    {
+      "id": 336,
+      "type": "paragraph",
+      "text": "Account Transfers",
+      "page": 18,
+      "bbox": [
+        69.102,
+        119.361,
+        171.977,
+        133.341
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Bold",
+      "font size": 13.98,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 339,
+      "type": "image",
+      "text": "",
+      "page": 18,
+      "bbox": [
+        15.36,
+        43.86,
+        225.72,
+        102.24
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile18.png"
+    },
+    {
+      "id": 344,
+      "type": "paragraph",
+      "text": "Reconsider eligibility without requiring a new application if the individual’s renewal form is returned within 90 days (or longer at state’s option) after coverage terminated (or longer at the state’s option).",
+      "page": 18,
+      "bbox": [
+        240.688,
+        55.766,
+        684.269,
+        93.686
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 340,
+      "type": "image",
+      "text": "",
+      "page": 18,
+      "bbox": [
+        41.76,
+        54.0,
+        199.32,
+        89.52
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile19.png"
+    },
+    {
+      "id": 342,
+      "type": "paragraph",
+      "text": "Reconsideration Period",
+      "page": 18,
+      "bbox": [
+        53.198,
+        67.691,
+        187.839,
+        81.671
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Bold",
+      "font size": 13.98,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 345,
+      "type": "list",
+      "text": "",
+      "page": 18,
+      "bbox": [
+        20.731,
+        3.908,
+        706.898,
+        37.936
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 18,
+          "bounding box": [
+            20.731,
+            15.912,
+            706.898,
+            37.936
+          ],
+          "font": "Calibri",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "1. Streamlining the Medicaid, Children’s Health Insurance Program, and Basic Health Program Application, Eligibility Determination, and Renewal Processes States have up to 36 months from the effective date of the final rule to implement certain provisions related to renewal requirements.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 18,
+          "bounding box": [
+            20.735,
+            3.908,
+            561.096,
+            13.936
+          ],
+          "font": "Calibri",
+          "font size": 10.02,
+          "text color": "[0.02, 0.388, 0.757]",
+          "content": "2. CMCS Informational Bulletin, Medicaid and Children’s Health Insurance Program (CHIP) Renewal Requirements 42 CFR §435.916.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 349,
+      "type": "heading",
+      "text": "Redetermination of HCBS Program Eligibility",
+      "page": 19,
+      "bbox": [
+        16.013,
+        458.395,
+        677.376,
+        494.395
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "Calibri-Bold",
+      "font size": 36.0,
+      "text color": "[0.031, 0.29, 0.612]"
+    },
+    {
+      "id": 350,
+      "type": "paragraph",
+      "text": "For individuals enrolled in HCBS and whose Medicaid eligibility is unrelated to receipt of HCBS (i.e., not enrolled under 42 CFR §435.217), the redetermination of financial eligibility at renewal is separate from the annual Person-Centered Service Plan (PCSP) update and level of care (LOC) evaluation.",
+      "page": 19,
+      "bbox": [
+        44.533,
+        317.625,
+        667.901,
+        400.063
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 16.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 351,
+      "type": "list",
+      "text": "",
+      "page": 19,
+      "bbox": [
+        151.27,
+        162.649,
+        671.24,
+        303.401
+      ],
+      "pdfua_tag": "L",
+      "level": "5",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 19,
+          "bounding box": [
+            151.27,
+            240.112,
+            671.24,
+            303.401
+          ],
+          "font": "ArialMT",
+          "font size": 16.98,
+          "text color": "[0.0]",
+          "content": "• States must not require a PCSP to be updated, nor confirmation that a person still receives HCBS, for the state to complete redetermination of eligibility.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 19,
+          "bounding box": [
+            151.27,
+            162.649,
+            655.046,
+            225.887
+          ],
+          "font": "ArialMT",
+          "font size": 16.98,
+          "text color": "[0.0]",
+          "content": "• The redetermination of Medicaid eligibility must be conducted irrespective of the timing of the annual PCSP review and LOC evaluation, unless the beneficiary is enrolled under 42 CFR §435.217.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 353,
+      "type": "image",
+      "text": "",
+      "page": 19,
+      "bbox": [
+        59.52,
+        41.22,
+        660.48,
+        146.16
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile20.png"
+    },
+    {
+      "id": 354,
+      "type": "image",
+      "text": "",
+      "page": 19,
+      "bbox": [
+        105.0,
+        58.2,
+        619.26,
+        123.72
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile21.png"
+    },
+    {
+      "id": 356,
+      "type": "heading",
+      "text": "States may align the timing of the annual renewal process and the annual PCSP and LOC evaluation.",
+      "page": 19,
+      "bbox": [
+        118.833,
+        74.294,
+        601.195,
+        113.894
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 11,
+      "font": "Calibri",
+      "font size": 18.0,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 359,
+      "type": "heading",
+      "text": "Existing Flexibilities to Facilitate Continued Coverage/Access to HCBS",
+      "page": 20,
+      "bbox": [
+        87.77,
+        437.035,
+        632.108,
+        516.235
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "Calibri-Bold",
+      "font size": 36.0,
+      "text color": "[0.031, 0.29, 0.612]"
+    },
+    {
+      "id": 362,
+      "type": "image",
+      "text": "",
+      "page": 20,
+      "bbox": [
+        102.3,
+        326.46,
+        635.7,
+        387.0
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile22.png"
+    },
+    {
+      "id": 360,
+      "type": "image",
+      "text": "",
+      "page": 20,
+      "bbox": [
+        44.7,
+        325.56,
+        105.84,
+        386.7
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile23.png"
+    },
+    {
+      "id": 363,
+      "type": "paragraph",
+      "text": "Consider assets as stable and reliable in an ex parte renewal",
+      "page": 20,
+      "bbox": [
+        164.034,
+        349.249,
+        601.421,
+        367.249
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 18.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 364,
+      "type": "image",
+      "text": "",
+      "page": 20,
+      "bbox": [
+        44.7,
+        256.8,
+        105.84,
+        317.94
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile24.png"
+    },
+    {
+      "id": 366,
+      "type": "image",
+      "text": "",
+      "page": 20,
+      "bbox": [
+        102.3,
+        252.9,
+        635.7,
+        316.56
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile25.png"
+    },
+    {
+      "id": 367,
+      "type": "paragraph",
+      "text": "Disregard income, assets, or both at application and renewal for individuals who are receiving HCBS",
+      "page": 20,
+      "bbox": [
+        149.091,
+        269.062,
+        616.346,
+        306.502
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 18.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 368,
+      "type": "image",
+      "text": "",
+      "page": 20,
+      "bbox": [
+        45.78,
+        185.76,
+        106.98,
+        246.84
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile26.png"
+    },
+    {
+      "id": 370,
+      "type": "image",
+      "text": "",
+      "page": 20,
+      "bbox": [
+        102.3,
+        182.4,
+        635.7,
+        246.06
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile27.png"
+    },
+    {
+      "id": 371,
+      "type": "paragraph",
+      "text": "Adopt temporary section 1902(e)(14)(A) waiver flexibilities to facilitate continued coverage of eligible individuals",
+      "page": 20,
+      "bbox": [
+        158.331,
+        198.596,
+        607.084,
+        236.036
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 18.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 372,
+      "type": "image",
+      "text": "",
+      "page": 20,
+      "bbox": [
+        45.78,
+        115.32,
+        106.98,
+        176.4
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile28.png"
+    },
+    {
+      "id": 374,
+      "type": "image",
+      "text": "",
+      "page": 20,
+      "bbox": [
+        102.3,
+        111.96,
+        640.26,
+        175.62
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile29.png"
+    },
+    {
+      "id": 375,
+      "type": "paragraph",
+      "text": "Partner with local agencies to enhance “No Wrong Door” systems to assist individuals with maintaining Medicaid enrollment",
+      "page": 20,
+      "bbox": [
+        143.094,
+        128.129,
+        622.333,
+        165.569
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 18.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 376,
+      "type": "image",
+      "text": "",
+      "page": 20,
+      "bbox": [
+        45.72,
+        44.1,
+        106.92,
+        105.18
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile30.png"
+    },
+    {
+      "id": 378,
+      "type": "image",
+      "text": "",
+      "page": 20,
+      "bbox": [
+        102.3,
+        41.46,
+        635.7,
+        105.12
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile31.png"
+    },
+    {
+      "id": 379,
+      "type": "paragraph",
+      "text": "Perform level of care evaluation and person-centered service plan review prior to the financial eligibility renewal",
+      "page": 20,
+      "bbox": [
+        160.074,
+        57.663,
+        605.383,
+        95.103
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 18.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 383,
+      "type": "heading",
+      "text": "Consider Assets as Stable and Reliable in an Ex Parte Renewal",
+      "page": 21,
+      "bbox": [
+        97.44,
+        440.028,
+        703.655,
+        519.48
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "Calibri-Bold",
+      "font size": 36.0,
+      "text color": "[0.031, 0.29, 0.612]"
+    },
+    {
+      "id": 384,
+      "type": "caption",
+      "text": "If the state has information that indicates financial assets at or below the applicable resource standard, and no other sources of asset information are available, states may consider assets verified if:",
+      "page": 21,
+      "bbox": [
+        42.426,
+        358.23,
+        676.004,
+        419.556
+      ],
+      "linked content id": 385,
+      "font": "Calibri",
+      "font size": 18.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 385,
+      "type": "image",
+      "text": "",
+      "page": 21,
+      "bbox": [
+        69.18,
+        275.82,
+        666.96,
+        356.4
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile32.png"
+    },
+    {
+      "id": 386,
+      "type": "image",
+      "text": "",
+      "page": 21,
+      "bbox": [
+        68.76,
+        282.66,
+        651.36,
+        346.14
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile33.png"
+    },
+    {
+      "id": 388,
+      "type": "caption",
+      "text": "The beneficiary did not have any countable non-financial assets at their last full determination of eligibility, or",
+      "page": 21,
+      "bbox": [
+        82.615,
+        298.773,
+        633.455,
+        336.339
+      ],
+      "linked content id": 389,
+      "font": "Calibri",
+      "font size": 18.0,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 389,
+      "type": "image",
+      "text": "",
+      "page": 21,
+      "bbox": [
+        69.18,
+        197.1,
+        666.96,
+        285.48
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile34.png"
+    },
+    {
+      "id": 390,
+      "type": "image",
+      "text": "",
+      "page": 21,
+      "bbox": [
+        69.12,
+        198.24,
+        667.86,
+        281.04
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile35.png"
+    },
+    {
+      "id": 392,
+      "type": "caption",
+      "text": "The beneficiary only has non-financial assets that are stable (i.e., not likely to change in value) and the value of assets returned by the AVS plus the value of the beneficiary’s other assets is at or below the applicable resource standard.",
+      "page": 21,
+      "bbox": [
+        82.999,
+        214.343,
+        649.839,
+        271.223
+      ],
+      "linked content id": 393,
+      "font": "Calibri",
+      "font size": 18.0,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 393,
+      "type": "image",
+      "text": "",
+      "page": 21,
+      "bbox": [
+        82.8,
+        98.34,
+        641.52,
+        204.06
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile36.png"
+    },
+    {
+      "id": 394,
+      "type": "image",
+      "text": "",
+      "page": 21,
+      "bbox": [
+        98.76,
+        104.76,
+        634.14,
+        202.92
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile37.png"
+    },
+    {
+      "id": 396,
+      "type": "paragraph",
+      "text": "If other asset information in addition to what is verified through AVS is available, states may consider assets verified if: the value of financial assets returned by the AVS plus the value of assets verified through other available sources plus the value of the beneficiary’s other stable assets is at or below the applicable resource standard, and the beneficiary does not have other countable assets whose value is subject to change.",
+      "page": 21,
+      "bbox": [
+        109.106,
+        119.561,
+        616.027,
+        194.159
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 13.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 397,
+      "type": "text block",
+      "text": "",
+      "page": 21,
+      "bbox": [
+        60.18,
+        29.4,
+        675.9,
+        91.86
+      ],
+      "kids": [
+        {
+          "type": "image",
+          "pdfua_tag": "Figure",
+          "id": 1,
+          "page number": 21,
+          "bounding box": [
+            57.12,
+            24.36,
+            678.96,
+            92.94
+          ],
+          "source": "cib08192024_images/imageFile38.png"
+        },
+        {
+          "type": "image",
+          "pdfua_tag": "Figure",
+          "id": 2,
+          "page number": 21,
+          "bounding box": [
+            83.82,
+            23.16,
+            656.4,
+            88.68
+          ],
+          "source": "cib08192024_images/imageFile39.png"
+        },
+        {
+          "type": "heading",
+          "pdfua_tag": "H",
+          "id": 3,
+          "level": "Subtitle",
+          "page number": 21,
+          "bounding box": [
+            97.67,
+            39.274,
+            638.381,
+            78.874
+          ],
+          "heading level": 11,
+          "font": "Calibri",
+          "font size": 18.0,
+          "text color": "[1.0]",
+          "content": "Action: States should clearly document the asset types that are unlikely to appreciate or depreciate over time in state verification policies."
+        }
+      ]
+    },
+    {
+      "id": 400,
+      "type": "heading",
+      "text": "Scenario: Consider Assets as Stable and Reliable in an Ex Parte Renewal",
+      "page": 22,
+      "bbox": [
+        96.57,
+        469.637,
+        628.153,
+        522.437
+      ],
+      "pdfua_tag": "H5",
+      "level": "Subtitle",
+      "heading level": 5,
+      "font": "Calibri-Bold",
+      "font size": 24.0,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 403,
+      "type": "heading",
+      "text": "State Eligibility Business Rules",
+      "page": 22,
+      "bbox": [
+        37.44,
+        428.596,
+        223.425,
+        443.596
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 13,
+      "font": "Calibri-Bold",
+      "font size": 15.0,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 404,
+      "type": "list",
+      "text": "",
+      "page": 22,
+      "bbox": [
+        37.435,
+        10.97,
+        660.862,
+        420.245
+      ],
+      "pdfua_tag": "L",
+      "level": "6",
+      "numbering style": "unordered",
+      "number of list items": 7,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 22,
+          "bounding box": [
+            37.44,
+            402.916,
+            639.751,
+            420.245
+          ],
+          "font": "ArialMT",
+          "font size": 15.0,
+          "text color": "[0.0]",
+          "content": "• State has an income limit of 85% of the FPL ($1,067/month for a household of 1) for non-MAGI adults.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 22,
+          "bounding box": [
+            37.435,
+            380.127,
+            483.459,
+            396.278
+          ],
+          "font": "ArialMT",
+          "font size": 13.98,
+          "text color": "[0.0]",
+          "content": "• State has an asset limit of $2,000 for an individual and $3,000 for a couple.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 22,
+          "bounding box": [
+            37.435,
+            357.326,
+            614.01,
+            373.477
+          ],
+          "font": "ArialMT",
+          "font size": 13.98,
+          "text color": "[0.0]",
+          "content": "• The primary vehicle is exempt as long as the individual or a member of their household is using it.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 22,
+          "bounding box": [
+            37.435,
+            300.916,
+            660.862,
+            350.675
+          ],
+          "font": "ArialMT",
+          "font size": 13.98,
+          "text color": "[0.0]",
+          "content": "• State has documented in its state verification policies and procedures that the following assets are deemed stable in value and unlikely to increase over time: second vehicle, personal property, and burial funds.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 45,
+              "page number": 22,
+              "bounding box": [
+                187.281,
+                271.321,
+                261.994,
+                286.321
+              ],
+              "font": "Calibri-Bold",
+              "font size": 15.0,
+              "text color": "[0.0]",
+              "content": "Fact Pattern"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 22,
+          "bounding box": [
+            37.44,
+            228.53,
+            356.72,
+            263.859
+          ],
+          "font": "ArialMT",
+          "font size": 15.0,
+          "text color": "[0.0]",
+          "content": "• John, an individual enrolled in the aged eligibility category, is a non-MAGI household of 1.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 22,
+          "bounding box": [
+            37.44,
+            204.53,
+            214.022,
+            221.859
+          ],
+          "font": "ArialMT",
+          "font size": 15.0,
+          "text color": "[0.0]",
+          "content": "• At renewal, state verifies:",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 47,
+              "level": "7",
+              "page number": 22,
+              "bounding box": [
+                73.44,
+                71.81,
+                406.3,
+                197.439
+              ],
+              "numbering style": "unordered",
+              "number of list items": 3,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 22,
+                  "bounding box": [
+                    73.44,
+                    141.59,
+                    406.3,
+                    197.439
+                  ],
+                  "font": "ArialMT",
+                  "font size": 15.0,
+                  "text color": "[0.0]",
+                  "content": "– Income against available data sources in accordance with its verification policies. Data from Social Security shows a monthly income of $600.",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 22,
+                  "bounding box": [
+                    73.44,
+                    97.07,
+                    358.003,
+                    133.659
+                  ],
+                  "font": "ArialMT",
+                  "font size": 15.0,
+                  "text color": "[0.0]",
+                  "content": "– Assets against AVS. AVS returns liquid asset information from Bank of America of $500.",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 22,
+                  "bounding box": [
+                    73.44,
+                    71.81,
+                    341.157,
+                    89.139
+                  ],
+                  "font": "ArialMT",
+                  "font size": 15.0,
+                  "text color": "[0.0]",
+                  "content": "– The value of John’s second car is $1,000.",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 22,
+          "bounding box": [
+            37.44,
+            10.97,
+            410.46,
+            64.299
+          ],
+          "font": "ArialMT",
+          "font size": 15.0,
+          "text color": "[0.0]",
+          "content": "• At renewal, state does not seek to reverify the value of John’s second vehicle as reflected in the eligibility system because the state deems second vehicles as stable assets.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 407,
+      "type": "heading",
+      "text": "Eligibility Determination",
+      "page": 22,
+      "bbox": [
+        504.786,
+        271.321,
+        655.761,
+        286.321
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 13,
+      "font": "Calibri-Bold",
+      "font size": 15.0,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 409,
+      "type": "paragraph",
+      "text": "John continues to be eligible for Medicaid because he meets:",
+      "page": 22,
+      "bbox": [
+        482.535,
+        215.203,
+        677.118,
+        249.463
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 15.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 410,
+      "type": "paragraph",
+      "text": " Income eligibility: $600 is less than the Medicaid income eligibility limit for a household of 1 of $1,067.",
+      "page": 22,
+      "bbox": [
+        482.535,
+        138.163,
+        670.803,
+        213.176
+      ],
+      "pdfua_tag": "P",
+      "level": "8",
+      "font": "Calibri",
+      "font size": 15.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 411,
+      "type": "paragraph",
+      "text": " Asset eligibility: John’s countable assets of $1,500 (AVS data return + value of second car) is less than the Medicaid asset eligibility limit of $2,000.",
+      "page": 22,
+      "bbox": [
+        482.535,
+        22.603,
+        668.683,
+        136.136
+      ],
+      "pdfua_tag": "P",
+      "level": "8",
+      "font": "Calibri",
+      "font size": 15.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 420,
+      "type": "heading",
+      "text": "Disregard Income, Assets, or Both at Application and Renewal for Individuals Receiving HCBS",
+      "page": 23,
+      "bbox": [
+        130.133,
+        403.428,
+        634.899,
+        526.08
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "Calibri-Bold",
+      "font size": 36.0,
+      "text color": "[0.031, 0.29, 0.612]"
+    },
+    {
+      "id": 421,
+      "type": "paragraph",
+      "text": "States can disregard all or some countable income, assets (e.g., increase asset limits), or both at the renewals of individuals who are receiving coverage for HCBS for a set period of time under Section 1902(r)(2)(A) and 1915(c), (i), (k) authorities.1",
+      "page": 23,
+      "bbox": [
+        86.096,
+        153.478,
+        375.971,
+        310.114
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 18.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 424,
+      "type": "image",
+      "text": "",
+      "page": 23,
+      "bbox": [
+        28.38,
+        43.02,
+        691.62,
+        108.72
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile40.png"
+    },
+    {
+      "id": 425,
+      "type": "image",
+      "text": "",
+      "page": 23,
+      "bbox": [
+        62.4,
+        51.18,
+        661.62,
+        95.1
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile41.png"
+    },
+    {
+      "id": 427,
+      "type": "heading",
+      "text": "Action: States must submit a request to amend their HCBS program authority.",
+      "page": 23,
+      "bbox": [
+        76.25,
+        67.288,
+        643.722,
+        85.288
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 11,
+      "font": "Calibri",
+      "font size": 18.0,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 428,
+      "type": "paragraph",
+      "text": "1. See SMD #21-004 “State Flexibilities to Determine Financial Eligibility for Individuals in Need of Home and Community-Based Services” available at https://www.medicaid.gov/Federal-Policy-Guidance/Downloads/smd21004.pdf",
+      "page": 23,
+      "bbox": [
+        28.646,
+        2.398,
+        669.59,
+        25.498
+      ],
+      "pdfua_tag": "P",
+      "level": "9",
+      "font": "Calibri",
+      "font size": 10.5,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 432,
+      "type": "heading",
+      "text": "Scenario: Disregard Income, Assets, or Both at Renewal",
+      "page": 24,
+      "bbox": [
+        102.742,
+        468.268,
+        562.097,
+        521.068
+      ],
+      "pdfua_tag": "H5",
+      "level": "Subtitle",
+      "heading level": 5,
+      "font": "Calibri-Bold",
+      "font size": 24.0,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 435,
+      "type": "heading",
+      "text": "State Eligibility Business Rules",
+      "page": 24,
+      "bbox": [
+        36.614,
+        420.569,
+        222.599,
+        435.569
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 13,
+      "font": "Calibri-Bold",
+      "font size": 15.0,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 436,
+      "type": "list",
+      "text": "",
+      "page": 24,
+      "bbox": [
+        36.614,
+        48.929,
+        678.793,
+        408.183
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 7,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 24,
+          "bounding box": [
+            36.614,
+            390.854,
+            678.793,
+            408.183
+          ],
+          "font": "ArialMT",
+          "font size": 15.0,
+          "text color": "[0.0]",
+          "content": "• State has an income limit of 85% of the FPL ($1,067/month for a household of 1) for non-MAGI adults.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 24,
+          "bounding box": [
+            36.614,
+            366.854,
+            512.045,
+            384.183
+          ],
+          "font": "ArialMT",
+          "font size": 15.0,
+          "text color": "[0.0]",
+          "content": "• State has an asset limit of $2,000 for an individual and $3,000 for a couple.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 24,
+          "bounding box": [
+            36.614,
+            324.854,
+            669.08,
+            360.183
+          ],
+          "font": "ArialMT",
+          "font size": 15.0,
+          "text color": "[0.0]",
+          "content": "• State has approved Section 1902(r)(2) authority to disregard assets for individuals who are in need of HCBS under Section 1915(c), (i) and (k) and are up for renewal.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 41,
+              "page number": 24,
+              "bounding box": [
+                187.281,
+                278.39,
+                261.994,
+                293.39
+              ],
+              "font": "Calibri-Bold",
+              "font size": 15.0,
+              "text color": "[0.0]",
+              "content": "Fact Pattern"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 24,
+          "bounding box": [
+            37.44,
+            223.649,
+            354.141,
+            258.978
+          ],
+          "font": "ArialMT",
+          "font size": 15.0,
+          "text color": "[0.0]",
+          "content": "• Tom, an individual enrolled in the aged eligibility category, is a non-MAGI household of 1.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 24,
+          "bounding box": [
+            37.44,
+            199.649,
+            349.26,
+            216.978
+          ],
+          "font": "ArialMT",
+          "font size": 15.0,
+          "text color": "[0.0]",
+          "content": "• Tom is in receipt of HCBS under Section 1915(i).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 24,
+          "bounding box": [
+            37.44,
+            175.649,
+            214.022,
+            192.978
+          ],
+          "font": "ArialMT",
+          "font size": 15.0,
+          "text color": "[0.0]",
+          "content": "• At renewal, state verifies:",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 43,
+              "level": "6",
+              "page number": 24,
+              "bounding box": [
+                73.44,
+                112.709,
+                406.3,
+                168.558
+              ],
+              "font": "Calibri",
+              "font size": 15.0,
+              "text color": "[0.0]",
+              "content": "– Income against available data sources in accordance with its verification policies. Data from Social Security shows a monthly income of $600."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 24,
+          "bounding box": [
+            37.44,
+            48.929,
+            394.782,
+            104.778
+          ],
+          "font": "ArialMT",
+          "font size": 15.0,
+          "text color": "[0.0]",
+          "content": "• At renewal, state does not seek to verify assets for Tom because he is in receipt of HCBS, and the state is disregarding assets.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 439,
+      "type": "heading",
+      "text": "Eligibility Determination",
+      "page": 24,
+      "bbox": [
+        507.523,
+        278.39,
+        658.498,
+        293.39
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 13,
+      "font": "Calibri-Bold",
+      "font size": 15.0,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 441,
+      "type": "paragraph",
+      "text": "Tom continues to be eligible for Medicaid because he meets:",
+      "page": 24,
+      "bbox": [
+        485.613,
+        212.489,
+        679.608,
+        246.749
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 15.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 442,
+      "type": "paragraph",
+      "text": " Income eligibility: $600 is less than the Medicaid income eligibility limit for a household of 1 of $1,067.",
+      "page": 24,
+      "bbox": [
+        485.613,
+        135.449,
+        673.881,
+        210.463
+      ],
+      "pdfua_tag": "P",
+      "level": "7",
+      "font": "Calibri",
+      "font size": 15.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 443,
+      "type": "paragraph",
+      "text": " No asset test is applied per the Section 1902(r)(2) authority.",
+      "page": 24,
+      "bbox": [
+        485.613,
+        58.409,
+        671.991,
+        114.163
+      ],
+      "pdfua_tag": "P",
+      "level": "7",
+      "font": "Calibri",
+      "font size": 15.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 453,
+      "type": "heading",
+      "text": "Adopt Section 1902 (e)(14)(A) Waiver Flexibilities to Facilitate Continued Coverage",
+      "page": 25,
+      "bbox": [
+        65.599,
+        456.865,
+        692.662,
+        531.685
+      ],
+      "pdfua_tag": "H3",
+      "level": "Subtitle",
+      "heading level": 3,
+      "font": "Calibri-Bold",
+      "font size": 34.02,
+      "text color": "[0.031, 0.29, 0.612]"
+    },
+    {
+      "id": 454,
+      "type": "heading",
+      "text": "States have the option to request authority under section 1902(e)(14)(A) of the Act to temporarily implement strategies that protect beneficiaries by alleviating administrative demands that may lead to fewer procedural terminations.1",
+      "page": 25,
+      "bbox": [
+        31.218,
+        391.94,
+        707.971,
+        441.556
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 12,
+      "font": "Calibri",
+      "font size": 16.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 456,
+      "type": "image",
+      "text": "",
+      "page": 25,
+      "bbox": [
+        20.58,
+        296.94,
+        183.66,
+        387.3
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile42.png"
+    },
+    {
+      "id": 460,
+      "type": "image",
+      "text": "",
+      "page": 25,
+      "bbox": [
+        193.14,
+        285.36,
+        356.7,
+        387.18
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile43.png"
+    },
+    {
+      "id": 466,
+      "type": "image",
+      "text": "",
+      "page": 25,
+      "bbox": [
+        360.6,
+        301.98,
+        527.76,
+        387.18
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile44.png"
+    },
+    {
+      "id": 465,
+      "type": "image",
+      "text": "",
+      "page": 25,
+      "bbox": [
+        363.0,
+        285.36,
+        526.56,
+        387.18
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile45.png"
+    },
+    {
+      "id": 470,
+      "type": "image",
+      "text": "",
+      "page": 25,
+      "bbox": [
+        532.86,
+        285.36,
+        696.42,
+        387.18
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile46.png"
+    },
+    {
+      "id": 471,
+      "type": "image",
+      "text": "",
+      "page": 25,
+      "bbox": [
+        530.46,
+        290.1,
+        683.76,
+        387.18
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile47.png"
+    },
+    {
+      "id": 461,
+      "type": "image",
+      "text": "",
+      "page": 25,
+      "bbox": [
+        190.74,
+        301.98,
+        356.64,
+        387.18
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile48.png"
+    },
+    {
+      "id": 455,
+      "type": "image",
+      "text": "",
+      "page": 25,
+      "bbox": [
+        23.28,
+        285.36,
+        186.78,
+        387.18
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile49.png"
+    },
+    {
+      "id": 463,
+      "type": "heading",
+      "text": "$0 Income Strategy",
+      "page": 25,
+      "bbox": [
+        201.586,
+        366.806,
+        305.433,
+        379.826
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 16,
+      "font": "Calibri-Bold",
+      "font size": 13.02,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 468,
+      "type": "heading",
+      "text": "100% Income Strategy",
+      "page": 25,
+      "bbox": [
+        371.459,
+        366.806,
+        491.382,
+        379.826
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 16,
+      "font": "Calibri-Bold",
+      "font size": 13.02,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 473,
+      "type": "heading",
+      "text": "Stable Income Renewal",
+      "page": 25,
+      "bbox": [
+        541.332,
+        366.806,
+        667.345,
+        379.826
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 16,
+      "font": "Calibri-Bold",
+      "font size": 13.02,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 458,
+      "type": "heading",
+      "text": "Targeted SNAP or TANF strategy (Non-MAGI)",
+      "page": 25,
+      "bbox": [
+        32.013,
+        350.36,
+        165.731,
+        379.466
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 15,
+      "font": "Calibri-Bold",
+      "font size": 13.98,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 464,
+      "type": "paragraph",
+      "text": "Renew Medicaid eligibility for individuals with no income and no data returned on an ex parte basis",
+      "page": 25,
+      "bbox": [
+        206.086,
+        313.795,
+        344.51,
+        360.416
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 10.98,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 469,
+      "type": "paragraph",
+      "text": "Renew Medicaid eligibility for individuals with income at or below 100% of FPL and no data returned",
+      "page": 25,
+      "bbox": [
+        375.959,
+        313.795,
+        515.675,
+        360.416
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 10.98,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 474,
+      "type": "paragraph",
+      "text": "Streamline income determinations/renew eligibility based on available data for income not likely to change",
+      "page": 25,
+      "bbox": [
+        545.832,
+        301.915,
+        671.679,
+        360.416
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 10.98,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 459,
+      "type": "paragraph",
+      "text": "Verify income for individuals using income from SNAP or TANF eligibility determinations",
+      "page": 25,
+      "bbox": [
+        36.513,
+        308.755,
+        173.915,
+        343.496
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 10.98,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 491,
+      "type": "image",
+      "text": "",
+      "page": 25,
+      "bbox": [
+        530.64,
+        180.9,
+        699.06,
+        280.14
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile50.png"
+    },
+    {
+      "id": 490,
+      "type": "image",
+      "text": "",
+      "page": 25,
+      "bbox": [
+        533.04,
+        178.32,
+        696.6,
+        280.08
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile51.png"
+    },
+    {
+      "id": 486,
+      "type": "image",
+      "text": "",
+      "page": 25,
+      "bbox": [
+        360.6,
+        191.76,
+        528.9,
+        279.12
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile52.png"
+    },
+    {
+      "id": 476,
+      "type": "image",
+      "text": "",
+      "page": 25,
+      "bbox": [
+        20.88,
+        179.88,
+        189.3,
+        279.12
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile53.png"
+    },
+    {
+      "id": 481,
+      "type": "image",
+      "text": "",
+      "page": 25,
+      "bbox": [
+        190.74,
+        205.8,
+        357.54,
+        279.12
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile54.png"
+    },
+    {
+      "id": 475,
+      "type": "image",
+      "text": "",
+      "page": 25,
+      "bbox": [
+        23.28,
+        177.3,
+        186.78,
+        279.06
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile55.png"
+    },
+    {
+      "id": 480,
+      "type": "image",
+      "text": "",
+      "page": 25,
+      "bbox": [
+        193.14,
+        177.3,
+        356.7,
+        279.06
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile56.png"
+    },
+    {
+      "id": 485,
+      "type": "image",
+      "text": "",
+      "page": 25,
+      "bbox": [
+        363.0,
+        177.3,
+        526.56,
+        279.06
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile57.png"
+    },
+    {
+      "id": 493,
+      "type": "heading",
+      "text": "Authorized Representative Designation",
+      "page": 25,
+      "bbox": [
+        541.527,
+        245.715,
+        685.409,
+        272.77
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 16,
+      "font": "Calibri-Bold",
+      "font size": 13.02,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 478,
+      "type": "heading",
+      "text": "Modify Requirement for Asset Test",
+      "page": 25,
+      "bbox": [
+        31.713,
+        244.669,
+        162.684,
+        271.725
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 16,
+      "font": "Calibri-Bold",
+      "font size": 13.02,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 483,
+      "type": "heading",
+      "text": "MCO Renewal Support",
+      "page": 25,
+      "bbox": [
+        201.586,
+        258.705,
+        323.954,
+        271.725
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 16,
+      "font": "Calibri-Bold",
+      "font size": 13.02,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 488,
+      "type": "heading",
+      "text": "MCO Beneficiary Contact Updates",
+      "page": 25,
+      "bbox": [
+        371.459,
+        244.669,
+        506.35,
+        271.725
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 16,
+      "font": "Calibri-Bold",
+      "font size": 13.02,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 484,
+      "type": "paragraph",
+      "text": "Permit Medicaid managed care plans to assist enrollees in the renewal process",
+      "page": 25,
+      "bbox": [
+        206.086,
+        217.574,
+        345.287,
+        252.315
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 10.98,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 494,
+      "type": "paragraph",
+      "text": "Allow applicants to designate an authorized representative over the phone with verbal authorization of designation",
+      "page": 25,
+      "bbox": [
+        546.027,
+        192.699,
+        676.536,
+        239.32
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 10.98,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 479,
+      "type": "paragraph",
+      "text": "Renew Medicaid eligibility without regard to the asset test for non-MAGI beneficiaries subject to an asset test",
+      "page": 25,
+      "bbox": [
+        36.213,
+        191.654,
+        177.207,
+        238.275
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 10.98,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 489,
+      "type": "paragraph",
+      "text": "Partner with Medicaid managed care plans to update beneficiary contact information",
+      "page": 25,
+      "bbox": [
+        375.959,
+        203.534,
+        516.9,
+        238.275
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 10.98,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 495,
+      "type": "image",
+      "text": "",
+      "page": 25,
+      "bbox": [
+        21.72,
+        39.72,
+        698.28,
+        169.2
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile58.png"
+    },
+    {
+      "id": 496,
+      "type": "image",
+      "text": "",
+      "page": 25,
+      "bbox": [
+        29.1,
+        47.4,
+        694.2,
+        157.02
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile59.png"
+    },
+    {
+      "id": 498,
+      "type": "heading",
+      "text": "Action: States must submit a letter to CMS requesting approval for such authority. CMS is available to provide technical assistance to states interested in these strategies. States that were previously approved to use any of the section 1902(e)(14)(A) waiver flexibilities described above may continue to use for individuals who are due for a renewal through June 30, 2025, as long as the state meets the conditions outlined in CMCS Informational Bulletin, “Extension of Temporary Unwinding-Related Flexibilities.”",
+      "page": 25,
+      "bbox": [
+        41.18,
+        61.661,
+        678.82,
+        148.661
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 14,
+      "font": "Calibri",
+      "font size": 15.0,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 499,
+      "type": "caption",
+      "text": "1. Approval subject to state acceptance of conditions/limitations unique to the strategy. CMCS Informational Bulletin, Extension of Temporary Unwinding-Related Flexibilities, available at https://www.medicaid.gov/federal-policy-guidance/downloads/cib050924-e14.pdf",
+      "page": 25,
+      "bbox": [
+        43.024,
+        9.625,
+        679.13,
+        29.425
+      ],
+      "level": "8",
+      "linked content id": 496,
+      "font": "Calibri",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 503,
+      "type": "heading",
+      "text": "Scenario: Adopt Section 1902(e)(14)(A) Waiver Flexibility to Allow Applicants to Designate an Authorized Representative Over the Phone With Verbal Authorization of that Designation",
+      "page": 26,
+      "bbox": [
+        88.648,
+        457.511,
+        689.992,
+        532.335
+      ],
+      "pdfua_tag": "H6",
+      "level": "Subtitle",
+      "heading level": 6,
+      "font": "Calibri-Bold",
+      "font size": 22.02,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 506,
+      "type": "heading",
+      "text": "Fact Pattern",
+      "page": 26,
+      "bbox": [
+        322.635,
+        413.493,
+        397.348,
+        428.493
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 13,
+      "font": "Calibri-Bold",
+      "font size": 15.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 507,
+      "type": "list",
+      "text": "",
+      "page": 26,
+      "bbox": [
+        40.65,
+        61.428,
+        673.974,
+        396.757
+      ],
+      "pdfua_tag": "L",
+      "level": "5",
+      "numbering style": "unordered",
+      "number of list items": 8,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 26,
+          "bounding box": [
+            40.65,
+            379.428,
+            551.91,
+            396.757
+          ],
+          "font": "ArialMT",
+          "font size": 15.0,
+          "text color": "[0.0]",
+          "content": "• Noah, an individual enrolled in the aged category, is a non-MAGI household of 1.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 26,
+          "bounding box": [
+            40.65,
+            331.428,
+            664.368,
+            366.757
+          ],
+          "font": "ArialMT",
+          "font size": 15.0,
+          "text color": "[0.0]",
+          "content": "• Noah works with Joanna who is from a community-based organization application assistance entity that assisted him in completing an application.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 26,
+          "bounding box": [
+            40.65,
+            301.428,
+            597.154,
+            318.757
+          ],
+          "font": "ArialMT",
+          "font size": 15.0,
+          "text color": "[0.0]",
+          "content": "• Joanna calls Noah and asks him if he requires assistance to complete his renewal online.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 26,
+          "bounding box": [
+            40.65,
+            271.428,
+            454.347,
+            288.757
+          ],
+          "font": "ArialMT",
+          "font size": 15.0,
+          "text color": "[0.0]",
+          "content": "• Noah is very appreciative of Joanna’s call and offer of assistance.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 26,
+          "bounding box": [
+            40.65,
+            205.428,
+            673.974,
+            258.757
+          ],
+          "font": "ArialMT",
+          "font size": 15.0,
+          "text color": "[0.0]",
+          "content": "• Joanna calls the state Medicaid agency with Noah on the line. Joanna explains that she is calling with Noah and that she provided application assistance for him when he applied. She also explains that she will be assisting him with his renewal.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 26,
+          "bounding box": [
+            40.65,
+            121.428,
+            673.495,
+            192.757
+          ],
+          "font": "ArialMT",
+          "font size": 15.0,
+          "text color": "[0.0]",
+          "content": "• The state Medicaid representative asks Noah to confirm that he would like Joanna to help him. Noah confirms that he wants Joanna’s help. After verifying Noah’s identity, the Medicaid representative asks Noah if he would like to designate Joanna as his authorized representative so that she can submit a renewal on his behalf.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 26,
+          "bounding box": [
+            40.65,
+            91.428,
+            528.217,
+            108.757
+          ],
+          "font": "ArialMT",
+          "font size": 15.0,
+          "text color": "[0.0]",
+          "content": "• Noah affirms that he would like to authorize Joanna to be his representative.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 26,
+          "bounding box": [
+            40.65,
+            61.428,
+            649.147,
+            78.757
+          ],
+          "font": "ArialMT",
+          "font size": 15.0,
+          "text color": "[0.0]",
+          "content": "• Pursuant to the state’s 1902(e)(14)(A) waiver, Joanna is now Noah’s authorized representative.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 521,
+      "type": "heading",
+      "text": "Partner with Local Agencies to Enhance \"No Wrong Door” Systems",
+      "page": 27,
+      "bbox": [
+        97.43,
+        440.028,
+        685.785,
+        519.48
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "Calibri-Bold",
+      "font size": 36.0,
+      "text color": "[0.031, 0.29, 0.612]"
+    },
+    {
+      "id": 522,
+      "type": "list",
+      "text": "",
+      "page": 27,
+      "bbox": [
+        221.85,
+        144.472,
+        674.533,
+        419.48
+      ],
+      "pdfua_tag": "L",
+      "level": "5",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 27,
+          "bounding box": [
+            221.851,
+            306.238,
+            674.533,
+            419.48
+          ],
+          "font": "ArialMT",
+          "font size": 18.0,
+          "text color": "[0.0]",
+          "content": "• “No Wrong Door” systems provide the opportunity for states to partner with local agencies to create a single, coordinated system to access information and receive oneon-one counseling regarding long-term services and supports (LTSS) including HCBS.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 27,
+          "bounding box": [
+            221.851,
+            283.126,
+            419.748,
+            303.92
+          ],
+          "font": "ArialMT",
+          "font size": 18.0,
+          "text color": "[0.0]",
+          "content": "• Partner entities include:",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 39,
+              "level": "6",
+              "page number": 27,
+              "bounding box": [
+                257.851,
+                213.844,
+                610.879,
+                278.032
+              ],
+              "numbering style": "unordered",
+              "number of list items": 3,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 27,
+                  "bounding box": [
+                    257.851,
+                    260.032,
+                    610.879,
+                    278.032
+                  ],
+                  "font": "Calibri",
+                  "font size": 18.0,
+                  "text color": "[0.0]",
+                  "content": "– Aging and Disability Resource Centers (ADRC)",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 27,
+                  "bounding box": [
+                    257.851,
+                    236.938,
+                    498.07,
+                    254.938
+                  ],
+                  "font": "Calibri",
+                  "font size": 18.0,
+                  "text color": "[0.0]",
+                  "content": "– Area Agencies on Aging (AAA)",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 27,
+                  "bounding box": [
+                    257.851,
+                    213.844,
+                    549.407,
+                    231.844
+                  ],
+                  "font": "Calibri",
+                  "font size": 18.0,
+                  "text color": "[0.0]",
+                  "content": "– Centers for Independent Living (CILs)",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 27,
+          "bounding box": [
+            221.85,
+            144.472,
+            660.595,
+            211.544
+          ],
+          "font": "ArialMT",
+          "font size": 18.0,
+          "text color": "[0.0]",
+          "content": "• The expenses for conducting certain partnership building and collaboration activities may be claimed as an administrative expense.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 524,
+      "type": "image",
+      "text": "",
+      "page": 27,
+      "bbox": [
+        39.0,
+        37.74,
+        675.18,
+        141.9
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile60.png"
+    },
+    {
+      "id": 525,
+      "type": "image",
+      "text": "",
+      "page": 27,
+      "bbox": [
+        66.78,
+        43.56,
+        651.48,
+        130.68
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile61.png"
+    },
+    {
+      "id": 527,
+      "type": "heading",
+      "text": "Action: States should review CMS guidance on methods for claiming federal matching funds for Medicaid administrative activities performed through No Wrong Door systems.1",
+      "page": 27,
+      "bbox": [
+        80.664,
+        59.651,
+        633.427,
+        120.851
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 11,
+      "font": "Calibri",
+      "font size": 18.0,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 528,
+      "type": "paragraph",
+      "text": "1. For more information, see https://www.medicaid.gov/medicaid/downloads/no-wrong-door-guidance.pdf and https://nwd.acl.gov/sustaining-a-nwd-system.html.",
+      "page": 27,
+      "bbox": [
+        41.79,
+        6.365,
+        520.238,
+        29.465
+      ],
+      "pdfua_tag": "P",
+      "level": "7",
+      "font": "Calibri",
+      "font size": 10.5,
+      "text color": "[0.0, 0.0, 1.0]"
+    },
+    {
+      "id": 533,
+      "type": "heading",
+      "text": "Scenario: Partner with Local Agencies to Enhance \"No Wrong Door” Systems to Assist Individuals with Maintaining Medicaid",
+      "page": 28,
+      "bbox": [
+        94.509,
+        471.662,
+        711.351,
+        520.084
+      ],
+      "pdfua_tag": "H6",
+      "level": "Subtitle",
+      "heading level": 6,
+      "font": "Calibri-Bold",
+      "font size": 22.02,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 536,
+      "type": "heading",
+      "text": "“No Wrong Door” Approach",
+      "page": 28,
+      "bbox": [
+        36.935,
+        411.748,
+        211.49,
+        426.748
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 13,
+      "font": "Calibri-Bold",
+      "font size": 15.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 537,
+      "type": "list",
+      "text": "",
+      "page": 28,
+      "bbox": [
+        37.444,
+        104.52,
+        682.501,
+        399.588
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 5,
+      "next list id": 547,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 28,
+          "bounding box": [
+            37.445,
+            382.258,
+            581.519,
+            399.588
+          ],
+          "font": "ArialMT",
+          "font size": 15.0,
+          "text color": "[0.0]",
+          "content": "• State uses a “No Wrong Door” systems approach to maintaining Medicaid enrollment.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 28,
+          "bounding box": [
+            37.445,
+            340.258,
+            682.501,
+            375.588
+          ],
+          "font": "ArialMT",
+          "font size": 15.0,
+          "text color": "[0.0]",
+          "content": "• Community partners with expertise in HCBS assist individuals to make informed decisions to achieve their personal goals and preferences.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 38,
+              "page number": 28,
+              "bounding box": [
+                319.429,
+                291.6,
+                394.143,
+                306.6
+              ],
+              "font": "Calibri-Bold",
+              "font size": 15.0,
+              "text color": "[0.0]",
+              "content": "Fact Pattern"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 28,
+          "bounding box": [
+            37.444,
+            218.52,
+            681.281,
+            271.849
+          ],
+          "font": "ArialMT",
+          "font size": 15.0,
+          "text color": "[0.0]",
+          "content": "• State creates Medicaid eligibility and enrollment system training materials targeted to community partners like Aging and Disability Resource Centers (ADRC), Area Agencies on Aging (AAA), and Centers for Independent Living (CILs) with expertise in LTSS, including HCBS.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 28,
+          "bounding box": [
+            37.444,
+            152.52,
+            678.295,
+            205.849
+          ],
+          "font": "ArialMT",
+          "font size": 15.0,
+          "text color": "[0.0]",
+          "content": "• State trains and certifies community partners to assist individuals with the Medicaid eligibility process with a focus on underserved and hard-to-reach populations, including people with disabilities and limited English-speaking populations.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 28,
+          "bounding box": [
+            37.444,
+            104.52,
+            664.643,
+            139.849
+          ],
+          "font": "ArialMT",
+          "font size": 15.0,
+          "text color": "[0.0]",
+          "content": "• Community partners can provide one-on-one application and renewal assistance to individuals with LTSS including HCBS.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 546,
+      "type": "heading",
+      "text": "Perform Level of Care Evaluation and Person-Centered Service Plan (PCSP) Review Prior to Financial Eligibility Renewal",
+      "page": 29,
+      "bbox": [
+        106.08,
+        440.16,
+        547.423,
+        521.76
+      ],
+      "pdfua_tag": "H5",
+      "level": "Subtitle",
+      "heading level": 5,
+      "font": "Calibri-Bold",
+      "font size": 24.0,
+      "text color": "[0.031, 0.29, 0.612]"
+    },
+    {
+      "id": 547,
+      "type": "list",
+      "text": "",
+      "page": 29,
+      "bbox": [
+        32.264,
+        156.719,
+        488.698,
+        407.68
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "previous list id": 537,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 29,
+          "bounding box": [
+            32.264,
+            343.685,
+            455.707,
+            407.68
+          ],
+          "font": "ArialMT",
+          "font size": 18.0,
+          "text color": "[0.0]",
+          "content": "• The LOC determination and PCSP review are required annually but do not need to occur at the same time as financial eligibility renewal.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 29,
+          "bounding box": [
+            32.264,
+            293.465,
+            480.266,
+            335.86
+          ],
+          "font": "ArialMT",
+          "font size": 18.0,
+          "text color": "[0.0]",
+          "content": "• For individuals eligible under 42 CFR §435.217, a LOC determination must be completed for Medicaid eligibility.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 29,
+          "bounding box": [
+            32.264,
+            156.719,
+            488.698,
+            285.694
+          ],
+          "font": "ArialMT",
+          "font size": 18.0,
+          "text color": "[0.0]",
+          "content": "• Completing the LOC evaluation and PCSP review in the month prior to the month in which financial eligibility renewal is due avoids potential disruptions of services to HCBS enrollees. For individuals eligible under 42 CFR §435.217, this ensures that a LOC determination is in place so that individuals can maintain Medicaid eligibility.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 548,
+      "type": "image",
+      "text": "",
+      "page": 29,
+      "bbox": [
+        41.88,
+        22.98,
+        678.12,
+        133.68
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile62.png"
+    },
+    {
+      "id": 549,
+      "type": "image",
+      "text": "",
+      "page": 29,
+      "bbox": [
+        56.52,
+        42.84,
+        667.56,
+        108.36
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile63.png"
+    },
+    {
+      "id": 551,
+      "type": "paragraph",
+      "text": "Action: Implement policies and procedures to perform the LOC evaluations and PCSP reviews/updates prior to the financial eligibility renewal month.",
+      "page": 29,
+      "bbox": [
+        70.368,
+        58.952,
+        649.518,
+        98.552
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 18.0,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 559,
+      "type": "image",
+      "text": "",
+      "page": 30,
+      "bbox": [
+        0.0,
+        112.5,
+        719.982,
+        540.0
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile64.png"
+    },
+    {
+      "id": 561,
+      "type": "heading",
+      "text": "Strategies to Facilitate Reenrollment of Eligible Individuals in HCBS Programs",
+      "page": 30,
+      "bbox": [
+        34.373,
+        25.63,
+        685.53,
+        113.634
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Calibri-Bold",
+      "font size": 40.02,
+      "text color": "[0.031, 0.29, 0.612]"
+    },
+    {
+      "id": 564,
+      "type": "heading",
+      "text": "Overview of Strategies to Facilitate Reenrollment in HCBS",
+      "page": 31,
+      "bbox": [
+        68.93,
+        432.326,
+        650.977,
+        520.33
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "Calibri-Bold",
+      "font size": 40.02,
+      "text color": "[0.031, 0.29, 0.612]"
+    },
+    {
+      "id": 565,
+      "type": "image",
+      "text": "",
+      "page": 31,
+      "bbox": [
+        18.0,
+        328.74,
+        85.56,
+        396.3
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile65.png"
+    },
+    {
+      "id": 567,
+      "type": "image",
+      "text": "",
+      "page": 31,
+      "bbox": [
+        76.86,
+        328.74,
+        651.78,
+        396.3
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile66.png"
+    },
+    {
+      "id": 568,
+      "type": "image",
+      "text": "",
+      "page": 31,
+      "bbox": [
+        240.0,
+        336.6,
+        517.8,
+        384.72
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile67.png"
+    },
+    {
+      "id": 570,
+      "type": "heading",
+      "text": "Reserve HCBS waiver capacity",
+      "page": 31,
+      "bbox": [
+        255.057,
+        353.972,
+        502.696,
+        373.953
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 8,
+      "font": "Calibri-Bold",
+      "font size": 19.98,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 571,
+      "type": "image",
+      "text": "",
+      "page": 31,
+      "bbox": [
+        18.0,
+        252.84,
+        85.56,
+        320.4
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile68.png"
+    },
+    {
+      "id": 573,
+      "type": "image",
+      "text": "",
+      "page": 31,
+      "bbox": [
+        76.86,
+        252.84,
+        651.78,
+        320.4
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile69.png"
+    },
+    {
+      "id": 574,
+      "type": "image",
+      "text": "",
+      "page": 31,
+      "bbox": [
+        287.58,
+        260.76,
+        474.96,
+        308.88
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile70.png"
+    },
+    {
+      "id": 576,
+      "type": "heading",
+      "text": "Prioritize entrance",
+      "page": 31,
+      "bbox": [
+        302.637,
+        278.076,
+        455.151,
+        298.056
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 8,
+      "font": "Calibri-Bold",
+      "font size": 19.98,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 579,
+      "type": "image",
+      "text": "",
+      "page": 31,
+      "bbox": [
+        72.96,
+        178.2,
+        647.82,
+        245.76
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile71.png"
+    },
+    {
+      "id": 577,
+      "type": "image",
+      "text": "",
+      "page": 31,
+      "bbox": [
+        18.0,
+        176.94,
+        85.56,
+        244.5
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile72.png"
+    },
+    {
+      "id": 580,
+      "type": "image",
+      "text": "",
+      "page": 31,
+      "bbox": [
+        223.5,
+        186.06,
+        526.44,
+        234.18
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile73.png"
+    },
+    {
+      "id": 582,
+      "type": "heading",
+      "text": "Allow “provisional” service plans",
+      "page": 31,
+      "bbox": [
+        238.576,
+        203.429,
+        511.355,
+        223.409
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 8,
+      "font": "Calibri-Bold",
+      "font size": 19.98,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 583,
+      "type": "image",
+      "text": "",
+      "page": 31,
+      "bbox": [
+        18.0,
+        101.04,
+        85.56,
+        168.6
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile74.png"
+    },
+    {
+      "id": 585,
+      "type": "image",
+      "text": "",
+      "page": 31,
+      "bbox": [
+        76.86,
+        101.04,
+        651.78,
+        168.6
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile75.png"
+    },
+    {
+      "id": 586,
+      "type": "image",
+      "text": "",
+      "page": 31,
+      "bbox": [
+        310.74,
+        108.96,
+        447.12,
+        157.08
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile76.png"
+    },
+    {
+      "id": 588,
+      "type": "heading",
+      "text": "Level of Care",
+      "page": 31,
+      "bbox": [
+        325.8,
+        126.282,
+        432.011,
+        146.262
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 8,
+      "font": "Calibri-Bold",
+      "font size": 19.98,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 589,
+      "type": "image",
+      "text": "",
+      "page": 31,
+      "bbox": [
+        18.0,
+        25.14,
+        85.56,
+        92.7
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile77.png"
+    },
+    {
+      "id": 591,
+      "type": "image",
+      "text": "",
+      "page": 31,
+      "bbox": [
+        76.86,
+        25.14,
+        651.78,
+        92.7
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile78.png"
+    },
+    {
+      "id": 592,
+      "type": "image",
+      "text": "",
+      "page": 31,
+      "bbox": [
+        112.8,
+        22.26,
+        649.62,
+        91.98
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile79.png"
+    },
+    {
+      "id": 594,
+      "type": "heading",
+      "text": "Conduct additional outreach on the renewal process and fair hearing process",
+      "page": 31,
+      "bbox": [
+        127.86,
+        39.587,
+        629.933,
+        81.165
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 8,
+      "font": "Calibri-Bold",
+      "font size": 19.98,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 597,
+      "type": "heading",
+      "text": "HCBS Program Strategies",
+      "page": 32,
+      "bbox": [
+        153.113,
+        471.371,
+        566.823,
+        511.391
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "Calibri-Bold",
+      "font size": 40.02,
+      "text color": "[0.031, 0.29, 0.612]"
+    },
+    {
+      "id": 600,
+      "type": "image",
+      "text": "",
+      "page": 32,
+      "bbox": [
+        109.32,
+        378.84,
+        523.8,
+        436.8
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile80.png"
+    },
+    {
+      "id": 601,
+      "type": "image",
+      "text": "",
+      "page": 32,
+      "bbox": [
+        115.92,
+        380.76,
+        422.76,
+        430.98
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile81.png"
+    },
+    {
+      "id": 603,
+      "type": "heading",
+      "text": "Reserve HCBS program capacity",
+      "page": 32,
+      "bbox": [
+        131.576,
+        398.719,
+        407.085,
+        419.719
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 7,
+      "font": "Calibri-Bold",
+      "font size": 21.0,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 604,
+      "type": "paragraph",
+      "text": "• A state may reserve a portion of the program’s capacity (hold a limited number of waiver slots) to accommodate the return of eligible individuals who have lost coverage.",
+      "page": 32,
+      "bbox": [
+        129.861,
+        320.533,
+        576.391,
+        374.224
+      ],
+      "pdfua_tag": "P",
+      "level": "4",
+      "font": "Calibri",
+      "font size": 16.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 607,
+      "type": "image",
+      "text": "",
+      "page": 32,
+      "bbox": [
+        109.62,
+        243.96,
+        524.1,
+        301.86
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile82.png"
+    },
+    {
+      "id": 608,
+      "type": "image",
+      "text": "",
+      "page": 32,
+      "bbox": [
+        116.22,
+        245.88,
+        494.46,
+        296.1
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile83.png"
+    },
+    {
+      "id": 610,
+      "type": "heading",
+      "text": "Prioritize entrance to the HCBS program",
+      "page": 32,
+      "bbox": [
+        131.859,
+        263.814,
+        478.751,
+        284.814
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 7,
+      "font": "Calibri-Bold",
+      "font size": 21.0,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 611,
+      "type": "list",
+      "text": "",
+      "page": 32,
+      "bbox": [
+        130.143,
+        109.151,
+        618.88,
+        239.319
+      ],
+      "pdfua_tag": "L",
+      "level": "5",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 32,
+          "bounding box": [
+            130.143,
+            148.918,
+            618.88,
+            239.319
+          ],
+          "font": "Calibri",
+          "font size": 16.98,
+          "text color": "[0.0]",
+          "content": "• A state's limit on the number of individuals served may result in a waiting list. Instead of serving applicants on a “first come, first serve” basis, states may prioritize entry for individuals who experienced a gap in coverage, i.e., lost coverage for HCBS but reapply within a specified period of time (e.g., 90 days).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 32,
+          "bounding box": [
+            130.143,
+            109.151,
+            587.168,
+            144.486
+          ],
+          "font": "Calibri",
+          "font size": 16.98,
+          "text color": "[0.0]",
+          "content": "• State’s policies should be based on objective criteria and applied consistently in all geographic areas served by the waiver.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 612,
+      "type": "image",
+      "text": "",
+      "page": 32,
+      "bbox": [
+        28.38,
+        15.54,
+        691.62,
+        81.18
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile84.png"
+    },
+    {
+      "id": 613,
+      "type": "image",
+      "text": "",
+      "page": 32,
+      "bbox": [
+        60.42,
+        12.9,
+        659.58,
+        78.42
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile85.png"
+    },
+    {
+      "id": 615,
+      "type": "heading",
+      "text": "Action: For both strategies above states must submit a request to amend their HCBS program authority, i.e., 1915(c)waiver or 1115 demonstration.",
+      "page": 32,
+      "bbox": [
+        74.27,
+        28.982,
+        645.711,
+        68.582
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 11,
+      "font": "Calibri",
+      "font size": 18.0,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 618,
+      "type": "heading",
+      "text": "Provisional Service Plan and Level of Care Strategies",
+      "page": 33,
+      "bbox": [
+        127.37,
+        437.836,
+        592.562,
+        525.84
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Calibri-Bold",
+      "font size": 40.02,
+      "text color": "[0.031, 0.29, 0.612]"
+    },
+    {
+      "id": 621,
+      "type": "image",
+      "text": "",
+      "page": 33,
+      "bbox": [
+        83.28,
+        367.14,
+        461.28,
+        415.8
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile86.png"
+    },
+    {
+      "id": 622,
+      "type": "image",
+      "text": "",
+      "page": 33,
+      "bbox": [
+        89.22,
+        366.78,
+        379.86,
+        412.8
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile87.png"
+    },
+    {
+      "id": 624,
+      "type": "heading",
+      "text": "Allow “provisional” service plans1",
+      "page": 33,
+      "bbox": [
+        103.701,
+        383.477,
+        369.2,
+        403.427
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 10,
+      "font": "Calibri-Bold",
+      "font size": 19.02,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 626,
+      "type": "image",
+      "text": "",
+      "page": 33,
+      "bbox": [
+        549.42,
+        219.66,
+        713.52,
+        367.98
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile88.png"
+    },
+    {
+      "id": 625,
+      "type": "list",
+      "text": "",
+      "page": 33,
+      "bbox": [
+        102.379,
+        212.866,
+        546.218,
+        367.083
+      ],
+      "pdfua_tag": "L",
+      "level": "6",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 33,
+          "bounding box": [
+            102.379,
+            292.4,
+            521.342,
+            367.083
+          ],
+          "font": "ArialMT",
+          "font size": 16.98,
+          "text color": "[0.0]",
+          "content": "• States may allow a provisional service plan which identifies the essential Medicaid services that will be provided in the next 60 days, while a fuller service plan is being developed and implemented.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 33,
+          "bounding box": [
+            102.379,
+            252.633,
+            546.218,
+            290.605
+          ],
+          "font": "ArialMT",
+          "font size": 16.98,
+          "text color": "[0.0]",
+          "content": "• This will help expedite initiation of services for individuals who reenroll.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 33,
+          "bounding box": [
+            102.379,
+            212.866,
+            538.821,
+            250.838
+          ],
+          "font": "ArialMT",
+          "font size": 16.98,
+          "text color": "[0.0]",
+          "content": "• A comprehensive service plan must be in place for services to continue beyond the 60 days.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 627,
+      "type": "image",
+      "text": "",
+      "page": 33,
+      "bbox": [
+        548.88,
+        225.9,
+        714.72,
+        356.22
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile89.png"
+    },
+    {
+      "id": 629,
+      "type": "paragraph",
+      "text": "Action: States must submit a request to amend their HCBS program authority.",
+      "page": 33,
+      "bbox": [
+        562.734,
+        242.023,
+        700.233,
+        346.424
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 18.0,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 632,
+      "type": "image",
+      "text": "",
+      "page": 33,
+      "bbox": [
+        84.72,
+        146.22,
+        462.72,
+        194.82
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile90.png"
+    },
+    {
+      "id": 633,
+      "type": "image",
+      "text": "",
+      "page": 33,
+      "bbox": [
+        90.12,
+        144.66,
+        226.5,
+        192.78
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile91.png"
+    },
+    {
+      "id": 635,
+      "type": "heading",
+      "text": "Level of Care",
+      "page": 33,
+      "bbox": [
+        105.155,
+        161.99,
+        211.367,
+        181.97
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 8,
+      "font": "Calibri-Bold",
+      "font size": 19.98,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 637,
+      "type": "image",
+      "text": "",
+      "page": 33,
+      "bbox": [
+        549.42,
+        38.58,
+        705.48,
+        168.0
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile92.png"
+    },
+    {
+      "id": 638,
+      "type": "image",
+      "text": "",
+      "page": 33,
+      "bbox": [
+        562.92,
+        35.4,
+        696.06,
+        165.72
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile93.png"
+    },
+    {
+      "id": 640,
+      "type": "paragraph",
+      "text": "Action: States may need to update their internal procedures.",
+      "page": 33,
+      "bbox": [
+        576.781,
+        51.508,
+        678.091,
+        155.908
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 18.0,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 636,
+      "type": "paragraph",
+      "text": "• If an individual had a LOC re-evaluation completed within the past 12 months, that LOC determination will suffice for determining eligibility for the 1915(c) or 1915(k) program. Same applies for 1915(i) needs-based criteria. A new determination will not be required to reinstate services.",
+      "page": 33,
+      "bbox": [
+        103.834,
+        53.098,
+        538.376,
+        143.5
+      ],
+      "pdfua_tag": "P",
+      "level": "7",
+      "font": "Calibri",
+      "font size": 16.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 641,
+      "type": "paragraph",
+      "text": "1. State Medicaid Director Letter - Olmstead Update No: 3",
+      "page": 33,
+      "bbox": [
+        56.4,
+        14.792,
+        302.573,
+        25.292
+      ],
+      "pdfua_tag": "P",
+      "level": "8",
+      "font": "Calibri",
+      "font size": 10.5,
+      "text color": "[0.0, 0.0, 1.0]"
+    },
+    {
+      "id": 645,
+      "type": "heading",
+      "text": "Additional Outreach for Renewal and Fair Hearing Strategies",
+      "page": 34,
+      "bbox": [
+        50.51,
+        437.836,
+        669.459,
+        525.84
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Calibri-Bold",
+      "font size": 40.02,
+      "text color": "[0.031, 0.29, 0.612]"
+    },
+    {
+      "id": 653,
+      "type": "paragraph",
+      "text": "Stakeholders can include:",
+      "page": 34,
+      "bbox": [
+        473.653,
+        381.23,
+        679.927,
+        401.21
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 19.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 648,
+      "type": "image",
+      "text": "",
+      "page": 34,
+      "bbox": [
+        74.04,
+        316.86,
+        443.28,
+        397.86
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile94.png"
+    },
+    {
+      "id": 649,
+      "type": "image",
+      "text": "",
+      "page": 34,
+      "bbox": [
+        77.64,
+        322.44,
+        432.6,
+        388.98
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile95.png"
+    },
+    {
+      "id": 651,
+      "type": "heading",
+      "text": "Conduct additional outreach on the renewal process and fair hearing process:",
+      "page": 34,
+      "bbox": [
+        92.109,
+        339.1,
+        418.142,
+        378.643
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 10,
+      "font": "Calibri-Bold",
+      "font size": 19.02,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 652,
+      "type": "caption",
+      "text": "• For individuals whose coverage has been terminated, stakeholders can assist in the appeal process and remind individuals they may request that services continue while a fair hearing is being pursued.",
+      "page": 34,
+      "bbox": [
+        89.558,
+        176.834,
+        403.084,
+        307.909
+      ],
+      "level": "9",
+      "linked content id": 649,
+      "font": "Calibri",
+      "font size": 19.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 655,
+      "type": "paragraph",
+      "text": "Ombudsman Offices Legal Services Providers",
+      "page": 34,
+      "bbox": [
+        472.29,
+        284.355,
+        683.955,
+        294.375
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 658,
+      "type": "caption",
+      "text": "Health Care Providers Social and Community Service Organizations",
+      "page": 34,
+      "bbox": [
+        469.47,
+        145.031,
+        680.734,
+        166.064
+      ],
+      "linked content id": 660,
+      "font": "Calibri",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 660,
+      "type": "image",
+      "text": "",
+      "page": 34,
+      "bbox": [
+        28.38,
+        59.7,
+        691.62,
+        132.48
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile96.png"
+    },
+    {
+      "id": 661,
+      "type": "image",
+      "text": "",
+      "page": 34,
+      "bbox": [
+        124.32,
+        71.4,
+        595.68,
+        115.32
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08192024_images/imageFile97.png"
+    },
+    {
+      "id": 663,
+      "type": "heading",
+      "text": "Action: States may need to update their internal procedures.",
+      "page": 34,
+      "bbox": [
+        138.168,
+        87.526,
+        581.778,
+        105.526
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 11,
+      "font": "Calibri",
+      "font size": 18.0,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 666,
+      "type": "heading",
+      "text": "CMS Resources to Support States with HCBS Renewals",
+      "page": 35,
+      "bbox": [
+        28.8,
+        478.391,
+        659.387,
+        506.411
+      ],
+      "pdfua_tag": "H4",
+      "level": "Subtitle",
+      "heading level": 4,
+      "font": "Calibri-Bold",
+      "font size": 28.02,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 667,
+      "type": "list",
+      "text": "",
+      "page": 35,
+      "bbox": [
+        45.655,
+        58.673,
+        677.841,
+        423.953
+      ],
+      "pdfua_tag": "L",
+      "level": "10",
+      "numbering style": "arabic numbers",
+      "number of list items": 6,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 35,
+          "bounding box": [
+            45.655,
+            366.833,
+            669.994,
+            423.953
+          ],
+          "font": "Calibri",
+          "font size": 16.02,
+          "text color": "[0.0]",
+          "content": "1. CMCS Information Bulletin, Return to Regular Renewal Operations: Ensuring Continuity of Coverage for Individuals receiving Home and Community-Based Services (HCBS), available at https://www.medicaid.gov/federal-policy-guidance/downloads/cib08192024.pdf.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 35,
+          "bounding box": [
+            45.661,
+            305.213,
+            634.745,
+            362.332
+          ],
+          "font": "Calibri",
+          "font size": 16.02,
+          "text color": "[0.0]",
+          "content": "2. CMCS Informational Bulletin, Medicaid and Children’s Health Insurance Program (CHIP) Renewal Requirements, available at https://www.medicaid.gov/federal-policy-guidance/downloads/cib120420.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 35,
+          "bounding box": [
+            45.661,
+            243.593,
+            624.084,
+            300.712
+          ],
+          "font": "Calibri",
+          "font size": 16.02,
+          "text color": "[0.0]",
+          "content": "3. CMCS Informational Bulletin, Extension of Temporary Unwinding-Related Flexibilities, available at https://www.medicaid.gov/federal-policy-guidance/downloads/cib050924-e14.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 35,
+          "bounding box": [
+            45.661,
+            181.964,
+            677.841,
+            239.028
+          ],
+          "font": "Calibri",
+          "font size": 16.02,
+          "text color": "[0.0]",
+          "content": "4. Medicaid Program; “Streamlining the Medicaid, Children’s Health Insurance Program, and Basic Health Program Application, Eligibility Determination, and Renewal Processes” final rule (89 FR 22836) available at: https://www.federalregister.gov/d/2024-06566",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 35,
+          "bounding box": [
+            45.659,
+            120.294,
+            674.208,
+            177.408
+          ],
+          "font": "Calibri",
+          "font size": 16.02,
+          "text color": "[0.0]",
+          "content": "5. CMCS Informational Bulletin, Conducting Medicaid and CHIP Renewals During the Unwinding Period and Beyond: Essential Reminders, available at https://www.medicaid.gov/federal-policy-guidance/downloads/cib03152024.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 35,
+          "bounding box": [
+            45.661,
+            58.673,
+            658.573,
+            115.792
+          ],
+          "font": "Calibri",
+          "font size": 16.02,
+          "text color": "[0.0]",
+          "content": "6. SMD #21-004 “State Flexibilities to Determine Financial Eligibility for Individuals in Need of Home and Community-Based Services” available at https://www.medicaid.gov/Federal-Policy-Guidance/Downloads/smd21004.pdf",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 669,
+      "type": "paragraph",
+      "text": "23",
+      "page": 35,
+      "bbox": [
+        697.708,
+        8.1,
+        707.888,
+        18.12
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Bold",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    }
+  ]
+}

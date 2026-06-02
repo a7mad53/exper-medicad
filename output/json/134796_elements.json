@@ -1,0 +1,2300 @@
+{
+  "id": "134796",
+  "elements": [
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12",
+      "page": 1,
+      "bbox": [
+        67.5,
+        724.129,
+        315.119,
+        761.302
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 11.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 46,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        407.45,
+        706.95,
+        548.65,
+        761.2
+      ],
+      "pdfua_tag": "Figure",
+      "source": "smd22001_images/imageFile1.png"
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "SMD # 22-001 RE: Updated Medicaid Information Technology Systems Guidance: Streamlined Modular Certification for Medicaid Enterprise Systems",
+      "page": 1,
+      "bbox": [
+        319.5,
+        586.888,
+        545.173,
+        669.189
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "April 14, 2022 Dear State Medicaid Director: This State Medicaid Director Letter (SMDL) provides updated Medicaid Information Technology (IT) project guidance and discusses requirements for states as the Centers for Medicare & Medicaid Services (CMS) continues to streamline the certification approach and move toward OutcomesBased Certification (OBC) for Medicaid Enterprise Systems (MES). This SMDL introduces a Streamlined Modular Certification (SMC) process and, effective immediately, sunsets the existing processes known as the Medicaid Enterprise Certification Toolkit (MECT) and the Medicaid Eligibility and Enrollment Toolkit (MEET). Pursuant to 42 CFR § 433.116, Federal Financial Participation (FFP) is available at 75 percent of expenditures for operation of a Mechanized Claims Processing and Information Retrieval Systems (MCPIRS) approved by CMS. To obtain approval for any MES or MES component going forward, states should follow the guidance for the streamlined modular certification process described herein, including the supporting Streamlined Modular Certification (SMC) for MES Guidance (Certification Guidance) document. The Certification Guidance document provides a detailed description of the certification process and the regulatory citations for all certification requirements. States should not use MECT and MEET, which are discussed in the State Medicaid Director Letter released August 16, 2016,1 for MES IT projects initiated after the publication date of this SMDL. CMS has been working with states to test and refine proposed processes and tools while incrementally expanding the use of OBC across the entire MES. CMS views Streamlined Modular Certification as the next interim step in that evolutionary process that will promote effective stewardship of Medicaid funding, well into the future. Overview",
+      "page": 1,
+      "bbox": [
+        67.488,
+        174.162,
+        547.218,
+        559.947
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 40,
+      "type": "paragraph",
+      "text": "In an effort to provide consistency and accountability in CMS’s certification processes, this SMDL establishes a MES certification process for each modular component system of the MES. In general, each MES module is an integral component of a state’s mechanized claims processing and information retrieval system (MCPIRS) (as defined at 42 C.F.R. § 433.111(b)). The MES represents",
+      "page": 1,
+      "bbox": [
+        67.484,
+        105.294,
+        547.896,
+        159.947
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 41,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        67.484,
+        50.142,
+        536.061,
+        104.795
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "english letters",
+      "number of list items": 1,
+      "next list id": 61,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            67.484,
+            50.142,
+            536.061,
+            104.795
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "a system composed of the sum total of MES modules, which are the discrete Medicaid IT systems or services used by the Medicaid agency to manage, monitor, and administer the state’s Medicaid program. The MES modules that support a state’s Medicaid operations typically include the modules described in Table 1 and their general functions (non-exhaustive list):",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        67.5,
+        30.337,
+        387.0,
+        43.129
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 55,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            67.5,
+            30.337,
+            387.0,
+            43.129
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.0,
+          "text color": "[0.0]",
+          "content": "1 https://www.medicaid.gov/federal-policy-guidance/downloads/smd16010.pdf.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "type": "paragraph",
+      "text": "Table 1: Examples of MES Modules",
+      "page": 2,
+      "bbox": [
+        223.502,
+        705.62,
+        392.299,
+        717.801
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 11.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 49,
+      "type": "table",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        56.0,
+        410.5,
+        560.5,
+        693.0
+      ],
+      "pdfua_tag": "Table",
+      "level": "3",
+      "number of rows": 14,
+      "number of columns": 1,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                56.5,
+                679.25,
+                560.0,
+                692.5
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 2,
+                  "bounding box": [
+                    244.5,
+                    680.121,
+                    370.639,
+                    692.302
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 11.0,
+                  "text color": "[0.0]",
+                  "content": "Module (Typical Function)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                56.5,
+                665.25,
+                560.0,
+                679.25
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 2,
+                  "bounding box": [
+                    61.5,
+                    665.404,
+                    521.484,
+                    678.693
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Eligibility and Enrollment (including online application, verification, and renewal processing)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                56.5,
+                650.75,
+                560.0,
+                665.25
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 3,
+                  "page number": 2,
+                  "bounding box": [
+                    61.5,
+                    650.904,
+                    477.984,
+                    664.193
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Claims Processing (including validations, prior authorizations, and submission status)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                56.5,
+                622.75,
+                560.0,
+                650.75
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 2,
+                  "bounding box": [
+                    61.5,
+                    622.904,
+                    542.5,
+                    649.693
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Financial Management (including provider payments, capitation payments, value-based payments, and drug rebates)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                56.5,
+                608.25,
+                560.0,
+                622.75
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 2,
+                  "bounding box": [
+                    61.5,
+                    608.404,
+                    430.484,
+                    621.693
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Decision Support/Data Warehouse (including data analytics and reporting)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 6,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                56.5,
+                594.25,
+                560.0,
+                608.25
+              ],
+              "row number": 6,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 2,
+                  "bounding box": [
+                    61.5,
+                    594.404,
+                    517.996,
+                    607.693
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Encounter Processing (including encounter data reporting, and calculation of capitation rates)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 7,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                56.5,
+                565.75,
+                560.0,
+                594.25
+              ],
+              "row number": 7,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 7,
+                  "page number": 2,
+                  "bounding box": [
+                    61.5,
+                    565.904,
+                    544.496,
+                    593.193
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Long-term Services and Supports (including home and community-based services (HCBS) waiver enrollment, person-centered plans, and grievance tracking)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 8,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                56.5,
+                551.75,
+                560.0,
+                565.75
+              ],
+              "row number": 8,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 2,
+                  "bounding box": [
+                    61.5,
+                    551.904,
+                    459.973,
+                    565.193
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Member Management (including managed care enrollment, enrollee information)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 9,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                56.5,
+                523.75,
+                560.0,
+                551.75
+              ],
+              "row number": 9,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 2,
+                  "bounding box": [
+                    61.5,
+                    523.904,
+                    527.132,
+                    550.693
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Prescription Drug Monitoring Program (including prescribing history, and provider workflow integration)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 10,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                56.5,
+                495.25,
+                560.0,
+                523.75
+              ],
+              "row number": 10,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "page number": 2,
+                  "bounding box": [
+                    61.5,
+                    495.404,
+                    517.97,
+                    522.693
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Pharmacy Benefit Management (including pharmacy claims, manufacturer rebates, and prior authorization)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 11,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                56.5,
+                467.25,
+                560.0,
+                495.25
+              ],
+              "row number": 11,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 11,
+                  "page number": 2,
+                  "bounding box": [
+                    61.5,
+                    467.404,
+                    549.495,
+                    494.693
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Provider Management (including provider screening and enrollment, provider communications, and network adequacy)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 12,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                56.5,
+                439.25,
+                560.0,
+                467.25
+              ],
+              "row number": 12,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 12,
+                  "page number": 2,
+                  "bounding box": [
+                    61.5,
+                    439.404,
+                    550.313,
+                    466.693
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Third-party Liability (including collection of information, electronic data exchanges, and avoidance and recovery)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 13,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                56.5,
+                424.75,
+                560.0,
+                439.25
+              ],
+              "row number": 13,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 13,
+                  "page number": 2,
+                  "bounding box": [
+                    61.5,
+                    424.904,
+                    511.474,
+                    438.193
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Program Integrity (including claims validation, recoupments, improper payment recoveries)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 14,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                56.5,
+                411.0,
+                560.0,
+                424.75
+              ],
+              "row number": 14,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 14,
+                  "page number": 2,
+                  "bounding box": [
+                    61.5,
+                    410.904,
+                    509.484,
+                    424.193
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Health Information Exchange (including patient identification, data standards and security)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "type": "caption",
+      "text": "For all systems that comprise the MES, the SMC approach is designed to:",
+      "page": 2,
+      "bbox": [
+        67.5,
+        382.904,
+        421.835,
+        396.193
+      ],
+      "linked content id": 49,
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 51,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        85.5,
+        226.863,
+        538.669,
+        369.064
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "unordered",
+      "number of list items": 5,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            85.5,
+            340.4,
+            528.79,
+            369.064
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Demonstrate measurable improvements to a state’s Medicaid program resulting from the delivery of a new module or enhancement to an existing module;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            85.5,
+            311.9,
+            538.669,
+            340.564
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Leverage data and testing to inform CMS’s assessment of the success of delivered systems and system investments, and inform decisions about future MES investments;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            85.512,
+            283.4,
+            531.84,
+            312.064
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Enable operational data reporting for system performance, operations monitoring, and functionality to demonstrate the continuous achievement of required outcomes measures;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            85.5,
+            241.4,
+            532.98,
+            283.564
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Reduce burden on states and CMS during the certification process without compromising CMS’s responsibility to ensure that federally supported systems satisfy all applicable statutory and regulatory requirements; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            85.5,
+            226.863,
+            531.476,
+            241.564
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Advance incrementally toward a fully realized, OBC process for the entirety of the MES.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "type": "heading",
+      "text": "Background",
+      "page": 2,
+      "bbox": [
+        67.488,
+        198.896,
+        130.667,
+        212.185
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 53,
+      "type": "paragraph",
+      "text": "Under section 1903(a)(3)(A)(i) of the Social Security Act (the Act) and 42 C.F.R. § 433.112, states are eligible to receive enhanced 90 percent FFP for their expenditures attributable to the design, development, or installation (DDI) of MCPIRS.2 For expenditures for DDI activities for an MES module to qualify for this enhanced match, all applicable requirements, including the conditions at",
+      "page": 2,
+      "bbox": [
+        67.488,
+        129.9,
+        543.646,
+        184.681
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 55,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        67.5,
+        94.337,
+        544.944,
+        116.911
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 43,
+      "next list id": 80,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            67.5,
+            94.337,
+            544.944,
+            116.911
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.0,
+          "text color": "[0.0]",
+          "content": "2 Section 1903(a)(3)(A)(i) also specifies that such systems are those that “the Secretary determines are likely to provide more efficient, economical, and efficient operation of the plan. . .”.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "type": "paragraph",
+      "text": "42 C.F.R § 433.112 and 45 C.F.R. part 95, subpart F, must be met. After the system has been in production for at least six months, states may request system certification by CMS in order to be eligible to receive enhanced 75 percent FFP for operations. After a system is certified, states may submit an Operations Advanced Planning Document (OAPD) requesting approval for 75 percent operations funding on the basis of successful certification, as provided under section 1903(a)(3)(B) of the Act and 42 C.F.R. § 433.116, as long as required conditions continue to be met, as described in 42 C.F.R. § 433.119.",
+      "page": 3,
+      "bbox": [
+        67.5,
+        633.888,
+        542.993,
+        730.193
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 59,
+      "type": "heading",
+      "text": "Elements of Streamlined Modular Certification",
+      "page": 3,
+      "bbox": [
+        67.5,
+        606.384,
+        310.176,
+        619.673
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 60,
+      "type": "paragraph",
+      "text": "Streamlining the modular certification process depends on an engagement model that a) relies on a close, ongoing partnership between CMS and the state throughout the IT investment lifecycle, and",
+      "page": 3,
+      "bbox": [
+        67.512,
+        564.876,
+        540.81,
+        592.169
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 61,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        67.5,
+        482.364,
+        547.68,
+        564.665
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "english letters",
+      "number of list items": 1,
+      "previous list id": 41,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            67.5,
+            482.364,
+            547.68,
+            564.665
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "b) involves regular discussions and check-ins on state progress toward achieving shared goals for the project. In piloting this model for Electronic Visit Verification system certification, both states and CMS found tremendous value in ongoing collaboration. CMS will continue working with states to enhance the ongoing partnership model on which OBC depends. States should regularly engage with their CMS State Officers throughout the IT investment lifecycle, especially as states begin to plan their IT investments.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "type": "paragraph",
+      "text": "The streamlined modular certification process for MES is structured around the following three elements:",
+      "page": 3,
+      "bbox": [
+        67.512,
+        440.856,
+        525.287,
+        467.645
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 63,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        85.512,
+        204.324,
+        548.503,
+        427.016
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "next list id": 68,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            85.512,
+            343.344,
+            545.485,
+            427.016
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Conditions for Enhanced Federal Matching – As a condition of receiving enhanced federal matching funds for state expenditures on MES as described above, states must ensure that the system complies with all of the conditions for enhanced DDI matching as provided in 42 C.F.R. § 433.112 and that the system remains compliant with federal Medicaid requirements for enhanced operations matching once it is in operation as provided in 42 C.F.R. § 433.116.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            85.512,
+            204.324,
+            548.503,
+            329.504
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Outcomes – Outcomes describe the measurable improvements to a state’s Medicaid program that should result from the delivery of a new module or enhancement to an existing module. Outcomes should support Medicaid program priorities, be directly enabled by the state’s IT project, and be clearly stated in the Advance Planning Document (APD) as required under 45 C.F.R. part 95, subpart F. CMS will work closely with the state to identify and ensure that intended project outcomes are achieved. CMS encourages states to develop measurable, achievable outcomes that reflect the MES project’s goals. The SMC process identifies two types of outcomes, CMS-Required and State-Specific:",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        121.524,
+        121.812,
+        539.999,
+        190.109
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            121.524,
+            149.316,
+            539.999,
+            190.109
+          ],
+          "font": "CourierNewPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "o CMS-required outcomes are based on statutory or regulatory requirements and provide a baseline for what is required of an MES, including its contribution to the efficient, economical, and effective administration of the state’s Medicaid program.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            121.536,
+            121.812,
+            526.856,
+            148.601
+          ],
+          "font": "CourierNewPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "o State-specific outcomes reflect the unique circumstances or characteristics of the state or territory and its Medicaid program and focus on improvements to the",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "type": "paragraph",
+      "text": "program and its administration that are not specifically addressed by the CMSrequired outcomes.",
+      "page": 4,
+      "bbox": [
+        139.5,
+        702.9,
+        516.996,
+        730.193
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 68,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        85.5,
+        495.372,
+        546.004,
+        689.564
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 1,
+      "previous list id": 63,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            85.5,
+            495.372,
+            546.004,
+            689.564
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Metrics – Metrics provide evidence about whether the intended outcomes are achieved through the delivery of a new module or enhancement to an existing module. States must submit operational reports to CMS containing metrics annually in support of a state’s Operational Advanced Planning Documents (OAPD) request. CMS may determine the need for some metrics requiring states to report more frequently; this will be coordinated with the state through the State Officer. In accordance with 42 C.F.R. §§ 433.112(b)(15) and 433.116(b), (c), and (i), states must be capable of producing data, reports, and performance information from and about their MES modules to facilitate evaluation, continuous improvement in business operations, and transparency and accountability, as a condition for receiving enhanced federal matching for MES expenditures. Metrics reporting enhances transparency and accountability of IT solutions, to help ensure the MES and its modules are meeting statutory and regulatory requirements, as well as the state’s program goals. State reporting also gives states and CMS early and ongoing insight into program evaluation and opportunities for continuous improvement.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "type": "paragraph",
+      "text": "States will be required to provide the following data, reports, and performance information, pursuant to 42 C.F.R. §§ 433.112(b)(15) and 433.116(b), (c), and (i), as applicable. This documentation will help demonstrate whether conditions for enhanced federal matching are met, intended outcomes are being achieved, and metrics are being successfully collected and reported.",
+      "page": 4,
+      "bbox": [
+        67.488,
+        426.36,
+        534.488,
+        480.653
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 70,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        85.5,
+        106.812,
+        548.009,
+        412.52
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            85.5,
+            383.856,
+            537.666,
+            412.52
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Evidence to support production-ready status and outcome achievement may include, but is not limited to:",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 33,
+              "level": "3",
+              "page number": 4,
+              "bounding box": [
+                121.5,
+                314.844,
+                546.473,
+                383.141
+              ],
+              "numbering style": "unordered",
+              "number of list items": 4,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 4,
+                  "bounding box": [
+                    121.5,
+                    368.844,
+                    332.321,
+                    383.141
+                  ],
+                  "font": "CourierNewPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "o Demonstrations of system functionality;",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 4,
+                  "bounding box": [
+                    121.5,
+                    355.344,
+                    212.832,
+                    369.641
+                  ],
+                  "font": "CourierNewPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "o Testing results;",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 4,
+                  "bounding box": [
+                    121.5,
+                    341.34,
+                    252.492,
+                    355.637
+                  ],
+                  "font": "CourierNewPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "o Production reports; and",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 4,
+                  "bounding box": [
+                    121.5,
+                    314.844,
+                    546.473,
+                    342.137
+                  ],
+                  "font": "CourierNewPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "o Plans for organizational change management (e.g., managing stakeholders and users, training, help desk).",
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 34,
+              "page number": 4,
+              "bounding box": [
+                103.5,
+                190.824,
+                546.502,
+                300.629
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "States should provide the evidence they use to determine their module is production-ready (that is, ready to be put into operation; this could include test results and other data illustrating the module’s capability of achieving intended outcomes). States should also demonstrate that their operations staff are implementation-ready (e.g., documentation of trainings and other relevant organizational change management activities that have been conducted and/or are ongoing) to support the successful delivery of the module and ongoing operations. In addition, once the module is in operations, states should provide the evidence that they continue to comply with applicable regulations and meet programmatic outcomes."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            85.512,
+            106.812,
+            548.009,
+            176.984
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Evidence from the metrics that are collected and reported from the state will be evaluated by CMS to determine whether the system is achieving the identified outcomes. As required by 42 C.F.R. §§ 433.112(b)(15) and 433.116(b), (c), and (i), throughout the IT investment lifecycle, states will continue reporting on metrics to ensure that solutions meet regulatory requirements and are measurably supporting desired program outcomes. CMS State Officers",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "type": "paragraph",
+      "text": "will collaborate with states to conduct reviews and assessments based on metric reports, helping to ensure continued success and improvement of MES solutions. CMS will coordinate with states to use existing data sources and reporting systems, such as Transformed Medicaid Statistical Information System (T-MSIS) and Medicaid and CHIP Performance Indicators,3 to avoid redundancy and minimize administrative burden whenever possible.",
+      "page": 5,
+      "bbox": [
+        103.5,
+        647.904,
+        531.671,
+        730.193
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 74,
+      "type": "paragraph",
+      "text": "In addition, CMS has found that properly tested systems – and, in particular, those tested by actual users throughout the entire development process – have a better chance of successful implementation. Therefore, CMS is putting an emphasis on testing in the certification process. The Testing Guidance Framework document, which accompanies this SMDL within the appendices, offers specific MES testing expectations and recommendations. CMS plans to release additional materials describing updated software development best practices in the future, which CMS anticipates states will incorporate into their future MES development efforts.",
+      "page": 5,
+      "bbox": [
+        67.5,
+        537.384,
+        541.806,
+        633.689
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 75,
+      "type": "heading",
+      "text": "Operational Reporting",
+      "page": 5,
+      "bbox": [
+        67.5,
+        509.88,
+        185.002,
+        523.169
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 76,
+      "type": "paragraph",
+      "text": "To efficiently demonstrate ongoing, successful system operations, states must submit operational reports to CMS containing data and/or other evidence that modules are meeting all applicable requirements for the state’s claimed federal matching funds. States should submit these reports annually in support of the OAPD request; however, more frequent reporting on key operational metrics may be necessary. CMS may require more frequent reporting for key operational metrics such as timely eligibility determinations or timely claims payment, wherein early detection for problems is critical. This is especially critical for COVID unwinding, when major system changes and eligibility redeterminations are occurring in tandem. State operational reports should include metric data corresponding to the agreed-upon intended outcomes for each applicable MES module. In addition to operational reports, states must submit an OAPD per 45 C.F.R. §§ 95.610(c)(3) and 96.611(c), for enhanced funding authorized through certification at 42 C.F.R. § 433.116 for any module or system for which the state requests enhanced federal matching funds for the state’s expenditures on operations of an existing system.",
+      "page": 5,
+      "bbox": [
+        67.5,
+        316.344,
+        542.556,
+        495.665
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 77,
+      "type": "paragraph",
+      "text": "States should coordinate with their CMS State Officers to determine which modules and metrics may need more frequent reporting. The operational reports should include the same level of streamlined information described above, including compliance with the conditions for enhanced funding required under 42 C.F.R. §§ 433.112 and 433.116, outcomes, metrics, and related supporting evidence.",
+      "page": 5,
+      "bbox": [
+        67.56,
+        233.832,
+        534.072,
+        302.129
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 78,
+      "type": "paragraph",
+      "text": "States should look to standardize frequency of reported metrics over time. States should submit all data in table form, with numerators and denominators present, that can be tracked longitudinally with new columns added each reporting period and which explains contextual information about the metric and data used in the calculation. CMS will leverage an online repository through GitHub4 to",
+      "page": 5,
+      "bbox": [
+        67.572,
+        164.82,
+        548.381,
+        219.617
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 80,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        67.5,
+        94.337,
+        521.78,
+        151.411
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 55,
+      "next list id": 92,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            67.5,
+            117.337,
+            508.33,
+            151.411
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.0,
+          "text color": "[0.0]",
+          "content": "3 See the CMCS Informational Bulletin dated January 24, 2013, for information on Performance Indicators for Medicaid and CHIP Business Functions, available at: https://www.medicaid.gov/Federal-PolicyGuidance/downloads/CIB-01-24-13.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            67.5,
+            94.337,
+            521.78,
+            116.911
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.0,
+          "text color": "[0.0]",
+          "content": "4 GitHub is a hosting platform for version control and collaboration. No coding is necessary; however, users must register for a GitHub.com account in order to access the CMS Certification Repository.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "type": "paragraph",
+      "text": "provide an example template for operational reporting, along with additional certification materials. More information on use of GitHub is provide in this letter below.",
+      "page": 6,
+      "bbox": [
+        67.5,
+        702.9,
+        545.965,
+        730.193
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 84,
+      "type": "paragraph",
+      "text": "For previously certified systems, those operating as a system of record, and/or those for which the state is claiming enhanced federal matching funds for DDI or operations, states should coordinate with their respective CMS State Officers to agree upon an approach and timeline to begin operational reporting.",
+      "page": 6,
+      "bbox": [
+        67.5,
+        633.888,
+        537.82,
+        688.685
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 85,
+      "type": "paragraph",
+      "text": "Regulations at 42 C.F.R. § 433.119 indicate that CMS may periodically review and reapprove each system initially approved under 42 C.F.R.§ 433.114 for 75 percent enhanced federal matching for state expenditures on the system’s ongoing operations. CMS may review an entire system’s or module’s operation or focus the review on the operation of limited parts of the system or module. However, at a minimum, CMS reviews under 42 C.F.R. § 433.119 will look to validate that the system is operating in alignment with all applicable regulatory requirements, and may give particular attention to regulatory reapproval conditions on which the system or module demonstrated weakness in previous reviews. In general, the reapproval process will be consistent with the streamlined modular certification process outlined in this SMDL.",
+      "page": 6,
+      "bbox": [
+        67.488,
+        495.864,
+        543.991,
+        619.673
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 86,
+      "type": "heading",
+      "text": "Transition",
+      "page": 6,
+      "bbox": [
+        67.5,
+        468.36,
+        121.172,
+        481.649
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 87,
+      "type": "paragraph",
+      "text": "Replacing the MECT and MEET",
+      "page": 6,
+      "bbox": [
+        67.5,
+        438.29,
+        225.618,
+        452.358
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 88,
+      "type": "paragraph",
+      "text": "The MECT was first implemented in 2007 through CMS guidance, which was updated in 20165 and contains business areas relevant to the Medicaid Management Information System (MMIS) functions to process claims for services furnished to beneficiaries and to perform other functions necessary for the Medicaid program’s economic and efficient operations, management, monitoring, and administration. CMS guidance on MECT was also designed to assist states as they plan, develop, test, and implement their MMIS. In 2017, CMS issued the MEET to assist states in streamlining and modernizing their Eligibility and Enrollment (E&E) systems.6",
+      "page": 6,
+      "bbox": [
+        67.496,
+        328.392,
+        544.458,
+        424.145
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 89,
+      "type": "paragraph",
+      "text": "Since the release of the MECT and MEET, feedback to CMS provided by states through system reviews, certifications, and other channels have indicated that the MECT and MEET have been overly burdensome for states. CMS learned that MECT and MEET lack the flexibility states need to best implement systems to support program priorities, and are not adequately focused on how the projects will improve a state’s Medicaid program. As a result of this state feedback, as well as lessons learned from the OBC experience (which significantly reduced burden for states and CMS), similar lessons learned from state pilots, and other CMS experience, CMS will no longer be relying on the MECT and MEET frameworks for system certification.7",
+      "page": 6,
+      "bbox": [
+        67.484,
+        203.88,
+        548.48,
+        313.685
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 90,
+      "type": "paragraph",
+      "text": "With the release of the updated Certification Guidance accompanying this SMDL replacing the",
+      "page": 6,
+      "bbox": [
+        67.504,
+        176.4,
+        524.332,
+        189.689
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 92,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        67.5,
+        94.337,
+        545.001,
+        151.411
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "previous list id": 80,
+      "next list id": 117,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            67.5,
+            140.337,
+            484.0,
+            151.411
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.0,
+          "text color": "[0.0]",
+          "content": "5 https://www.medicaid.gov/medicaid/data-systems/medicaid-enterprise-certification-toolkit/index.html.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            67.5,
+            128.837,
+            478.5,
+            139.911
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.0,
+          "text color": "[0.0]",
+          "content": "6 https://www.medicaid.gov/medicaid/data-systems/medicaid-eligibility-enrollment-toolkit/index.html.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            67.5,
+            94.337,
+            545.001,
+            128.411
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.0,
+          "text color": "[0.0]",
+          "content": "7 Based on evidence gathered during a pilot test of the initial OBC process, the pilot state saw an 87% burden reduction in terms of staff time for certification. CMS anticipates that the SMC process will see similar levels of burden reduction.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "type": "paragraph",
+      "text": "MECT and MEET, CMS and states will begin transitioning to the Streamlined Modular Certification process for current and future MES projects. CMS understands and acknowledges the MES environment is not static. In addition to the activities necessary to support responding to the current public health emergency (PHE), states often having several competing system projects and program priorities. In order to minimize impact, states should work with their CMS State Officers to determine the best path forward and smoothest transition process. States that are significantly far along in their preparations for module certification under the MECT or MEET framework may elect to proceed with certification under the relevant legacy certification toolkit. However, states that elect to do so will also be expected to produce and submit operational reports for their systems, as discussed in this SMDL and outlined in the updated Certification Guidance.",
+      "page": 7,
+      "bbox": [
+        67.5,
+        592.38,
+        544.988,
+        730.193
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 96,
+      "type": "paragraph",
+      "text": "This updated Certification Guidance contains several key elements that were not present in the MECT and MEET. These elements include outcomes, metrics, and operational reporting requirements (including indicators of project health). In addition, milestone reviews under streamlined modular certification differ substantially from those required under the legacy toolkits. As such, states should consider these key elements and differences in transition planning efforts. States should work with their CMS State Officers to coordinate the transition to streamlined modular certification.",
+      "page": 7,
+      "bbox": [
+        67.5,
+        482.364,
+        541.967,
+        578.165
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 97,
+      "type": "heading",
+      "text": "Certification Guidance",
+      "page": 7,
+      "bbox": [
+        67.512,
+        454.356,
+        184.842,
+        467.645
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 98,
+      "type": "paragraph",
+      "text": "The Certification Guidance accompanying this SMDL is a critical component in further streamlining and improving the certification process and promoting better outcomes for state and federal investments in each state’s MES. It reflects the reduced burden and increased flexibility that CMS seeks to foster in collaboration with states, while ensuring states meet all applicable federal requirements and are best positioned to achieve state-specific intended outcomes for these systems and modules. Adherence to these improved processes will not only help ensure that state and federal investments are worthwhile, but also that Medicaid beneficiaries and other stakeholders benefit from the efficient, economical, and effective administration of the state’s Medicaid program through a modern and highly capable MES.",
+      "page": 7,
+      "bbox": [
+        67.512,
+        316.332,
+        546.318,
+        440.141
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 99,
+      "type": "paragraph",
+      "text": "The full Streamlined Modular Certification (SMC) Guidance can be found on Medicaid.gov at the following URL:",
+      "page": 7,
+      "bbox": [
+        67.524,
+        275.328,
+        538.826,
+        302.117
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 100,
+      "type": "paragraph",
+      "text": "https://www.medicaid.gov/medicaid/data-systems/certification/streamlined-modularcertification/index.html",
+      "page": 7,
+      "bbox": [
+        67.5,
+        233.904,
+        475.492,
+        260.693
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.016, 0.404, 0.569]"
+    },
+    {
+      "id": 103,
+      "type": "paragraph",
+      "text": "As shown in Figure 1, engagement during each phase of the IT investment lifecycle might include the following touchpoints:",
+      "page": 7,
+      "bbox": [
+        67.5,
+        192.4,
+        538.297,
+        219.693
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 118,
+      "type": "text block",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        67.95,
+        540.902,
+        550.4,
+        730.452
+      ],
+      "kids": [
+        {
+          "type": "image",
+          "pdfua_tag": "Figure",
+          "id": 1,
+          "page number": 8,
+          "bounding box": [
+            68.7,
+            541.652,
+            549.65,
+            729.702
+          ],
+          "source": "smd22001_images/imageFile2.png"
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "type": "paragraph",
+      "text": "Figure 1. Streamlined Modular Certification Process Timeline CMS Certification Repository",
+      "page": 8,
+      "bbox": [
+        67.5,
+        499.396,
+        458.827,
+        540.189
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 107,
+      "type": "paragraph",
+      "text": "Because intended outcomes and metrics are likely to evolve over time, CMS will leverage a Certification Repository on GitHub8 for additional materials, including identifying the specific outcomes derived from regulatory requirements, state-proposed outcomes, and metrics.",
+      "page": 8,
+      "bbox": [
+        67.5,
+        443.9,
+        521.829,
+        484.677
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 108,
+      "type": "paragraph",
+      "text": "The CMS Certification Repository on GitHub will provide a collaborative space where states can learn, share, and contribute information about the MES Certification process and its related documentation. CMS created this repository for CMS, states, and vendors to:",
+      "page": 8,
+      "bbox": [
+        67.492,
+        388.892,
+        534.976,
+        429.685
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 109,
+      "type": "list",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        85.48,
+        331.359,
+        517.812,
+        375.052
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            85.492,
+            360.351,
+            517.812,
+            375.052
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Access current information about CMS-required outcomes and recommended metrics;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            85.492,
+            345.855,
+            495.988,
+            360.556
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Create and contribute to a community of state-specific outcomes and metrics; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            85.48,
+            331.359,
+            372.484,
+            346.06
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Access examples of well-defined outcomes and metrics.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "type": "paragraph",
+      "text": "States can visit the Certification Repository on GitHub to access resources such as the Certification Guidance, information about the regulatory conditions for enhanced funding, outcomes, metrics, and related supporting evidence/examples to help inform how states approach their IT investment planning, development, operations, and certification.",
+      "page": 8,
+      "bbox": [
+        67.492,
+        261.884,
+        543.971,
+        316.681
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 111,
+      "type": "paragraph",
+      "text": "Please access the CMS Certification Repository on GitHub at: https://cmsgov.github.io/CMCSDSG-DSS-Certification/",
+      "page": 8,
+      "bbox": [
+        67.492,
+        220.404,
+        529.0,
+        247.693
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 114,
+      "type": "heading",
+      "text": "Requesting A Certification Review",
+      "page": 8,
+      "bbox": [
+        67.5,
+        192.9,
+        245.156,
+        206.189
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 115,
+      "type": "paragraph",
+      "text": "To request a Certification Review (CR), states must submit a formal Certification Request Letter. The letter should include:",
+      "page": 8,
+      "bbox": [
+        67.5,
+        151.896,
+        535.477,
+        178.685
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 117,
+      "type": "list",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        67.5,
+        94.337,
+        521.78,
+        116.911
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 92,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            67.5,
+            94.337,
+            521.78,
+            116.911
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.0,
+          "text color": "[0.0]",
+          "content": "8 GitHub is a hosting platform for version control and collaboration. No coding is necessary; however, users must register for a GitHub.com account in order to access the CMS Certification Repository.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "type": "list",
+      "text": "",
+      "page": 9,
+      "bbox": [
+        85.488,
+        672.867,
+        514.3,
+        730.564
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            85.5,
+            715.863,
+            507.475,
+            730.564
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Date at which the state formally began operating the system as the system of record,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            85.488,
+            687.404,
+            514.3,
+            716.068
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Retroactive certification date (date back to which the state is requesting the system be certified), and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            85.488,
+            672.867,
+            371.988,
+            687.568
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Proposed date for CMS to begin its certification review.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "type": "paragraph",
+      "text": "The CR letter should be accompanied by evidence that demonstrates the system is properly prepared for the certification review process to begin. To demonstrate the system is properly prepared, the state should have:",
+      "page": 9,
+      "bbox": [
+        67.488,
+        617.396,
+        510.949,
+        658.693
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 123,
+      "type": "list",
+      "text": "",
+      "page": 9,
+      "bbox": [
+        85.488,
+        475.892,
+        548.464,
+        604.06
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            85.488,
+            575.396,
+            515.311,
+            604.06
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Established a document repository that has been successfully tested by the CMS State Officer (the default repository is CMS Box),",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            85.488,
+            546.896,
+            548.464,
+            575.56
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Submitted a copy of the System Acceptance Letter (the state’s letter to the vendor contractor or state development team accepting the system/modules(s)),",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            85.488,
+            504.896,
+            532.316,
+            547.06
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Submitted all required operational metrics related to the module, beginning from the time the system became operational as the system of record and up until the end of the most recent quarter, and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            85.488,
+            475.892,
+            548.128,
+            505.552
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Demonstrated that the system/module for which the state is requesting certification complies with most current T-MSIS requirements, when applicable.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "type": "paragraph",
+      "text": "The CR will also focus on system demonstrations, review of testing results, and outcomes and metrics. Outcomes and metrics, along with any underlying data and explanatory or contextual information, should be sent to the CMS State Officer and to MES@cms.hhs.gov. The state and CMS State Officer will agree upon the format for reporting. In the future, CMS may issue a template for reporting on metrics. CMS may send questions about the metrics to the state prior to beginning or completing the CR. If after the review it is determined the States system does not meet certification requirements, CMS will work with the state on remediation of the findings and next steps, and will coordinate with the state to determine any impact to the certification decision. This does not constitute a change from how such instances have been handled under MEET & MECT.",
+      "page": 9,
+      "bbox": [
+        67.5,
+        337.392,
+        547.34,
+        461.185
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 126,
+      "type": "paragraph",
+      "text": "CMS continues to work with states to gain more experience and inform OBC development. States are encouraged to discuss MES plans with their CMS State Officers, who can provide state-specific advice for the SMC process. As this process evolves, CMS will continue to provide guidance and work collaboratively with states.",
+      "page": 9,
+      "bbox": [
+        67.488,
+        268.396,
+        545.316,
+        323.193
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 127,
+      "type": "heading",
+      "text": "Additional Information",
+      "page": 9,
+      "bbox": [
+        67.488,
+        240.892,
+        187.646,
+        254.181
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 128,
+      "type": "paragraph",
+      "text": "For additional information about this SMDL, please contact Edward Dolly, Director Division of State Systems at Edward.Dolly@cms.hhs.gov.",
+      "page": 9,
+      "bbox": [
+        67.488,
+        199.384,
+        527.98,
+        226.173
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 130,
+      "type": "paragraph",
+      "text": "Sincerely,",
+      "page": 9,
+      "bbox": [
+        283.5,
+        171.904,
+        331.488,
+        185.193
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 131,
+      "type": "paragraph",
+      "text": "Daniel Tsai Deputy Administrator and Director",
+      "page": 9,
+      "bbox": [
+        283.5,
+        95.892,
+        452.474,
+        122.685
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    }
+  ]
+}

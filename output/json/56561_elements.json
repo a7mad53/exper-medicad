@@ -1,0 +1,511 @@
+{
+  "id": "56561",
+  "elements": [
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        710.026,
+        283.959,
+        755.67
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 18,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        404.3,
+        704.35,
+        545.5,
+        752.65
+      ],
+      "pdfua_tag": "Figure",
+      "source": "FAQ-10-06-2014_images/imageFile1.png"
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "Medicaid and CHIP FAQs: Health Insurance Providers Fee for Medicaid Managed Care Plans October 2014",
+      "page": 1,
+      "bbox": [
+        143.4,
+        638.04,
+        468.468,
+        679.32
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "The Centers for Medicare & Medicaid Services (CMS) has received a number of questions from states, their actuaries, and health plans about the Health Insurance Providers Fee added by Section 9010 of the Affordable Care Act, and its interaction with Medicaid managed care rate setting. CMS believes that this fee, like other similar fees, should be considered a business cost to health plans. CMS has prepared the following Frequently Asked Questions (FAQs) to provide guidance to the states as they consider the impact to their managed care plans.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        535.56,
+        537.096,
+        620.76
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 23,
+      "type": "heading",
+      "text": "Q1: How should states account for the cost of the Health Insurance Providers Fee in their actuarially sound capitation rates?",
+      "page": 1,
+      "bbox": [
+        72.0,
+        491.64,
+        520.98,
+        518.28
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Calibri-Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 24,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.0,
+        198.6,
+        533.46,
+        474.24
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "next list id": 27,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            389.04,
+            533.46,
+            474.24
+          ],
+          "font": "Calibri-Bold",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A1: States and their actuaries have flexibility in incorporating the Health Insurance Providers Fee into the state’s managed care capitation rates. This fee is not unlike other taxes and fees that actuaries regularly reflect in developing capitation rates as part of the nonbenefit portion of the rate. CMS believes that the Health Insurance Providers Fee is therefore a reasonable business cost to health plans that is appropriate for consideration as part of the non-benefit component of the rate, just as are other taxes and fees.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 7,
+              "page number": 1,
+              "bounding box": [
+                72.0,
+                330.48,
+                528.876,
+                371.76
+              ],
+              "font": "Calibri-Bold",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Q2: What methodologies are acceptable to account for the Health Insurance Providers Fee in capitation rates? Can states make retroactive adjustments to the capitation rates once the actual assessments on the health plans are known?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            198.6,
+            529.068,
+            313.2
+          ],
+          "font": "Calibri-Bold",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A2: States have the flexibility to account for the Health Insurance Providers Fee on a prospective or retroactive basis. In the event that a prospective calculation results in a capitation rate that is too high or too low, the capitation rate may be adjusted after the actual tax assessment is known. States may also account for the fee prospectively by withholding such amounts until the health plan’s actual fee is known. The capitation payment, net the amount of the withhold, must remain actuarially sound and the state can only claim Federal Financial Participation (FFP) on the actual expenditures paid from the withhold to reimburse the health plans for the fee.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "States may account for the Health Insurance Providers Fee as an aggregated retroactive adjustment to the rates for the contract year once a health plan’s liability is known. CMS anticipates that states would move to a prospective calculation as states and health plans obtain more experience with the fee.",
+      "page": 1,
+      "bbox": [
+        99.0,
+        125.4,
+        535.452,
+        181.32
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 26,
+      "type": "heading",
+      "text": "Q3: Can the Health Insurance Providers Fee be paid to health plans as a separate payment after the plans’ fee liability is known?",
+      "page": 2,
+      "bbox": [
+        72.0,
+        690.96,
+        526.884,
+        717.6
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Calibri-Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 27,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.0,
+        90.36,
+        537.012,
+        673.68
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 4,
+      "previous list id": 24,
+      "next list id": 30,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            588.36,
+            520.62,
+            673.68
+          ],
+          "font": "Calibri-Bold",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A3: No. There is no Federal Financial Participation (FFP) available for Health Insurance Providers Fee payments made outside of actuarially sound capitation rates, per the requirements of section 1903(m)(2)(A(iii) of the Social Security Act and implementing regulations at 42 CFR 438.6(c)(2). Therefore, any payment for the fee—whether on a prospective or retrospective basis—must be incorporated in the health plan capitation rates and reflected in the payment term under the contract.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 8,
+              "page number": 2,
+              "bounding box": [
+                72.0,
+                529.8,
+                517.74,
+                571.08
+              ],
+              "font": "Calibri-Bold",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Q4: Are there any limitations around the use of the data year (e.g., 2013) or the fee year (e.g., 2014) as the base for any adjustment to the capitation rates to account for the Health Insurance Providers Fee?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            441.96,
+            533.736,
+            512.52
+          ],
+          "font": "Calibri-Bold",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A4: There are reasonable ways to account for the Health Insurance Providers Fee as an adjustment to the states’ capitation rates under either approach. In either approach, the amount of the fee should be incorporated as an adjustment to the capitation rates and the resulting payments should be consistent with the actual or estimated amount of the fee.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 9,
+              "page number": 2,
+              "bounding box": [
+                72.0,
+                383.28,
+                532.044,
+                424.68
+              ],
+              "font": "Calibri-Bold",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Q5: If the 2014 capitation rates are being adjusted to reimburse health plans for the Health Insurance Providers Fee due in 2014, should the adjustment be applied to every population?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            236.88,
+            537.012,
+            366.0
+          ],
+          "font": "Calibri-Bold",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A5: No. Since the fee due in 2014 is based on the health plan’s 2013 book of business, the adjustment should only apply to the capitation rates for populations that the state covered under the managed care contract in 2013. For example, states that chose to expand Medicaid eligibility starting January 1, 2014, should not adjust the capitation rates for the new adult eligibility group to account for the fee due in 2014, because they were not covered by the managed care plans in 2013. In future years, the Health Insurance Providers Fee will continue to be based on the book of business for the immediately preceding year, so this concept will apply in calculating the fee if any new populations are added to a state’s managed care program.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 10,
+              "page number": 2,
+              "bounding box": [
+                72.0,
+                178.2,
+                536.364,
+                219.6
+              ],
+              "font": "Calibri-Bold",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Q6: Should the potential effect of the Health Insurance Providers Fee on other taxes, fees, and assessments and the non-deductibility of the fee be considered in the development of capitation rates?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            90.36,
+            523.896,
+            160.92
+          ],
+          "font": "Calibri-Bold",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A6: The potential effect of the fee may be considered in the development of the capitation rates. If the state’s actuary takes these potential effects into account in developing the non-benefit component of the capitation rate attributable to the Health Insurance Providers Fee, the assumptions underlying that analysis will be documented in the rate certification.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "type": "heading",
+      "text": "Q7: How should the Health Insurance Providers Fee be considered in risk-sharing arrangements and minimum medical loss ratio calculations?",
+      "page": 3,
+      "bbox": [
+        72.0,
+        690.96,
+        480.528,
+        717.6
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Calibri-Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 30,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        222.24,
+        540.06,
+        688.32
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "previous list id": 27,
+      "next list id": 34,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            603.12,
+            529.452,
+            688.32
+          ],
+          "font": "Calibri-Bold",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A7: It is reasonable to consider the Health Insurance Providers Fee in these arrangements as they may exist in the contract between the state and the health plan. While CMS does not have specific requirements as to how the Health Insurance Providers Fee should be considered under these arrangements, CMS does recommend that the Health Insurance Providers Fee is generally treated in the same way as other taxes and fees for these purposes.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 11,
+              "page number": 3,
+              "bounding box": [
+                72.0,
+                559.08,
+                521.868,
+                585.72
+              ],
+              "font": "Calibri-Bold",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Q8: How should states address the exclusion of long-term care premiums from the plan’s Health Insurance Providers Fee calculation?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            412.68,
+            540.06,
+            541.8
+          ],
+          "font": "Calibri-Bold",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A8: Section 9010(h)(3) of the Affordable Care Act and the IRS Health Insurance Providers Fee regulations (78 FR 71476, 71483, November 29, 2013; available at www.irs.gov/irb/201351_IRB/ar12.html) exclude long-term care from the definition of health insurance for purposes of calculating a health plan’s fee liability. Where long- term care services are paid a capitation rate separate from other services, these payments can be easily identified and should be excluded by the health plan when reporting premiums subject to the fee to the IRS. However, where long-term care services are not easily identified within the health plan’s capitation rates, the health plans may need to consult with the state and their actuaries to determine the appropriate premium receipts to report to the IRS.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 14,
+              "page number": 3,
+              "bounding box": [
+                72.0,
+                354.0,
+                537.204,
+                395.28
+              ],
+              "font": "Calibri-Bold",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Q9: How should a state account for a health plan’s liability for the Health Insurance Providers Fee if a health plan contracted with a state in 2013 but does not continue that relationship in 2014?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            222.24,
+            531.9,
+            336.72
+          ],
+          "font": "Calibri-Bold",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A9: CMS believes that the process for reimbursing a health plan for the Health Insurance Providers Fee that was contracted with the state in 2013, but not in 2014, is primarily a matter to be negotiated between the state and the health plan. It is reasonable for a state to make a retroactive adjustment to the 2013 contract year rates for that health plan as it is possible that the state’s actuary did not take the Health Insurance Providers Fee into consideration when developing the 2013 rates. In that case, the state may treat the fee in the same manner as it would an error in the development of the rates, and submit any necessary adjustment to CMS for approval.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "However, there may be barriers to such adjustments under the contract or applicable state laws. Retroactive rate adjustments for a health plan that has left the market must be made under the contract and within the federal two-year period for timely claims. See Question 3 for more information. Going forward, states that account for the fee on a retroactive basis may want to address rate adjustments due to market exit in the contract. States that account for the fee on a prospective basis will not encounter this issue.",
+      "page": 3,
+      "bbox": [
+        99.0,
+        119.64,
+        540.024,
+        204.96
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 33,
+      "type": "heading",
+      "text": "Q10: Is there information on when states will make payments to contracted health plans to account for the Health Insurance Providers Fee?",
+      "page": 4,
+      "bbox": [
+        72.0,
+        690.96,
+        527.616,
+        717.6
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Calibri-Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 34,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        72.0,
+        603.12,
+        523.38,
+        673.68
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 30,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            603.12,
+            523.38,
+            673.68
+          ],
+          "font": "Calibri-Bold",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A10: Information on when states intend to reimburse contracted health plans for the Health Insurance Providers Fee is established in the contract. States that elect to reimburse health plans for the fee once the amount is known should establish a timeframe for payment, typically between 30 to 90 days, after receipt and review of the health plan’s assessment from the Internal Revenue Service.",
+          "kids": []
+        }
+      ]
+    }
+  ]
+}

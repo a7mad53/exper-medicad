@@ -1,0 +1,361 @@
+{
+  "id": "55986",
+  "elements": [
+    {
+      "id": 3,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        394.382,
+        700.768,
+        552.082,
+        761.368
+      ],
+      "pdfua_tag": "Figure",
+      "source": "CIB-01-24-13_images/imageFile1.png"
+    },
+    {
+      "id": 1,
+      "type": "caption",
+      "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        713.991,
+        287.217,
+        756.903
+      ],
+      "linked content id": 2,
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 2,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        74.886,
+        689.248,
+        537.886,
+        697.298
+      ],
+      "pdfua_tag": "Figure",
+      "source": "CIB-01-24-13_images/imageFile2.png"
+    },
+    {
+      "id": 4,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        72.0,
+        667.22,
+        271.021,
+        688.591
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 15.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 5,
+      "type": "paragraph",
+      "text": "DATE: January 24, 2013 FROM: Cindy Mann, Director",
+      "page": 1,
+      "bbox": [
+        72.0,
+        598.956,
+        250.236,
+        642.324
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 6,
+      "type": "paragraph",
+      "text": "Center for Medicaid and CHIP Services SUBJECT: Medicaid and CHIP Updates This Informational Bulletin provides information on two topics:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        530.316,
+        378.936,
+        600.924
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 7,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        90.0,
+        500.916,
+        529.068,
+        531.324
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            515.556,
+            529.068,
+            531.324
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• State Health Official Letter: 2013 Children’s Core Set of Health Care Quality Measures",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            500.916,
+            432.228,
+            516.684
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Performance Indicators for Medicaid and CHIP Business Functions",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "heading",
+      "text": "State Health Official Letter: 2013 Children’s Core Set of Health Care Quality Measures",
+      "page": 1,
+      "bbox": [
+        72.0,
+        473.196,
+        521.268,
+        489.192
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 10,
+      "type": "paragraph",
+      "text": "The Children’s Health Insurance Program Reauthorization Act of 2009 (CHIPRA) requires the Secretary of the Department of Health and Human Services to identify an initial core set of recommended pediatric quality measures for voluntary use by State Medicaid and the Children’s Health Insurance Programs (CHIP.)",
+      "page": 1,
+      "bbox": [
+        72.0,
+        404.436,
+        535.668,
+        461.604
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 11,
+      "type": "paragraph",
+      "text": "Over the past two years, the Centers for Medicare & Medicaid Services (CMS) has worked closely with states to support the voluntary collection of the initial core set of health care quality measures (Initial Children’s Core Set) for children in Medicaid and CHIP.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        349.236,
+        534.72,
+        392.604
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "Today CMS released a letter to State Health Officials that provides an overview of the steps undertaken to improve the Initial Core Set of Children’s Health Care Quality Measures for Medicaid and CHIP; identifies changes to the measure set; and presents the timing for the implementation of the changes.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        280.236,
+        513.468,
+        337.404
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "For additional information, please access the letter at http://www.medicaid.gov/Federal-PolicyGuidance/Federal-Policy-Guidance.html.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        238.836,
+        529.476,
+        268.404
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 1.0]"
+    },
+    {
+      "id": 16,
+      "type": "heading",
+      "text": "Performance Indicators for Medicaid and CHIP Business Functions",
+      "page": 1,
+      "bbox": [
+        72.0,
+        197.196,
+        419.628,
+        213.192
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "The Affordable Care expands access to health insurance coverage through improvements to Medicaid and CHIP and the establishment of Affordable Insurance Exchanges (“Exchanges.”) It assures coordination between Medicaid, CHIP, and the Exchange so individuals are enrolled in the appropriate insurance affordability program and can retain coverage over time even as their circumstances change.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        114.636,
+        537.936,
+        185.604
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "The Centers for Medicare & Medicaid Services (CMS) is working with states to ensure that Medicaid and CHIP support modern approaches to business processes and standards of",
+      "page": 1,
+      "bbox": [
+        72.0,
+        73.236,
+        511.776,
+        102.804
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "CMCS Informational Bulletin – Page 2",
+      "page": 2,
+      "bbox": [
+        72.0,
+        743.702,
+        238.382,
+        756.979
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 9.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "performance management as are found in the private sector and high-performing public programs. To that end, we are seeking public input to aid in the development of an initial set of business process indicators for all Medicaid and CHIP programs.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        688.596,
+        528.516,
+        731.964
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "CMS indicated in two final rules that it would begin to collect business process performance indicators for all Medicaid and CHIP programs in association with the development of new information technology systems: “Federal Funding for Medicaid Eligibility Determination and Enrollment Activities” (75 FR 21950) and “Eligibility Changes under the Affordable Care Act of 2010” (77 FR 17144.) We intend to begin collecting and reporting on indicators in two primary domains: individual (applicant and beneficiary) experience with eligibility and enrollment; and provider experience with enrollment and claims payment. We intend to begin by generating baseline data and in subsequent years, as we progress in the development and testing of indicators, CMS and states will work together, with input from other stakeholders, to develop benchmarks and targets for performance improvement.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        536.796,
+        538.836,
+        676.764
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 23,
+      "type": "paragraph",
+      "text": "For more information about the business process performance indicators and the public input we are seeking, please see the request for information online at http://www.medicaid.gov/MedicaidCHIP-Program-Information/By-Topics/Data-and-Systems/Data-and-Systems.html. The request",
+      "page": 2,
+      "bbox": [
+        72.0,
+        481.596,
+        535.608,
+        524.964
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "for information also contains instructions for providing comments. Comments will be most helpful if received by March 8, 2013.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        440.196,
+        391.92,
+        483.564
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

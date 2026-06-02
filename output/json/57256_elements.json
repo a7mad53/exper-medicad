@@ -1,0 +1,673 @@
+{
+  "id": "57256",
+  "elements": [
+    {
+      "id": 8,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        700.116,
+        358.872,
+        757.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 9,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        404.2,
+        705.5,
+        535.0,
+        757.7
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib050418_images/imageFile1.png"
+    },
+    {
+      "id": 10,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        74.5,
+        675.85,
+        559.1,
+        683.65
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib050418_images/imageFile2.png"
+    },
+    {
+      "id": 11,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        72.0,
+        653.65,
+        245.407,
+        672.449
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 14.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "DATE: May 4, 2018 FROM: Timothy Hill, Acting Director",
+      "page": 1,
+      "bbox": [
+        72.0,
+        592.584,
+        295.236,
+        636.792
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "Center for Medicaid and CHIP Services (CMCS)",
+      "page": 1,
+      "bbox": [
+        150.0,
+        579.036,
+        385.476,
+        595.2
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "SUBJECT: Aligning Dental Payment Policies and Periodicity Schedules in the Medicaid",
+      "page": 1,
+      "bbox": [
+        72.0,
+        550.704,
+        537.672,
+        567.312
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "and CHIP Programs Background",
+      "page": 1,
+      "bbox": [
+        72.0,
+        511.104,
+        254.388,
+        553.512
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "Tooth decay continues to be one of the most prevalent1,2 chronic diseases of childhood despite the abundance of scientific evidence demonstrating that it can be prevented.3 Moreover, an estimated 80 percent of tooth decay is in 25 percent of children4 – many of whom are enrolled in Medicaid and the Children’s Health Insurance Program (CHIP) – and the impacts can be significant and long-lasting. Without access to appropriate dental care, untreated tooth decay can result in preventable emergency room visits or the need for more complicated and expensive dental and medical interventions at a young age as well as later in life.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        402.996,
+        539.4,
+        502.402
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "Forty-six million children are enrolled in either Medicaid or CHIP.5 For these children, Medicaid or CHIP is their primary source of dental coverage. How that coverage is administered by states can have a significant impact on children’s oral health. This informational bulletin discusses the importance of state Medicaid and CHIP programs properly implementing their pediatric dental periodicity schedules in order to ensure children’s access to critical dental coverage. In particular, two dimensions are discussed. First, states should ensure that fee schedules and payment policies are aligned with periodicity schedules: a 2016 report from the U.S. Department of Health and Human Services Office of the Inspector General (OIG) determined that this alignment is not present in all states. Second, the periodicity schedule should be treated as a “floor” for coverage of dental services, not a “ceiling.” States should have a mechanism in place to cover medically necessary dental services that exceed the periodicity schedule.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        225.396,
+        539.16,
+        393.802
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 18,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.0,
+        59.371,
+        545.04,
+        188.962
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 5,
+      "next list id": 35,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            161.373,
+            509.813,
+            188.962
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1 Dye BA, Thornton-Evans G, Li X, Iafolla TJ. Dental caries and sealant prevalence in children and adolescents in the United States, 2011-2012. NCHS Data Brief. 2015(191):1-8.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            123.216,
+            542.834,
+            163.402
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2 U.S. Department of Health and Human Services. Oral Health in America: a report of the surgeon generalexecutive summary. Rockville, Md., U.S. Department of Health and Human Services, National Institute of Dental and Craniofacial Research, National Institutes of Health, 2000.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            97.533,
+            545.04,
+            125.122
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "3 See, e.g., Colak H, Dulgergil C, Dalli M, Hamidi MM. Early childhood caries update: A review of causes, diagnoses, and treatments. Journal of Natural Science, Biology and Medicine. 2013 Jan-Jun; 4(1): 29-38.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            72.213,
+            426.018,
+            99.802
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "4 See American Academy of Pediatric Dentistry “Fast Facts,” 2014, available at: http://www.aapd.org/assets/1/7/FastFacts.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            59.371,
+            285.839,
+            74.242
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "5 CMS FFY 2016 Children’s Enrollment Report.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "type": "heading",
+      "text": "Coverage",
+      "page": 2,
+      "bbox": [
+        72.0,
+        699.624,
+        120.528,
+        716.232
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "All children enrolled in Medicaid, regardless of whether that coverage is funded through title XIX or title XXI, have coverage for dental services. This coverage is included as part of the Early and Periodic Screening, Diagnostic and Treatment (EPSDT) benefit. Covered dental services must, at a minimum, include dental care needed for relief of pain, infection, restoration of teeth, maintenance of dental health (provided at as early an age as necessary), and medically necessary orthodontic services.6 States are required to adopt a periodicity schedule specific to pediatric dental services, detailing the recommended intervals at which enrolled children should receive dental check-ups.7 The recommended intervals should align with reasonable standards of dental practice, and states should establish this schedule in consultation with dental organizations involved in child health care.8",
+      "page": 2,
+      "bbox": [
+        72.0,
+        548.316,
+        532.44,
+        688.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "The EPSDT benefit is designed to assure that enrolled children receive early detection and care so that health problems are averted or diagnosed and treated as early as possible. EPSDT is important to the prevention and effective management of dental disease in children because early and frequent check-ups can help prevent the disease and when the disease is caught early, it can be managed and controlled at lower cost and with better outcomes.9",
+      "page": 2,
+      "bbox": [
+        72.0,
+        465.516,
+        538.2,
+        536.88
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "Children enrolled in separate CHIP programs also have dental coverage. At a minimum, separate CHIP programs must provide dental services necessary to prevent disease and promote oral health, restore oral structures to health and function, and treat emergency conditions.10 States with a separate CHIP program may choose from two options for providing dental coverage: a state-defined package of dental benefits that meets the CHIP requirements, or a benchmark dental benefit package. States should specify the periodicity schedule with which preventative and medically necessary restorative services would be provided, as well as whether these services are sufficient to prevent further disease, as required by section 2103(c)(5). This applies to state-defined benefit packages and dental benchmark packages. We note that many separate CHIP programs adopt the EPSDT benefit, and thus provide a scope of dental services to children comparable to Medicaid.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        313.716,
+        561.408,
+        454.08
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 31,
+      "type": "heading",
+      "text": "Proper Implementation of Pediatric Dental Periodicity Schedules",
+      "page": 2,
+      "bbox": [
+        72.0,
+        285.624,
+        405.348,
+        302.232
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 33,
+      "type": "paragraph",
+      "text": "Children’s dental coverage is not optimized in instances where a state’s Medicaid or CHIP dental fee schedule and payment policies are not aligned with its pediatric dental periodicity schedule. Each state’s Medicaid and CHIP pediatric dental periodicity schedule specifies the age at which children should begin receiving dental check-ups and preventive care, and their recommended frequency. As such, the fee schedule and payment policies in the state must align with the periodicity schedule regarding both age and frequency to ensure providers are able to be",
+      "page": 2,
+      "bbox": [
+        72.0,
+        189.516,
+        539.016,
+        274.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 35,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.0,
+        59.371,
+        549.461,
+        164.002
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 5,
+      "previous list id": 18,
+      "next list id": 44,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            123.816,
+            546.119,
+            164.002
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "6 Section 1905(r)(3) of the Social Security Act. See also, CMS, Keep Kids Smiling: Promoting Oral Health Through the Medicaid Benefit for Children’s & Adolescents, September 2013, available at https://www.medicaid.gov/medicaid/benefits/downloads/keep-kids-smiling.pdf.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            110.851,
+            288.496,
+            125.722
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "7 CMS, State Medicaid Manual, section 5140(A).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            97.891,
+            278.401,
+            112.762
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "8 Section 1905(r)(3) of the Social Security Act.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            72.213,
+            549.461,
+            99.802
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "9 Samnaliev M, Wijeratne R, Kwon EG, Ohiomoba H, Ng MW. Cost-effectiveness of a disease management program for early childhood caries. Journal of Public Health Dentistry, 75 (2015) 24-33.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            59.371,
+            282.839,
+            74.242
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "10 Section 2103(c)(5) of the Social Security Act.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "reimbursed for recommended care. In states that provide dental benefits through managed care plan arrangements, states should ensure that the managed care plans’ fee schedules and payment polices align with the state’s periodicity schedule. This holds true whether a state contracts for dental services through managed care organizations, prepaid ambulatory health plans, or other managed care plan arrangement.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        658.716,
+        534.336,
+        730.08
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "A 2016 report from the U.S. Department of Health and Human Services Office of the Inspector General (OIG) determined that not all states are ensuring this alignment. In its study, the OIG found misalignments in two of the four states in their study. One example of a misalignment is when the periodicity schedule calls for biannual fluoride treatments and dental cleanings beginning at 6 months of age but the fee schedule allows payment only beginning at age 1. Another example would be a periodicity schedule calling for biannual fluoride treatments for all children 6 months of age and older but the associated payment policy allowing payment only up to the age of 15.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        534.516,
+        533.496,
+        647.28
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 40,
+      "type": "paragraph",
+      "text": "Also note that oral health screening, risk assessment, and referral to appropriate dental care are recommended parts of visits with primary care medical providers, as described in the Bright Futures guidelines—a nationally recognized pediatric periodicity schedule that states may opt to use as their medical periodicity schedule.11 Payment policies for these oral health services should also be aligned to the state’s Medicaid and CHIP periodicity schedules. Primary care medical providers can be part of a state’s strategy to improve oral health for beneficiaries, and these providers should also be aware of Medicaid and CHIP coverage policies for oral health services such as fluoride varnish.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        410.316,
+        535.56,
+        523.08
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "Second, the Medicaid and CHIP dental periodicity schedules should be implemented as the “floor” of coverage available for exams and preventive dental services, with additional services being covered based on each individual child’s risk profile and health needs. While the periodicity schedule is a generalized recommendation, it can be beneficial to develop individualized care plans for children since the risk of developing dental caries and the severity of the disease can vary across children. These plans may involve caries risk assessments, exams, and preventive dental services such as fluoride treatments at more frequent intervals than what is specified in the coverage policy or the periodicity schedule. While initial limits may be placed on coverage of a dental or oral health service, services must be covered if determined to be necessary to correct or ameliorate an individual child’s condition. This standard applies to dental services as well as to medical services provided in the EPSDT benefit. As such, dental care necessary to correct or ameliorate an individual child’s condition must be covered (and reimbursed) even when these services fall outside of the standard scope and even when the frequency of services is greater than specified in the periodicity schedule or coverage policy.12",
+      "page": 3,
+      "bbox": [
+        72.0,
+        203.316,
+        537.936,
+        398.88
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "For example, the typical pediatric dental periodicity schedule covers dental exams and cleanings twice each year. A child with a disability may need more frequent cleanings than twice each year, and a child with early childhood caries and an individual care plan may need re-evaluation more frequently than twice each year. Another example is a child with a severe micrognathia",
+      "page": 3,
+      "bbox": [
+        72.0,
+        134.316,
+        534.828,
+        191.88
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 44,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        59.251,
+        505.324,
+        112.162
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 35,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            71.976,
+            505.324,
+            112.162
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "11 Casamassimo, P. and Holt, K., eds., 2016. Bright Futures: Oral Health – Pocket Guide (3rd ed.). Washington, DC: National Maternal and Child Oral Health Resource Center. https://www.mchoralhealth.org/pocket/",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            59.251,
+            499.551,
+            74.122
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "12 CMS, State Medicaid Manual, section 5110, and Section 1905(r)(5) of the Social Security Act.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "(underdeveloped jaw) who might require palatal expansion or mandibular advancement to promote the child’s proper speech and nutrition. Even if these dental surgical procedures are not included in the state’s Medicaid or CHIP benefit, they must be covered if determined to be necessary to correct or ameliorate this child’s condition under EPSDT, or restore function under requirements for separate CHIP programs.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        658.716,
+        536.376,
+        730.08
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 47,
+      "type": "paragraph",
+      "text": "State Action to Ensure Pediatric Dental Periodicity and Fee Schedule Alignment and Flexibility",
+      "page": 4,
+      "bbox": [
+        72.0,
+        616.824,
+        504.912,
+        647.232
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "To prevent misalignments between pediatric dental periodicity and fee schedules, states should review their Medicaid and CHIP payment policies for incongruities with their pediatric dental periodicity schedules and correct any identified issues. Moreover, states should take care to ensure alignment when making changes to their dental program, such as adding coverage for new procedure codes, or updating frequency of some benefits to reflect changing clinical standards. States should also be alert for any misalignments in the ages for which and the frequencies at which each service is covered and reimbursable. In addition, states delivering dental services to children through managed care should ensure that their contracted health and dental plans that use fee schedules are paying providers for all services in alignment with the state’s Medicaid and CHIP pediatric dental periodicity schedules.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        465.396,
+        561.24,
+        605.64
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 51,
+      "type": "paragraph",
+      "text": "To ensure that children can receive medically necessary dental care, states may need to implement a mechanism through which providers can obtain timely approval of, and payment for, additional or more frequent dental services beyond what is specified in the periodicity schedule or coverage policy. States delivering dental services to children through managed care or other contracting arrangements should ensure that a similar mechanism is available through their contracted plan(s).",
+      "page": 4,
+      "bbox": [
+        72.0,
+        368.796,
+        533.808,
+        453.96
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 52,
+      "type": "paragraph",
+      "text": "As issues are identified, CMS is available to provide technical assistance to help states come into compliance. For more information about dental coverage in Medicaid and CHIP, see the dental care page on Medicaid.gov, or contact Andrew Snyder at andrew.snyder@cms.hhs.gov.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        313.596,
+        537.834,
+        357.36
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

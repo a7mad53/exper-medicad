@@ -1,0 +1,857 @@
+{
+  "id": "57701",
+  "elements": [
+    {
+      "id": 11,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        404.16,
+        705.48,
+        534.96,
+        757.68
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib060116_images/imageFile1.png"
+    },
+    {
+      "id": 9,
+      "type": "caption",
+      "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        702.613,
+        293.767,
+        753.96
+      ],
+      "linked content id": 10,
+      "font": "Calibri",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 10,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        74.5,
+        691.45,
+        537.5,
+        699.5
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib060116_images/imageFile2.png"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        72.0,
+        674.703,
+        215.213,
+        690.129
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 11.52,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "DATE: June 01, 2016 FROM: Vikki Wachino, Director",
+      "page": 1,
+      "bbox": [
+        72.0,
+        605.904,
+        263.556,
+        650.232
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "Center for Medicaid and CHIP Services (CMCS)",
+      "page": 1,
+      "bbox": [
+        144.0,
+        592.356,
+        379.956,
+        608.52
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "SUBJECT: Medicaid Benefits Available for the Prevention, Detection and Response to the Zika Virus",
+      "page": 1,
+      "bbox": [
+        72.0,
+        550.224,
+        525.119,
+        580.632
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "The purpose of this CMCS Informational Bulletin is to inform Medicaid agencies and interested stakeholders about how Medicaid services and authorities can help states and territories prevent, detect, and respond to the Zika virus, including efforts to prevent the transmission and address health risks to beneficiaries from the Zika virus. We encourage states to use the flexibilities outlined below.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        463.356,
+        534.12,
+        538.92
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 17,
+      "type": "heading",
+      "text": "Zika Virus Background",
+      "page": 1,
+      "bbox": [
+        72.0,
+        439.944,
+        194.112,
+        456.552
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "Outbreaks of Zika have been reported in Africa, the South Pacific and most recently in the Americas. The Zika virus is spread to people primarily through the bite of an infected Aedes (Ae. aegypti and Ae. albopicuts) species mosquito. The Zika virus can also be sexually transmitted from a man to his partner(s) regardless of gender. The Centers for Disease Control and Prevention (CDC) urges that men at risk of or with recent Zika virus infection use condoms or abstain from sex to prevent transmission.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        343.116,
+        539.76,
+        433.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "The most common symptoms of Zika infection are fever, rash, joint pain, and conjunctivitis (red eyes). In past outbreaks, the illness has usually been mild with symptoms lasting for several days to a week after being bitten by an infected mosquito. People usually don’t get sick enough to go to the hospital and they very rarely die of Zika infection. For this reason, many people might not realize they have been infected.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        260.676,
+        537.588,
+        336.24
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "Zika virus infection during pregnancy can lead to serious health consequences. The CDC has stated that Zika virus can be passed from a pregnant woman to her fetus, and infection during pregnancy has been linked to a serious birth defect of the brain called microcephaly, which involves incomplete brain development, and other severe brain defects. Other problems have been detected in fetuses and infants infected with Zika virus, such as defects of the eye, hearing deficits, and impaired growth. A mother infected with the Zika virus near the time of delivery can pass on the virus to her newborn around the time of birth.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        148.476,
+        530.52,
+        253.8
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "Zika has also been linked to Guillain-Barré syndrome (GBS), a rare disorder that can cause muscle weakness and paralysis for a few weeks to several months. Most people fully recover from GBS, but some have permanent damage.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        95.796,
+        518.196,
+        141.6
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 23,
+      "type": "paragraph",
+      "text": "The CDC is continuing to review medical information related to the Zika virus, and recently issued new guidance and information to prevent Zika virus transmission and its adverse health effects. Guidance includes updated interim guidance for healthcare professionals for counseling patients about pregnancy planning and the timing of pregnancy after possible exposure to Zika virus and updated interim guidance for preventing sexual transmission with information about how long men and women should consider using condoms or not having sex after possible exposure to Zika. We recommend monitoring the CDC website (www.cdc.gov/zika/index.html) for updated information and guidance on the Zika virus.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        601.236,
+        532.476,
+        721.56
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "Key Services and Benefits in the Prevention, Diagnosis, and Treatment of Zika Virus and Related Health Conditions",
+      "page": 2,
+      "bbox": [
+        72.0,
+        562.944,
+        527.832,
+        594.432
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "This section highlights services that will be particularly important to address Zika virus and associated health conditions. In each instance, we have identified authorities and flexibilities states and territories have to provide these critical services to beneficiaries in their programs.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        510.876,
+        517.081,
+        556.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 26,
+      "type": "heading",
+      "text": "Prevention",
+      "page": 2,
+      "bbox": [
+        72.0,
+        487.464,
+        127.872,
+        504.072
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "There is no vaccine available for Zika virus. The major means of prevention currently available are mosquito control, protection against mosquito bites, and contraception for women of childbearing age who do not wish to become pregnant.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        434.076,
+        530.208,
+        479.88
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 28,
+      "type": "heading",
+      "text": "Repellents",
+      "page": 2,
+      "bbox": [
+        108.0,
+        410.916,
+        159.348,
+        426.984
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "Mosquito repellents that are applied to the skin can aid in preventing infection with the Zika virus. CDC recommends people use Environmental Protection Agency (EPA)-registered insect repellents with one of the following active ingredients: DEET, picaridin, IR3535, oil of lemon eucalyptus, or para-menthane-diol. EPA-registered repellents have been evaluated by the EPA for effectiveness. As a general matter, over the counter insect repellents would not be covered by Medicaid. However, state Medicaid programs may choose to cover mosquito repellents when prescribed by an authorized health professional and these products would be eligible for Federal Financial Participation (FFP) under such circumstances.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        284.076,
+        537.718,
+        404.4
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "Family Planning and Services for Men and Women Who Are of Child Bearing Age or Women Who Are Pregnant",
+      "page": 2,
+      "bbox": [
+        108.0,
+        246.036,
+        533.508,
+        276.864
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "The Zika virus has serious effects for pregnant women, fetuses and children, making the family planning services and supplies available through Medicaid critical. Counseling to help beneficiaries make informed and responsible decisions about family planning, reproductive health and contraception is a critical tool to prevent the spread of Zika virus and health conditions associated with Zika virus, such as microcephaly.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        163.836,
+        529.92,
+        239.4
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 32,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.0,
+        79.596,
+        521.278,
+        156.12
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            110.196,
+            521.278,
+            156.12
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Family planning counseling. States may offer family planning counseling to help beneficiaries make informed and responsible decisions about family planning and reproductive health, as well as learn safe sexual practices to reduce Zika transmission.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            79.596,
+            518.736,
+            110.64
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Contraception. The family planning services and supplies benefit covers services that may prevent the transmission of the Zika virus by providing access to barrier method",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "contraceptives such as condoms and other methods of contraception that prevent or delay pregnancy. States may also cover items such as oral contraceptives, condoms, diaphragms, foams, gels, patches, rings, injections, tablets, emergency contraceptives, and long-acting reversible contraception (LARC). LARC includes both intrauterine devices (IUDs) and contraceptive implants. Reimbursement for LARC should be reasonable and include the device itself as well as its insertion and removal. For bestpractices in LARC payment approaches, please see the CMCS Informational Bulletin titled “State Medicaid Payment Approaches to Improve Access to Long-Acting Reversible Contraception” issued on April 8, 2016 which can be accessed at https://www.medicaid.gov/federal-policy-guidance/downloads/CIB040816.pdf.",
+      "page": 3,
+      "bbox": [
+        108.0,
+        571.356,
+        536.76,
+        721.56
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 36,
+      "type": "paragraph",
+      "text": "Services provided under the family planning benefit are eligible for enhanced FFP at 90 percent. Detecting Zika Infection and Associated Health Risks",
+      "page": 3,
+      "bbox": [
+        72.0,
+        518.304,
+        534.84,
+        557.88
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "The Medicaid program offers a wide array of services that states can cover to assist with diagnosing the Zika virus.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        480.996,
+        496.316,
+        511.92
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "Diagnostic services are instrumental in detecting a Zika virus infection as well as associated health risks, such as microcephaly. They include services such as CAT scans, MRIs, ultrasounds, blood tests, urine tests, and genetic testing. For example, if a pregnant women has recently traveled to an area with active mosquito-borne transmission of the Zika virus, her primary care doctor may recommend a blood test. If positive, her doctor may order an ultrasound to assess the health and development of the fetus. If abnormalities are detected, further testing may be required, including CAT scans and MRIs to ensure the health of the mother and fetus.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        368.796,
+        538.56,
+        474.24
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "States can make these services available to adults through the optional diagnostic services1 benefit, screening services2 benefit, other preventive services benefit, and other laboratory and xray services benefit.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        316.116,
+        537.756,
+        362.362
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 40,
+      "type": "paragraph",
+      "text": "States are required to cover all medically necessary diagnostic services related to the detection of a Zika virus infection, including diagnosis of microcephaly and other birth defects without limit to individuals under the age of 21 through the Early Periodic Screening, Diagnostic, and Treatment (EPSDT) benefit.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        248.556,
+        537.755,
+        309.24
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 42,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        71.316,
+        538.92,
+        170.28
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "next list id": 62,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            112.836,
+            538.92,
+            170.28
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1 The optional diagnostic services benefit provides coverage for any medical procedures or supplies recommended by a physician or other licensed practitioner of the healing arts. This benefit enables the provider to identify the existence, nature or extent of the Zika virus, including any injury or other health conditions associated with the virus.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            71.316,
+            519.84,
+            115.08
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2 The optional screening services benefit provides for standardized testing under medical direction for screening of a population to detect the existence of illness, injury or other health deviations including the Zika virus.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "type": "heading",
+      "text": "Treatment",
+      "page": 4,
+      "bbox": [
+        72.0,
+        705.024,
+        126.516,
+        721.632
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "Treatment of individuals with the Zika virus or those with conditions that may be a result of the Zika virus is supported by services available through the Medicaid program.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        667.716,
+        530.928,
+        698.64
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "A comprehensive range of services for beneficiaries under the age of 21, including services related to the treatment of the Zika virus and microcephaly or other Zika-related disabilities, is covered without limit under the mandatory EPSDT benefit. The EPSDT benefit provides coverage of all medically necessary treatment services described in section 1905(a) of the Social Security Act for beneficiaries under the age of 21, even if the services are not covered for adults.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        585.276,
+        536.039,
+        660.84
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 47,
+      "type": "heading",
+      "text": "Targeted Case Management Services",
+      "page": 4,
+      "bbox": [
+        108.0,
+        562.116,
+        290.988,
+        578.184
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 48,
+      "type": "paragraph",
+      "text": "Targeted case management (TCM) is an optional benefit that can be used by states to assist Medicaid beneficiaries in gaining access to needed medical, social, educational and other services. TCM includes assessment, development of a care plan, referral and monitoring. Children with Zika related disabilities are likely to require supportive care, symptom management, as well as treatment for intellectual, developmental, and speech and hearing disabilities. TCM can assist by connecting children to needed medical care and other services in a coordinated manner.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        450.156,
+        532.8,
+        555.48
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 49,
+      "type": "heading",
+      "text": "Physical Therapy and Related Services",
+      "page": 4,
+      "bbox": [
+        108.0,
+        426.996,
+        299.866,
+        443.064
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "People with Zika related disabilities, including those recovering from GBS, likely would need physical therapy and related services. States have the option to provide speech, physical, occupational, and audio logic therapy to beneficiaries.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        374.556,
+        523.2,
+        420.36
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 51,
+      "type": "heading",
+      "text": "Prescribed Drugs",
+      "page": 4,
+      "bbox": [
+        108.0,
+        351.396,
+        194.267,
+        367.464
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 52,
+      "type": "paragraph",
+      "text": "All states cover prescribed drugs under their Medicaid programs. States should ensure that this coverage is sufficient for the management of symptoms related to Zika infections. Specifically, individuals with Zika may be prescribed antipyretic analgesics, like acetaminophen, to relieve fever and pain, as well as electrolyte solutions to prevent dehydration.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        284.076,
+        528.481,
+        344.88
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 53,
+      "type": "heading",
+      "text": "Long-Term Services and Supports",
+      "page": 4,
+      "bbox": [
+        108.0,
+        261.036,
+        277.188,
+        277.104
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 54,
+      "type": "paragraph",
+      "text": "Children born with microcephaly or other serious Zika-related disabilities or individuals who require long-term rehabilitative care while recovering from GBS may require nursing home services or home and community-based long-term services and supports. Medicaid offers many options for coverage of these services, which can also be used to support children living at home. States have significant flexibility in designing these services.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        178.716,
+        538.44,
+        254.4
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 55,
+      "type": "paragraph",
+      "text": "Additional Benefit Options and Relevant Authorities Additional services provided by managed care plans. At their discretion, managed care plans may choose to provide products and/or services beyond what is included in the benefit package under their contracts, provided that such additional services are not included in the capitation rates. Such additional services could include mosquito repellents (described above) that are not included in the contract benefit package, or non-medical measures to deter mosquitoes, such as",
+      "page": 4,
+      "bbox": [
+        72.0,
+        73.356,
+        529.008,
+        172.032
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 57,
+      "type": "paragraph",
+      "text": "inspections to determine likely mosquito breeding locations, aerosol insecticides (dispensed to the air or environmental surfaces), protective clothing, window screens, and other environmental modifications to combat the spread of the Zika virus. Although the managed care plan may determine that there is value in providing such products or services, as they may prevent more costly future health care needs, per current 42 CFR 438.6(e)3, the state may not consider those costs when developing the capitation rates, nor may the state mandate the provision of these additional services to enrollees.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        616.116,
+        536.438,
+        721.56
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 58,
+      "type": "paragraph",
+      "text": "Extended Medicaid Services for Pregnant Women. States may provide extended Medicaid pregnancy-related services for pregnant women that are greater in amount, duration and scope than is provided to other individuals in the state plan. The extended services must be equal in amount, duration, and scope for all pregnant women in the state plan. For example, a state may have a limitation of one ultrasound for non-pregnant women in the state plan. However, because of health concerns associated with the Zika virus, the state could determine that all pregnant women may receive more than one ultrasound when medically appropriate or necessary. The CDC recommends serial ultrasounds should be considered to monitor fetal anatomy and growth every 3-4 weeks as well as referral to a maternal-fetal medicine or infectious disease specialist with expertise in pregnancy management.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        459.276,
+        534.475,
+        609.36
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 59,
+      "type": "paragraph",
+      "text": "Waivers and Demonstrations. There may be additional opportunities to cover products and/or services related to the prevention, detection, and treatment of Zika through a section 1115 demonstration or through a section 1915(b)(3) waiver. Each demonstration or waiver proposal is unique and state-specific; CMS would be interested in potential approaches that serve the needs of particular states.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        376.836,
+        535.503,
+        452.4
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 60,
+      "type": "paragraph",
+      "text": "CMS is available to provide technical assistance to states and the territories using existing Medicaid authorities to address the serious health challenges posed by the Zika virus. For additional information about this Informational Bulletin, please contact Kirsten Jensen, Director Division of Benefits and Coverage at 410-786-8146.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        309.276,
+        533.005,
+        369.96
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 62,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        72.0,
+        71.462,
+        374.368,
+        84.878
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 42,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            71.462,
+            374.368,
+            84.878
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "3 Effective July 5, 2016, this requirement will be found at 42 CFR 438.3(e).",
+          "kids": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "id": "55521",
+  "elements": [
+    {
+      "id": 4,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        345.6,
+        656.76,
+        547.2,
+        737.4
+      ],
+      "pdfua_tag": "Figure",
+      "source": "smd040803_images/imageFile1.png"
+    },
+    {
+      "id": 2,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop C2-21-15 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        674.139,
+        284.194,
+        719.73
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 3,
+      "type": "paragraph",
+      "text": "Center for Medicaid and State Operations",
+      "page": 1,
+      "bbox": [
+        72.0,
+        647.193,
+        291.276,
+        661.66
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua-Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 5,
+      "type": "paragraph",
+      "text": "SMDL #03-004 April 8, 2003",
+      "page": 1,
+      "bbox": [
+        323.99,
+        606.224,
+        508.32,
+        633.313
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 6,
+      "type": "paragraph",
+      "text": "Dear State Medicaid Director: The purpose of this letter is to: (1) clarify CMS policy with respect to state recoupment of Medicaid payments a state has made to a provider for services rendered to a Medicare/Medicaid dual-eligible beneficiary; and (2) remind states of a provider’s obligation to submit timely a demand bill. Because the guidance on recoupment of Medicaid payments contained in the December 3, 1999, State Medicaid Director (SMD) letter is being clarified herein, that letter is hereby rescinded. State Recoupment of Medicaid Payments Medicaid is usually the payer of last resort. Except for certain statutory exclusions, you are required to “cost avoid” claims, rejecting those that may be payable by a third party. If probable third party liability is not established or benefits are not available from a third party, you must pay the claim if the services are covered by Medicaid. If the Medicaid agency learns of the existence of a liable third party after a claim is paid, or benefits become available from a third party after the claim is paid, you must seek recovery from that third party. When that third party is Medicare, neither the Medicare nor Medicaid statute, nor HHS's regulations or policies prohibit any state from recouping its Medicaid payment from providers in the situations where: (1) Medicare has determined that it is liable for the service at issue; or (2) a beneficiary, beneficiary representative, or state (as the beneficiary’s subrogee) timely requests the provider to file a claim with Medicare and the provider fails to submit timely a complete claim to Medicare for the service at issue, and/or fails to submit such documentation (including medical records) that the provider has or should have in order for the intermediary to make a substantive coverage determination on the claim for such service. By “submit timely” we mean within the Medicare timely filing limits set forth in 42 CFR §424.44, or, where applicable, within such period as extended under §424.45. By “claim” we mean a submission that is processable, i.e., one that meets the requirements of a Medicare claim as defined in 42 CFR §424.32(a). By “timely requests” we mean within a reasonable time prior to the expiration of the Medicare timely filing period contained in 42 CFR §424.44(a). Provider Obligation to Submit Demand Bills As noted above, the State Medicaid agency may be the subrogee of a beneficiary. As such, a state may request the provider to submit a claim for Medicare payment and the provider must honor that request. Under Medicare policy, if a beneficiary, the beneficiary’s representative or (in the case of the dual eligibles) a state as the beneficiary’s subrogee, timely requests a provider to file a claim for services rendered to the beneficiary, the provider is obligated to submit such a “demand bill” to the appropriate intermediary. Under section 1866(a)(1)(A) of the Social Security Act and regulation 42 CFR §489.21(b), a provider agrees not to charge a beneficiary (or the State as the beneficiary’s",
+      "page": 1,
+      "bbox": [
+        71.997,
+        68.504,
+        558.009,
+        591.914
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 9,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.0,
+        706.364,
+        229.69,
+        719.653
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 21,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            706.364,
+            229.69,
+            719.653
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Page 2 - State Medicaid Director",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "type": "paragraph",
+      "text": "subrogee) for services for which a provider failed to file timely a claim with Medicare despite being timely requested to do so. Thus, if a provider fails to submit timely a demand bill, the provider violates its provider agreement with Medicare if it charges the beneficiary (or the beneficiary's subrogee), or retains any charge already collected from the beneficiary or subrogee, for such services.",
+      "page": 2,
+      "bbox": [
+        71.996,
+        637.424,
+        560.215,
+        692.054
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "cc: CMS Regional Administrators",
+      "page": 2,
+      "bbox": [
+        72.0,
+        499.545,
+        218.714,
+        526.634
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "CMS Associate Regional Administrators for Medicaid and State Operations",
+      "page": 2,
+      "bbox": [
+        72.0,
+        458.205,
+        268.339,
+        485.234
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 11,
+      "type": "paragraph",
+      "text": "Sincerely, /s/ Dennis G. Smith Director",
+      "page": 2,
+      "bbox": [
+        287.991,
+        540.885,
+        368.273,
+        623.114
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "Michele Mickey Acting Director, Health Policy Unit American Public Human Services Association",
+      "page": 2,
+      "bbox": [
+        72.0,
+        403.005,
+        294.662,
+        443.894
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "Joy Wilson Director, Health Committee National Conference of State Legislatures",
+      "page": 2,
+      "bbox": [
+        72.0,
+        347.865,
+        273.396,
+        388.754
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "Matt Salo Director of Health Legislation National Governors Association",
+      "page": 2,
+      "bbox": [
+        72.0,
+        292.726,
+        226.709,
+        333.615
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "Brent Ewig Senior Director, Access Policy Association of State and Territorial Health Officials",
+      "page": 2,
+      "bbox": [
+        72.0,
+        237.586,
+        321.259,
+        278.415
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "Jim Frogue Acting Director, Health and Human Services Task Force American Legislative Exchange Council",
+      "page": 2,
+      "bbox": [
+        72.0,
+        182.446,
+        344.636,
+        223.275
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "Trudi Matthews Senior Health Policy Analyst Council of State Governments",
+      "page": 2,
+      "bbox": [
+        72.0,
+        127.246,
+        217.657,
+        168.135
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "Chuck Grim Interim Director Indian Health Service",
+      "page": 2,
+      "bbox": [
+        72.0,
+        72.106,
+        176.726,
+        112.995
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 21,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        706.364,
+        231.67,
+        719.653
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 9,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            706.364,
+            231.67,
+            719.653
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Page 3 – State Medicaid Director",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "J. T. Petherick Director, Legislative Affairs National Indian Health Board",
+      "page": 3,
+      "bbox": [
+        72.0,
+        651.224,
+        214.322,
+        692.054
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 23,
+      "type": "paragraph",
+      "text": "Jacqueline Johnson Executive Director National Congress on American Indians",
+      "page": 3,
+      "bbox": [
+        72.0,
+        596.085,
+        264.637,
+        636.914
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "Beverly Russell Executive Director National Council on Urban Indian Health",
+      "page": 3,
+      "bbox": [
+        72.0,
+        540.885,
+        271.079,
+        581.774
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

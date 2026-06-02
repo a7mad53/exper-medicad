@@ -1,0 +1,1040 @@
+{
+  "id": "141401",
+  "elements": [
+    {
+      "id": 25,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.0,
+        703.866,
+        213.2,
+        758.116
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib111522_images/imageFile1.png"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.003,
+        666.463,
+        425.081,
+        712.107
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 27,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        72.0,
+        610.235,
+        271.031,
+        627.909
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 15.96,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "DATE: November 15, 2022 FROM: Daniel Tsai, Deputy Administrator and Director",
+      "page": 1,
+      "bbox": [
+        72.0,
+        554.084,
+        360.996,
+        595.813
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "Center for Medicaid and CHIP Services",
+      "page": 1,
+      "bbox": [
+        130.56,
+        539.924,
+        322.068,
+        553.213
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 30,
+      "type": "heading",
+      "text": "SUBJECT: 2023 and 2024 Updates to the Child and Adult Core Health Care Quality Measurement Sets",
+      "page": 1,
+      "bbox": [
+        72.0,
+        497.684,
+        508.799,
+        524.773
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "This Center for Medicaid and CHIP Services (CMCS) Informational Bulletin (CIB) describes the 2023 and 2024 updates to the Core Set of children’s health care quality measures for Medicaid and the Children’s Health Insurance Program (CHIP) (the Child Core Set) and the Core Set of health care quality measures for adults enrolled in Medicaid (the Adult Core Set). In order to support states’ efforts to meet the upcoming 2024 mandatory reporting requirements and to provide sufficient time for states to prepare, we are now releasing both the 2023 and 2024 Child and Adult Core Health Care Quality Measurement Sets.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        386.924,
+        539.208,
+        483.013
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "A Tool to Advance Health Quality, Equity, and Access The Core Sets are a foundational tool to understand the quality of healthcare provided in Medicaid and CHIP, help CMS and states assess the access to and quality of health care being provided to beneficiaries, and identify and improve understanding of the health disparities experienced by beneficiaries. CMS encourages states to use Core Set data to identify disparities in care and to develop targeted quality improvement efforts to advance health equity.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        277.244,
+        531.108,
+        360.613
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "Background Core Set Reporting Progress CMCS released the initial Child Core Set in 2010 and the initial Adult Core Set in 2012.1 Currently, by statute, state reporting on these measure sets is voluntary.2,3 Since the inception of the Child and Adult Core Sets, CMCS has collaborated with state Medicaid and CHIP agencies to collect, report, and use the Core Set measures to drive quality improvement. CMCS worked with states and interested parties to identify the two initial measure sets. The Child and Adult Core Set Annual Review Workgroup (Workgroup) annually recommends changes to the Core",
+      "page": 1,
+      "bbox": [
+        72.0,
+        139.964,
+        534.036,
+        250.933
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 37,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.0,
+        73.35,
+        443.601,
+        109.094
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "next list id": 47,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            97.686,
+            443.601,
+            109.094
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "1 https://www.medicaid.gov/medicaid/quality-of-care/performance-measurement/index.html.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            86.166,
+            305.366,
+            97.574
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "2 https://www.ssa.gov/OP_Home/ssact/title11/1139A.htm.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            73.35,
+            305.388,
+            86.002
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "3 https://www.ssa.gov/OP_Home/ssact/title11/1139B.htm.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "Sets.4, 5 Core Set measures comprise the majority of the State Health System Performance measures on the Medicaid and CHIP (MAC) Scorecard.6",
+      "page": 2,
+      "bbox": [
+        72.0,
+        701.924,
+        503.089,
+        730.045
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "Over the years, states have made significant progress in reporting Core Set measure data to CMS. All states, the District of Columbia (DC), and Puerto Rico voluntarily reported at least one Child Core Set measure for Federal Fiscal Year (FFY) 2020, (the latest available data) (Hereinafter, the term “states” includes the 50 states, the District of Columbia, and Puerto Rico.) Additionally, 48 states reported at least half (12) of the measures. States reported a median of 19 Child Core Set measures for FFY 2020. Twenty states reported more Child Core Set measures for FFY 2020 than for FFY 2019.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        591.524,
+        537.888,
+        687.613
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "The number of states reporting Adult Core Set measures has increased steadily from 30 states for FFY 2013 to 50 states for FFY 2020. The median number of Adult Core Set measures reported by states was 22 measures for FFY 2020. Forty-three states reported at least half (16) of the Adult Core Set measures for FFY 2020. In addition, 23 states reported more Adult Core Set measures for FFY 2020 than for FFY 2019.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        508.844,
+        538.116,
+        577.213
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 44,
+      "type": "paragraph",
+      "text": "CMCS has also worked with states to identify whether alternate data sources can be used to calculate measures on behalf of states. In FFY 2020, the Live Births Weighing Less Than 2,500 Grams (LBW-CH) measure was calculated using the Centers for Disease Control and Prevention’s (CDC) data for states that either did not report this measure to CMS or who chose to have CMS report it on their behalf. Beginning in FFY 2021, CMS will report both the LBWCH and Low-Risk Cesarean Delivery (LRCD-CH) measures on behalf of all states using CDC data. Both of these measures are on the Child Core Set. In FFY 2020, CMS reported the National Core Indicators Survey (NCIDDS-AD) measure, on the Adult Core Set, using data submitted to the National Core Indicators (NCI) National Team, providing self-reported outcomes for individuals with intellectual and developmental disabilities. In addition, CMS continues to calculate the Percentage of Eligibles Who Received Preventive Dental Services (PDENT-CH) measure, on the Child Core Set, for states using data from the states’ Form CMS-416 submissions.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        315.644,
+        538.536,
+        494.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "Mandatory Reporting Section 50102(b) of the Bipartisan Budget Act of 2018 made state reporting of the Child Core Set mandatory starting in FFY 2024; section 5001 of the Substance Use-Disorder Prevention that Promotes Opioid Recovery and Treatment for Patients and Communities Act (SUPPORT Act) of 2018 made mandatory state reporting of the all behavioral health measures included in the core set of adult health quality measures beginning with the annual state report in FFY 2024.7, 8 CMCS released a notice of proposed rulemaking (NPRM) on August 22, 2022, that proposed",
+      "page": 2,
+      "bbox": [
+        72.0,
+        205.244,
+        538.596,
+        301.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 47,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        71.993,
+        73.206,
+        535.87,
+        176.534
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 5,
+      "previous list id": 37,
+      "next list id": 60,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            165.126,
+            535.87,
+            176.534
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "4 Core Set History Table: https://www.medicaid.gov/medicaid/quality-of-care/downloads/core-set-history-table.pdf.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            142.206,
+            521.707,
+            165.134
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "5 Annual Review and Selection Process: https://www.medicaid.gov/medicaid/quality-of-care/downloads/annualcore-set-review.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            130.686,
+            338.722,
+            142.094
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "6 https://www.medicaid.gov/state-overviews/scorecard/index.html.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            71.993,
+            107.642,
+            476.108,
+            130.574
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "7 Advancing Chronic Care, Extenders and Social Services (ACCESS) Act (P.L. 115-123 Sec. 50102) https://www.congress.gov/115/bills/hr1892/BILLS-115hr1892enr.xml",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            73.206,
+            529.157,
+            107.534
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "8 The Substance Use-Disorder Prevention that Promotes Opioid Recovery and Treatment for Patients and Communities Act (SUPPORT for Patients and Communities Act) https://www.congress.gov/115/bills/hr6/BILLS115hr6enr.pdf",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "type": "paragraph",
+      "text": "requirements for mandatory Core Set reporting and requested public comment before issuing a final rule.9",
+      "page": 3,
+      "bbox": [
+        72.0,
+        701.924,
+        529.368,
+        729.013
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 52,
+      "type": "paragraph",
+      "text": "We are releasing both the 2023 and 2024 Child and Adult Core Health Care Quality Measurement Sets in this CIB to provide states sufficient time to prepare for mandatory reporting. While the Core Sets are the same for both years, technical specifications are updated annually, so states should be prepared for yearly system updates. Technical assistance is available to states to assist with reporting all of the measures on the Core Sets.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        619.124,
+        527.64,
+        687.613
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 53,
+      "type": "paragraph",
+      "text": "Annual Requirement to Update Core Sets Periodic reassessment of measures is an essential part of implementing an effective quality reporting program, as changes in clinical guidelines experiences with reporting, and performance rates may warrant modification of the measure set. Section 1139A of the Social Security Act provides that, beginning annually in January 2013, the Secretary shall publish recommended changes to the core measures.10 Section 1139B of the Social Security Act provides that the Secretary shall issue updates to the Adult Core Set beginning in January 2014 and annually thereafter.11",
+      "page": 3,
+      "bbox": [
+        72.0,
+        495.044,
+        538.128,
+        604.813
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 54,
+      "type": "paragraph",
+      "text": "For the updates to the 2023 and 2024 Child and Adult Core Sets, CMCS contracted with Mathematica to convene the 2023 Child and Adult Core Set Annual Review Workgroup (Workgroup) to identify ways to improve the Core Sets.12 The Workgroup included 27 members representing a diverse set of interested parties, including state Medicaid and CHIP agencies, health care providers, health plans, patient advocates, plus federal partners who review measures for potential use in other federal public reporting. During meetings open to the public, CMCS informed the Workgroup that the timeframe for the release of the Core Sets may change as we prepare for mandatory reporting, and therefore that both the 2023 and 2024 Core Sets could be updated. CMCS also obtained additional input from state Medicaid agencies through the Quality Technical Advisory Group and federal partners, to ensure that the Core Set measures are evidence-based, health equity focused, and promote measure alignment within CMS and across the federal government.13 If there are emerging public health issues with appropriate quality measures, CMS will ask the Workgroup to discuss whether to modify the 2024 Core Set.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        301.844,
+        536.027,
+        480.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 55,
+      "type": "paragraph",
+      "text": "Additional information about the Child and Adult Core Set Annual Review process and the recommendations to CMCS can be found at: https://www.medicaid.gov/medicaid/quality-ofcare/performance-measurement/adult-and-child-health-care-quality-measures/index.html.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        246.644,
+        518.196,
+        287.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 1.0]"
+    },
+    {
+      "id": 58,
+      "type": "paragraph",
+      "text": "Based on the input received through this Annual Review process, CMCS will make the following updates to the Child and Adult Core Sets for 2023 and 2024.14, 15",
+      "page": 3,
+      "bbox": [
+        72.0,
+        205.244,
+        490.608,
+        232.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 60,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        71.993,
+        73.206,
+        505.027,
+        179.414
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 7,
+      "previous list id": 47,
+      "next list id": 74,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            71.993,
+            156.482,
+            505.027,
+            179.414
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "9 Mandatory Medicaid and Children’s Health Insurance Program (CHIP) Core Set Reporting (CMS-2440-P) https://www.govinfo.gov/content/pkg/FR-2022-08-22/pdf/2022-17810.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            144.39,
+            314.186,
+            155.22
+          ],
+          "font": "Calibri",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "10 https://www.ssa.gov/OP_Home/ssact/title11/1139A.htm",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            132.27,
+            313.949,
+            143.1
+          ],
+          "font": "Calibri",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "11 https://www.ssa.gov/OP_Home/ssact/title11/1139B.htm",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            120.606,
+            332.645,
+            132.014
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "12 https://www.mathematica-mpr.com/features/maccoresetreview",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            96.27,
+            453.524,
+            119.34
+          ],
+          "font": "Calibri",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "13 CMS Annual Review and Selection Process: https://www.medicaid.gov/medicaid/quality-ofcare/downloads/annual-core-set-review.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            84.726,
+            496.387,
+            96.134
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "14 Child Core Set: https://www.medicaid.gov/medicaid/quality-of-care/downloads/2023-child-core-set.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            73.206,
+            496.984,
+            84.614
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "15 Adult Core Set: https://www.medicaid.gov/medicaid/quality-of-care/downloads/2023-adult-core-set.pdf",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "type": "paragraph",
+      "text": "Child Core Set Updates No measures will be retired. Two measures will be added:",
+      "page": 4,
+      "bbox": [
+        72.0,
+        647.444,
+        212.616,
+        703.213
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 65,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        90.0,
+        452.564,
+        539.16,
+        647.464
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            632.763,
+            529.44,
+            647.464
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Avoidance of Antibiotic Treatment for Acute Bronchitis/Bronchiolitis (AAB-CH), NQF#",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 9,
+              "level": "3",
+              "page number": 4,
+              "bounding box": [
+                108.0,
+                536.204,
+                530.448,
+                633.325
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "005816. This measure assesses the percentage of episodes for children ages 3 months to 17 years old with a diagnosis of acute bronchitis/bronchiolitis that did not result in an antibiotic dispensing event. As this measure aims to avoid the use of unnecessary antibiotics, it supports Department of Health and Human Services (HHS) efforts to promote antibiotic stewardship. It is currently on the Adult Core Set (AAB-AD) and the addition of this measure to the Child Core Set creates further alignment across the Core Sets."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            452.564,
+            539.16,
+            536.224
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Lead Screening in Children (LSC-CH)17. This measure assesses the percentage of children who had one or more capillary or venous lead blood tests to screen for lead poisoning by their second birthday. It complements efforts to improve blood lead screening rates for children in Medicaid, and will improve the understanding of the health disparities experienced by Medicaid and CHIP beneficiaries as children who live in lowincome households are at higher risk of lead exposure.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "type": "heading",
+      "text": "Adult Core Set Updates",
+      "page": 4,
+      "bbox": [
+        72.0,
+        412.964,
+        193.548,
+        426.253
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 68,
+      "type": "paragraph",
+      "text": "No measures will be retired. One measure will be added:",
+      "page": 4,
+      "bbox": [
+        72.0,
+        370.124,
+        207.382,
+        411.373
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 69,
+      "type": "paragraph",
+      "text": "• Long-Term Services and Supports (LTSS) Comprehensive Care Plan and Update (CPUAD)18.This measure assesses the percentage of long-term services and supports (LTSS) organization members 18 years of age and older who have documentation of a comprehensive LTSS care plan in a specified timeframe. The care plan must include core elements and address whether beneficiaries are engaged in a care planning process that incorporates person-centered principals and looks at all their needs including physical, behavioral, functional, and social. The measure was considered by the 2022 Workgroup. In the interest of promoting measure alignment, CMS deferred a decision on this measure in anticipation of a forthcoming Home and Community Based Services quality measure set. That measure set was released on July 21, 2022,19 and included the CPU-AD measure, which is now being added to the Adult Core Set and helps to fill a critical gap area in measuring the quality of care in LTSS.",
+      "page": 4,
+      "bbox": [
+        90.0,
+        203.684,
+        537.888,
+        370.144
+      ],
+      "pdfua_tag": "P",
+      "level": "4",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 70,
+      "type": "heading",
+      "text": "Digital Measurement",
+      "page": 4,
+      "bbox": [
+        72.0,
+        176.444,
+        180.276,
+        189.733
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 72,
+      "type": "paragraph",
+      "text": "Over the last few years, the Workgroup has recommended several measures for addition to the Core Sets that rely on a proprietary electronic clinical data system (ECDS) reporting method.20 Given concerns about the feasibility of reporting these measures at a state level, CMS has not yet",
+      "page": 4,
+      "bbox": [
+        72.0,
+        135.044,
+        538.055,
+        175.933
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 74,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        72.0,
+        59.766,
+        391.869,
+        117.134
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 5,
+      "previous list id": 60,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            105.726,
+            347.742,
+            117.134
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "16 Measure Steward: National Center for Quality Assurance (NCQA)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            94.206,
+            184.32,
+            105.614
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "17 Measure Steward: NCQA",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            82.806,
+            184.32,
+            94.214
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "18 Measure Steward: NCQA",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            71.286,
+            391.869,
+            82.694
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "19 https://www.medicaid.gov/federal-policy-guidance/downloads/smd22003.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            59.766,
+            184.32,
+            71.174
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "20 Measure Steward: NCQA",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "type": "paragraph",
+      "text": "added them to the Core Sets. The recommended measures still under consideration for addition in future years include:",
+      "page": 5,
+      "bbox": [
+        72.0,
+        701.924,
+        528.6,
+        729.013
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 77,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        90.0,
+        657.963,
+        393.96,
+        701.944
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.0,
+            687.243,
+            393.96,
+            701.944
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Postpartum Depression Screening and Follow-Up (PDS-E),",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.0,
+            672.603,
+            316.92,
+            687.304
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Prenatal Immunization Status (PRS-E), and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.0,
+            657.963,
+            282.48,
+            672.664
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Adult Immunization Status (AIS-E).",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "type": "paragraph",
+      "text": "As the quality measurement field moves toward more digital measurement, CMS is assessing what technical assistance would be beneficial to states regarding the reporting of digital quality measures, including ECDS measures, and encourages states to consider using digital measures in their quality programs.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        589.004,
+        537.84,
+        643.693
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 79,
+      "type": "paragraph",
+      "text": "Effective Date of Revisions to the Core Sets The updates to the Core Sets will take effect in the FFY 2023 reporting cycle, which will begin in the early fall of 2023. To support states, CMCS will release updated technical specifications for the 2023 Core Sets in spring 2023 and the 2024 Core Sets in spring 2024 and make them available at: https://www.medicaid.gov/medicaid/quality-of-care/index.html.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        506.204,
+        528.48,
+        574.693
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 82,
+      "type": "paragraph",
+      "text": "States with questions or that need further assistance with reporting and quality improvement regarding the Child and Adult Core Sets can submit questions or requests to: MACQualityTA@cms.hhs.gov.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        451.004,
+        514.536,
+        491.893
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 84,
+      "type": "paragraph",
+      "text": "If you have questions about this bulletin, please contact Deirdra Stockmann, Acting Director, Division of Quality and Health Outcomes, at deirdra.stockmann@cms.hhs.gov.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        409.604,
+        519.48,
+        436.693
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    }
+  ]
+}

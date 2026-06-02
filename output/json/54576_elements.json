@@ -1,0 +1,668 @@
+{
+  "id": "54576",
+  "elements": [
+    {
+      "id": 6,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        64.98,
+        713.26,
+        277.183,
+        757.65
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 5,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        379.08,
+        685.8,
+        580.8,
+        766.8
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD072706b_images/imageFile1.png"
+    },
+    {
+      "id": 7,
+      "type": "paragraph",
+      "text": "Center for Medicaid and State Operations",
+      "page": 1,
+      "bbox": [
+        64.98,
+        657.753,
+        293.94,
+        672.22
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua-Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 9,
+      "type": "paragraph",
+      "text": "July 27, 2006 SMDL #06-018",
+      "page": 1,
+      "bbox": [
+        67.98,
+        641.673,
+        541.92,
+        656.14
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua-Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 10,
+      "type": "paragraph",
+      "text": "Dear State Medicaid Director: This is one of a series of letters that provides guidance on the implementation of the Deficit Reduction Act of 2005 (DRA) (Pub.L.109-171). This legislation makes a number of changes in the rules related to eligibility and benefits in the Medicaid program. This letter provides information for States regarding implementation of new rules related to the following DRA provisions:",
+      "page": 1,
+      "bbox": [
+        64.98,
+        528.096,
+        565.478,
+        612.864
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 11,
+      "type": "paragraph",
+      "text": "• Sections 6011 and 6016, pertaining to transfers of assets for less than fair market value, including:",
+      "page": 1,
+      "bbox": [
+        100.98,
+        486.696,
+        528.481,
+        516.264
+      ],
+      "pdfua_tag": "P",
+      "level": "1",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 12,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        118.98,
+        390.096,
+        449.887,
+        488.664
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 7,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            118.98,
+            472.896,
+            354.898,
+            488.664
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Extension of the look-back period to 60 months",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            118.98,
+            459.096,
+            274.331,
+            474.864
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Start date of the penalty period",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            118.98,
+            445.296,
+            235.344,
+            461.064
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Partial month transfers",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            118.98,
+            431.496,
+            449.887,
+            447.264
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Option to combine multiple transfers made in more than one month",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            118.98,
+            417.696,
+            368.05,
+            433.464
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Purchase of promissory notes, loans, or mortgages",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            118.98,
+            403.896,
+            236.291,
+            419.664
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Purchase of life estates",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            118.98,
+            390.096,
+            202.327,
+            405.864
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Undue hardship",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "• Section 6012, pertaining to treatment of annuities, including:",
+      "page": 1,
+      "bbox": [
+        67.98,
+        362.496,
+        367.834,
+        378.264
+      ],
+      "pdfua_tag": "P",
+      "level": "3",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 14,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        118.98,
+        265.896,
+        549.173,
+        364.464
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 7,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            118.98,
+            348.696,
+            294.282,
+            364.464
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Disclosure of interest in an annuity",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            118.98,
+            334.896,
+            403.934,
+            350.664
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Requirement to name the State as a remainder beneficiary",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            118.98,
+            321.096,
+            486.514,
+            336.864
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Applications for coverage of long-term care services in section 1634 States",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            118.98,
+            307.296,
+            392.99,
+            323.064
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Consideration of income and resources from an annuity",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            118.98,
+            293.496,
+            363.953,
+            309.264
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Annuity-related transactions other than purchases",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            118.98,
+            279.696,
+            465.276,
+            295.464
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Requirement to name the State as a remainder beneficiary on annuities",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            118.98,
+            265.896,
+            549.173,
+            281.664
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Annuities purchased by or on behalf of an annuitant who applied for medical assistance",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        100.98,
+        100.356,
+        550.53,
+        240.324
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            100.98,
+            210.756,
+            487.818,
+            240.324
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Section 6013, pertaining to application of the “income first” rule under spousal impoverishment.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            100.98,
+            155.556,
+            550.53,
+            185.124
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Section 6014, pertaining to disqualification for long-term care coverage for individuals with substantial home equity.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            100.98,
+            100.356,
+            547.702,
+            129.924
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Section 6015, pertaining to the treatment of continuing care retirement community (CCRC) entrance fees.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "These provisions are discussed in detail in a series of enclosures to this letter. The changes modify various portions of the Federal Medicaid statute related to the topics shown above. However, many provisions of the statute are not changed by the DRA. In implementing the DRA, States should note that unless specifically amended, existing law will govern the topics shown above, and prior policy guidance issued by the Centers for Medicare & Medicaid Services is applicable.",
+      "page": 2,
+      "bbox": [
+        64.98,
+        645.156,
+        547.978,
+        716.124
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "Effective Date Most, but not all, of the changes made by the DRA are effective upon the date of enactment, February 8,",
+      "page": 2,
+      "bbox": [
+        64.98,
+        590.016,
+        566.59,
+        633.384
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "2006. Please see the individual enclosures for information about the effective dates of specific provisions.",
+      "page": 2,
+      "bbox": [
+        64.98,
+        562.416,
+        519.986,
+        591.984
+      ],
+      "pdfua_tag": "P",
+      "level": "4",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "If you have any questions, please contact Gale Arden, Director, Disabled & Elderly Health Programs Group at 410-786-6810 or by e-mail at Gale.Arden@cms.hhs.gov .",
+      "page": 2,
+      "bbox": [
+        64.98,
+        521.016,
+        549.696,
+        550.584
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "We look forward to working with you as you implement this legislation. Sincerely, /s/",
+      "page": 2,
+      "bbox": [
+        64.98,
+        438.216,
+        412.266,
+        509.184
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "Dennis G. Smith Director",
+      "page": 2,
+      "bbox": [
+        280.98,
+        396.816,
+        361.253,
+        426.384
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "Enclosures cc: CMS Regional Administrators CMS Associate Regional Administrators",
+      "page": 2,
+      "bbox": [
+        64.98,
+        286.416,
+        261.28,
+        384.984
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "for Medicaid and State Operations",
+      "page": 2,
+      "bbox": [
+        76.98,
+        272.616,
+        242.28,
+        288.384
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "Martha Roherty Director, Health Policy Unit American Public Human Services Association",
+      "page": 2,
+      "bbox": [
+        64.98,
+        217.416,
+        287.675,
+        260.784
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "Joy Wilson Director, Health Committee National Conference of State Legislatures",
+      "page": 2,
+      "bbox": [
+        64.98,
+        162.216,
+        266.364,
+        205.584
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "Matt Salo Director of Health Legislation National Governors Association",
+      "page": 2,
+      "bbox": [
+        64.98,
+        107.016,
+        219.689,
+        150.384
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 33,
+      "type": "paragraph",
+      "text": "Jacalyn Bryan Carden Director of Policy and Programs Association of State and Territorial Health Officials",
+      "page": 3,
+      "bbox": [
+        64.98,
+        686.556,
+        314.232,
+        729.924
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "Christie Raniszewski Herrera Director, Health and Human Services Task Force American Legislative Exchange Council",
+      "page": 3,
+      "bbox": [
+        64.98,
+        631.356,
+        301.811,
+        674.724
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 35,
+      "type": "paragraph",
+      "text": "Lynne Flynn Director for Health Policy Council of State Governments",
+      "page": 3,
+      "bbox": [
+        64.98,
+        576.216,
+        210.61,
+        619.584
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    }
+  ]
+}

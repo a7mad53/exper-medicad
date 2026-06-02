@@ -1,0 +1,1288 @@
+{
+  "id": "54566",
+  "elements": [
+    {
+      "id": 34,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        345.6,
+        656.75,
+        547.2,
+        737.4
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SHO10004_images/imageFile1.png"
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.024,
+        668.96,
+        283.964,
+        719.67
+      ],
+      "pdfua_tag": "P",
+      "font": "Book Antiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "Center for Medicaid and State Operations",
+      "page": 1,
+      "bbox": [
+        72.024,
+        641.744,
+        272.245,
+        655.054
+      ],
+      "pdfua_tag": "P",
+      "font": "Book Antiqua,Bold",
+      "font size": 11.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "SHO # 10-004 CHIPRA # 15",
+      "page": 1,
+      "bbox": [
+        432.07,
+        612.508,
+        502.06,
+        639.256
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "February 4, 2010",
+      "page": 1,
+      "bbox": [
+        72.024,
+        580.708,
+        154.2,
+        591.616
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 29,
+      "type": "heading",
+      "text": "RE: Prospective Payment System for FQHCs and RHCs",
+      "page": 1,
+      "bbox": [
+        234.05,
+        548.788,
+        522.436,
+        559.504
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "Dear State Health Official: This letter is part of a series of guidance to States regarding implementation of the Children’s Health Insurance Program Reauthorization Act of 2009 (CHIPRA). CHIPRA ensures that States are able to continue their existing CHIP programs and provides funding to expand health insurance coverage to additional low-income, uninsured children. The purpose of this letter is to provide general guidance on the implementation of section 503 of CHIPRA, which amends section 2107(e)(1) of the Act to make section 1902(bb) of the Act applicable to CHIP in the same manner as it applies to Medicaid. Section 1902(bb) governs payment for federally qualified health centers (FQHCs) and rural health clinics (RHCs). In addition to the general guidance, we have also included a set of questions and answers to provide further information about this provision in CHIP. Section 503 of CHIPRA also authorizes $5 million in transition grants to assist States in meeting the requirements of this provision. Background",
+      "page": 1,
+      "bbox": [
+        72.024,
+        331.898,
+        537.288,
+        536.266
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "Prior to 2001, Federal law required State Medicaid programs to reimburse FQHCs and RHCs based on reasonable costs. States used Medicare regulations and cost reports to identify the types of allowable costs that would be reimbursed, and established their own definition of what constituted “reasonable costs.” However, the Medicare, Medicaid, and SCHIP Benefits Improvement and Protection Act of 2000 (BIPA) changed the payment requirements for FQHCs and RHCs. Section 702 of BIPA (“New Prospective Payment System For Federally-Qualified Health Centers and Rural Health Clinics”) created a new section 1902(bb) in the Act. This section requires Medicaid programs to make payments for FQHC/RHC services in an amount calculated on a per-visit basis that is equal to the reasonable cost of such services documented for a baseline period, with certain adjustments, or to use an alternative payment methodology to pay for FQHC and RHC services.",
+      "page": 1,
+      "bbox": [
+        72.024,
+        166.868,
+        539.834,
+        315.806
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 33,
+      "type": "paragraph",
+      "text": "BIPA (and now CHIPRA) refers to the payment methodology under section 1902(bb) as a prospective payment system (PPS). Likewise, we are using the term “Medicaid PPS” throughout this guidance to capture the language used in BIPA and CHIPRA, and in acknowledgement that PPS is the term of art used by the Medicaid program, FQHCs, and RHCs to describe such",
+      "page": 1,
+      "bbox": [
+        72.024,
+        97.868,
+        538.838,
+        150.176
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "payment. Nothing in this guidance conveys a change in prior Centers for Medicare & Medicaid Services (CMS) guidance pertaining to Medicaid payment for FQHC and RHC services.",
+      "page": 2,
+      "bbox": [
+        72.024,
+        680.908,
+        529.44,
+        705.616
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "Unlike a cost-based reimbursement system, a PPS establishes a provider’s payment rate for a service before the service is delivered; the rate is not dependent on the provider’s actual costs or the amount charged for the service. CMS uses PPSs throughout the Medicare program. Most Medicare PPSs are based on the average costs incurred in furnishing the services by all participating providers of that type (e.g., skilled nursing facilities) and generally include multiple rate adjustment factors. However, the Medicaid PPS specified in section 1902(bb)(3) is determined separately for each individual FQHC or RHC (calculated on a per-visit basis), and does not include any adjustment factors other than a growth rate to account for inflation and a change in the scope of services furnished during that fiscal year. Therefore, we note that the methodology described under 1902(bb)(3) of the Act is significantly different from the PPS methodologies used by the Medicare program.",
+      "page": 2,
+      "bbox": [
+        72.024,
+        515.278,
+        537.422,
+        666.593
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 39,
+      "type": "heading",
+      "text": "Application of Medicaid FQHC/RHC Payment Requirements to CHIP",
+      "page": 2,
+      "bbox": [
+        72.024,
+        487.438,
+        433.032,
+        498.154
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "Medicaid programs, including CHIP programs that were implemented as Medicaid expansions, were required to use the methodologies set forth in section 1902(bb) for all FQHC and RHC services provided on or after January 1, 2001. As a result of section 503, separate CHIP programs are now required to use these methodologies for all FQHC and RHC services provided on or after October 1, 2009, and can come into compliance using one of three methods.",
+      "page": 2,
+      "bbox": [
+        72.024,
+        405.238,
+        536.59,
+        471.346
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 42,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.024,
+        281.018,
+        282.632,
+        388.558
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "english letters",
+      "number of list items": 2,
+      "next list id": 48,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.024,
+            377.638,
+            235.676,
+            388.558
+          ],
+          "font": "Times New Roman,Italic",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(A) Adopting Medicaid PPS Rates",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 24,
+              "page number": 2,
+              "bounding box": [
+                72.024,
+                308.618,
+                536.902,
+                360.926
+              ],
+              "font": "Times New Roman",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "First, a separate CHIP program can adopt the payment amounts for each FQHC and RHC currently in place for Medicaid. This approach could minimize implementation burdens. However, for this approach to work effectively, each FQHC and RHC would need to provide the same or a similar range of services in both the CHIP program and the State Medicaid program."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.024,
+            281.018,
+            282.632,
+            291.938
+          ],
+          "font": "Times New Roman,Italic",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(B) Constructing Separate CHIP PPS Rates",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "Second, a separate CHIP program can develop a CHIP-specific PPS rate for existing FQHCs and RHCs. In doing so, the State should calculate the average reasonable costs on a per-visit basis for each FQHC and RHC in providing CHIP-covered services during two base years. This process may be accomplished by:",
+      "page": 2,
+      "bbox": [
+        72.024,
+        212.138,
+        537.602,
+        264.326
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 44,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.024,
+        98.588,
+        532.102,
+        192.296
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "next list id": 46,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.024,
+            126.188,
+            532.102,
+            192.296
+          ],
+          "font": "Times New Roman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "1. Identifying the total costs incurred by each FQHC and RHC in furnishing covered CHIP services under the program during the base years. Costs of non-covered services and costs of State plan administration (outreach, for example) are excluded. The State may require FQHCs and RHCs to complete Medicare cost reporting forms for the period in question in order to determine these amounts.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.024,
+            98.588,
+            515.236,
+            123.296
+          ],
+          "font": "Times New Roman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "2. Dividing this amount by the total number of CHIP-covered visits in the base years to establish a cost per visit amount.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        90.024,
+        639.508,
+        535.684,
+        705.616
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 44,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.024,
+            639.508,
+            535.684,
+            705.616
+          ],
+          "font": "Times New Roman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "3. For succeeding years, increasing the per-visit rate to reflect the percentage change in the Medicare Economic Index applicable to primary care services, and adjust the per-visit rate to take into account any increase (or decrease) in the scope of services furnished by the FQHCs and RHCs between the beginning of the first State fiscal year from which the cost data is drawn and the current year.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "type": "paragraph",
+      "text": "Newly designated FQHCs and RHCs, as well as existing FQHCs and RHCs that are new to CHIP will have initial payment amounts established either by reference to payments made to other FQHCs and RHCs in the same or adjacent areas with similar caseloads, or in the absence of such other clinics, through cost reporting methods. After the initial year, payment shall be set using the same Medicare Economic Index method used for established FQHCs and RHCs.",
+      "page": 3,
+      "bbox": [
+        72.024,
+        557.068,
+        539.854,
+        623.176
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 48,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.024,
+        529.438,
+        337.02,
+        540.358
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "english letters",
+      "number of list items": 1,
+      "previous list id": 42,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.024,
+            529.438,
+            337.02,
+            540.358
+          ],
+          "font": "Times New Roman,Italic",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(C) Using an Alternative Payment Methodology (APM)",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "type": "caption",
+      "text": "Finally, a separate State CHIP program may use a methodology other than the PPS in paying FQHCs and RHCs for CHIP-covered services, if the following statutory requirements are met:",
+      "page": 3,
+      "bbox": [
+        72.024,
+        488.038,
+        525.672,
+        512.746
+      ],
+      "linked content id": 50,
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 50,
+      "type": "image",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        95.424,
+        459.67,
+        106.464,
+        474.43
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SHO10004_images/imageFile2.png"
+    },
+    {
+      "id": 51,
+      "type": "paragraph",
+      "text": "The APM should be agreed upon by the State and by each individual FQHC or RHC to which the State wishes to apply the methodology; The APM must result in a payment to the FQHC or RHC that is at least equal to the amount to which it is entitled under the PPS; and The APM should be described in the approved CHIP State plan.",
+      "page": 3,
+      "bbox": [
+        108.02,
+        402.958,
+        526.756,
+        470.746
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 52,
+      "type": "image",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        95.424,
+        431.23,
+        106.464,
+        445.99
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SHO10004_images/imageFile3.png"
+    },
+    {
+      "id": 53,
+      "type": "image",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        95.424,
+        402.79,
+        106.464,
+        417.55
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SHO10004_images/imageFile4.png"
+    },
+    {
+      "id": 54,
+      "type": "caption",
+      "text": "A State may accept an FQHC’s or RHC’s written assertion that the amount paid under the APM results in payment that at least equals the amount to which the FQHC or RHC is entitled under the PPS.",
+      "page": 3,
+      "bbox": [
+        72.024,
+        347.858,
+        533.356,
+        388.763
+      ],
+      "linked content id": 53,
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 55,
+      "type": "heading",
+      "text": "Supplemental Payments to FQHC and RHC Managed Care Subcontractors",
+      "page": 3,
+      "bbox": [
+        72.024,
+        320.018,
+        459.194,
+        330.734
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 56,
+      "type": "paragraph",
+      "text": "In a separate State CHIP program where FQHCs and RHCs are subcontractors of managed care organizations (MCOs) in furnishing covered services to CHIP managed care enrollees, the State is required to make supplemental payments to these providers in the amount of the difference, if any, between the payment received by the FQHC or RHC from the MCO and the amount to which the FQHC or RHC would otherwise be entitled for these visits under the State’s PPS or APM. The State should make this determination at least every 4 months and must pay the difference to the FQHC or RHC. The CHIP State plan should be amended to include a description of the supplemental payment methodology.",
+      "page": 3,
+      "bbox": [
+        72.024,
+        196.388,
+        533.244,
+        303.926
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 57,
+      "type": "paragraph",
+      "text": "However, the provisions in section 1903(m)(2)(A)(ix) of the Act (which require Medicaid MCO contracts to specify that an MCO pay FQHC and RHC subcontractors no less than it would pay other similar non-FQHC and RHC subcontractors) that apply to Medicaid-expansion CHIP programs do not apply to separate CHIP programs. However, States operating a separate CHIP program may want to consider including such a provision in their MCO contracts to prevent an FQHC or RHC from being underpaid by an MCO, in which case the State would be required to make up the difference with a supplemental payment to the FQHC or RHC.",
+      "page": 3,
+      "bbox": [
+        72.024,
+        85.992,
+        534.128,
+        179.696
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 59,
+      "type": "heading",
+      "text": "Effective Date",
+      "page": 4,
+      "bbox": [
+        72.024,
+        694.468,
+        144.168,
+        705.184
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 60,
+      "type": "paragraph",
+      "text": "This payment provision was effective as of October 1, 2009. Although it may take States time to develop payment rates under these requirements, the statute thus provides that the State make payments based on a PPS system as of October 1, 2009. In order to be in compliance with the statutory requirement, each State should submit a CHIP State plan amendment describing how the State will comply with this payment provision within the time limits established under Federal regulations at 42 CFR 457.65(a)(3). To be in compliance, such an amendment should provide for the PPS payment to be made for all FQHC and RHC services furnished to CHIP enrollees on or after October 1, 2009.",
+      "page": 4,
+      "bbox": [
+        72.024,
+        570.508,
+        538.276,
+        678.016
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 61,
+      "type": "heading",
+      "text": "Transition Grants",
+      "page": 4,
+      "bbox": [
+        72.024,
+        544.348,
+        165.036,
+        555.064
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 63,
+      "type": "paragraph",
+      "text": "Section 503 of CHIPRA also includes $5 million to help separate and/or combination CHIP programs transition to a PPS (or an alternative payment methodology agreed to by the FQHCs and RHCs) for FQHCs or RHCs providing CHIP benefits. CMS intends to post an announcement for these grants on www.grants.gov very soon, as well as notify State CHIP programs when the announcement is posted. The announcement will provide details on grant eligibility criteria, the minimum and maximum grant awards, application requirements, grant award criteria, and the deadline for applications.",
+      "page": 4,
+      "bbox": [
+        72.024,
+        438.118,
+        524.39,
+        531.826
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 65,
+      "type": "heading",
+      "text": "Implementation",
+      "page": 4,
+      "bbox": [
+        72.024,
+        410.278,
+        150.696,
+        420.994
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 67,
+      "type": "paragraph",
+      "text": "This guidance is offered in order to assist States in applying these provisions, which became effective October 1, 2009, to CHIP payments to FQHCs and RHCs. We plan to issue additional policy guidance on this issue as needed, and CMS will work with States to help them implement this provision consistent with the statute.",
+      "page": 4,
+      "bbox": [
+        72.024,
+        341.498,
+        534.48,
+        393.826
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 68,
+      "type": "paragraph",
+      "text": "Section 3(b) of CHIPRA addresses the situation in which States need to pass legislation in order to bring their CHIP plans into compliance. This section provides that the Secretary of the Department of Health and Human Services may extend the date by which a State must implement any provision, if the Secretary determines that State legislation is required in order for a State’s CHIP plan to comply with the provision. For States with annual legislative sessions, this date must be no later than the first day of the first calendar quarter beginning after the close of the first regular session of the State legislature that begins after February 4, 2009 (the date CHIPRA was enacted). For States that have a 2-year legislative session, each year of the session is considered a separate regular session for this purpose.",
+      "page": 4,
+      "bbox": [
+        72.024,
+        203.468,
+        539.414,
+        324.806
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 69,
+      "type": "paragraph",
+      "text": "If your State requires such legislation, please submit a letter indicating this to the CMS Center for Medicaid and State Operations as soon as possible. The letter should include the provision in question, the reason that State legislation is required for compliance, and the date the State will begin implementing the provision. Notwithstanding such a delay in implementation, separate CHIP programs should make payments to FQHCs and RHCs consistent with section 2107(e)(1) retroactive to October 1, 2009.",
+      "page": 4,
+      "bbox": [
+        72.024,
+        106.868,
+        538.104,
+        186.776
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 71,
+      "type": "paragraph",
+      "text": "We encourage any State that operates a separate CHIP program with FQHCs or RHCs in its delivery system to begin a dialogue with its Medicaid agency and with its CMS Regional Office to assess potential coordination between the two programs in order to maximize administrative efficiencies and facilitate more rapid compliance with these requirements.",
+      "page": 5,
+      "bbox": [
+        72.024,
+        653.308,
+        536.472,
+        705.616
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 72,
+      "type": "paragraph",
+      "text": "If you have questions regarding this guidance please send an e-mail to CMSOCHIPRAQuestions@cms.hhs.gov or contact Ms. Victoria Wachino, Director, Family and Children’s Health Programs Group, who may be reached at (410) 786-5647.",
+      "page": 5,
+      "bbox": [
+        72.024,
+        598.104,
+        535.946,
+        636.616
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 75,
+      "type": "paragraph",
+      "text": "Enclosure cc:",
+      "page": 5,
+      "bbox": [
+        72.024,
+        473.758,
+        119.952,
+        498.586
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 74,
+      "type": "paragraph",
+      "text": "Sincerely, /s/ Cindy Mann Director",
+      "page": 5,
+      "bbox": [
+        288.05,
+        501.478,
+        348.266,
+        581.416
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 76,
+      "type": "paragraph",
+      "text": "CMS Regional Administrators CMS Associate Regional Administrators Division of Medicaid and Children’s Health Ann C. Kohler NASMD Executive Director American Public Human Services Association Joy Wilson Director, Health Committee National Conference of State Legislatures Matt Salo Director of Health Legislation National Governors Association Debra Miller Director for Health Policy Council of State Governments Christine Evans, M.P.H. Director, Government Relations Association of State and Territorial Health Officials Alan R. Weil, J.D., M.P.P. Executive Director National Academy for State Health Policy",
+      "page": 5,
+      "bbox": [
+        72.024,
+        75.432,
+        321.264,
+        458.986
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 78,
+      "type": "paragraph",
+      "text": "Enclosure",
+      "page": 6,
+      "bbox": [
+        72.024,
+        694.468,
+        123.396,
+        705.184
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 79,
+      "type": "paragraph",
+      "text": "Questions & Answers Application of Medicaid FQHC and RHC Prospective Payment System to CHIP",
+      "page": 6,
+      "bbox": [
+        100.94,
+        664.828,
+        510.926,
+        691.264
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 80,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        72.024,
+        303.578,
+        539.122,
+        634.144
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.024,
+            609.624,
+            527.374,
+            634.144
+          ],
+          "font": "Times New Roman,Bold",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Question 1: Does this provision apply to all federally qualified health centers (FQHCs), and rural health clinics (RHCs) as well as FQHC “look-alikes” providing CHIP benefits?",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 22,
+              "page number": 6,
+              "bounding box": [
+                72.024,
+                540.868,
+                533.928,
+                593.176
+              ],
+              "font": "Times New Roman",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "Answer: Yes. This provision applies to all FQHCs and RHCs, including FQHCs that are qualified because they are outpatient health programs or facilities operated by an Indian tribe or an urban Indian health program, or because they have been determined to meet the requirements for a grant that would accord FQHC status."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.024,
+            455.638,
+            526.21,
+            523.594
+          ],
+          "font": "Times New Roman,Bold",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Question 2: Do Medicaid prospective payment system (PPS) requirements under section 1902(bb) of the Social Security Act (the Act) apply only to independent RHCs, and not to provider-based RHCs? Answer: Medicaid PPS requirements under section 1902(bb) of the Act apply to all RHCs.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.024,
+            400.198,
+            539.122,
+            441.083
+          ],
+          "font": "Times New Roman,Bold",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Question 3: Does section 503 of the Children’s Health Insurance Program Reauthorization Act of 2009 (CHIPRA) require that States cover FQHC and RHC services under a separate CHIP program?",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 23,
+              "page number": 6,
+              "bounding box": [
+                72.024,
+                345.218,
+                531.612,
+                383.746
+              ],
+              "font": "Times New Roman",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "Answer: States operating a separate CHIP program are not required to cover FQHC and RHC services (except to the extent that the coverage is needed for the State to meet the benchmark or benchmark-equivalent coverage requirements of section 2103 of the Act)."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.024,
+            303.578,
+            526.382,
+            328.094
+          ],
+          "font": "Times New Roman,Bold",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Question 4: Can States define FQHC and RHC services differently for purposes of CHIP than for Medicaid?",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "type": "paragraph",
+      "text": "Answer: FQHC and RHC services for Medicaid are defined in section 1861(aa) of the Act, and Medicaid programs must use these definitions. However, States are not required to use these definitions for CHIP.",
+      "page": 6,
+      "bbox": [
+        72.024,
+        248.618,
+        531.528,
+        287.126
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 82,
+      "type": "heading",
+      "text": "Question 4: Does the process for making prospective payments to FQHCs and RHCs have to be the same for a State’s CHIP program as it is for a State’s Medicaid program?",
+      "page": 6,
+      "bbox": [
+        72.024,
+        206.974,
+        534.85,
+        231.494
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 83,
+      "type": "paragraph",
+      "text": "Answer: No. As long as the requirements for payment in section 1902(bb) are met, the process by which such requirements are met is up to the State CHIP program.",
+      "page": 6,
+      "bbox": [
+        72.024,
+        165.788,
+        532.092,
+        190.496
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 84,
+      "type": "heading",
+      "text": "Question 5: Does this provision require application of all Medicaid FQHC and RHC policies to CHIP programs?",
+      "page": 6,
+      "bbox": [
+        72.024,
+        124.148,
+        505.172,
+        148.664
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 85,
+      "type": "paragraph",
+      "text": "Answer: No. Where applicable, States may adopt policies from the Medicaid program (i.e., requiring out-of-network access in circumstances where FQHC or RHC services are not",
+      "page": 6,
+      "bbox": [
+        72.024,
+        82.992,
+        515.474,
+        107.7
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 88,
+      "type": "paragraph",
+      "text": "available in an MCO service area); however, these will not be required. Only the payment provisions described in section 1902(bb) of the Act are required.",
+      "page": 7,
+      "bbox": [
+        72.024,
+        680.908,
+        506.84,
+        705.616
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 89,
+      "type": "list",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        72.024,
+        197.588,
+        532.402,
+        663.784
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 5,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.024,
+            625.708,
+            467.962,
+            663.784
+          ],
+          "font": "Times New Roman,Bold",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Question 6: Are CHIP programs required to have FQHC or RHC contracts? Answer: No.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.024,
+            556.708,
+            523.46,
+            608.584
+          ],
+          "font": "Times New Roman,Bold",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Question 7: Are CHIP programs required to ensure that their contracted managed care entities have FQHCs and RHCs in their provider networks? Answer: No.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.024,
+            515.038,
+            467.768,
+            539.554
+          ],
+          "font": "Times New Roman,Bold",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Question 8: Does the title XIX requirement to use \"Medicare reasonable cost principles\" for the prospective payment system apply to CHIP?",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 16,
+              "page number": 7,
+              "bounding box": [
+                72.024,
+                460.078,
+                528.37,
+                498.586
+              ],
+              "font": "Times New Roman",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "Answer: Yes. Medicare reasonable cost principles apply to CHIP and are a part of the process in developing PPS rates, if the State chooses this approach to establishing payment rates for FQHCs and RHCs."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.024,
+            390.834,
+            532.402,
+            445.523
+          ],
+          "font": "Times New Roman,Bold",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Question 9: Section 1902(bb) of the Act states that the PPS rate must be “adjusted to take into account any increase or decrease in the scope of such services furnished by the center or clinic during the fiscal year.” What is meant by “any increase or decrease in the scope of such services”?",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 17,
+              "page number": 7,
+              "bounding box": [
+                72.024,
+                253.058,
+                534.526,
+                374.366
+              ],
+              "font": "Times New Roman",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "Answer: A change in the scope of FQHC and RHC services should normally occur if: (1) the center/clinic has added or has dropped any service that meets the definition of FQHC and RHC services (i.e., that the FQHC or RHC is qualified to provide in the State); and, (2) the service is included as a covered CHIP service under the CHIP State plan. Additionally, a change in the scope of services could also occur when a service is added or dropped as a covered CHIP service. A change in the “scope of such services” is defined as a change in the type, intensity, duration and/or amount of services. A change in the cost of a service is not considered in and of itself a change in the scope of services. The State must develop a process for determining a change in the scope of services."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.024,
+            197.588,
+            530.834,
+            235.934
+          ],
+          "font": "Times New Roman,Bold",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Question 10: Does the delayed implementation date exception described in section 3(b) of CHIPRA (when the State requires legislation to implement) apply to section 503 of CHIPRA?",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "type": "paragraph",
+      "text": "Answer: Yes. However, it is important to note that this exception applies only if the Secretary determines that “State legislation” is required to implement the provision. If this exception applies, States should follow the process outlined in this guidance to provide notice to CMS. However, the exception would not be triggered by a need for administrative action, including administrative rulemaking. Nor would the exception be triggered by estimates that increased spending might exceed State appropriations.",
+      "page": 7,
+      "bbox": [
+        72.024,
+        101.348,
+        528.42,
+        181.136
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 92,
+      "type": "heading",
+      "text": "Question 11: Can CMS advise States that FQHC and RHC providers do not need to receive the PPS rate until the provision is effective for a particular State?",
+      "page": 8,
+      "bbox": [
+        72.024,
+        680.668,
+        503.65,
+        705.184
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 93,
+      "type": "paragraph",
+      "text": "Answer: No. The exception at section 3(b) of CHIPRA does not change the effective date of this provision. It simply provides that, if the conditions for the exception were met, the State would not be regarded as failing to comply with the new requirement until the State has implemented the provision. Regardless of when implementation occurs, the State should make PPS payments to FQHCs and RHCs as required under section 2107(e)(1) of the Act retroactive to October 1, 2009.",
+      "page": 8,
+      "bbox": [
+        72.024,
+        584.308,
+        528.772,
+        664.216
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 94,
+      "type": "heading",
+      "text": "Question 12: Do States need to submit a CHIP State plan amendment (SPA) to implement this change? If so, what is the timeline for that?",
+      "page": 8,
+      "bbox": [
+        72.024,
+        542.668,
+        534.44,
+        567.184
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 95,
+      "type": "paragraph",
+      "text": "Answer: Yes. A SPA is required any time there is a change in Federal law that affects a State’s CHIP plan. The timeline for SPA submissions has not changed. However, due to the high volume of SPAs expected to be generated from this legislation, CMS encourages States to submit all SPAs as quickly as administratively feasible.",
+      "page": 8,
+      "bbox": [
+        72.024,
+        473.878,
+        533.59,
+        528.563
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 96,
+      "type": "heading",
+      "text": "Question 13: Will CMS be sending out a preprint for the State plan regarding compliance with FQHC and RHC payment requirements?",
+      "page": 8,
+      "bbox": [
+        72.024,
+        432.238,
+        533.384,
+        456.754
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 97,
+      "type": "paragraph",
+      "text": "Answer: Yes. CMS will work with States to implement the requirements of section 1902(bb) of the Act. Operational aspects regarding the documentation of those requirements will be included in future CMS guidance, including but not limited to, the State plan preprint.",
+      "page": 8,
+      "bbox": [
+        72.024,
+        377.278,
+        538.496,
+        415.786
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    }
+  ]
+}

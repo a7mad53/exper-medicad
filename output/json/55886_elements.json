@@ -1,0 +1,993 @@
+{
+  "id": "55886",
+  "elements": [
+    {
+      "id": 13,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        345.6,
+        663.96,
+        547.2,
+        744.6
+      ],
+      "pdfua_tag": "Figure",
+      "source": "smd081302_images/imageFile1.png"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-14-26 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        681.339,
+        284.194,
+        726.93
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "Center for Medicaid and State Operations August 13, 2002 SMDL# 02-012",
+      "page": 1,
+      "bbox": [
+        72.0,
+        625.664,
+        472.349,
+        668.62
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 17,
+      "type": "text block",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        69.78,
+        469.14,
+        542.22,
+        625.5
+      ],
+      "kids": [
+        {
+          "type": "heading",
+          "pdfua_tag": "H1",
+          "id": 1,
+          "level": "Doctitle",
+          "page number": 1,
+          "bounding box": [
+            263.16,
+            609.344,
+            348.847,
+            622.633
+          ],
+          "heading level": 1,
+          "font": "TimesNewRoman,Bold",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Letter Summary"
+        },
+        {
+          "type": "paragraph",
+          "pdfua_tag": "P",
+          "id": 4,
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            485.324,
+            536.078,
+            595.153
+          ],
+          "font": "TimesNewRoman,Italic",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "In the “Progress on the Promise” Report to the President under the New Freedom Initiative, the Department of Health and Human Services promised to work with states and people with disabilities to assure Medicaid-eligible persons with disabilities of all ages are served in the most appropriate setting according to their needs and preferences. This letter focuses on strategies available to states under current authority to assist individuals to avoid or leave unnecessary nursing facility placement. This letter highlights promising state practices, such as programs in which “money follows the person,” and outlines some early lessons learned from states that previously awarded nursing facility transition grants."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "Dear State Medicaid Director:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        441.704,
+        217.06,
+        454.993
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 19,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.0,
+        317.624,
+        529.273,
+        427.394
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 31,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            317.624,
+            529.273,
+            427.394
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "In 2000, slightly over 1 million Medicaid beneficiaries were residents in federally certified or state licensed nursing facilities.1 Of those individuals, approximately 10.9 percent2 were under the age of 65, representing about 109,146 Medicaid beneficiaries. The cost of long-term care represents a significant portion of all spending on Medicaid services. In particular, the cost of nursing home services (which have accounted for over 20 percent3 of total Medicaid expenditures through most of the 1990’s) are perceived as a serious cost driver for many states. During this same time period, nursing homes’ expenditures as a percent of all long-term care expenditures have hovered around 60 percent.4",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "Based upon this data, the Center for Medicaid and State Operations believes there is tremendous potential to serve people who meet nursing facility level of care in private homes or in community residential settings that would be more acceptable to the beneficiary, without increasing costs to the states.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        248.684,
+        534.916,
+        303.313
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "Many states have engaged in activities and developed programs that serve persons in the most appropriate community setting rather than in an institution. These programs and activities, developed under existing authority, have included diversion programs to maintain people in the community, transition programs to actively move individuals from institutional settings to alternative community placements, and program models in which the “money follow the person” to assure stability of community living.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        152.145,
+        537.64,
+        234.374
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 23,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.0,
+        64.973,
+        535.477,
+        111.914
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            99.473,
+            446.753,
+            111.914
+          ],
+          "font": "TimesNewRoman",
+          "font size": 10.02,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1 CMS, Online Survey and Certification and Reporting System (OSCAR), December 8, 2000.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            87.953,
+            535.477,
+            100.395
+          ],
+          "font": "TimesNewRoman",
+          "font size": 10.02,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2 National Nursing Home Survey, National Center for Health Statistics, Advanced Data Number 280, January 1997.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            76.433,
+            356.063,
+            88.874
+          ],
+          "font": "TimesNewRoman",
+          "font size": 10.02,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "3 CMS, CMS Form 64, Office of State Agency Financial Management.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            64.973,
+            356.063,
+            77.414
+          ],
+          "font": "TimesNewRoman",
+          "font size": 10.02,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "4 CMS, CMS Form 64, Office of State Agency Financial Management.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "Below are examples of states engaged in activities we consider promising practices. More detailed descriptions of two of the practices outlined below (Florida and Utah) currently appear on our website at www.cms.hhs.gov/promisingpractices. Detailed descriptions of the other practices will be available on the same website within the next three months. These examples are not intended to be exhaustive of states’ efforts, but rather illustrative of the types of programs that exist. States are encouraged to submit their own programs that have been successful in addressing the unnecessary placement of persons in nursing facilities to Alissa DeBoy at Adeboy@cms.hhs.gov. These ideas will then be considered for our Promising Practices Series and published on our website so that all states might benefit.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        567.644,
+        538.284,
+        691.273
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "State Innovation Under Existing Authority",
+      "page": 2,
+      "bbox": [
+        72.0,
+        523.904,
+        291.334,
+        537.193
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "Colorado",
+      "page": 2,
+      "bbox": [
+        72.0,
+        488.384,
+        120.0,
+        501.673
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "In 1998, Colorado implemented the Fast Track program to increase the number of persons discharged from hospitals to community-based settings instead of nursing homes. The purpose of the Fast Track program is to address some of the structural problems in the Medicaid system that act as barriers to community placement for persons who have been hospitalized. The focus of the project has been to provide on-site assessment for waiver services and Medicaid eligibility determination within a hospital setting to divert hospital discharges from nursing facility placements when appropriate. The program has adopted a series of accelerated procedures for conducting assessments of hospital patients, for determining financial eligibility for Medicaid, and for approving and arranging for community-based services. Between July 2000, and June 2001, out of 122 potential fast-track candidates referred by the hospital to the program, 87 (71 percent) were successfully fast-tracked to community settings.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        322.965,
+        537.28,
+        474.194
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 30,
+      "type": "heading",
+      "text": "Texas",
+      "page": 2,
+      "bbox": [
+        72.0,
+        295.245,
+        102.0,
+        308.534
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 31,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.0,
+        185.085,
+        537.264,
+        281.054
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 19,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            185.085,
+            537.264,
+            281.054
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "In 2001, the Texas Department of Human Services implemented a law that provides for Medicaid funding to follow an individual when transitioning from a nursing facility to the community. The law specified that as individuals “relocate from nursing facilities to community care, funds will be transferred from Nursing Facilities to Community Care Services to cover the cost of the shift in services.” The Texas law represents a good example of an initiative that can be undertaken relatively quickly, without requiring major restructuring of the long-term care system.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "The Texas Department of Human Services has assisted more than 700 individuals to transition to community living since the effective date of the law in September 2001. The Department developed procedures for informing nursing facility residents, responding to requests for assessments and care planning, and then assisting with the transitions.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        116.146,
+        538.002,
+        170.775
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 34,
+      "type": "heading",
+      "text": "Florida",
+      "page": 3,
+      "bbox": [
+        72.0,
+        685.844,
+        110.04,
+        699.133
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 35,
+      "type": "paragraph",
+      "text": "Florida is pilot testing a managed care model to increase incentives for maintaining individuals in community settings. Under the Long-Term Care Community Diversion Project, managed care organizations are paid a capitated rate to provide all Medicaid services to persons eligible for Medicaid (HCBS) Waivers for older persons. Participating managed care organizations are expected to coordinate acute and long-term care services for program enrollees, including all Medicare-covered services. Managed care organizations also are liable for unlimited nursing home payments for as long as the person remains enrolled. As a result, there are strong incentives to reduce nursing home placements and managed care organizations generally provide additional HCBS services not covered under the traditional waiver program. The pilot is operational in four counties, and participation among HCBS waiver participants is voluntary. According to a formal evaluation of the program, the pilot serves a more impaired population than the state’s largest traditional HCBS waiver for older people.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        506.624,
+        539.21,
+        671.653
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 36,
+      "type": "heading",
+      "text": "New Jersey",
+      "page": 3,
+      "bbox": [
+        72.0,
+        478.905,
+        130.317,
+        492.194
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "Under New Jersey’s Community Choice Initiative, the State employs 40 counselors who are exclusively dedicated to informing nursing home residents – and hospital patients awaiting nursing home admission – about HCBS and housing alternatives. The counselors, who are registered nurses and social workers, also provide assistance to residents who express a desire to move out of a nursing home. Counselors are notified as soon as a Medicaid participant enters a nursing home, and start working with the participant on community-based alternatives. Counselors also provide assistance to persons who have been in nursing homes for many years. Between 1998 and 2001, over 3,400 people were discharged from nursing homes with the help of Community Choice. In the first three years of the Community Choice Initiative, New Jersey’s Medicaid nursing home population decreased by 1,500 (5 percent).",
+      "page": 3,
+      "bbox": [
+        71.999,
+        327.345,
+        538.384,
+        464.714
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 38,
+      "type": "heading",
+      "text": "Utah",
+      "page": 3,
+      "bbox": [
+        72.0,
+        299.626,
+        97.317,
+        312.915
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "The State of Utah responded to the Olmstead decision by addressing the need to fully inform nursing home residents of their options regarding long-term care services. Utah’s Department of Health developed a plan whereby representatives from Area Agencies on Aging (AAA) and Independent Living Centers visited almost all of the State’s nursing homes in six months to conduct on-site resident education programs. The educators made group presentations, passed out literature covering all of Utah’s home and community-based long-term care programs, and conducted one-on-one follow-up interview sessions for interested residents. Upon a resident’s request, AAAs conducted needs assessments to determine if the person’s needs could be met using available community resources. About one-fifth of Utah’s nursing home residents voluntarily attended the education sessions, and fifteen percent of these residents received assessments. Thirty of the 63 people determined appropriate for a less restrictive setting have transitioned to the community.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        121.664,
+        537.168,
+        286.633
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 41,
+      "type": "heading",
+      "text": "Vermont",
+      "page": 4,
+      "bbox": [
+        72.0,
+        685.844,
+        118.027,
+        699.133
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "In 1996, Vermont changed the waiting list policy for its Medicaid HCBS waiver for older people and people with physical disabilities. Instead of serving applicants on a “first come, first serve” basis, Vermont gave higher priority to nursing home residents, hospital patients awaiting nursing home placement, and people residing at home who are at great risk of institutionalization. The State also established a statewide system of local Long-Term Care Community Coalitions to improve the infrastructure for HCBS. In addition, Vermont created a new flexible fund solely for the coalitions to pay for supports not available through other funding sources. Between 1996 and 2000, Vermont decreased its reliance on nursing homes. During that time, the share of Vermont’s long-term care expenditures for older people and people with physical disabilities spent on nursing homes decreased from 88 percent to 78 percent.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        534.344,
+        537.346,
+        671.713
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 43,
+      "type": "heading",
+      "text": "Washington",
+      "page": 4,
+      "bbox": [
+        72.0,
+        506.625,
+        133.973,
+        519.914
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 44,
+      "type": "paragraph",
+      "text": "The State of Washington employs numerous innovative mechanisms to reduce the number of nursing home residents on Medicaid. All current residents have the option to receive case management from nursing home case managers to assist them in leaving the nursing home. Washington also helps Medicaid-eligible residents keep their home or obtain and furnish a home after transition. Under post-eligibility treatment of income rules, Medicaid residents can use their own income for up to six months--up to 100 percent of the poverty level--to make rent, mortgage, utility, and other payments to maintain their home in the community. Transitioned nursing home residents also can receive a one-time payment of up to $800 of state-only funds to help with rent, security deposits, utilities, household goods, assistive technology, furniture, or home modifications. To keep the supply of nursing home beds from growing too high, Washington’s certificate of need program includes use of HCBS in the calculation of unmet need for nursing home beds. As a result of these combined efforts, the number of Medicaid nursing home residents declined by 16 percent (16,234 to 13,693) from July 1995 to July 2000.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        313.725,
+        538.662,
+        492.434
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 45,
+      "type": "heading",
+      "text": "Wisconsin",
+      "page": 4,
+      "bbox": [
+        72.0,
+        286.005,
+        124.757,
+        299.294
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "Wisconsin helped more than 150 people leave nursing homes in 2001 by targeting resources to people who wanted to move from nursing homes and return to the community. Funds were made available under the Community Options Program – Waiver (COP-W) and Community Integration Program II (CIP II), each part of a Medicaid HCBS waiver that serves older persons and persons with physical disabilities. Wisconsin allocates most HCBS waiver funding to counties, who operate the waivers at the local level. Most counties have waiting lists, requiring applicants to wait several months or longer before they can receive services. To target persons who live in a nursing home and who have indicated that they would like to live in the community, Wisconsin set aside approximately $1.9 million of state and Medicaid HCBS waiver funds in 2001 to pay for one-time transition expenses and for ongoing services. The funds were initially available to a person leaving the nursing home. Once this person no longer needs waiver services, the funds will remain available for other people in that county who need home and community-based services.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        93.105,
+        537.972,
+        271.874
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 48,
+      "type": "paragraph",
+      "text": "Wisconsin also provides HCBS Waiver funds (under the state’s “CIP II” program) for persons who relocate from a nursing home because the facility is downsizing or closing. State law provides that when all or part of a nursing home voluntarily closes, the Wisconsin Department of Health and Family Services may create new HCBS waiver “slots.” Each resident is eligible to benefit from an assessment to identify whether the person is willing to live in the community. Medicaid participants who move from the closing nursing home can access CIP II funding immediately upon leaving the nursing home. For each participant who transitions to the community, the State adds the average funding for one HCBS waiver participant to the county's waiver allocation. Since the funds remain in the HCBS waiver budget even after the participant leaves the program, the state replaces the nursing home payment for a participant with a less expensive HCBS waiver payment.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        548.024,
+        537.787,
+        699.254
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 49,
+      "type": "paragraph",
+      "text": "Wisconsin also has implemented a new program in approximately one-third of the State that relies on Centers for Medicare & Medicaid Services (CMS) Medicaid waivers to integrate all Medicaid long-term care funding into a coherent package. Such funding includes HCBS waivers, and most services in the Medicaid State Plan except hospital, physician, and certain other acute care services. The program, entitled “Family Care,” allows funding to follow the person to the most appropriate and preferred setting, be it a community, assisted living, nursing facility or other setting.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        437.685,
+        529.646,
+        533.714
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 50,
+      "type": "heading",
+      "text": "Lessons Learned from early Nursing Facility Transition grants",
+      "page": 5,
+      "bbox": [
+        72.0,
+        409.965,
+        394.374,
+        423.255
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 51,
+      "type": "paragraph",
+      "text": "The CMS has been awarding nursing facility transition grants since 1998. In the past two years, awards were made to 23 states totaling $15.8 million as part of the Systems Change Grants for Community Living. Prior to the Systems Change grants, CMS, in association with the Assistant Secretary of Planning and Evaluation, awarded grants to 12 states from 1998 to 2000 totaling $4,700,000 under the Nursing Home Transitions Demonstration Program. The evaluation of the Nursing Home Transitions Demonstration Program is currently underway, using a case study approach based upon site visits to nine grantee states.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        299.745,
+        534.934,
+        395.835
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 52,
+      "type": "paragraph",
+      "text": "Under this initiative, states have implemented new programs or augmented existing programs that provided a coordinator to help individuals in nursing facilities obtain housing and supports in the community, and used flexible funds to pay for housing deposits, furnishings, and other items a person may need during transition. While the evaluation is not complete, states conducting nursing home transition programs under the Nursing Facility Transition grants have identified some common elements of success that include:",
+      "page": 5,
+      "bbox": [
+        72.0,
+        203.146,
+        530.388,
+        285.435
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 53,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        72.0,
+        109.004,
+        516.358,
+        193.445
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "next list id": 55,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            165.044,
+            508.2,
+            193.445
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Dedicated staff are hired specifically to facilitate transitions for nursing home residents wishing to return to community life.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            109.004,
+            516.358,
+            151.204
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Persons hired to facilitate nursing home transitions are highly dedicated to the challenge. Often the most dedicated transition facilitators are people who themselves have lived in institutional settings and have successfully returned to the community.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        72.0,
+        474.824,
+        540.046,
+        699.724
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 5,
+      "previous list id": 53,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            657.524,
+            538.321,
+            699.724
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Adequate and flexible funding is made available to establish a community residence for transitioned individuals. These funds can be used for security deposits, utility set up, moving expenses, furnishings, and other necessary expenses.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            601.544,
+            531.59,
+            643.744
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Nursing facility transition programs are closely coordinated with community-based services programs to ensure that community services are available for transitioned residents as soon as they return to community life.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            559.304,
+            521.395,
+            587.704
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Program staff work with public housing authorities and private landlords to ensure people leaving nursing homes have access to housing in the community.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            517.064,
+            540.046,
+            545.464
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Transition programs implement aggressive outreach efforts to notify nursing facility residents of the opportunities for receiving assistance with moving back to community life.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            474.824,
+            528.595,
+            503.284
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Nursing facility residents who request assistance with transition services take an active role in planning their own return to community life.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "type": "paragraph",
+      "text": "In closing, we encourage states to continue their efforts to remove barriers to full participation in the community on the part of persons with disabilities and ensure that individuals of any age who have a disability long-term illness can live or remain in the community and receive quality HCBS and supports. We hope you find this information useful and encourage you to share with us other promising practices for transitioning persons with disabilities of all ages out of nursing facilities.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        364.544,
+        539.256,
+        446.773
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 57,
+      "type": "paragraph",
+      "text": "Any questions concerning this letter may be referred to Mary Jean Duckett at (410) 786-3294. Sincerely, /s/ Dennis G. Smith Director",
+      "page": 6,
+      "bbox": [
+        72.0,
+        240.465,
+        523.61,
+        350.234
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 58,
+      "type": "paragraph",
+      "text": "cc: CMS Regional Administrators CMS Associate Regional Administrators",
+      "page": 6,
+      "bbox": [
+        72.0,
+        143.925,
+        268.339,
+        212.354
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 59,
+      "type": "paragraph",
+      "text": "for Medicaid and State Operations",
+      "page": 6,
+      "bbox": [
+        81.0,
+        130.125,
+        246.3,
+        143.415
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 61,
+      "type": "paragraph",
+      "text": "Lee Partridge Director, Health Policy Unit American Public Human Services Association",
+      "page": 7,
+      "bbox": [
+        72.0,
+        658.424,
+        294.646,
+        699.254
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 62,
+      "type": "paragraph",
+      "text": "Joy Wilson Director, Health Committee National Conference of State Legislatures",
+      "page": 7,
+      "bbox": [
+        72.0,
+        603.285,
+        273.401,
+        644.114
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 63,
+      "type": "paragraph",
+      "text": "Matt Salo Director of Health Legislation National Governors Association",
+      "page": 7,
+      "bbox": [
+        72.0,
+        548.085,
+        226.709,
+        588.974
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 64,
+      "type": "paragraph",
+      "text": "Brent Ewig Senior Director, Access Policy Association of State and Territorial Health Officials",
+      "page": 7,
+      "bbox": [
+        72.0,
+        492.945,
+        321.254,
+        533.834
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 65,
+      "type": "paragraph",
+      "text": "Jim Frogue Acting Director, Health and Human Services Task Force American Legislative Exchange Council",
+      "page": 7,
+      "bbox": [
+        72.0,
+        437.805,
+        344.642,
+        478.694
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 66,
+      "type": "paragraph",
+      "text": "Trudi Matthews Senior Health Policy Analyst Council of State Governments",
+      "page": 7,
+      "bbox": [
+        72.0,
+        382.665,
+        217.658,
+        423.494
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

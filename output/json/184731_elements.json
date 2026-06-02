@@ -1,0 +1,787 @@
+{
+  "id": "184731",
+  "elements": [
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        78.984,
+        672.384,
+        349.248,
+        731.293
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 27,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        403.0,
+        677.15,
+        544.07,
+        731.35
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib09102025_images/imageFile1.png"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "CMCS Informational Bulletin DATE: September 10, 2025 FROM: Caprice Knapp, Acting Director",
+      "page": 1,
+      "bbox": [
+        78.984,
+        573.384,
+        304.85,
+        650.393
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "Center for Medicaid and CHIP Services",
+      "page": 1,
+      "bbox": [
+        150.98,
+        559.584,
+        342.506,
+        572.873
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "SUBJECT: State Directed Payment Quality Evaluations",
+      "page": 1,
+      "bbox": [
+        78.984,
+        531.954,
+        358.868,
+        545.243
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "State directed payments (SDPs) permit states to implement contractual Medicaid managed care arrangements that direct a managed care organization (MCO), prepaid ambulatory health plan (PAHP), or prepaid inpatient health plan (PIHP)’s expenditures under 42 CFR § 438.6(c). The use of SDPs has grown substantially since they were first introduced in 2016; in 2024, CMS received more than 330 SDP preprint submissions from 39 states and territories. For FFY 2024, CMS’s Office of the Actuary (OACT) projected annual SDP spending exceeded $97.8 billion (total computable) and projected that spending would increase to approximately $124.3 billion (total computable) for FFY 2025 and $144.6 billion (total computable) for FFY 2026, representing a significant proportion of Medicaid managed care expenditures. To demonstrate the impact of SDP spending on quality of care, health outcomes, or access to care within their Medicaid managed care programs, states must select appropriate quality metrics and implement effective evaluations.1",
+      "page": 1,
+      "bbox": [
+        72.024,
+        352.534,
+        531.22,
+        517.643
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "Ultimately, CMS believes that all funds used for SDPs should drive access and higher quality of care resulting in tangible, sustainable improvements in health outcomes and health for Medicaid beneficiaries. At the same time, CMS also wants to address concerns regarding Medicaid program integrity, including fraud, waste, and abuse in Medicaid managed care delivery systems. By better understanding the quantifiable impact of SDPs on quality, this will help ensure that the total payment rate for each service and provider class included in the SDP is reasonable, appropriate, and attainable.2 This Center for Medicaid and CHIP Services (CMCS) Informational Bulletin (CIB) details CMS expectations and existing regulatory requirements for state design and submission of SDP quality evaluation plans and findings.",
+      "page": 1,
+      "bbox": [
+        72.024,
+        214.534,
+        539.26,
+        338.223
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 23,
+      "type": "paragraph",
+      "text": "On May 6, 2016, CMS finalized the Medicaid and Children’s Health Insurance Program (CHIP) Programs; Medicaid Managed Care, CHIP Delivered in Managed Care, and Revisions Related to Third Party Liability3 rule which established SDP regulatory requirements under 42 CFR § 438.6(c). As part of the regulatory parameters for SDPs, CMS established the standard that all SDPs must be expected to advance at least one of the goals and objectives in the state’s managed care quality strategy required under 42 CFR § 438.340 and have an evaluation plan that measures the degree to which the SDP has advanced those goals and objectives.4 Those regulatory requirements remain in place as of this CIB publication.",
+      "page": 1,
+      "bbox": [
+        72.024,
+        90.308,
+        538.42,
+        200.193
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 25,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.024,
+        17.91,
+        493.737,
+        75.278
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 4,
+      "next list id": 35,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.024,
+            63.87,
+            223.367,
+            75.278
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "1 42 CFR § 438.6(c)(2)(ii)(C) and (D)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.024,
+            52.35,
+            186.579,
+            63.758
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "2 42 CFR § 438.6(c)(2)(ii)(I)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.024,
+            40.95,
+            129.974,
+            52.358
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "3 81 FR 27498",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.024,
+            17.91,
+            493.737,
+            40.838
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "4 42 CFR § 438.6(c)(2)(i)(C) and (D) found at: “https://www.govinfo.gov/content/pkg/CFR-2016-title42vol4/pdf/CFR-2016-title42-vol4-part438.pdf”",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "CMS has clarified requirements and best practices for SDP quality evaluations in several publications over the years, including the Delivery System and Provider Payment Initiatives under Medicaid Managed Care Contracts CIB published November 2, 2017 and State Medicaid Director Letter 21-001 Additional Guidance on State Directed Payments in Medicaid Managed Care published on January 8, 2021. CMS has also provided technical assistance to states to improve compliance with SDP quality requirements and best practices. In the fall of 2021, CMS hosted group technical assistance sessions to help states improve their responses to the qualityrelated elements of the SDP preprint. The sessions focused on aligning SDPs with quality strategy goals and objectives, designing evaluations, and reporting evaluation findings. In 2024, CMS began making available technical assistance resources to states with a recently approved SDP to further support their evaluation work.",
+      "page": 2,
+      "bbox": [
+        72.024,
+        553.104,
+        534.874,
+        715.313
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "Despite regulatory requirements and technical assistance, many states initially submit incomplete SDP evaluation plans or do not include SDP evaluation findings at the time of SDP preprint renewal submission which raises concerns for CMS that the total payment rate for the SDP may not be reasonable, appropriate and attainable.5 In CMS’ review of a subset of SDPs that we ultimately approved between January and September 20246:",
+      "page": 2,
+      "bbox": [
+        72.024,
+        468.114,
+        539.134,
+        536.483
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 31,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.024,
+        360.814,
+        538.264,
+        460.094
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.024,
+            417.834,
+            538.264,
+            460.094
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Almost all (97 percent) of the preprints identified at least one quality strategy goal and objective, however a lower proportion (83 percent) had evaluation plans that aligned with best practices in evaluation.7",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.024,
+            389.394,
+            535.555,
+            417.854
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• All renewal preprints included information about the state’s evaluation methodology, but a lower proportion (65 percent) of all renewals included evaluation findings.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.024,
+            360.814,
+            520.178,
+            389.414
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Over half of states did not submit evaluation findings for all their renewal preprints in their state.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "These findings suggest a systemic compliance issue in ensuring that there are accountable goals from state directed payments. Effective immediately, CMS will no longer consider an SDP preprint complete and eligible to begin federal review unless it includes the minimum elements listed below in the SDP preprint itself or in an attachment submitted with the preprint in accordance with federal requirements. For preprints submitted after the date of this guidance, CMS will require the following elements for SDP preprints to be considered eligible for review:",
+      "page": 2,
+      "bbox": [
+        72.024,
+        258.814,
+        533.12,
+        346.503
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 33,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.024,
+        161.104,
+        527.852,
+        243.423
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.024,
+            216.334,
+            496.49,
+            243.423
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "1. A description of how the SDP explicitly ties to goals and objectives in the state’s managed care program quality strategy required under 42 CFR § 438.340.8",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.024,
+            174.904,
+            518.78,
+            215.823
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "2. An evaluation plan with specific evaluation measures and for each of those measures, baseline statistics, the baseline year, and a measurable performance target for improvement or attainment against the baseline measure.9",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.024,
+            161.104,
+            527.852,
+            174.393
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "3. If the state is requesting renewal of an SDP that has been in place for at least two rating",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.024,
+        61.23,
+        531.287,
+        141.634
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 5,
+      "previous list id": 25,
+      "next list id": 43,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.024,
+            130.226,
+            186.579,
+            141.634
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "5 42 CFR § 438.6(c)(2)(ii)(I)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.024,
+            118.706,
+            426.744,
+            130.114
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "6 Based on a subset of 103 SDPs out of 233 total SDPs approved during this time period.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.024,
+            84.15,
+            531.287,
+            118.594
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "7 Evaluation plan best practices include identifying metrics, baseline year, baseline statistics, and performance improvement targets. Per 42 CFR 438.6(c)(2)(iv), these elements will be required with rating periods beginning on or after July 9, 2027.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.024,
+            72.75,
+            341.588,
+            84.158
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "8 Table 7 in the preprint template published on December 20, 2022.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.024,
+            61.23,
+            341.588,
+            72.638
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "9 Table 8 in the preprint template published on December 20, 2022.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "periods, CMS expects the state to provide complete evaluation results based on the evaluation plan provided in the prior preprint submission(s).10 States are sometimes unable to provide complete annual evaluation results at the time of preprint submission due to claims lag or measure reporting specifications; in those instances, the state is expected to submit interim annual evaluation results. States may choose to utilize an optional template to report evaluation findings to CMS. This optional template is available here: https://www.medicaid.gov/medicaid/managed-care/guidance/statedirected-payments.",
+      "page": 3,
+      "bbox": [
+        108.02,
+        619.223,
+        525.786,
+        729.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "We also take this opportunity to remind states of best practices (some of which will be required in future rating periods per the 2024 “Medicaid Program; Medicaid and Children's Health Insurance Program (CHIP) Managed Care Access, Finance, and Quality” rulemaking11) for SDP evaluation plans and reporting evaluation findings:",
+      "page": 3,
+      "bbox": [
+        72.024,
+        550.224,
+        529.78,
+        604.913
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 40,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        90.024,
+        241.414,
+        539.084,
+        536.414
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 6,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.024,
+            466.554,
+            523.54,
+            536.414
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• CMS recommends that states select validated quality measures that are relevant to the services and populations covered under the SDP, such as those from the Medicaid and CHIP Adult and Child Core Sets12 and the Medicaid and CHIP Quality Rating System measure set.13 CMS is available to provide technical assistance to states on evaluation, measure selection, stratification, and design.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.024,
+            424.194,
+            533.288,
+            466.574
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• CMS is available to provide technical assistance to states on stratification of measures collected through state directed payments. CMS is particularly interested in stratification by eligibility group such as those beneficiaries covered under the adult expansion group.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.024,
+            354.334,
+            537.28,
+            424.214
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• SDPs are specific to Medicaid managed care and must be tied to the delivery of services and utilization incurred by Medicaid managed care enrollees.14 To the extent feasible, CMS strongly recommends that states limit their evaluation data to the Medicaid managed care population and the specific services covered under the SDP. States that fail to do so risk disapproval of their SDP.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.024,
+            325.894,
+            522.944,
+            354.354
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• States are strongly encouraged to identify evaluation measure performance targets that represent attainment or improvement relative to the identified baseline statistics.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.024,
+            269.854,
+            539.084,
+            325.914
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• When an SDP evaluation report indicates declining quality relative to the baseline statistic, the state should clearly acknowledge this and identify next steps for remediation, including potential SDP redesign. SDPs with declining quality over a two year period may not be approved.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.024,
+            241.414,
+            537.266,
+            269.874
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• States should consider partnering with their external quality review organization (EQRO) for technical support and to maximize efficiencies associated with SDP evaluation.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "On May 10, 2024, CMS finalized the Medicaid Program; Medicaid and Children's Health Insurance Program (CHIP) Managed Care Access, Finance, and Quality rule,15 which specified the requirements for SDP evaluations and established guardrails to ensure that SDPs are having a positive impact on health outcomes within the Medicaid program. CMS is",
+      "page": 3,
+      "bbox": [
+        81.024,
+        172.384,
+        532.088,
+        227.103
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 43,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.024,
+        61.23,
+        531.537,
+        153.154
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 6,
+      "previous list id": 35,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.024,
+            141.746,
+            189.819,
+            153.154
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "10 42 CFR § 438.6(c)(2)(ii)(I)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.024,
+            130.226,
+            133.214,
+            141.634
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "11 89 FR 41002",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.024,
+            107.186,
+            531.537,
+            130.114
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "12 Found at https://www.medicaid.gov/medicaid/quality-of-care/performance-measurement/adult-and-child-healthcare-quality-measures",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.024,
+            84.15,
+            517.257,
+            107.074
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "13 Found at https://www.medicaid.gov/medicaid/quality-of-care/medicaid-managed-care-quality/quality-ratingsystem#one",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.024,
+            72.75,
+            193.773,
+            84.158
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "14 42 CFR § 438.6(c)(2)(ii)(A)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.024,
+            61.23,
+            133.214,
+            72.638
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "15 89 FR 41002",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "type": "paragraph",
+      "text": "currently reviewing the 2024 final rule for potential revisions to the regulatory requirements. CMS is committed to working with states to help identify strategies to improve quality and health outcomes in their Medicaid and CHIP programs. If you have questions regarding this CIB or SDPs generally, please email StateDirectedPayment@cms.hhs.gov.",
+      "page": 4,
+      "bbox": [
+        81.024,
+        660.624,
+        525.85,
+        729.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "id": "54536",
+  "elements": [
+    {
+      "id": 1,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        65.04,
+        693.0,
+        266.76,
+        774.0
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD121506_images/imageFile1.png"
+    },
+    {
+      "id": 3,
+      "type": "caption",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        64.98,
+        646.78,
+        277.183,
+        691.17
+      ],
+      "linked content id": 1,
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 4,
+      "type": "paragraph",
+      "text": "Center for Medicaid and State Operations December 15, 2006 SMD# 06-026 Dear State Medicaid Director: This is one of a series of letters that provide guidance on the implementation of the Deficit Reduction Act of 2005 (DRA), P.L. 109-171. This legislation makes a number of changes intended to strengthen States’ ability to identify and collect from liable third party payers. These changes are described briefly below and are discussed in detail in the questions and answers enclosed with this letter. Federal law generally requires health insurers and other third parties legally liable to pay for health care services received by Medicaid recipients to pay for such services primary to Medicaid. However, Medicaid agencies often pay claims for which a third party may be liable because they lack information about the existence of other coverage. The DRA made several changes to the third party liability provisions of the Medicaid statute which are designed to enhance States’ ability to identify and to obtain payment from third party resources that are legally responsible to pay claims primary to Medicaid. Specifically, section 6035 of the DRA amended section 1902(a)(25) of the Social Security Act (the Act):",
+      "page": 1,
+      "bbox": [
+        64.98,
+        356.256,
+        566.267,
+        634.72
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 5,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        100.98,
+        281.256,
+        545.496,
+        344.424
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            100.98,
+            301.056,
+            545.496,
+            344.424
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(1) To clarify which specific entities are considered “third parties” and “health insurers” that may be liable for payment and that cannot discriminate against individuals on the basis of Medicaid eligibility; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            100.98,
+            281.256,
+            393.576,
+            297.024
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(2) To require that States pass laws requiring health insurers:",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "paragraph",
+      "text": "To provide the State with coverage, eligibility and claims data needed by the State to identify potentially liable third parties; To honor the assignment to the State of a Medicaid recipient’s right to payment by such insurers for health care items or services; and",
+      "page": 1,
+      "bbox": [
+        136.98,
+        220.056,
+        558.544,
+        277.224
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 7,
+      "type": "paragraph",
+      "text": "Not to deny such assignment or refuse to pay claims submitted by Medicaid based on procedural reasons (e.g., the failure of the recipient to present his/her insurance card at the point of sale, or the State’s failure to submit an electronic, as opposed to a paper, claim).",
+      "page": 1,
+      "bbox": [
+        136.98,
+        158.916,
+        552.228,
+        216.084
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 8,
+      "type": "paragraph",
+      "text": "States must submit a State plan amendment (SPA) providing assurances that the required laws are in effect in the State. Some States may already have the requisite laws. These States should submit an amendment to their State plan as soon as practicable. States that do not currently have the laws mandated by the DRA should enact the required legislation during their next legislative session and submit a SPA as soon as the legislation has been enacted.",
+      "page": 1,
+      "bbox": [
+        64.98,
+        78.816,
+        547.278,
+        149.844
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 9,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        64.98,
+        725.556,
+        222.613,
+        741.324
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 15,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            64.98,
+            725.556,
+            222.613,
+            741.324
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Page 2 - State Medicaid Director",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "type": "paragraph",
+      "text": "The enclosed questions and answers explain in more detail the specific changes made by the DRA to the provisions of the Medicaid statute governing third party liability and the steps States must take in order to comply with the new provisions.",
+      "page": 2,
+      "bbox": [
+        64.98,
+        656.556,
+        549.618,
+        699.924
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 11,
+      "type": "paragraph",
+      "text": "If you have any questions, please contact Gale Arden, Director, Disabled and Health Programs Group, at 410-786-6810, or by e-mail at Gale.Arden@cms.hhs.gov.",
+      "page": 2,
+      "bbox": [
+        64.98,
+        615.156,
+        556.073,
+        644.724
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "We look forward to working with you as you implement this legislation. Sincerely, /s/",
+      "page": 2,
+      "bbox": [
+        64.98,
+        532.356,
+        412.266,
+        603.324
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "Dennis G. Smith Director",
+      "page": 2,
+      "bbox": [
+        280.98,
+        490.956,
+        361.253,
+        520.524
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "Enclosures cc: CMS Regional Administrators CMS Associate Regional Administrators for Medicaid and State Operations Martha Roherty Director, Health Policy Unit American Public Human Services Association Joy Wilson Director, Health Committee National Conference of State Legislatures Matt Salo Director of Health Legislation National Governors Association Jacalyn Bryan Carden Director of Policy and Programs Association of State and Territorial Health Officials",
+      "page": 2,
+      "bbox": [
+        64.98,
+        159.816,
+        429.6,
+        479.184
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 15,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        64.98,
+        707.256,
+        224.63,
+        723.024
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 9,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            64.98,
+            707.256,
+            224.63,
+            723.024
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Page 3 – State Medicaid Director",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "Christie Raniszewski Herrera Director, Health and Human Services Task Force American Legislative Exchange Council",
+      "page": 3,
+      "bbox": [
+        64.98,
+        638.256,
+        301.811,
+        681.624
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "Lynne Flynn Director for Health Policy Council of State Governments",
+      "page": 3,
+      "bbox": [
+        64.98,
+        583.116,
+        210.61,
+        626.424
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    }
+  ]
+}

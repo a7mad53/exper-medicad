@@ -1,0 +1,1098 @@
+{
+  "id": "56891",
+  "elements": [
+    {
+      "id": 14,
+      "type": "caption",
+      "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        713.991,
+        287.229,
+        757.2
+      ],
+      "linked content id": 15,
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 13,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        404.2,
+        705.5,
+        535.0,
+        757.7
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib072516_images/imageFile1.png"
+    },
+    {
+      "id": 15,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        74.5,
+        689.65,
+        537.5,
+        697.7
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib072516_images/imageFile2.png"
+    },
+    {
+      "id": 16,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        72.0,
+        667.22,
+        264.676,
+        688.591
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 15.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "DATE: July 25, 2016 FROM: Vikki Wachino, Director",
+      "page": 1,
+      "bbox": [
+        72.0,
+        612.504,
+        263.556,
+        656.712
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "Center for Medicaid and CHIP Services",
+      "page": 1,
+      "bbox": [
+        144.0,
+        598.956,
+        335.508,
+        615.12
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "SUBJECT: Coordination of Eligibility and Enrollment between Medicaid, CHIP and the",
+      "page": 1,
+      "bbox": [
+        72.0,
+        571.104,
+        512.088,
+        587.712
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "Federally Facilitated Marketplace (FFM or “Marketplace”)",
+      "page": 1,
+      "bbox": [
+        144.0,
+        557.556,
+        427.476,
+        573.72
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "This CMCS Informational Bulletin (CIB) reminds states about federal requirements related to coordination of eligibility and enrollment among insurance affordability programs under section 1943 of the Social Security Act (the Act), added by section 2201 of the Affordable Care Act and implementing regulations at 42 CFR §§435.1200, 457.348, and 457.350. As CMS and states served by the FFM have made significant improvements to the Account Transfer process, this CIB provides an overview of current regulations to ensure timely determination of eligibility and coordination across insurance affordability programs. We also highlight a simplified approach to assessing potential eligibility for enrollment in coverage through the Marketplace. This approach is designed to minimize administrative burden on states.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        407.676,
+        539.4,
+        534.24
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "Regulations require that determinations of eligibility and enrollment in the appropriate insurance affordability program are made promptly and without undue delay. In particular, this CIB addresses the requirements for Medicaid and the Children’s Health Insurance Program (CHIP) agencies to transfer the electronic accounts, for both applicants and beneficiaries, to the FFM when they are determined ineligible for Medicaid and CHIP, as well as the actions states should take when accounts are transferred from the FFM to the state agency.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        311.076,
+        536.208,
+        396.24
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 23,
+      "type": "heading",
+      "text": "Streamlined, Coordinated Eligibility and Enrollment",
+      "page": 1,
+      "bbox": [
+        72.0,
+        282.984,
+        330.638,
+        299.592
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "The Affordable Care Act and implementing regulations established a coordinated system of eligibility and enrollment across all insurance affordability programs. Consumers must be able to submit a single streamlined application to either the Marketplace serving their state or the state Medicaid or CHIP agency, receive an eligibility determination, and be enrolled in the appropriate program. This “no-wrong-door” approach requires effective coordination between state Medicaid and CHIP agencies and Marketplaces to ensure that consumers have a seamless, streamlined path to coverage in the program for which they are eligible.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        173.076,
+        539.628,
+        272.04
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "Per regulations at §435.1200(b) and §457.348(a), state Medicaid and CHIP agencies utilizing the FFM must enter into an agreement with the FFM describing the responsibilities of each entity to coordinate applications for all programs in a manner that minimizes consumer burden and ensures prompt determinations of eligibility and enrollment in the appropriate program. States have the option to delegate authority to make Medicaid and CHIP final eligibility determinations based on Modified Adjusted Gross Income (MAGI) to the FFM (“determination states”), or to",
+      "page": 1,
+      "bbox": [
+        72.0,
+        76.476,
+        536.867,
+        161.64
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "use the FFM to make an initial assessment of potential Medicaid and CHIP eligibility based on MAGI (“assessment states”). This election will be reflected in the agreement between the agency and the FFM; a delegation of authority to make eligibility determinations must be reflected in a state plan amendment approved by CMS. The agreements between the state agencies and the FFM are updated on a regular basis.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        631.116,
+        527.52,
+        702.48
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "Consumers Applying at the FFM and Determined or Assessed as Potentially Eligible for Medicaid or CHIP",
+      "page": 2,
+      "bbox": [
+        72.0,
+        589.224,
+        501.409,
+        619.632
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "When an individual submits an application to the FFM and is assessed or determined eligible for Medicaid or CHIP, the application information is transferred to the state Medicaid or CHIP agency via account transfer. The account will contain all of the information the individual provided on the application as well as indication as to whether information was verified through the Hub. The account transfer will also identify individuals who should be screened for eligibility on a basis other than MAGI and, in assessment states, whether an individual has requested a full eligibility determination from the state.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        479.316,
+        539.448,
+        578.28
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 33,
+      "type": "paragraph",
+      "text": "Consumers Determined Eligible for Medicaid or CHIP by the FFM (§435.1200(c) and §457.348(b))",
+      "page": 2,
+      "bbox": [
+        72.0,
+        437.424,
+        491.952,
+        467.832
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 36,
+      "type": "paragraph",
+      "text": "In determination states, the FFM makes a final determination of MAGI-based Medicaid or CHIP eligibility and sends the account to the state for enrollment in coverage. Per the agreement, the MAGI-based eligibility determination made by the FFM is accepted as final by the Medicaid or CHIP agency. Consumers should be enrolled in Medicaid or CHIP, as appropriate, without delay (42 CFR §435.1200(c)(2)).",
+      "page": 2,
+      "bbox": [
+        72.0,
+        355.116,
+        536.472,
+        426.48
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "If an individual appears likely to be eligible for Medicaid or CHIP, but the FFM has identified an inconsistency between information on the application and information obtained through the Federal Data Services Hub (Hub), or no information is available through the Hub, that application is transferred through the Hub to the state Medicaid/CHIP agency for resolution and final eligibility determination.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        272.316,
+        527.616,
+        343.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "State Agency responsibilities",
+      "page": 2,
+      "bbox": [
+        72.0,
+        244.716,
+        210.708,
+        260.676
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "The state agency must establish procedures to receive the electronic account. When the FFM transfers an individual’s electronic account, the state agency must:",
+      "page": 2,
+      "bbox": [
+        72.0,
+        211.116,
+        520.068,
+        241.08
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 40,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.0,
+        108.516,
+        496.56,
+        207.48
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 4,
+      "next list id": 42,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            191.316,
+            374.976,
+            207.48
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1. Notify the FFM of the receipt of the electronic account;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            177.516,
+            433.776,
+            193.68
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2. Promptly enroll the individual in Medicaid or CHIP, as appropriate;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            149.916,
+            479.196,
+            179.88
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "3. Provide a reasonable opportunity for the applicant to document citizenship or immigration status, if needed;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            108.516,
+            496.56,
+            152.28
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "4. Collect additional information for any application that is transferred with an inconsistency regarding other eligibility criteria and complete the final eligibility determination; and",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        90.0,
+        658.716,
+        525.239,
+        702.48
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 40,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            658.716,
+            525.239,
+            702.48
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "5. For applications/accounts for which potential eligibility on a basis other than MAGI is flagged, collect additional information to determine eligibility on a non-MAGI basis in accordance with §435.911(c)(2).",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "Consumers Assessed as Potentially Eligible for Medicaid or CHIP by the FFM (§435.1200(d) and §457.348(c))",
+      "page": 3,
+      "bbox": [
+        72.0,
+        616.824,
+        542.796,
+        647.232
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "In an assessment state, if the FFM assesses an individual as potentially eligible for Medicaid or CHIP based on MAGI, or if the individual is screened as potentially eligible for Medicaid on a non-MAGI basis, based on the information contained on the application, the FFM transfers the individual’s electronic account through the Hub to the state agency for a final eligibility determination. If the FFM does not assess someone as potentially eligible for Medicaid on any basis, the individual can request that his or her account be transferred to the state agency for a final MAGI eligibility determination.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        506.916,
+        558.912,
+        605.88
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 47,
+      "type": "paragraph",
+      "text": "State Agency responsibilities",
+      "page": 3,
+      "bbox": [
+        72.0,
+        479.316,
+        210.708,
+        495.276
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 48,
+      "type": "paragraph",
+      "text": "The state agency must establish procedures to receive the electronic account. When the FFM transfers an individual’s electronic account, the state agency must:",
+      "page": 3,
+      "bbox": [
+        72.0,
+        445.716,
+        520.067,
+        475.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 49,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        90.0,
+        287.916,
+        538.56,
+        442.08
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 5,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            425.916,
+            374.976,
+            442.08
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1. Notify the FFM of the receipt of the electronic account;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            398.316,
+            533.928,
+            428.28
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2. Not request information from the individual that is included in the individual's electronic account;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            356.916,
+            538.08,
+            400.68
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "3. Accept any finding relating to a criterion of eligibility made by the FFM, without further verification, if such finding was made in accordance with policies and procedures applied by the agency or approved by it in the agreement between the agency and the FFM;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            315.516,
+            538.56,
+            359.28
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "4. Promptly determine the individual’s Medicaid or CHIP eligibility based on MAGI and, if appropriate, non-MAGI, in accordance with §435.911, without requiring a new application and begin providing coverage, if eligible; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            287.916,
+            537.156,
+            317.88
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "5. Notify the FFM of the final determination of the individual's eligibility or ineligibility for Medicaid or CHIP.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "Consumers Applying at the State Agency and Determined Not Eligible for Medicaid or CHIP (§435.1200(e) and §457.350(i)-(k))",
+      "page": 3,
+      "bbox": [
+        72.0,
+        246.024,
+        548.892,
+        276.432
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 53,
+      "type": "paragraph",
+      "text": "When an individual submits an application to a state Medicaid or CHIP agency, or the agency is processing a current beneficiary’s renewal, no coordination with the Marketplace is needed if the agency determines that the individual is or remains eligible for Medicaid or CHIP. (See discussion below if the individual is eligible for Medicaid that is not Minimum Essential Coverage). If the agency determines the individual is not eligible for Medicaid and/or CHIP, the agency must promptly assess the individual’s potential eligibility for other insurance affordability programs and transfer the individual’s electronic account to the appropriate program (see examples below). The account must include all of the information collected and generated by the state, regarding the individual’s Medicaid and/or CHIP eligibility.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        108.516,
+        539.162,
+        235.08
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 55,
+      "type": "paragraph",
+      "text": "For states that are served by the FFM or which do not use a shared eligibility service to determine eligibility for all insurance affordability programs, a simplified approach to the assessment of potential eligibility for enrollment in a Qualified Health Plan (QHP) and receipt of Advance Payments of the Premium Tax Credit (APTC) is described below.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        644.916,
+        539.138,
+        702.48
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 56,
+      "type": "paragraph",
+      "text": "The timing of a transfer from Medicaid to another program differs depending on whether the determination of ineligibility is at application or renewal. The path that an individual’s account will follow also depends on his or her circumstances and whether the Medicaid and CHIP programs are jointly administered. In the discussion that follows, we assume joint administration of Medicaid and CHIP with respect to eligibility determinations. We also assume that Medicaid, CHIP and coverage through the Marketplace are the only insurance affordability programs available in the state (i.e., the state has not adopted a Basic Health Program, authorized under section 1331 of the Affordable Care Act).",
+      "page": 4,
+      "bbox": [
+        72.0,
+        520.716,
+        530.28,
+        633.48
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 57,
+      "type": "paragraph",
+      "text": "Application",
+      "page": 4,
+      "bbox": [
+        72.0,
+        493.116,
+        125.64,
+        509.076
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 58,
+      "type": "paragraph",
+      "text": "If an individual submits an application to a state Medicaid or CHIP agency and the agency determines the individual is ineligible for Medicaid based on MAGI and CHIP, or is subject to a CHIP waiting period imposed by the state, the agency must assess potential eligibility for coverage through the Marketplace and transfer the individual's electronic account to the FFM. The electronic account must include all information collected and generated by the state, including documentation described in §435.914, which is relevant to the individual’s Medicaid or CHIP eligibility and enrollment (see definition of “electronic account” provided in §435.4 and §457.10).",
+      "page": 4,
+      "bbox": [
+        72.0,
+        382.716,
+        537.107,
+        481.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 59,
+      "type": "paragraph",
+      "text": "In the case of an individual subject to a CHIP waiting period, information transferred to the FFM must also include the end date of the waiting period. The state agency must also notify the applicant of the end date of the waiting period, when the individual is eligible to enroll in CHIP. In the case of an individual who is determined not eligible for Medicaid on a MAGI basis or for CHIP, and for whom the agency is determining eligibility on a basis other than MAGI, the agency must determine potential eligibility for coverage through the Marketplace and transfer the individual's electronic account to the FFM and provide notice to the FFM as well as the individual that the individual is not Medicaid-eligible based on MAGI, but a final determination of Medicaid eligibility is still pending. This provides the individual with the opportunity to obtain QHP coverage, while waiting for a final determination of eligibility for Medicaid on all bases. Once the agency makes a final determination, it must inform the individual and the FFM of the agency's final determination of eligibility or ineligibility for Medicaid. The notice to the individual should include information and instructions about ending QHP coverage and APTC. Renewal Before terminating Medicaid coverage for a current beneficiary and transferring the electronic account to the FFM, the agency must determine whether the individual is eligible in any other eligibility category (See 42 CFR §435.916(f)(1)). This may require the agency to obtain additional information from the beneficiary. The beneficiary remains enrolled in Medicaid, and the account is not transferred, until the agency completes the eligibility determination. For individuals determined",
+      "page": 4,
+      "bbox": [
+        72.0,
+        79.116,
+        539.808,
+        371.28
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 61,
+      "type": "paragraph",
+      "text": "ineligible for Medicaid and CHIP, the agency must determine potential eligibility for coverage through the Marketplace and transfer the account to the FFM.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        672.516,
+        502.848,
+        702.48
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 62,
+      "type": "heading",
+      "text": "Streamlining the Assessment of Eligibility for Coverage through the Marketplace",
+      "page": 5,
+      "bbox": [
+        72.0,
+        630.624,
+        468.169,
+        647.232
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 64,
+      "type": "paragraph",
+      "text": "Medicaid and CHIP agencies may have insufficient information to assess an individual as potentially eligible for APTC or Cost-Sharing Reductions (CSR) through the Marketplace, as such assessment requires application of different financial methodologies, evaluation of access to or enrollment in employer-sponsored or other forms of coverage, and, in some cases, non-citizen eligibility criteria. States are not required to conduct individual assessments, but instead may implement a streamlined approach that will reduce administrative burden for states and ensure timely transfer of individuals potentially eligible for QHP enrollment. States can treat anyone who is determined ineligible for Medicaid or CHIP as potentially eligible for QHP enrollment at their option, other than individuals denied or terminated for a procedural reason and individuals who do not attest to U.S. citizenship or lawful presence. This simplifies the assessment required under the regulations and ensures that consumers have the ability to purchase a QHP even if they are not determined eligible for APTC. The agency would then transfer the electronic account of anyone screened as potentially eligible for QHP enrollment using this streamlined approach to the FFM.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        424.116,
+        539.04,
+        619.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 65,
+      "type": "paragraph",
+      "text": "Medicaid and CHIP agencies should not transfer accounts for consumers whose eligibility has been denied or terminated for procedural reasons to the FFM. Procedural reasons include failure to respond in a timely manner to requests for information necessary to determine Medicaid or CHIP eligibility, including failure to document citizenship or eligible immigration status during a reasonable opportunity period, failure to comply with assignment of rights or medical child support cooperation requirements, and failure to apply for other benefits for which the individual may be eligible.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        313.716,
+        539.688,
+        412.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 67,
+      "type": "paragraph",
+      "text": "Examples of Accounts to Transfer to the FFM using the Streamlined Approach",
+      "page": 5,
+      "bbox": [
+        108.0,
+        286.116,
+        487.56,
+        302.28
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 69,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        108.0,
+        79.116,
+        539.88,
+        274.632
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "next list id": 72,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            108.0,
+            175.716,
+            539.88,
+            274.632
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1: The parents have verified income over the applicable Medicaid or CHIP standard; children are determined eligible for Medicaid or CHIP. A family submits an application to the agency. The children are determined eligible for Medicaid or CHIP, but the parents are determined to be ineligible based on MAGI for either program. There is no indication of Medicaid eligibility on a non-MAGI basis, and neither parent has requested a determination on a non-MAGI basis. The agency would transfer account information for the parents to the FFM.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            108.0,
+            79.116,
+            535.252,
+            164.232
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2: An applicant has been determined ineligible for Medicaid based on MAGI, but is being evaluated for coverage on a non-MAGI basis. The agency has determined that an applicant has income over the applicable MAGI-based standard. However, the applicant has indicated potential disability on the application. The agency would transfer the account to the FFM for a determination of eligibility for enrollment in a QHP. Once the agency has made a final determination of eligibility for Medicaid on all bases, the agency would notify the FFM",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        108.0,
+        368.916,
+        540.239,
+        702.48
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "previous list id": 69,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "id": 71,
+          "page number": 6,
+          "bounding box": [
+            108.0,
+            658.716,
+            530.257,
+            702.48
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "of its final determination. The agency also would provide appropriate notice to the applicant of his or her initial denial based on MAGI as well as the final Medicaid eligibility determination.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            108.0,
+            534.516,
+            534.472,
+            647.232
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "3: A child has been determined ineligible for CHIP during a period of uninsurance (“waiting period”). A child is determined to meet all eligibility criteria for CHIP, but is subject to a CHIP waiting period imposed by the state. The agency would transfer the child’s account to the FFM for a determination of eligibility to enroll in a QHP with APTC for the duration of the waiting period and inform the FFM of the date on which the waiting period ends and the child will be eligible to enroll in CHIP. The agency also would provide appropriate notice to the applicant of his or her initial denial based on the waiting period, as well as the date on which the waiting period ends.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            108.0,
+            368.916,
+            540.239,
+            523.032
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "4: An applicant is lawfully present in the United States, but has been determined ineligible for Medicaid or CHIP based on immigration status. Non-citizens who are lawfully present in the United States, but are not eligible for Medicaid or CHIP based on immigration status (for example, during the 5-year waiting period) may be eligible to enroll in a QHP and to receive APTC and CSRs. Since this individual verified lawful presence, the agency would transfer him to the Marketplace for determination of eligibility for APTC in a QHP. If the agency was not able to verify a qualified immigration status for Medicaid or CHIP eligibility purposes and does not have the capacity to assess all lawfully present statuses, the agency also would transfer the individual’s account to the Marketplace. Examples of Accounts NOT to Transfer to the FFM:",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        108.0,
+        217.116,
+        531.48,
+        357.432
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            108.0,
+            272.316,
+            531.48,
+            357.432
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1: An applicant has been determined ineligible for Medicaid for failure to respond to a request for additional information to verify eligibility. Individuals who are required to provide documentation of income (i.e., due to an inconsistency between attested income and information available via electronic data sources) and/or documentation of citizenship or immigration status, and who fail to respond in a timely manner, may be denied eligibility. These individuals should not have their accounts transferred to the FFM.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            108.0,
+            217.116,
+            526.49,
+            261.072
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2: An applicant does not attest to citizenship or to lawful presence in the US. An individual who is not a citizen, and not lawfully present in the US is not eligible to purchase coverage on the Marketplace. The account should not be transferred to the FFM.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "type": "paragraph",
+      "text": "Individuals Determined Eligible for Coverage in a Medicaid Program that is Not Minimum Essential Coverage (MEC)",
+      "page": 6,
+      "bbox": [
+        72.0,
+        175.464,
+        538.716,
+        205.632
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 78,
+      "type": "paragraph",
+      "text": "Medicaid and CHIP coverage generally is recognized as MEC. The Internal Revenue Service (IRS) has determined, however, that limited-benefit Medicaid coverage and coverage authorized under a section 1115 demonstration project is not recognized as MEC under IRS regulations. For example, coverage limited to family planning services or other limited-benefit programs is not recognized as MEC under IRS regulations.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        92.916,
+        535.079,
+        164.28
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 80,
+      "type": "paragraph",
+      "text": "However, under section 5000A(f)(1)(E) of the Internal Revenue Code, the HHS Secretary, in coordination with the Treasury Secretary, has authority to determine that coverage which is not recognized as MEC under the IRS regulations will be recognized as MEC. In a November 7, 2014, State Health Official Letter (SHO #14-002), CMS described the criteria we would consider in determining whether Medicaid coverage not recognized as MEC under IRS regulations would be recognized as MEC under section 5000A(f)(1)(E). A list of state programs that were required to be evaluated by CMS to determine whether they are MEC, as well as a copy of SHO #14-002, can be found on Medicaid.gov. https://www.medicaid.gov/medicaid-chip-programinformation/by-topics/benefits/minimum-essential-coverage.html.",
+      "page": 7,
+      "bbox": [
+        72.0,
+        575.916,
+        539.436,
+        702.48
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 83,
+      "type": "paragraph",
+      "text": "Individuals enrolled in Medicaid coverage that is not considered MEC are eligible to enroll in a QHP with APTC/CSRs if otherwise eligible. Accounts for individuals determined eligible for coverage that is not considered MEC should be transferred to the FFM for assistance in obtaining comprehensive coverage without requiring that Medicaid be denied.",
+      "page": 7,
+      "bbox": [
+        72.0,
+        506.916,
+        539.52,
+        564.48
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 84,
+      "type": "heading",
+      "text": "Additional Resources",
+      "page": 7,
+      "bbox": [
+        72.0,
+        478.824,
+        181.668,
+        495.432
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 86,
+      "type": "paragraph",
+      "text": "CMS will continue to work with states to ensure timely determinations of eligibility for all insurance affordability programs. States should refer to the Federal Data Services Hub Account Transfer (AT) Business Service Definition (BSD) Version 2.4 (July 2016) for technical guidance and specifications related to the transferring accounts between states and the FFM.",
+      "page": 7,
+      "bbox": [
+        72.0,
+        410.316,
+        533.448,
+        467.88
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 87,
+      "type": "paragraph",
+      "text": "For additional information about coordination with the FFM, please contact your state SOTA lead or Judith Cash, Director, Division of Eligibility and Enrollment, Children and Adults Health Programs Group, at judith.cash@cms.hhs.gov or 410-786-4473.",
+      "page": 7,
+      "bbox": [
+        72.0,
+        355.116,
+        537.84,
+        398.88
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

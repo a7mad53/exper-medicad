@@ -1,0 +1,2751 @@
+{
+  "id": "57586",
+  "elements": [
+    {
+      "id": 11,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.003,
+        712.066,
+        283.961,
+        757.71
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 12,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        392.5,
+        703.316,
+        533.7,
+        757.566
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib112719_images/imageFile1.png"
+    },
+    {
+      "id": 14,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        72.0,
+        654.387,
+        271.031,
+        675.758
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 15.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "DATE: November 27, 2019 FROM: Calder Lynch, Acting Deputy Administrator and Director",
+      "page": 1,
+      "bbox": [
+        72.0,
+        598.344,
+        440.808,
+        643.392
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "Center for Medicaid and CHIP Services (CMCS)",
+      "page": 1,
+      "bbox": [
+        144.0,
+        582.504,
+        395.436,
+        599.112
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "SUBJECT: New Reporting Measures for Substance Use Disorder (SUD)-focused Health Homes",
+      "page": 1,
+      "bbox": [
+        72.0,
+        538.584,
+        532.632,
+        568.992
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "This informational bulletin describes new reporting measures that CMS will make available to states that have an approved SUD-focused health home state plan amendment (SPA) under section 1945(c)(4) of the Social Security Act (the Act). CMS is announcing the new measures, and adding them to the existing Medicaid Health Home Core Set of reporting measures, in advance of rulemaking. CMS intends to propose through the rulemaking process that states that must submit reports under section 1945(c)(4)(B) of the Act would be required to use specific measures when they submit the required reports, and intends to propose that the required measures would include these two new measures. However, as noted in the January 15, 2013 State Medicaid Director letter (https://www.medicaid.gov/federal-policyguidance/downloads/smd-13-001.pdf), and as described further below, until regulations are promulgated, the existing Health Home Core Set of measures is voluntary, and so are these new measures. CMS is sharing this information in advance of rulemaking, so that states that have, or may be considering, a SUD-focused health home SPA can opt to use CMS-provided measures when submitting the required reports. This bulletin serves as a follow-up to the May 7, 2019 informational bulletin regarding the availability of an extension of the enhanced Federal Medical Assistance Percentage (FMAP) period for Medicaid health homes for individuals with SUD (https://www.medicaid.gov/federal-policy-guidance/downloads/cib050719.pdf).",
+      "page": 1,
+      "bbox": [
+        72.0,
+        289.596,
+        537.215,
+        526.92
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "Background On October 24, 2018, the Substance Use–Disorder Prevention that Promotes Opioid Recovery and Treatment for Patients and Communities Act, (Pub. L. No. 115–271) (referred to in this document as the SUPPORT for Patients and Communities Act, or SUPPORT Act), was signed into law. Section 1006(a) of the SUPPORT Act, “Extension of Enhanced FMAP for Certain Health Homes for Individuals with Substance Use Disorders,” amended section 1945 of the Act to permit an extension of the enhanced FMAP period for certain health homes for individuals with SUD. As described in the May 7, 2019 informational bulletin, states with a “SUD-focused” health home SPA approved on or after October 1, 2018, may request to extend the enhanced FMAP period for payments for the provision of health home services to SUD-eligible individuals, such that there could be a total of 10 fiscal year quarters of enhanced FMAP, provided that certain conditions are met.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        94.836,
+        537.888,
+        277.32
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "Reporting Measures for SUD-Focused Health Homes There are new reporting requirements for states that receive approval for an extended enhanced FMAP period for a SUD-focused health home SPA. Section 1945(c)(4)(B) of the Act requires these states to submit a report to CMS on the following with respect to SUD-eligible individuals provided health home services under the SUD-focused SPA: (1) the quality of health care provided to these individuals, with a focus on outcomes relevant to the recovery of each such individual; (2) the access of these individuals to health care; and (3) the total expenditures of these individuals for health care. Section 1945(c)(4)(B) also provides that states must submit the required report “at the end of the period of such [SPA.]” Because most health home SPAs are not approved for a specific or limited period of time, CMS interprets the statute to require states to submit the report at the end of the extended enhanced FMAP period. Additionally, because states will need time to compile data and prepare a report, we are interpreting this language to mean that while the report should provide data relating to the enhanced FMAP period, states can submit the report within six months after the enhanced FMAP period ends. To help states meet these new reporting requirements, CMS is adding two new SUD measures to the existing Health Home Core Set. Again, unless and until CMS makes specific measures mandatory through rulemaking, states are not required to use any of the CMS-provided health home measures, although states with an extension of the enhanced FMAP period for a SUDfocused health home SPA must submit the statutorily required reports. The new SUD measures to be added to the Health Home Core Set include:",
+      "page": 2,
+      "bbox": [
+        72.0,
+        393.636,
+        537.768,
+        715.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 34,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        108.0,
+        332.196,
+        533.076,
+        385.92
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            108.0,
+            369.756,
+            363.636,
+            385.92
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "(1) Use of Pharmacotherapy for Opioid Use Disorder",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            108.0,
+            332.196,
+            533.076,
+            362.16
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "(2) Follow-Up After Emergency Department Visit for Alcohol and Other Drug Abuse or Dependence (FUA-AD).",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "type": "paragraph",
+      "text": "More information on each of the new measures can be found in the attached chart. In an effort to promote alignment across programs, these two new measures are either currently included in the Medicaid Adult Core Set (the FUA-AD measure) or have been recommended for addition (the Use of Pharmacotherapy for Opioid Use Disorder measure) to the 2020 Adult Core Set by the Annual Core Set Review Workgroup.1 Reporting on these new SUD measures broadens the scope of the existing Health Home Core Set. If states report on all the existing Health Home Core Set measures, along with the two new measures, this would be sufficient to address the section 1945(c)(4)(B) reporting topics on quality and access. The current (2019) set of Health Home Core Set measures is available at https://www.medicaid.gov/state-resourcecenter/medicaid-state-technical-assistance/health-home-information-resourcecenter/downloads/2019-health-home-core-set.pdf. States that receive approval for an extended enhanced FMAP period for a SUD-focused health home SPA are also expected to report on the total expenditures for health care of SUD-eligible individuals receiving health home services under their SUD-focused health home SPA.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        119.076,
+        535.835,
+        324.6
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 40,
+      "type": "paragraph",
+      "text": "1 https://www.mathematica-mpr.com/features/-/media/internet/files/additionaldocuments/coresetreview2020finalreport.pdf?la=en",
+      "page": 2,
+      "bbox": [
+        72.0,
+        71.342,
+        387.068,
+        96.278
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.96,
+      "text color": "[0.0, 0.0, 1.0]"
+    },
+    {
+      "id": 44,
+      "type": "paragraph",
+      "text": "CMS will release additional reporting guidance on these new measures and will update technical specifications in the spring of 2020 for the new SUD measures in MACPRO, as well as for the existing Health Home Core Set.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        686.196,
+        536.136,
+        729.96
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "Timing of Reporting -Next Steps As discussed above, states that receive approval for an extended enhanced FMAP period for a SUD-focused health home SPA must report on the topics listed in section 1945(c)(4)(B) of the Act at the end of the extended enhanced FMAP period under their SPA. CMS will add the two new SUD measures mentioned above and make them available for reporting as part of the 2020 updates to the Health Home Core Set. The FFY 2020 reporting cycle will begin in the early fall of 2020. The two new SUD measures were created specifically for states with an extended enhanced FMAP period for a SUD-focused health home SPA, and only these states will be expected to report on the topics listed in section 1945(c)(4)(B) of the Act at the end of their extended enhanced FMAP period. However, CMS encourages other states with health homes that are not SUD-focused to consider reporting on these new SUD measures as well. The data gathered could help CMS and states to better understand and meet the needs of the beneficiaries served by their health homes. If states opt to use CMS-provided measures in the reports required by section 1945(c)(4)(B) of the Act, then they should report not only the information captured in the two new measures, but should also report the expenditure data mentioned in the statute, and on all the measures from the existing Health Home Core Set. Additionally, as noted above, unless CMS, through rulemaking, requires states with an extended enhanced FMAP period for a SUD-focused health home SPA to use these specific measures, these states could use alternative measures to report on the statutorily required topics, subject to CMS approval. Any such alternative measures must be sufficient to cover the required reporting topics. For states with questions about the Health Home Core Set measures or for further assistance with reporting and quality improvement strategies regarding their health home, please submit questions or requests to: MACQualityTA@cms.hhs.gov.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        310.356,
+        539.088,
+        678.48
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 48,
+      "type": "paragraph",
+      "text": "Attachment",
+      "page": 3,
+      "bbox": [
+        72.0,
+        111.636,
+        127.896,
+        127.8
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 50,
+      "type": "heading",
+      "text": "Measures for SUD-Focused Health Home SPAs",
+      "page": 4,
+      "bbox": [
+        184.8,
+        713.304,
+        427.188,
+        729.912
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 51,
+      "type": "table",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        72.0,
+        105.24,
+        540.0,
+        684.84
+      ],
+      "pdfua_tag": "Table",
+      "level": "2",
+      "number of rows": 13,
+      "number of columns": 2,
+      "next table id": 53,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                72.48,
+                657.72,
+                211.441,
+                684.36
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 4,
+                  "bounding box": [
+                    77.64,
+                    669.264,
+                    153.168,
+                    685.872
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Measure name"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                211.441,
+                657.72,
+                539.52,
+                684.36
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 4,
+                  "bounding box": [
+                    216.84,
+                    669.264,
+                    470.807,
+                    685.872
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Use of Pharmacotherapy for Opioid Use Disorder"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                72.48,
+                520.32,
+                211.441,
+                657.72
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 3,
+                  "page number": 4,
+                  "bounding box": [
+                    77.64,
+                    642.756,
+                    133.56,
+                    658.92
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Description"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                211.441,
+                520.32,
+                539.52,
+                657.72
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 4,
+                  "bounding box": [
+                    216.84,
+                    532.356,
+                    534.12,
+                    658.92
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Percentage of Medicaid beneficiaries ages 18 to 64 with an opioid use disorder (OUD) who filled a prescription for or were administered or ordered an FDA-approved medication for the disorder during the measure year. The measure will report any medications used in medication-assisted treatment of opioid dependence and addiction and four separate rates representing the following types of FDA-approved drug products: buprenorphine; oral naltrexone; long-acting, injectable naltrexone; and methadone."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                72.48,
+                479.52,
+                211.441,
+                520.32
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 4,
+                  "bounding box": [
+                    77.64,
+                    505.476,
+                    159.12,
+                    521.64
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Measure steward"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                211.441,
+                479.52,
+                539.52,
+                520.32
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 4,
+                  "bounding box": [
+                    216.84,
+                    491.676,
+                    514.235,
+                    521.64
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Centers for Medicare & Medicaid Services (CMS), Center for Medicaid & CHIP Services (CMCS)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                72.48,
+                452.64,
+                211.441,
+                479.52
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 7,
+                  "page number": 4,
+                  "bounding box": [
+                    77.64,
+                    464.676,
+                    205.956,
+                    480.84
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "NQF number (if endorsed)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                211.441,
+                452.64,
+                539.52,
+                479.52
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 4,
+                  "bounding box": [
+                    216.84,
+                    464.676,
+                    240.84,
+                    480.84
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "3400"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                72.48,
+                425.641,
+                211.441,
+                452.64
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 4,
+                  "bounding box": [
+                    77.64,
+                    437.796,
+                    158.28,
+                    453.96
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Core Set domain"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                211.441,
+                425.641,
+                539.52,
+                452.64
+              ],
+              "row number": 5,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "page number": 4,
+                  "bounding box": [
+                    216.84,
+                    437.796,
+                    330.048,
+                    453.96
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Behavioral Health Care"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 6,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                72.48,
+                398.76,
+                211.441,
+                425.641
+              ],
+              "row number": 6,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 11,
+                  "page number": 4,
+                  "bounding box": [
+                    77.64,
+                    410.796,
+                    142.488,
+                    426.96
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Measure type"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                211.441,
+                398.76,
+                539.52,
+                425.641
+              ],
+              "row number": 6,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 12,
+                  "page number": 4,
+                  "bounding box": [
+                    216.84,
+                    410.796,
+                    253.428,
+                    426.96
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Process"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 7,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                72.48,
+                365.16,
+                211.441,
+                398.76
+              ],
+              "row number": 7,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 13,
+                  "page number": 4,
+                  "bounding box": [
+                    77.64,
+                    370.116,
+                    199.488,
+                    400.08
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Recommended to replace current measure?"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                211.441,
+                365.16,
+                539.52,
+                398.76
+              ],
+              "row number": 7,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 14,
+                  "page number": 4,
+                  "bounding box": [
+                    216.84,
+                    383.916,
+                    231.48,
+                    400.08
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "No"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 8,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                72.48,
+                331.56,
+                211.441,
+                365.16
+              ],
+              "row number": 8,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 15,
+                  "page number": 4,
+                  "bounding box": [
+                    77.64,
+                    350.316,
+                    102.228,
+                    366.48
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Ages"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                211.441,
+                331.56,
+                539.52,
+                365.16
+              ],
+              "row number": 8,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 16,
+                  "page number": 4,
+                  "bounding box": [
+                    216.84,
+                    350.316,
+                    272.4,
+                    366.48
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Ages 18-64"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 9,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                72.48,
+                297.96,
+                211.441,
+                331.56
+              ],
+              "row number": 9,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 17,
+                  "page number": 4,
+                  "bounding box": [
+                    77.64,
+                    316.716,
+                    189.6,
+                    332.88
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Data collection method"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                211.441,
+                297.96,
+                539.52,
+                331.56
+              ],
+              "row number": 9,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 18,
+                  "page number": 4,
+                  "bounding box": [
+                    216.84,
+                    316.716,
+                    288.888,
+                    332.88
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Administrative"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 10,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                72.48,
+                228.48,
+                211.441,
+                297.96
+              ],
+              "row number": 10,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 19,
+                  "page number": 4,
+                  "bounding box": [
+                    77.64,
+                    283.116,
+                    140.916,
+                    299.28
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Denominator"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                211.441,
+                228.48,
+                539.52,
+                297.96
+              ],
+              "row number": 10,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 20,
+                  "page number": 4,
+                  "bounding box": [
+                    216.84,
+                    241.716,
+                    529.728,
+                    299.28
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Number of Medicaid beneficiaries ages 18 to 64 with at least one encounter with a diagnosis of opioid abuse, dependence, or remission (primary or other) at any time during the measurement year."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 11,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                72.48,
+                172.8,
+                211.441,
+                228.48
+              ],
+              "row number": 11,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 21,
+                  "page number": 4,
+                  "bounding box": [
+                    77.64,
+                    214.771,
+                    125.356,
+                    229.642
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Numerator"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                211.441,
+                172.8,
+                539.52,
+                228.48
+              ],
+              "row number": 11,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 22,
+                  "page number": 4,
+                  "bounding box": [
+                    216.84,
+                    186.036,
+                    516.24,
+                    229.8
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Beneficiaries ages 18 to 64 with an OUD who filled a prescription for or were administered or ordered an FDAapproved medication for the disorder during the measure year."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 12,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                72.48,
+                139.2,
+                211.441,
+                172.8
+              ],
+              "row number": 12,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 23,
+                  "page number": 4,
+                  "bounding box": [
+                    77.64,
+                    159.091,
+                    125.974,
+                    173.962
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Exclusions"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                211.441,
+                139.2,
+                539.52,
+                172.8
+              ],
+              "row number": 12,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 24,
+                  "page number": 4,
+                  "bounding box": [
+                    216.84,
+                    159.091,
+                    240.702,
+                    173.962
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "None"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 13,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                72.48,
+                105.72,
+                211.441,
+                139.2
+              ],
+              "row number": 13,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 25,
+                  "page number": 4,
+                  "bounding box": [
+                    77.64,
+                    112.891,
+                    178.868,
+                    140.362
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Continuous enrollment period"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                211.441,
+                105.72,
+                539.52,
+                139.2
+              ],
+              "row number": 13,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 26,
+                  "page number": 4,
+                  "bounding box": [
+                    216.84,
+                    125.491,
+                    275.885,
+                    140.362
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Not specified"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "type": "table",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        72.0,
+        622.2,
+        540.0,
+        728.4
+      ],
+      "pdfua_tag": "Table",
+      "level": "2",
+      "number of rows": 3,
+      "number of columns": 2,
+      "previous table id": 53,
+      "next table id": 56,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                72.48,
+                689.64,
+                211.441,
+                727.92
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 38,
+                  "page number": 5,
+                  "bounding box": [
+                    77.64,
+                    689.251,
+                    202.92,
+                    729.442
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Level of reporting for which specifications were developed"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                211.441,
+                689.64,
+                539.52,
+                727.92
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 39,
+                  "page number": 5,
+                  "bounding box": [
+                    216.84,
+                    714.571,
+                    266.648,
+                    729.442
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "State-level."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                72.48,
+                656.04,
+                211.441,
+                689.64
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 40,
+                  "page number": 5,
+                  "bounding box": [
+                    77.64,
+                    663.451,
+                    189.61,
+                    690.922
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Recommended to replace current measure?"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                211.441,
+                656.04,
+                539.52,
+                689.64
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 41,
+                  "page number": 5,
+                  "bounding box": [
+                    216.84,
+                    676.051,
+                    230.276,
+                    690.922
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "No"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                72.48,
+                622.68,
+                211.441,
+                656.04
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 42,
+                  "page number": 5,
+                  "bounding box": [
+                    77.64,
+                    642.451,
+                    173.992,
+                    657.322
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Target of the measure"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                211.441,
+                622.68,
+                539.52,
+                656.04
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 43,
+                  "page number": 5,
+                  "bounding box": [
+                    216.84,
+                    642.451,
+                    249.969,
+                    657.322
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Quality"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "type": "table",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        72.0,
+        95.4,
+        540.0,
+        582.721
+      ],
+      "pdfua_tag": "Table",
+      "level": "2",
+      "number of rows": 10,
+      "number of columns": 2,
+      "previous table id": 51,
+      "next table id": 54,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                72.48,
+                544.081,
+                211.441,
+                582.241
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 5,
+                  "bounding box": [
+                    77.64,
+                    568.419,
+                    147.114,
+                    583.698
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Measure name"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                211.441,
+                544.081,
+                539.52,
+                582.241
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 5,
+                  "bounding box": [
+                    216.84,
+                    555.819,
+                    510.537,
+                    583.698
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Follow-Up After Emergency Department Visit for Alcohol and Other Drug Abuse or Dependence (FUA-AD)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                72.48,
+                429.72,
+                211.441,
+                544.081
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 3,
+                  "page number": 5,
+                  "bounding box": [
+                    77.64,
+                    530.491,
+                    129.124,
+                    545.362
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Description"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                211.441,
+                429.72,
+                539.52,
+                544.081
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 5,
+                  "bounding box": [
+                    216.84,
+                    441.948,
+                    531.688,
+                    545.362
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Percentage of emergency department (ED) visits for beneficiaries age 18 and older with a principal diagnosis of alcohol or other drug (AOD) abuse or dependence who had a follow up visit for AOD abuse or dependence. Two rates are reported: • Percentage of ED visits for AOD abuse or dependence for which the beneficiary received follow-up within 30 days of the ED visit (31 total days) • Percentage of ED visits for AOD abuse or dependence for which the beneficiary received follow-up within 7 days of the ED visit (8 total days)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                72.48,
+                416.52,
+                211.441,
+                429.72
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 5,
+                  "bounding box": [
+                    77.64,
+                    416.131,
+                    152.651,
+                    431.002
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Measure steward"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                211.441,
+                416.52,
+                539.52,
+                429.72
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 5,
+                  "bounding box": [
+                    216.84,
+                    416.131,
+                    406.442,
+                    431.002
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "National Committee for Quality Assurance"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                72.48,
+                403.44,
+                211.441,
+                416.52
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 7,
+                  "page number": 5,
+                  "bounding box": [
+                    77.64,
+                    402.931,
+                    195.316,
+                    417.802
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "NQF number (if endorsed)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                211.441,
+                403.44,
+                539.52,
+                416.52
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 5,
+                  "bounding box": [
+                    216.84,
+                    402.931,
+                    238.92,
+                    417.802
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "2605"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                72.48,
+                390.24,
+                211.441,
+                403.44
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 5,
+                  "bounding box": [
+                    77.64,
+                    389.851,
+                    151.68,
+                    404.722
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Core Set domain"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                211.441,
+                390.24,
+                539.52,
+                403.44
+              ],
+              "row number": 5,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "page number": 5,
+                  "bounding box": [
+                    216.84,
+                    389.851,
+                    318.342,
+                    404.722
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Behavioral health Care"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 6,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                72.48,
+                377.16,
+                211.441,
+                390.24
+              ],
+              "row number": 6,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 11,
+                  "page number": 5,
+                  "bounding box": [
+                    77.64,
+                    376.651,
+                    137.268,
+                    391.522
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Measure type"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                211.441,
+                377.16,
+                539.52,
+                390.24
+              ],
+              "row number": 6,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 12,
+                  "page number": 5,
+                  "bounding box": [
+                    216.84,
+                    376.651,
+                    250.535,
+                    391.522
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Process"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 7,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                72.48,
+                351.36,
+                211.441,
+                377.16
+              ],
+              "row number": 7,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 13,
+                  "page number": 5,
+                  "bounding box": [
+                    77.64,
+                    350.851,
+                    189.61,
+                    378.322
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Recommended to replace current measure?"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                211.441,
+                351.36,
+                539.52,
+                377.16
+              ],
+              "row number": 7,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 14,
+                  "page number": 5,
+                  "bounding box": [
+                    216.84,
+                    363.451,
+                    230.276,
+                    378.322
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "No"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 8,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                72.48,
+                338.16,
+                211.441,
+                351.36
+              ],
+              "row number": 8,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 15,
+                  "page number": 5,
+                  "bounding box": [
+                    77.64,
+                    337.651,
+                    100.174,
+                    352.522
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Ages"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                211.441,
+                338.16,
+                539.52,
+                351.36
+              ],
+              "row number": 8,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 16,
+                  "page number": 5,
+                  "bounding box": [
+                    216.84,
+                    337.651,
+                    260.401,
+                    352.522
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "18 and up"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 9,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                72.48,
+                324.96,
+                211.441,
+                338.16
+              ],
+              "row number": 9,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 17,
+                  "page number": 5,
+                  "bounding box": [
+                    77.64,
+                    324.571,
+                    180.382,
+                    339.442
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Data collection method"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                211.441,
+                324.96,
+                539.52,
+                338.16
+              ],
+              "row number": 9,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 18,
+                  "page number": 5,
+                  "bounding box": [
+                    216.84,
+                    324.571,
+                    282.837,
+                    339.442
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Administrative"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 10,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                72.48,
+                95.88,
+                211.441,
+                324.96
+              ],
+              "row number": 10,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 19,
+                  "page number": 5,
+                  "bounding box": [
+                    77.64,
+                    311.371,
+                    135.797,
+                    326.242
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Denominator"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                211.441,
+                95.88,
+                539.52,
+                324.96
+              ],
+              "row number": 10,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 21,
+                  "page number": 5,
+                  "bounding box": [
+                    216.84,
+                    109.051,
+                    533.287,
+                    326.242
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Age 18 and older as of the ED visit. An ED visit (ED Value Set) with a principal diagnosis of AOD (Abuse or Dependence Value Set) on or between January 1 and December 1 of the measurement year where the beneficiary was 18 years or older on the date of the visit. The denominator for this measure is based on ED visits, not on beneficiaries. If a beneficiary has more than one ED visit, identify all eligible ED visits between January 1 and December 1 of the measurement year and do not include more than one visit per 31-day period as described below. Note: Removal of multiple visits in a 31-day period is based on eligible visits. Assess each ED visit for exclusion before removing multiple visits in a 31-day period. If a beneficiary has more than one ED visit in a 31-day period, include only the first eligible ED visit. For example, if a beneficiary has an ED visit on January 1, then include the January 1 visit and do not include ED visits that occur on or between January 2 and January 31; then, if applicable, include the next ED visit that occurs on or after February 1. Identify visits chronologically including only one per 31-day period."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "type": "table",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        72.0,
+        142.56,
+        540.0,
+        728.4
+      ],
+      "pdfua_tag": "Table",
+      "level": "2",
+      "number of rows": 7,
+      "number of columns": 2,
+      "previous table id": 54,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                72.48,
+                689.64,
+                211.441,
+                727.92
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 6,
+                  "bounding box": [
+                    77.64,
+                    714.099,
+                    147.114,
+                    729.378
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Measure name"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                211.441,
+                689.64,
+                539.52,
+                727.92
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 6,
+                  "bounding box": [
+                    216.84,
+                    701.379,
+                    510.537,
+                    729.378
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Follow-Up After Emergency Department Visit for Alcohol and Other Drug Abuse or Dependence (FUA-AD)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                72.48,
+                347.64,
+                211.441,
+                689.64
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 3,
+                  "page number": 6,
+                  "bounding box": [
+                    77.64,
+                    676.051,
+                    125.356,
+                    690.922
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Numerator"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                211.441,
+                347.64,
+                539.52,
+                689.64
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 6,
+                  "bounding box": [
+                    216.829,
+                    347.251,
+                    534.404,
+                    690.922
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "30-Day Follow-Up: A follow-up visit with a mental health practitioner within 30 days after discharge. Do not include visits that occur on the date of discharge. 7-Day Follow-Up: A follow-up visit with a mental health practitioner within 7 days after discharge. Do not include visits that occur on the date of discharge. For both indicators, any of the following meet criteria for a follow-up visit. • An outpatient visit (Visit Setting Unspecified Value Set with Outpatient POS Value Set) with a mental health practitioner, with or without a telehealth modifier (Telehealth Modifier Value Set) • An outpatient visit (BH Outpatient Value Set) with a mental health practitioner, with or without a telehealth modifier (Telehealth Modifier Value Set) • An intensive outpatient encounter or partial hospitalization (Visit Setting Unspecified Value Set with Partial Hospitalization POS Value Set) with a mental health practitioner, with or without a telehealth modifier (Telehealth Modifier Value Set) • An intensive outpatient encounter or partial hospitalization (Partial Hospitalization/Intensive Outpatient Value Set) with a mental health practitioner • A community mental health center visit (Visit Setting Unspecified Value Set with Community Mental Health Center POS Value Set) with a mental health practitioner, with or without a telehealth modifier (Telehealth Modifier Value Set) • Electroconvulsive therapy (Electroconvulsive Therapy Value Set) with (Ambulatory Surgical Center POS Value Set; Community Mental Health Center POS Value Set; Outpatient POS Value Set; Partial Hospitalization POS Value Set) with a mental health practitioner • A telehealth visit: Visit Setting Unspecified Value Set with Telehealth POS Value Set with a mental health practitioner, with or without a telehealth modifier (Telehealth Modifier Value Set)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                72.48,
+                233.28,
+                211.441,
+                347.64
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 6,
+                  "bounding box": [
+                    77.64,
+                    334.051,
+                    125.974,
+                    348.922
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Exclusions"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                211.441,
+                233.28,
+                539.52,
+                347.64
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 7,
+                  "page number": 6,
+                  "bounding box": [
+                    216.84,
+                    232.891,
+                    531.0,
+                    348.922
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Exclude ED visits followed by an admission to an acute or nonacute inpatient care setting on the date of the ED visit or within the 30 days after the ED visit, regardless of principal diagnosis for the admission. To identify admissions to an acute or nonacute inpatient care setting: 1. Identify all acute and nonacute inpatient stays (Inpatient Stay Value Set). 2. Identify the admission date for the stay. These events are excluded from the measure because admission to an acute or nonacute inpatient setting may prevent an outpatient follow-up visit from taking place"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                72.48,
+                207.481,
+                211.441,
+                233.28
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 16,
+                  "page number": 6,
+                  "bounding box": [
+                    77.64,
+                    207.091,
+                    178.868,
+                    234.562
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Continuous enrollment period"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                211.441,
+                207.481,
+                539.52,
+                233.28
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 17,
+                  "page number": 6,
+                  "bounding box": [
+                    216.84,
+                    219.691,
+                    275.885,
+                    234.562
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Not specified"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                72.48,
+                169.08,
+                211.441,
+                207.481
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 18,
+                  "page number": 6,
+                  "bounding box": [
+                    77.64,
+                    168.571,
+                    202.92,
+                    208.762
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Level of reporting for which specifications were developed"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                211.441,
+                169.08,
+                539.52,
+                207.481
+              ],
+              "row number": 5,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 19,
+                  "page number": 6,
+                  "bounding box": [
+                    216.84,
+                    193.891,
+                    266.648,
+                    208.762
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "State-level."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 6,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                72.48,
+                155.88,
+                211.441,
+                169.08
+              ],
+              "row number": 6,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 20,
+                  "page number": 6,
+                  "bounding box": [
+                    77.64,
+                    155.491,
+                    205.781,
+                    170.362
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Index Prescription Start Date"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                211.441,
+                155.88,
+                539.52,
+                169.08
+              ],
+              "row number": 6,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 21,
+                  "page number": 6,
+                  "bounding box": [
+                    216.84,
+                    155.491,
+                    235.846,
+                    170.362
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "N/A"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 7,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                72.48,
+                143.04,
+                211.441,
+                155.88
+              ],
+              "row number": 7,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 22,
+                  "page number": 6,
+                  "bounding box": [
+                    77.64,
+                    142.291,
+                    173.992,
+                    157.162
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Target of the measure"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                211.441,
+                143.04,
+                539.52,
+                155.88
+              ],
+              "row number": 7,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 23,
+                  "page number": 6,
+                  "bounding box": [
+                    216.84,
+                    142.291,
+                    302.528,
+                    157.162
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Access and Quality"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

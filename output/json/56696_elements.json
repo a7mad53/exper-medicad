@@ -1,0 +1,739 @@
+{
+  "id": "56696",
+  "elements": [
+    {
+      "id": 9,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        371.5,
+        696.0,
+        543.25,
+        762.0
+      ],
+      "pdfua_tag": "Figure",
+      "source": "CIB07242015-Fast-Track_images/imageFile1.png"
+    },
+    {
+      "id": 10,
+      "type": "caption",
+      "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        71.982,
+        701.997,
+        237.672,
+        755.223
+      ],
+      "linked content id": 11,
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 11,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.0,
+        685.1,
+        545.15,
+        693.0
+      ],
+      "pdfua_tag": "Figure",
+      "source": "CIB07242015-Fast-Track_images/imageFile2.png"
+    },
+    {
+      "id": 12,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        72.0,
+        661.57,
+        246.489,
+        680.369
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 14.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "DATE: July 24, 2015 FROM: Vikki Wachino",
+      "page": 1,
+      "bbox": [
+        72.0,
+        606.996,
+        217.68,
+        650.592
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "Director",
+      "page": 1,
+      "bbox": [
+        144.0,
+        593.196,
+        183.876,
+        608.964
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "SUBJECT: Implementation of a “Fast Track” Federal Review Process for Section 1115 Medicaid and CHIP Demonstration Extensions",
+      "page": 1,
+      "bbox": [
+        72.0,
+        551.556,
+        529.32,
+        581.352
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "The Centers for Medicare & Medicaid Services (CMS) is establishing a new “fast track” process for reviewing proposals from states to extend established Medicaid and Children’s Health Insurance Program (CHIP) section 1115 demonstrations that reauthorize longstanding policies with proven program outcomes. This process is designed to facilitate faster review of and federal decisions regarding state requests to extend established 1115 demonstrations, reducing administrative burden on states and the federal government.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        455.196,
+        535.788,
+        539.964
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "This approach streamlines the extension process for those states with established demonstrations that are working successfully and who are not proposing to make major or complex policy changes to the demonstration. Timeframes for these reviews will be comparable to those CMS uses to make decisions on Medicaid section 1915 waivers or state plan amendments. This new approach provides for a more efficient federal review process, as well as a more effective assessment of demonstrations’ progress in promoting high quality, accessible, and affordable health care coverage to beneficiaries.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        344.796,
+        535.668,
+        443.364
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "The Social Security Act establishes three pathways through which states can propose to extend 1115 demonstrations: 1115(a), 1115(e) and 1115(f). This Informational Bulletin describes a streamlined approach for 1115(a) extensions and simplifications to the other two pathways.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        289.716,
+        527.52,
+        332.964
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "Which State Demonstration Programs Qualify for the “Fast Track” Review Process? The fast track extension process is available for states that meet the following four criteria:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        234.516,
+        507.816,
+        277.872
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 20,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        90.0,
+        137.916,
+        523.56,
+        236.484
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            206.916,
+            521.496,
+            236.484
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1) have established demonstration programs, meaning that they have had at least one full extension cycle without substantial program changes;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            165.516,
+            523.56,
+            208.884
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2) have demonstrations in compliance with reporting deliverables and that have positive monitoring and evaluation results that indicate that the objectives of the demonstration and of the Medicaid/CHIP program have been achieved;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            151.716,
+            483.48,
+            167.484
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "3) are not proposing major or complex changes (as discussed further below); and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            137.916,
+            357.96,
+            153.684
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "4) use the streamlined extension application templates.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "type": "heading",
+      "text": "What is the “Fast Track” Review Process?",
+      "page": 2,
+      "bbox": [
+        72.0,
+        705.276,
+        289.92,
+        721.272
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 23,
+      "type": "paragraph",
+      "text": "Section 1115(a) extensions Section 1115(a) extensions are available to states with targeted or comprehensive demonstrations, and at the state’s discretion, include requests to make program changes. With the new fast track process states would submit a state attestation, a streamlined extension template (that includes the information required for an extension application to be considered complete) and, if the state chooses, a redline version of the approved Special Terms and Conditions (STCs) to outline how the STCs would have to change to effectuate the requested program changes. CMS will review monitoring and evaluation information to assess progress with meeting Medicaid/CHIP program objectives and any specific program components the state has proposed to change as identified in the extension template.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        553.836,
+        540.048,
+        693.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "CMS will offer states eligible for an 1115(a) fast track review a 5-year extension period. Currently, a minority of demonstrations, such as those that include dual eligible beneficiaries, are extended for more than three years at a time. There are no statutory timeframes for which CMS is required to render a decision on 1115(a) extensions; however, under this initiative, we are aligning the review timeframes with those CMS uses to make decisions on Medicaid Section 1915 waivers or State plan amendments.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        457.356,
+        539.328,
+        542.004
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "CMS successfully piloted this fast track process with the extension of a section 1115(a) demonstration in Colorado. The demonstration has been operating since 2002 and maintains federal funding for uninsured pregnant women with family incomes from 141 percent to 195 percent of the federal poverty level. Colorado submitted an extension application with no changes requested and showed positive outcomes in meeting the objectives of the demonstration. CMS’ review focused on whether the demonstration had been operating successfully and that the demonstration would meet its future goals. CMS approved the demonstration extension for a 5-year period on July 24, 2015; completing federal review in 98 days.",
+      "page": 2,
+      "bbox": [
+        85.8,
+        309.276,
+        517.32,
+        435.324
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 26,
+      "type": "heading",
+      "text": "Complex Policy Areas",
+      "page": 2,
+      "bbox": [
+        72.0,
+        258.756,
+        185.148,
+        274.752
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "There are certain policy areas that are inherently complex to review, and demonstration programs that involve these “complex policy areas” will not be eligible for the fast track process. Below, we identify an initial list of current demonstration policies considered to be complex policy areas not subject to fast track review.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        189.996,
+        539.868,
+        247.164
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "Demonstration policies that CMS considers to be complex policy areas not eligible for the fast track review process to date are as follows:",
+      "page": 2,
+      "bbox": [
+        72.0,
+        148.596,
+        525.096,
+        178.164
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "o Medicaid Expansion Programs tied to enhanced Federal Medical Assistance Percentage (FMAP);",
+      "page": 2,
+      "bbox": [
+        126.0,
+        107.196,
+        509.208,
+        136.932
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 33,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        126.0,
+        590.64,
+        532.488,
+        721.452
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 6,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            126.0,
+            677.916,
+            532.488,
+            721.452
+          ],
+          "font": "CourierNewPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "o Delivery system reform, financing, and payments arrangements that cannot be authorized under state plan authority, including delivery system reform incentive pools;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            126.0,
+            659.64,
+            312.216,
+            680.052
+          ],
+          "font": "CourierNewPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "o Designated State Health Programs;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            126.0,
+            645.84,
+            486.216,
+            666.252
+          ],
+          "font": "CourierNewPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "o Demonstrations with dual eligible Medicare and Medicaid populations;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            126.0,
+            622.716,
+            515.328,
+            652.452
+          ],
+          "font": "CourierNewPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "o Establishing Home and Community-Based Services (HCBS), including those discussed in the 2014 HCBS final rule;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            126.0,
+            604.44,
+            370.32,
+            624.852
+          ],
+          "font": "CourierNewPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "o Enrollment caps and eligibility limitations; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            126.0,
+            590.64,
+            276.36,
+            611.052
+          ],
+          "font": "CourierNewPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "o Uncompensated care pools.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "CMS maintains the right to determine that a policy area, not previously identified as a complex policy area, will be considered as such and therefore not subject to fast track review. In these instances, CMS will issue an Informational Bulletin update to identify the new list of policy areas excluded from fast track review because of particular complexity or whose impact has not yet been evaluated to determine whether they meet the objectives of the Medicaid program, which is the statutory standard for 1115 approvals.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        498.516,
+        531.816,
+        583.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 35,
+      "type": "paragraph",
+      "text": "Section 1115(e) extensions",
+      "page": 3,
+      "bbox": [
+        72.0,
+        470.916,
+        201.948,
+        486.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 37,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        222.516,
+        538.968,
+        472.884
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "english letters",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            374.436,
+            535.2,
+            472.884
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Section 1115(e) extensions are available to states with comprehensive demonstrations proposing no program changes. By statute, CMS can only consider an extension period of up to three years. With the new fast track process states would submit a state attestation and an abbreviated set of supporting documents required for an extension application to be considered complete. CMS is statutorily required to render a decision within six months of a state’s submission; however, under this initiative, we are aligning the review timeframes with those CMS uses to make decisions on Medicaid Section 1915 waivers or State plan amendments.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            222.516,
+            538.968,
+            362.604
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Section 1115(f) extensions States with extensions authorized under 1115(e) authority are eligible for three year extensions under 1115(f) authority. States can propose changes under this extension pathway. The 1115(f) pathway already outlines an expedited 120-day review process; however, very few states currently utilize this option. We believe that the new fast track process requiring submission of a state attestation and the streamlined extension template if changes are being requested will assist states with providing the information needed to meet the short target dates outlined in statute, thereby expanding the availability of this option for states. Fast Track Application Process",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "As mentioned above, CMS has created a streamlined extension application for each 1115 extension option for states that want to be considered for the fast track process. The streamlined extension application comprises a state certification statement that identifies an abbreviated set of supporting documents to accompany the certification that are required for an extension application to be considered complete. There is also an extension template for the state to outline any proposed program changes. The streamlined application templates can be found on Medicaid.gov at http://www.medicaid.gov/medicaid-chip-program-information/bytopics/waivers/1115/application.html.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        98.676,
+        534.84,
+        210.924
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "CMS will notify the state of whether its extension request meets the criteria for expedited review within 15 days of receiving it, as part of our assessment of application completeness. We also reserve discretion to determine that a state’s extension application no longer qualifies for fast track review, if during the course of the federal review through work with the state or through public comment, we identify significant program concerns. Examples of such concerns are compliance or program integrity issues, or programmatic issues identified through public comment. We will promptly notify the state of our determination of whether we are reconsidering its extension request through the full 1115(a) process or fast track review. States will have an opportunity to modify their extension request in order to proceed with the fast track review process based on CMS feedback.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        581.436,
+        536.904,
+        721.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 44,
+      "type": "heading",
+      "text": "Improving 1115 Demonstration Monitoring",
+      "page": 4,
+      "bbox": [
+        72.0,
+        553.596,
+        294.96,
+        569.592
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "CMS’ fast track review will coincide with a stronger and streamlined monitoring process for all state demonstrations. This will require renewed collaboration between CMS and states. To this end, CMS is revising some monitoring requirements for section 1115 demonstrations. The goal of this effort is to improve federal capacity to use consistent data to measure the impact that individual 1115 demonstrations have on Medicaid and CHIP beneficiaries and the health system. We intend to rely on state data reported through existing Medicaid and CHIP data systems, such as the Transformed Medicaid Statistical Information System (T-MSIS), and are reviewing the data states are beginning to provide through T-MSIS to revise 1115 monitoring requirements to ensure that states do not provide duplicative information. We are also reviewing monitoring terms and conditions for 1115 demonstrations to revise and strengthen monitoring requirements to focus on core performance-related data. This approach to monitoring will also facilitate a more efficient federal review of established demonstrations eligible for fast track extension. We will reach out to states to discuss potential changes to the monitoring requirements in their demonstration terms and conditions. We invite states to propose monitoring requirement changes to their CMS 1115 project officers. CMS is also developing an automated data collection and reporting tool that will make the submission of 1115 deliverables, such as quarterly reports, more structured and administratively simple.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        305.676,
+        537.6,
+        542.004
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 46,
+      "type": "heading",
+      "text": "State Demonstrations Group",
+      "page": 4,
+      "bbox": [
+        72.0,
+        277.836,
+        219.312,
+        293.832
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 47,
+      "type": "paragraph",
+      "text": "CMCS has changed its organizational structure and is increasing staffing to support its work on section 1115 demonstrations and their growing role in delivering care to Medicaid and CHIP beneficiaries. This new group, which was created July 2015, has responsibility for reviewing and making recommendations on 1115 demonstration applications, amendments, and extensions, as well as for monitoring, oversight and evaluation of approved demonstrations. Eliot Fishman [Eliot.Fishman@cms.hhs.gov] is the State Demonstrations Group’s (SDG) Director and Julia Hinckley [Julia.Hinckley@cms.hhs.gov] is its Deputy Director. SDG staff will assess state, federal, and stakeholder experience with the fast track review process and use that assessment to inform broader improvements to the 1115 demonstration approval and amendment process. CMCS invites suggestions on these reforms at 1115DemoRequests@cms.hhs.gov.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        126.396,
+        538.08,
+        266.244
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 52,
+      "type": "heading",
+      "text": "Next Steps",
+      "page": 5,
+      "bbox": [
+        72.0,
+        705.276,
+        126.228,
+        721.272
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 53,
+      "type": "paragraph",
+      "text": "CMS will reach out to states 18 months prior to the expiration of their current demonstration with a fast track extension packet to assist the state in considering use of the new fast track process.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        650.316,
+        516.24,
+        693.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 54,
+      "type": "paragraph",
+      "text": "If you have questions about this bulletin, please contact Angela Garner, State Demonstrations Group, at Angela.Garner@cms.hhs.gov.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        609.036,
+        521.148,
+        638.604
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

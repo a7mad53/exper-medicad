@@ -1,0 +1,3919 @@
+{
+  "id": "172496",
+  "elements": [
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES",
+      "page": 1,
+      "bbox": [
+        78.6,
+        740.62,
+        289.488,
+        751.47
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 47,
+      "type": "paragraph",
+      "text": "Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-01-16 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        78.582,
+        685.423,
+        211.531,
+        732.39
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 67,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        378.35,
+        697.25,
+        519.42,
+        751.45
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile1.png"
+    },
+    {
+      "id": 49,
+      "type": "paragraph",
+      "text": "Requirements to Conduct Medicaid and CHIP Renewal at the Individual Level",
+      "page": 1,
+      "bbox": [
+        72.0,
+        667.296,
+        346.868,
+        676.278
+      ],
+      "pdfua_tag": "P",
+      "font": "ArialMT",
+      "font size": 8.04,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "August 30, 2023 Dear State Medicaid Director:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        602.924,
+        216.815,
+        643.813
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 52,
+      "type": "paragraph",
+      "text": "I am writing to remind the state of its obligations to conduct Medicaid renewals in accordance with all federal requirements. Adhering to these requirements is necessary to ensure Medicaid and Children’s Health Insurance Program (CHIP) eligible individuals retain their coverage, especially during the state’s unwinding period, and in order for the state to comply with longstanding federal Medicaid and CHIP renewal regulations and the conditions for the temporary Federal Medical Assistance Percentage (FMAP) increase under section 6008 of the Families First Coronavirus Response Act (FFCRA) for each quarter in which the state claims the FMAP increase. As the Centers for Medicare & Medicaid Services (CMS) has worked with states on the return to regular eligibility operations following the end of the Medicaid continuous enrollment condition, we have identified issues where states are out of compliance with renewal requirements. CMS has worked with those states individually to remediate the issues identified, including by requesting that states pause procedural terminations, reinstate coverage for individuals whose coverage was inappropriately terminated and implement mitigation strategies to prevent future inappropriate disenrollments. We appreciate states’ responsiveness to remedy these issues swiftly.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        366.884,
+        537.288,
+        588.613
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.106]"
+    },
+    {
+      "id": 63,
+      "type": "paragraph",
+      "text": "More recently, however, CMS has learned of additional systems and operational issues affecting multiple states, which may be resulting in eligible individuals being improperly disenrolled. Specifically, we understand that some states are conducting ex parte renewals at the household level, without regard to differing eligibility statuses and income thresholds for individuals within the household. As a result, while a state may have sufficient information during the ex parte process to renew Medicaid or CHIP coverage for some individuals in a multi-member household, states are sending renewal forms requesting information for all household members, and, if the renewal form is not returned, states are disenrolling all individuals in the household, including those who should have been determined to be eligible through the ex parte process. As discussed in more detail below, these actions violate federal renewal requirements and must be addressed immediately.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        195.044,
+        539.879,
+        357.253
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 64,
+      "type": "paragraph",
+      "text": "To date, CMS has identified that this issue most commonly affects:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        172.124,
+        394.896,
+        185.413
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 65,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        90.0,
+        73.964,
+        539.76,
+        163.024
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 1,
+      "next list id": 71,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            73.964,
+            539.76,
+            163.024
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Children in households with at least one adult enrolled in Medicaid. Medicaid and CHIP eligibility levels for children are generally higher than those for adults, and many children are frequently able to be determined eligible through the ex parte process, even if additional information may be needed to determine ongoing eligibility for parents or other adults in the household. While the Medicaid income eligibility limit for adults enrolled based on modified adjusted gross income (MAGI) in most states is at or below",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.0,
+        327.524,
+        539.856,
+        714.013
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "previous list id": 65,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "id": 70,
+          "page number": 2,
+          "bounding box": [
+            108.0,
+            581.564,
+            539.856,
+            714.013
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "133 percent of the federal poverty level (FPL), the median Medicaid/CHIP eligibility level for children across states is 255 percent FPL. Children’s eligibility levels range from 170 percent FPL to 400 percent FPL with all but two states covering children at or above 200 percent FPL. States must renew Medicaid or CHIP coverage for these eligible children based on available income information obtained during the ex parte process in accordance with 42 C.F.R. 435.916(a)(2) and 457.343. However, we understand that some states are requesting additional information to redetermine eligibility and disenrolling these children from Medicaid or CHIP if a renewal form is not returned. This practice violates federal renewal requirements.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            327.524,
+            537.12,
+            565.504
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Eligible individuals in a household in which additional documentation is needed to verify eligibility for the other household members. Consistent with federal renewal regulations at 42 C.F.R. §435.916(a)(3) and (b) and §457.343, states must provide individuals whose eligibility cannot be renewed based on available information with a renewal form and must inform the individual of any additional information or documentation needed to determine eligibility (e.g., for income, resources, residency, immigration status, etc.). In instances where states are unable to renew eligibility for one or more members of a household on an ex parte basis, states must still renew eligibility on an ex parte basis for all other members of the household for whom the state has sufficient information to determine the individual continues to be eligible. CMS has determined that due to incorrect systems programing or other operations, some states are requesting information or documentation for individuals for whom the state has completed an ex parte renewal and are terminating coverage for individuals if other members of the household do not provide requested verification. This practice violates renewal requirements at 42 C.F.R. 435.916(a)(2) and 457.343 and may be resulting in improper terminations of individuals in multiple circumstances.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "type": "paragraph",
+      "text": "While the scenarios above may be among the most common areas of non-compliance, states may identify other circumstances in which individuals in multi-member households are inappropriately disenrolled from their Medicaid and/or CHIP coverage due to incorrect systems programming or state processes that do not accurately account for individuals’ differing eligibility statuses or in which the state denies ongoing eligibility for one household member based on missing documentation needed only to renew eligibility for another.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        224.324,
+        538.08,
+        312.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 75,
+      "type": "paragraph",
+      "text": "Each of these examples is a violation of federal Medicaid and CHIP renewal regulations at 42 C.F.R. §§ 435.916(a)(2) and 457.343. The regulations require that states complete a redetermination of eligibility based on available information for each individual in the household, regardless of the eligibility of others in the household unit: “[t]he agency must make a redetermination of eligibility without requiring information from the individual if able to do so based on reliable information contained in the individual's account or other more current information available to the agency” (emphasis added). Regulations related to the determination of eligibility at 42 C.F.R. §§ 435.911(c) and 457.350(b)(1) also specify that the agency must furnish Medicaid “[f]or each individual…whose eligibility is being renewed,” if found eligible.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        82.364,
+        536.28,
+        214.813
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 77,
+      "type": "paragraph",
+      "text": "Further, while states may need to obtain information, such as income, from all household members, to renew eligibility for those whose eligibility cannot be established via the ex parte process, states may not require additional information to renew coverage for those, such as children, who should have already been determined eligible based on other available reliable information. Requesting additional information under these circumstances is inconsistent with 42 CFR 435.916(e), which specifies that “the agency may request from beneficiaries only the information needed to renew eligibility.” As a result, any state that conditions renewal of Medicaid eligibility for individuals in the household on the return of a renewal form, when such individuals’ eligibility has already been established based on available information via the ex parte process, is out of compliance with longstanding federal Medicaid and CHIP renewal requirements and, as a result, may be ineligible to claim the temporary FMAP increase under section 6008(f)(2)(A) of the FFCRA.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        536.804,
+        538.92,
+        714.013
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 78,
+      "type": "heading",
+      "text": "Required State Action:",
+      "page": 3,
+      "bbox": [
+        72.0,
+        514.004,
+        189.996,
+        527.293
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 9,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 80,
+      "type": "paragraph",
+      "text": "To ensure compliance, CMS is instructing all Medicaid and CHIP agencies to review their renewal processes, including all related standard operating procedures, renewal forms, and notices and to test the renewal logic in your eligibility system to assess that your system is compliant with requirements to determine eligibility for each individual in the household, consistent with the requirements described above. To avoid jeopardizing the FMAP increase under section 6008 of the FFCRA and compliance action under section 1902(tt)(2) of the Social Security Act or other available authority, states that are not operating in compliance with federal renewal requirements must immediately:",
+      "page": 3,
+      "bbox": [
+        72.0,
+        386.804,
+        535.296,
+        504.373
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 81,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        90.0,
+        221.924,
+        532.068,
+        377.293
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "next list id": 84,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            304.364,
+            532.068,
+            377.293
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "1. Pause procedural terminations for those individuals for whom the ex parte renewal process is not currently compliant and whose Medicaid or CHIP coverage may be terminated inappropriately due to improper implementation of renewal requirements, until the state implements mitigations or other updates to ensure that eligible individuals are not disenrolled;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            221.924,
+            531.48,
+            294.733
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "2. Reinstate coverage for all affected individuals who have been procedurally disenrolled due to a failure to account for the individual’s eligibility status, independent of that of others in the household. States unable to quickly identify individuals within a household affected by this issue must reinstate coverage for the full household. When reinstating eligibility for affected individuals, the state must:",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        126.0,
+        86.804,
+        535.968,
+        212.293
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "english letters",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            126.0,
+            184.124,
+            518.88,
+            212.293
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "a. Provide retroactive eligibility back to the date of termination, without a gap in coverage; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            126.0,
+            86.804,
+            535.968,
+            174.493
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "b. Notify affected individuals that their coverage has been reinstated and provide information about next steps, including what actions, if any, the beneficiary must take to obtain payment for unpaid medical bills and/or ensure that eligible services are covered for the period while the individual was disenrolled. The state may not require the individual to provide documentation of eligibility during this period;",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        90.0,
+        633.044,
+        506.879,
+        714.013
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 81,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            685.724,
+            506.879,
+            714.013
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "3. Fix the state’s systems and processes to ensure that redeterminations are conducted appropriately for all individuals in the household; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            633.044,
+            500.256,
+            676.213
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "4. Implement one or more mitigation strategies to prevent continued inappropriate terminations of eligibility until such time that the state has fixed all systems and processes to be compliant with the renewal requirements. Such strategies include:",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        126.0,
+        79.964,
+        538.08,
+        623.533
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "english letters",
+      "number of list items": 3,
+      "next list id": 88,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            126.0,
+            491.084,
+            538.008,
+            623.533
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "a. Identify and renew eligibility for affected individuals prior to disenrollment for a procedural reason. In implementing this mitigation, a state must continue to conduct an ex parte review to determine eligibility for all household members based on available information. States may continue to send a renewal form to the household requesting additional information. However, for any multi-member household that does not return a form, the state must review eligibility for all children and household members to identify and manually renew coverage for those who remain eligible. This mitigation must continue until a system fix is fully implemented.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            126.0,
+            334.124,
+            538.08,
+            481.453
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "b. Suspend renewals for while the state implements needed systems and operational fixes. Under this approach, a state would pause renewals for all multi-member households, including those with children and those with members with at least one individual for whom additional information or documentation is required at renewal, as well as any other affected population. States unable to accurately identify affected individuals or households must suspend all Medicaid renewals. During this pause, the state would be expected to implement systems and operational updates needed to ensure that eligible individuals retain eligibility regardless of the eligibility of others in the household, which may include implementation of the mitigation described in 4a, above.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 45,
+              "page number": 4,
+              "bounding box": [
+                144.0,
+                147.524,
+                532.776,
+                324.613
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "To ensure sufficient time to complete renewals and prevent other inappropriate coverage losses due to increased renewal volume, depending on the volume of impacted households, a state adopting this mitigation approach may need to extend its COVID-19 unwinding period consistent with the length of the renewal pause, in order to ensure that the state can spread out the paused renewals once the systems and operational fixes are complete. For example, if a state pauses renewals for two months in September and October 2023 to ensure compliance with renewal requirements and was scheduled to complete its 14-month unwinding period in June 2024, the state may extend the unwinding period through August 2024. CMS will work with any state adopting this approach to determine whether it should extend its unwinding period and how to distribute delayed renewals once the state resumes its regular renewal cycle."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            126.0,
+            79.964,
+            529.717,
+            137.893
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "c. Waive the requirement to redetermine eligibility and extend Medicaid or CHIP eligibility for impacted household members for up to 12 months from the member’s scheduled renewal during the unwinding period. Under this approach, a state would need to identify all potentially affected individuals and",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        126.0,
+        417.764,
+        539.856,
+        714.013
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "english letters",
+      "number of list items": 2,
+      "previous list id": 85,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "id": 87,
+          "page number": 5,
+          "bounding box": [
+            144.0,
+            492.164,
+            538.44,
+            714.013
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "extend Medicaid or CHIP eligibility for these household members for up to an additional 12 months from the member’s scheduled renewal during the unwinding period (e.g., automatically extend eligibility for a child in a multi-member household due for renewal in December 2023 until December 2024, if the child is at risk of losing coverage inappropriately due to state systems and operational issues). This option provides a state until the end of the state’s unwinding period to implement the necessary fixes for full compliance. It may be particularly beneficial in states unable to implement the mitigation strategies described in option 4a and those able to continue regular, accurate renewals for household members unaffected by issues described in this letter, without inappropriate terminations of other individuals. Because individuals automatically renewed through this strategy may remain on the same renewal cycle, it may also be beneficial in states with a large volume of affected individuals, for whom the manual approach may not be feasible or where a redistribution of renewals would result in an unmanageable caseload of renewals in a given month.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            126.0,
+            417.764,
+            539.856,
+            475.693
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "d. State-identified alternative strategy approved by CMS. CMS will review and approve state-developed mitigation strategies that ensure that eligible individuals are not disenrolled and demonstrate a path to full compliance with relevant federal requirements by the end of a stat e’s unwinding period.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "type": "paragraph",
+      "text": "Please review your state’s renewal processes and policies. If you identify any areas of noncompliance related to the appropriate determination of eligibility for individuals in multimember households, please contact CMS no later than September 13, 2023, with additional information on the population of individuals affected and the state’s plan and timeline for reinstatement and implementation of mitigation strategies described above. CMS has provided a template, “Mitigation Plan Template for Ex Parte Renewal Compliance Issues, August 2023,” available on Medicaid.gov at https://www.medicaid.gov/resources-for-states/downloads/exparte-renewal-miti-plan-template.pdf to facilitate states’ reporting, though use of the template is not required. If your state’s assessment is not complete by September 13, 2023, please submit your preliminary findings along with a timeline for completing the analysis by the deadline. States may submit the completed template or information in other formats via email to the CMS Unwinding Mailbox at CMSUnwindingSupport@cms.hhs.gov.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        231.044,
+        533.928,
+        408.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 93,
+      "type": "paragraph",
+      "text": "If your state has completed a thorough analysis of systems functionality and confirmed that eligibility is appropriately conducted on an individual level and no individuals have been inappropriately disenrolled, please complete “Section 1: State Attestation for Completing Compliant Ex Parte Renewals” (page 3) in the template and email the template or requested information to the CMS Unwinding Mailbox by September 13, 2023, to affirm your state’s continued compliance.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        133.724,
+        513.839,
+        221.413
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 94,
+      "type": "paragraph",
+      "text": "Failure to identify and address issues of non-compliance, including these issues with multimember households, reinstate eligibility for affected individuals, and prevent further inappropriate terminations will lead to CMS taking compliance action under section 1902(tt)(2)",
+      "page": 5,
+      "bbox": [
+        72.0,
+        81.044,
+        530.796,
+        124.093
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 96,
+      "type": "paragraph",
+      "text": "of the Social Security Act. Such an action may include a request to submit a corrective action plan, and if the state fails to submit or implement such a plan, civil money penalties. Failure to act may also result in additional penalties, including but not limited to disqualification of the state from eligibility for the temporary FMAP increase under section 6008 of the FFCRA.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        655.964,
+        525.84,
+        714.013
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 97,
+      "type": "paragraph",
+      "text": "CMS is committed to ensuring that eligible individuals remain enrolled and appreciates states’ efforts to simplify and streamline renewal practices. We look forward to our ongoing partnership in this endeavor. We also recognize that states not currently operating ex parte processes consistent with requirements may have significant work ahead to mitigate the impact of the issue and ensure compliance. The 90 percent matching rate for FFP is available to States for approved processes, systems, and activities necessary to ensure compliance with the requirements noted in this letter. CMS is also available to help and will be providing ongoing assistance and resources for states in the coming weeks to support state efforts to achieve compliance. For additional questions, please email the CMS Unwinding Mailbox at CMSUnwindingSupport@cms.hhs.gov.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        508.964,
+        537.168,
+        646.453
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 99,
+      "type": "paragraph",
+      "text": "Sincerely,",
+      "page": 6,
+      "bbox": [
+        288.0,
+        481.364,
+        336.24,
+        494.653
+      ],
+      "pdfua_tag": "P",
+      "level": "4",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 100,
+      "type": "paragraph",
+      "text": "Daniel Tsai Director",
+      "page": 6,
+      "bbox": [
+        288.0,
+        412.364,
+        343.536,
+        439.453
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 102,
+      "type": "heading",
+      "text": "Attachments:",
+      "page": 6,
+      "bbox": [
+        72.0,
+        370.964,
+        141.276,
+        384.253
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 9,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.106]"
+    },
+    {
+      "id": 104,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        72.0,
+        333.164,
+        402.095,
+        361.333
+      ],
+      "pdfua_tag": "L",
+      "level": "5",
+      "numbering style": "english letters",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            348.044,
+            378.588,
+            361.333
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.106]",
+          "content": "A: An Overview of Medicaid and CHIP Renewal Requirements",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            333.164,
+            402.095,
+            346.453
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.106]",
+          "content": "B: Scenarios: Conducting Ex Parte Renewals at the Individual Level",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "type": "heading",
+      "text": "Attachment A: An Overview of the Medicaid and CHIP Renewal Requirements",
+      "page": 7,
+      "bbox": [
+        72.0,
+        700.724,
+        479.267,
+        714.013
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 9,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.106]"
+    },
+    {
+      "id": 108,
+      "type": "paragraph",
+      "text": "States are required to conduct redeterminations of eligibility for all individuals enrolled in Medicaid and CHIP in compliance with federal regulatory requirements at 42 C.F.R. §§ 435.916 and 457.343 and as outlined in the Centers for Medicaid and CHIP Services Informational Bulletin, “Medicaid and Children’s Health Insurance Program (CHIP) Renewal Requirements”.1 At renewal, states are required to first attempt to renew eligibility for all Medicaid Modified Adjusted Gross Income (MAGI) and non-MAGI and CHIP beneficiaries based on reliable information available to the state agency without requiring information from the individual.2 This is referred to an as ex parte renewal.3 If the agency is able to renew eligibility based on the available reliable information, the agency must provide notice of the determination and basis for eligibility,4 and the individual is not required to sign and return the form if all information is accurate.5 If information is insufficient to renew or redetermine eligibility on an ex parte basis, the agency must send a renewal form and request only the information necessary to redetermine eligibility.6",
+      "page": 7,
+      "bbox": [
+        72.0,
+        508.604,
+        536.22,
+        687.493
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 111,
+      "type": "paragraph",
+      "text": "Renewal forms must be prepopulated for MAGI Medicaid and CHIP beneficiaries.7 The agency may, but is not required to, provide a pre-populated renewal form for non-MAGI beneficiaries.8 States must provide MAGI beneficiaries a minimum of 30 days to return the form and any requested information;9 non-MAGI beneficiaries must be provided with a reasonable period of time to return their renewal form and any required information.10 Renewal forms and notices must be accessible to individuals with limited English proficiency and persons with disabilities.11 The agency must continue to furnish Medicaid to beneficiaries who have returned their renewal form and all requested documentation unless and until they are determined to be ineligible.12 The agency should provide clear instructions for all beneficiaries on how to complete the form and correct any inaccurate prepopulated information, how the form and other documentation can be returned, and the timeframe in which the individual must respond.13",
+      "page": 7,
+      "bbox": [
+        72.0,
+        343.004,
+        539.58,
+        495.325
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 112,
+      "type": "paragraph",
+      "text": "States determine and redetermine Medicaid and CHIP eligibility on an individual basis. When multiple members of a household are enrolled in Medicaid or CHIP, the state may process renewals for an entire household or multiple members of a household at the same time if their eligibility periods are aligned. However, the state must conduct the renewal for each individual",
+      "page": 7,
+      "bbox": [
+        72.0,
+        274.004,
+        528.096,
+        328.693
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 114,
+      "type": "list",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        71.994,
+        71.973,
+        534.325,
+        247.867
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 13,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            71.994,
+            227.25,
+            527.133,
+            247.867
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0]",
+          "content": "1 42 C.F.R. § 435.916; CMCS Informational Bulletin, “Medicaid and Children’s Health Insurance Program (CHIP) Renewal Requirements,” December 4, 2020, available at https://www.medicaid.gov/federal-policy-guidance/downloads/cib120420.pdf.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            216.933,
+            259.279,
+            227.227
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0]",
+          "content": "2 42 C.F.R. §§ 435.916 (a)(2) and (b) and § 457.343",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            206.493,
+            457.972,
+            216.787
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0]",
+          "content": "3 An ex parte renewal is sometimes referred to as auto renewal, passive renewal, or administrative renewal.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            71.994,
+            185.85,
+            502.734,
+            206.467
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0]",
+          "content": "4 Notice must be provided consistent with 42 C.F.R. §435.917, 42 C.F.R. 431, subpart E, and 42 C.F.R. §457.340(e), as applicable",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            175.533,
+            361.538,
+            185.827
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0]",
+          "content": "5 42 C.F.R. §§ 435.916(a)(2)(i) and (ii) and 435.916(b), §435.917, and §457.343",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            165.093,
+            319.237,
+            175.387
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0]",
+          "content": "6 42 C.F.R. §§ 435.916 (a)(3), 435.916(b), 435.916(e) and § 457.343",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            154.773,
+            232.536,
+            165.067
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0]",
+          "content": "7 42 C.F.R. §§ 435.916(a)(3)(i)(A), 457.343.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            144.453,
+            163.412,
+            154.747
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0]",
+          "content": "8 42 C.F.R. § 435.916(b).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            134.133,
+            232.067,
+            144.427
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0]",
+          "content": "9 42 C.F.R. §§ 435.916(a)(3)(i)(B), 457.343.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            123.693,
+            155.854,
+            133.987
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0]",
+          "content": "10 42 C.F.R. § 435.952.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            113.373,
+            163.445,
+            123.667
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0]",
+          "content": "11 42 C.F.R. § 435.916(g)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            103.053,
+            164.171,
+            113.347
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0]",
+          "content": "12 42 C.F.R. § 435.940(b)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            71.997,
+            71.973,
+            534.325,
+            103.027
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0]",
+          "content": "13 42 C.F.R. § 435.905(b) and §457.340 and CMCS Informational Bulletin (page 4), “Medicaid and Children’s Health Insurance Program (CHIP) Renewal Requirements,” December 4, 2020, available at https://www.medicaid.gov/federal-policyguidance/downloads/cib120420.pdf.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "type": "paragraph",
+      "text": "consistent with 42 C.F.R. §§ 435.916 and 457.343, including renewing eligibility on an ex parte basis if able to do so and only requesting information necessary to redetermine eligibility.",
+      "page": 8,
+      "bbox": [
+        72.0,
+        686.924,
+        533.328,
+        714.013
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 119,
+      "type": "paragraph",
+      "text": "In instances where states are unable to renew eligibility for one or more members of a household on an ex parte basis, such as a parent or guardian, states must still renew eligibility on an ex parte basis for all other members of the household, including any children, for whom the state has sufficient information to determine the individual continues to be eligible. States may only request information needed to determine eligibility for those family members for whom the state does not have sufficient information to renew eligibility on an ex parte basis. States may not require household members whose eligibility may be renewed on an ex parte basis to return a renewal form simply because another member of the household must complete and return a renewal form. See Attachment B for specific examples and scenarios. For more information on Medicaid and CHIP renewal requirements, see CMCS Informational Bulletin, “Medicaid and Children’s Health Insurance Program (CHIP) Renewal Requirements,” December 4, 2020, available at https://www.medicaid.gov/federal-policy-guidance/downloads/cib120420.pdf.",
+      "page": 8,
+      "bbox": [
+        72.0,
+        495.524,
+        536.4,
+        672.613
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 122,
+      "type": "image",
+      "text": "",
+      "page": 9,
+      "bbox": [
+        10.2,
+        454.92,
+        166.8,
+        526.92
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile2.png"
+    },
+    {
+      "id": 123,
+      "type": "image",
+      "text": "",
+      "page": 9,
+      "bbox": [
+        28.44,
+        191.76,
+        669.84,
+        336.24
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile3.png"
+    },
+    {
+      "id": 124,
+      "type": "image",
+      "text": "",
+      "page": 9,
+      "bbox": [
+        34.44,
+        206.52,
+        670.44,
+        321.96
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile4.png"
+    },
+    {
+      "id": 126,
+      "type": "heading",
+      "text": "Attachment B: Scenarios: Conducting Ex Parte Renewals at the Individual Level",
+      "page": 9,
+      "bbox": [
+        54.027,
+        232.075,
+        644.878,
+        312.115
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Calibri-Bold",
+      "font size": 30.0,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 129,
+      "type": "heading",
+      "text": "Scenario 1: Family of 2 with Parent and Child",
+      "page": 10,
+      "bbox": [
+        16.511,
+        481.626,
+        536.396,
+        509.586
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "Calibri-Bold",
+      "font size": 27.96,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 131,
+      "type": "heading",
+      "text": "Household and State Profile",
+      "page": 10,
+      "bbox": [
+        81.311,
+        399.222,
+        359.903,
+        423.222
+      ],
+      "pdfua_tag": "H5",
+      "level": "Subtitle",
+      "heading level": 5,
+      "font": "Calibri-Bold",
+      "font size": 24.0,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 134,
+      "type": "list",
+      "text": "",
+      "page": 10,
+      "bbox": [
+        175.054,
+        115.902,
+        698.406,
+        352.582
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "unordered",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            175.054,
+            310.302,
+            687.711,
+            352.582
+          ],
+          "font": "Wingdings-Regular",
+          "font size": 18.0,
+          "text color": "[0.031, 0.29, 0.612]",
+          "content": " Maria (age 35) is the head of the household and a parent who lives with her child, John (age 4).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            175.054,
+            245.502,
+            664.762,
+            287.782
+          ],
+          "font": "Wingdings-Regular",
+          "font size": 18.0,
+          "text color": "[0.031, 0.29, 0.612]",
+          "content": " Maria and John each have a Medicaid MAGI household of 2 and belong to each other’s Medicaid household.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            175.054,
+            180.702,
+            683.533,
+            222.982
+          ],
+          "font": "Wingdings-Regular",
+          "font size": 18.0,
+          "text color": "[0.031, 0.29, 0.612]",
+          "content": " Their state’s MAGI Medicaid eligibility threshold for adults is 133% of the FPL.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            175.054,
+            115.902,
+            698.406,
+            158.182
+          ],
+          "font": "Wingdings-Regular",
+          "font size": 18.0,
+          "text color": "[0.031, 0.29, 0.612]",
+          "content": " Their state’s MAGI Medicaid eligibility threshold for children is 210% of the FPL; the separate CHIP eligibility threshold is 250% of the FPL.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "type": "image",
+      "text": "",
+      "page": 10,
+      "bbox": [
+        64.08,
+        306.48,
+        115.2,
+        350.76
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile5.png"
+    },
+    {
+      "id": 137,
+      "type": "caption",
+      "text": "Maria Parent, Age 35",
+      "page": 10,
+      "bbox": [
+        45.748,
+        269.412,
+        129.561,
+        300.258
+      ],
+      "linked content id": 138,
+      "font": "Calibri-Italic",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 138,
+      "type": "image",
+      "text": "",
+      "page": 10,
+      "bbox": [
+        82.08,
+        237.24,
+        93.24,
+        248.28
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile6.png"
+    },
+    {
+      "id": 141,
+      "type": "image",
+      "text": "",
+      "page": 10,
+      "bbox": [
+        63.6,
+        160.92,
+        115.56,
+        205.44
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile7.png"
+    },
+    {
+      "id": 142,
+      "type": "caption",
+      "text": "John Child, Age 4",
+      "page": 10,
+      "bbox": [
+        54.004,
+        123.463,
+        121.25,
+        154.308
+      ],
+      "linked content id": 141,
+      "font": "Calibri-Italic",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 145,
+      "type": "heading",
+      "text": "Scenario 1: Ex Parte Review John Can Be Renewed, Information Needed for Maria",
+      "page": 11,
+      "bbox": [
+        16.511,
+        464.818,
+        635.291,
+        526.386
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "Calibri-BoldItalic",
+      "font size": 27.96,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 148,
+      "type": "heading",
+      "text": "State initiates renewal for the household by beginning the ex parte process. The available data and reliable information show household income is 200% of the FPL. State uses household information to determine eligibility for each individual in the household.",
+      "page": 11,
+      "bbox": [
+        54.655,
+        390.576,
+        665.157,
+        444.936
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 8,
+      "font": "Calibri",
+      "font size": 15.96,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 167,
+      "type": "paragraph",
+      "text": "The state can either: (1) send an individual eligibility determination notice for John; or (2) wait until the state has enough information to determine Maria’s eligibility and send a single eligibility determination notice for the household, including both John and Maria’s coverage determinations.",
+      "page": 11,
+      "bbox": [
+        441.057,
+        208.451,
+        614.397,
+        324.131
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 151,
+      "type": "paragraph",
+      "text": "RedeterminationActionsforHousehold",
+      "page": 11,
+      "bbox": [
+        2.701,
+        77.077,
+        16.741,
+        308.433
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Bold",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 152,
+      "type": "image",
+      "text": "",
+      "page": 11,
+      "bbox": [
+        26.88,
+        257.04,
+        78.6,
+        301.44
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile8.png"
+    },
+    {
+      "id": 162,
+      "type": "paragraph",
+      "text": "John’s coverage must be renewed based on the ex parte determination.",
+      "page": 11,
+      "bbox": [
+        274.185,
+        262.631,
+        396.741,
+        300.551
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 156,
+      "type": "paragraph",
+      "text": "200% FPL is below the state’s child Medicaid eligibility level of 210% FPL.",
+      "page": 11,
+      "bbox": [
+        89.016,
+        262.573,
+        232.308,
+        300.493
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 163,
+      "type": "paragraph",
+      "text": "No action is needed to continue John’s coverage.",
+      "page": 11,
+      "bbox": [
+        273.105,
+        231.671,
+        397.928,
+        256.631
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 158,
+      "type": "paragraph",
+      "text": "John continues to be eligible for Medicaid.",
+      "page": 11,
+      "bbox": [
+        91.176,
+        231.613,
+        229.992,
+        256.573
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 153,
+      "type": "caption",
+      "text": "John",
+      "page": 11,
+      "bbox": [
+        35.479,
+        239.578,
+        62.815,
+        253.618
+      ],
+      "linked content id": 152,
+      "font": "Calibri-Bold",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 185,
+      "type": "paragraph",
+      "text": "The state must send a prepopulated renewal form requesting the additional information needed to determine Maria’s eligibility.",
+      "page": 11,
+      "bbox": [
+        439.711,
+        116.274,
+        615.329,
+        167.154
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 180,
+      "type": "paragraph",
+      "text": "Additional information is needed to renew Maria’s eligibility.",
+      "page": 11,
+      "bbox": [
+        274.29,
+        109.794,
+        396.102,
+        147.714
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 175,
+      "type": "paragraph",
+      "text": "200% FPL is above the state’s MAGI adult Medicaid eligibility level of 133% FPL. Maria’s coverage cannot be redetermined ex parte.",
+      "page": 11,
+      "bbox": [
+        89.303,
+        78.629,
+        231.995,
+        147.509
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 171,
+      "type": "image",
+      "text": "",
+      "page": 11,
+      "bbox": [
+        29.28,
+        96.72,
+        83.76,
+        143.76
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile9.png"
+    },
+    {
+      "id": 186,
+      "type": "paragraph",
+      "text": "The renewal form should only ask for the minimum information required to determine Maria’s",
+      "page": 11,
+      "bbox": [
+        445.711,
+        72.354,
+        609.45,
+        110.274
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 181,
+      "type": "paragraph",
+      "text": "Action is needed to continue Maria’s coverage.",
+      "page": 11,
+      "bbox": [
+        265.17,
+        78.834,
+        405.185,
+        103.794
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 172,
+      "type": "caption",
+      "text": "Maria",
+      "page": 11,
+      "bbox": [
+        34.722,
+        78.988,
+        69.384,
+        93.028
+      ],
+      "linked content id": 171,
+      "font": "Calibri-Bold",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 187,
+      "type": "paragraph",
+      "text": "eligibility. See Next Slide",
+      "page": 11,
+      "bbox": [
+        504.391,
+        59.394,
+        703.884,
+        73.036
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Italic",
+      "font size": 10.56,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 196,
+      "type": "heading",
+      "text": "Maria Returns the Form, John Remains Eligible",
+      "page": 12,
+      "bbox": [
+        16.511,
+        464.818,
+        557.822,
+        492.778
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "Calibri-BoldItalic",
+      "font size": 27.96,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 210,
+      "type": "paragraph",
+      "text": "John’s ex parte eligibility determination is not impacted by the information returned on Maria’s renewal form because the updated information does not indicate that John may be ineligible.",
+      "page": 12,
+      "bbox": [
+        236.016,
+        334.371,
+        417.311,
+        411.171
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 201,
+      "type": "image",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        30.6,
+        342.96,
+        82.32,
+        387.36
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile10.png"
+    },
+    {
+      "id": 205,
+      "type": "paragraph",
+      "text": "John’s coverage is renewed based on the ex parte determination.",
+      "page": 12,
+      "bbox": [
+        87.04,
+        316.256,
+        161.86,
+        380.096
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 199,
+      "type": "paragraph",
+      "text": "RedeterminationActionsforHousehold",
+      "page": 12,
+      "bbox": [
+        2.169,
+        128.049,
+        16.209,
+        359.404
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Bold",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 229,
+      "type": "paragraph",
+      "text": "State must provide Maria a minimum 10 days advance notice and fair hearing rights before her coverage is terminated.",
+      "page": 12,
+      "bbox": [
+        505.07,
+        302.165,
+        686.377,
+        353.045
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 202,
+      "type": "caption",
+      "text": "John",
+      "page": 12,
+      "bbox": [
+        39.398,
+        326.365,
+        66.619,
+        340.405
+      ],
+      "linked content id": 201,
+      "font": "Calibri-Bold",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 211,
+      "type": "paragraph",
+      "text": "John’s Medicaid coverage is maintained.",
+      "page": 12,
+      "bbox": [
+        259.536,
+        303.411,
+        393.826,
+        328.371
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 230,
+      "type": "paragraph",
+      "text": "The notice can be: (1) an individual eligibility determination notice for Maria if the state has already sent John a notice; or (2) a single eligibility determination notice for the household including both Maria and John’s coverage determinations.",
+      "page": 12,
+      "bbox": [
+        506.75,
+        206.405,
+        684.611,
+        296.165
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 216,
+      "type": "image",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        124.92,
+        208.32,
+        161.64,
+        244.32
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile11.png"
+    },
+    {
+      "id": 223,
+      "type": "paragraph",
+      "text": "Maria completes and returns the renewal form with income documentation that verifies that the household income is 200% FPL, which is above the state’s adult Medicaid eligibility level of 133% FPL.",
+      "page": 12,
+      "bbox": [
+        233.021,
+        160.651,
+        417.278,
+        237.451
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 200,
+      "type": "image",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        28.32,
+        166.2,
+        82.68,
+        213.24
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile12.png"
+    },
+    {
+      "id": 215,
+      "type": "caption",
+      "text": "State sends renewal form.*",
+      "page": 12,
+      "bbox": [
+        87.393,
+        172.402,
+        161.889,
+        197.362
+      ],
+      "linked content id": 216,
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 231,
+      "type": "paragraph",
+      "text": "The state transfers Maria’s account to the Marketplace.",
+      "page": 12,
+      "bbox": [
+        510.71,
+        157.445,
+        680.689,
+        182.405
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 212,
+      "type": "paragraph",
+      "text": "Maria",
+      "page": 12,
+      "bbox": [
+        34.155,
+        145.998,
+        68.817,
+        160.038
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Bold",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 225,
+      "type": "paragraph",
+      "text": "Maria is not eligible on another basis and is determined ineligible.",
+      "page": 12,
+      "bbox": [
+        235.301,
+        129.691,
+        415.071,
+        154.651
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 219,
+      "type": "paragraph",
+      "text": "Maria has at least 30 days to respond.",
+      "page": 12,
+      "bbox": [
+        92.162,
+        83.154,
+        161.804,
+        116.152
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 11.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 237,
+      "type": "heading",
+      "text": "Maria Returns the Form, Information May Impact John’s Eligibility",
+      "page": 13,
+      "bbox": [
+        16.511,
+        466.536,
+        701.086,
+        491.496
+      ],
+      "pdfua_tag": "H4",
+      "level": "Subtitle",
+      "heading level": 4,
+      "font": "Calibri-BoldItalic",
+      "font size": 24.96,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 250,
+      "type": "paragraph",
+      "text": "The information returned on Maria’s renewal form may impact John’s eligibility (i.e., household income above the state’s child Medicaid eligibility level). The state must act on the updated information as a change circumstance and redetermine John’s eligibility, in the same manner as if Maria had responded to John’s individual eligibility determination notice to indicate the information in the notice was inaccurate.",
+      "page": 13,
+      "bbox": [
+        182.348,
+        268.13,
+        345.724,
+        453.65
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 254,
+      "type": "paragraph",
+      "text": "The verified household income provided by Maria is 230% FPL, which is above the state’s child Medicaid eligibility level of 210% FPL. The state considers other bases of eligibility, but determines John is ineligible for Medicaid.",
+      "page": 13,
+      "bbox": [
+        379.442,
+        337.97,
+        538.861,
+        440.69
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 241,
+      "type": "image",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        18.6,
+        357.96,
+        70.32,
+        402.24
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile13.png"
+    },
+    {
+      "id": 245,
+      "type": "paragraph",
+      "text": "John’s coverage is renewed based on the ex parte determination.",
+      "page": 13,
+      "bbox": [
+        70.56,
+        320.09,
+        147.396,
+        383.93
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 275,
+      "type": "paragraph",
+      "text": "State must provide to both John and Maria the minimum 10 days advance notice and fair hearing rights before Medicaid coverage is terminated.",
+      "page": 13,
+      "bbox": [
+        581.265,
+        285.983,
+        694.77,
+        375.743
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 240,
+      "type": "paragraph",
+      "text": "RedeterminationActionsforHousehold",
+      "page": 13,
+      "bbox": [
+        2.608,
+        127.407,
+        16.648,
+        358.762
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Bold",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 242,
+      "type": "caption",
+      "text": "John",
+      "page": 13,
+      "bbox": [
+        26.686,
+        337.898,
+        53.907,
+        351.938
+      ],
+      "linked content id": 241,
+      "font": "Calibri-Bold",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 256,
+      "type": "paragraph",
+      "text": "The state must assess eligibility for coverage in CHIP and finds John eligible in the state’s separate CHIP.",
+      "page": 13,
+      "bbox": [
+        382.922,
+        281.09,
+        535.355,
+        331.97
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 276,
+      "type": "paragraph",
+      "text": "The state’s notice must also inform the household that John has been enrolled in the state’s separate CHIP.",
+      "page": 13,
+      "bbox": [
+        581.745,
+        185.183,
+        694.125,
+        261.983
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 264,
+      "type": "image",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        111.36,
+        174.48,
+        147.96,
+        210.48
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile14.png"
+    },
+    {
+      "id": 268,
+      "type": "paragraph",
+      "text": "Maria completes and returns the renewal form with income documentation that verifies the household income is 230% FPL, which is above the state’s adult Medicaid eligibility level of 133% FPL.",
+      "page": 13,
+      "bbox": [
+        182.375,
+        114.329,
+        343.509,
+        204.089
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 258,
+      "type": "image",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        17.04,
+        136.56,
+        71.52,
+        183.6
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile15.png"
+    },
+    {
+      "id": 262,
+      "type": "caption",
+      "text": "States sends renewal form.* Maria completes and returns the renewal form.",
+      "page": 13,
+      "bbox": [
+        72.458,
+        87.329,
+        146.954,
+        164.129
+      ],
+      "linked content id": 264,
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 277,
+      "type": "paragraph",
+      "text": "The state transfers Maria’s account to the Marketplace.",
+      "page": 13,
+      "bbox": [
+        583.425,
+        123.263,
+        692.601,
+        161.183
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 259,
+      "type": "caption",
+      "text": "Maria",
+      "page": 13,
+      "bbox": [
+        23.224,
+        114.899,
+        57.886,
+        128.939
+      ],
+      "linked content id": 258,
+      "font": "Calibri-Bold",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 270,
+      "type": "paragraph",
+      "text": "Maria is not eligible on another basis and is determined ineligible.",
+      "page": 13,
+      "bbox": [
+        179.495,
+        83.369,
+        344.758,
+        108.329
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 283,
+      "type": "heading",
+      "text": "Maria Does Not Return the Renewal Form, John Remains Eligible",
+      "page": 14,
+      "bbox": [
+        16.511,
+        465.906,
+        712.992,
+        491.946
+      ],
+      "pdfua_tag": "H3",
+      "level": "Subtitle",
+      "heading level": 3,
+      "font": "Calibri-BoldItalic",
+      "font size": 26.04,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 296,
+      "type": "paragraph",
+      "text": "John’s ex parte eligibility determination is not impacted because the state does not have information indicating the information used to renew his eligibility is inaccurate.",
+      "page": 14,
+      "bbox": [
+        230.146,
+        362.073,
+        387.322,
+        438.873
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 287,
+      "type": "image",
+      "text": "",
+      "page": 14,
+      "bbox": [
+        30.6,
+        357.84,
+        82.32,
+        402.24
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile16.png"
+    },
+    {
+      "id": 291,
+      "type": "paragraph",
+      "text": "John’s coverage is renewed based on the ex parte determination.",
+      "page": 14,
+      "bbox": [
+        87.04,
+        331.113,
+        161.86,
+        394.953
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 314,
+      "type": "paragraph",
+      "text": "State must provide Maria a minimum 10 days advance notice and fair hearing rights before her coverage is terminated.",
+      "page": 14,
+      "bbox": [
+        505.07,
+        320.817,
+        686.377,
+        371.697
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 297,
+      "type": "paragraph",
+      "text": "John’s Medicaid coverage is maintained even though Maria did not respond to the form to renew her coverage.",
+      "page": 14,
+      "bbox": [
+        217.066,
+        305.193,
+        400.412,
+        356.073
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 288,
+      "type": "caption",
+      "text": "John",
+      "page": 14,
+      "bbox": [
+        39.398,
+        341.221,
+        66.619,
+        355.261
+      ],
+      "linked content id": 287,
+      "font": "Calibri-Bold",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 286,
+      "type": "paragraph",
+      "text": "RedeterminationActions",
+      "page": 14,
+      "bbox": [
+        2.344,
+        175.482,
+        16.384,
+        321.017
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Bold",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 315,
+      "type": "paragraph",
+      "text": "The notice can be: (1) an individual eligibility determination notice for Maria if the state has already sent John a notice; or (2) a single eligibility determination notice for the household including both Maria and John’s coverage determinations.",
+      "page": 14,
+      "bbox": [
+        506.75,
+        207.057,
+        684.611,
+        296.817
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 304,
+      "type": "image",
+      "text": "",
+      "page": 14,
+      "bbox": [
+        124.92,
+        223.2,
+        161.64,
+        259.2
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile17.png"
+    },
+    {
+      "id": 298,
+      "type": "image",
+      "text": "",
+      "page": 14,
+      "bbox": [
+        28.32,
+        181.08,
+        82.68,
+        228.12
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile18.png"
+    },
+    {
+      "id": 302,
+      "type": "caption",
+      "text": "State sends renewal form.*",
+      "page": 14,
+      "bbox": [
+        87.393,
+        178.401,
+        161.889,
+        203.361
+      ],
+      "linked content id": 304,
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 310,
+      "type": "paragraph",
+      "text": "No form is returned.",
+      "page": 14,
+      "bbox": [
+        260.386,
+        179.716,
+        359.89,
+        191.716
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 316,
+      "type": "paragraph",
+      "text": "Maria may return her renewal form within 90 days of termination and have her eligibility reconsidered without needing to complete a new application.",
+      "page": 14,
+      "bbox": [
+        508.79,
+        119.217,
+        682.729,
+        183.057
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 299,
+      "type": "caption",
+      "text": "Maria",
+      "page": 14,
+      "bbox": [
+        34.155,
+        160.855,
+        68.817,
+        174.895
+      ],
+      "linked content id": 298,
+      "font": "Calibri-Bold",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 306,
+      "type": "paragraph",
+      "text": "Maria has at least 30 days to respond.",
+      "page": 14,
+      "bbox": [
+        89.772,
+        80.94,
+        159.414,
+        113.938
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 11.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 321,
+      "type": "heading",
+      "text": "Scenario 2: Family of 3 with Parents and Child",
+      "page": 15,
+      "bbox": [
+        16.511,
+        481.626,
+        547.586,
+        509.586
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "Calibri-Bold",
+      "font size": 27.96,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 323,
+      "type": "heading",
+      "text": "Household and State Profile",
+      "page": 15,
+      "bbox": [
+        81.311,
+        399.222,
+        359.903,
+        423.222
+      ],
+      "pdfua_tag": "H5",
+      "level": "Subtitle",
+      "heading level": 5,
+      "font": "Calibri-Bold",
+      "font size": 24.0,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 326,
+      "type": "list",
+      "text": "",
+      "page": 15,
+      "bbox": [
+        268.654,
+        71.502,
+        694.095,
+        351.382
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "unordered",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 15,
+          "bounding box": [
+            268.654,
+            287.502,
+            694.095,
+            351.382
+          ],
+          "font": "Wingdings-Regular",
+          "font size": 18.0,
+          "text color": "[0.031, 0.29, 0.612]",
+          "content": " Martin (parent, age 44) is the head of household and is married to Tina (parent, age 41). Martin and Tina live with their child, Susie (age 9).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 15,
+          "bounding box": [
+            268.654,
+            201.102,
+            672.762,
+            264.982
+          ],
+          "font": "Wingdings-Regular",
+          "font size": 18.0,
+          "text color": "[0.031, 0.29, 0.612]",
+          "content": " Martin, Tina, and Susie each have a MAGI Medicaid household of 3 and belong to each other’s Medicaid household.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 15,
+          "bounding box": [
+            268.654,
+            136.302,
+            668.663,
+            178.582
+          ],
+          "font": "Wingdings-Regular",
+          "font size": 18.0,
+          "text color": "[0.031, 0.29, 0.612]",
+          "content": " Their state’s MAGI Medicaid eligibility threshold for adults is 133% of the FPL",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 15,
+          "bounding box": [
+            268.654,
+            71.502,
+            685.835,
+            113.782
+          ],
+          "font": "Wingdings-Regular",
+          "font size": 18.0,
+          "text color": "[0.031, 0.29, 0.612]",
+          "content": " Their state’s MAGI Medicaid eligibility threshold for children is 250% of the FPL; there is no separate CHIP.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 334,
+      "type": "image",
+      "text": "",
+      "page": 15,
+      "bbox": [
+        185.76,
+        300.12,
+        219.12,
+        342.6
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile19.png"
+    },
+    {
+      "id": 328,
+      "type": "image",
+      "text": "",
+      "page": 15,
+      "bbox": [
+        57.84,
+        305.52,
+        94.08,
+        341.76
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile20.png"
+    },
+    {
+      "id": 329,
+      "type": "caption",
+      "text": "Martin Parent, Age 44",
+      "page": 15,
+      "bbox": [
+        38.905,
+        276.456,
+        110.868,
+        302.856
+      ],
+      "linked content id": 330,
+      "font": "Calibri-Italic",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 335,
+      "type": "caption",
+      "text": "Tina Parent, Age 41",
+      "page": 15,
+      "bbox": [
+        165.922,
+        276.456,
+        237.884,
+        302.856
+      ],
+      "linked content id": 336,
+      "font": "Calibri-Italic",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 330,
+      "type": "image",
+      "text": "",
+      "page": 15,
+      "bbox": [
+        69.36,
+        246.12,
+        80.52,
+        257.16
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile21.png"
+    },
+    {
+      "id": 336,
+      "type": "image",
+      "text": "",
+      "page": 15,
+      "bbox": [
+        196.44,
+        246.12,
+        207.6,
+        257.16
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile22.png"
+    },
+    {
+      "id": 339,
+      "type": "image",
+      "text": "",
+      "page": 15,
+      "bbox": [
+        120.96,
+        165.24,
+        156.96,
+        198.6
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile23.png"
+    },
+    {
+      "id": 340,
+      "type": "caption",
+      "text": "Susie Child, Age 9",
+      "page": 15,
+      "bbox": [
+        108.619,
+        135.32,
+        166.063,
+        161.72
+      ],
+      "linked content id": 339,
+      "font": "Calibri-Italic",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 341,
+      "type": "paragraph",
+      "text": "7",
+      "page": 15,
+      "bbox": [
+        704.275,
+        7.292,
+        710.359,
+        19.292
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.533]"
+    },
+    {
+      "id": 343,
+      "type": "heading",
+      "text": "Scenario 2: Ex Parte Review Tina and Susie Eligible, Information Needed for Martin",
+      "page": 16,
+      "bbox": [
+        16.511,
+        464.818,
+        648.821,
+        526.386
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "Calibri-BoldItalic",
+      "font size": 27.96,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 404,
+      "type": "heading",
+      "text": "State initiates renewal for the household by beginning the ex parte process. The available data and reliable information shows household income is 90% of the FPL. State uses household information to determine eligibility for each individual in the household. State identifies an inconsistency with another factor of eligibility for Martin.",
+      "page": 16,
+      "bbox": [
+        54.639,
+        375.34,
+        665.141,
+        448.9
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 8,
+      "font": "Calibri",
+      "font size": 15.96,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 353,
+      "type": "paragraph",
+      "text": "Available data indicate that Tina continues to be eligible for Medicaid because 90% FPL is below the state’s Medicaid eligibility level of 133% FPL for adults. Tina continues to meet all other factors of eligibility.",
+      "page": 16,
+      "bbox": [
+        86.696,
+        263.351,
+        242.323,
+        353.111
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 349,
+      "type": "image",
+      "text": "",
+      "page": 16,
+      "bbox": [
+        39.24,
+        300.48,
+        74.76,
+        344.52
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile24.png"
+    },
+    {
+      "id": 358,
+      "type": "paragraph",
+      "text": "Tina’s coverage must be renewed based on the ex parte determination. No action is needed to continue Tina’s coverage.",
+      "page": 16,
+      "bbox": [
+        275.989,
+        276.311,
+        398.771,
+        340.151
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 362,
+      "type": "paragraph",
+      "text": "The state can: (1) send individual eligibility determination notices to Tina and to Susie; (2) send a combined eligibility determination notice to Tina and Susie; or (3) wait until the state has enough information to determine Martin’s eligibility and send a single eligibility determination notice for the household, including Martin, Tina, and Susie’s coverage determinations.",
+      "page": 16,
+      "bbox": [
+        436.261,
+        188.788,
+        628.749,
+        317.428
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 348,
+      "type": "paragraph",
+      "text": "RedeterminationActionsforHousehold",
+      "page": 16,
+      "bbox": [
+        3.685,
+        71.802,
+        17.725,
+        303.157
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Bold",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 350,
+      "type": "caption",
+      "text": "Tina",
+      "page": 16,
+      "bbox": [
+        42.491,
+        284.372,
+        67.427,
+        298.412
+      ],
+      "linked content id": 349,
+      "font": "Calibri-Bold",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 371,
+      "type": "paragraph",
+      "text": "Available data indicate that Susie continues to be eligible for Medicaid because 90% FPL is below the state’s Medicaid eligibility level of 250% FPL for children. Susie also meets all other factors of eligibility.",
+      "page": 16,
+      "bbox": [
+        85.68,
+        153.071,
+        243.586,
+        242.831
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 377,
+      "type": "paragraph",
+      "text": "Susie’s coverage must be renewed based on the ex parte determination No action is needed to continue Susie’s coverage.",
+      "page": 16,
+      "bbox": [
+        273.664,
+        166.077,
+        401.005,
+        229.917
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 367,
+      "type": "image",
+      "text": "",
+      "page": 16,
+      "bbox": [
+        36.6,
+        193.56,
+        72.48,
+        226.92
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile25.png"
+    },
+    {
+      "id": 368,
+      "type": "caption",
+      "text": "Susie",
+      "page": 16,
+      "bbox": [
+        38.292,
+        174.703,
+        68.637,
+        188.743
+      ],
+      "linked content id": 367,
+      "font": "Calibri-Bold",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 382,
+      "type": "image",
+      "text": "",
+      "page": 16,
+      "bbox": [
+        39.0,
+        88.32,
+        75.24,
+        124.56
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile26.png"
+    },
+    {
+      "id": 395,
+      "type": "paragraph",
+      "text": "The state must send a prepopulated renewal form that requests additional information needed to redetermine Martin’s eligibility.",
+      "page": 16,
+      "bbox": [
+        439.979,
+        73.598,
+        624.526,
+        124.479
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 386,
+      "type": "paragraph",
+      "text": "While available data indicate that Martin continues to be income eligible, available data is unable to verify other factors of eligibility to determine Martin’s continued eligibility.",
+      "page": 16,
+      "bbox": [
+        86.919,
+        38.101,
+        243.529,
+        114.901
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 390,
+      "type": "paragraph",
+      "text": "Martin’s coverage cannot be redetermined ex parte.",
+      "page": 16,
+      "bbox": [
+        273.196,
+        85.981,
+        400.54,
+        110.941
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 383,
+      "type": "caption",
+      "text": "Martin",
+      "page": 16,
+      "bbox": [
+        34.447,
+        69.628,
+        74.632,
+        83.668
+      ],
+      "linked content id": 382,
+      "font": "Calibri-Bold",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 391,
+      "type": "paragraph",
+      "text": "Action is needed to continue Martin’s coverage.",
+      "page": 16,
+      "bbox": [
+        289.636,
+        42.061,
+        383.92,
+        79.981
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 396,
+      "type": "paragraph",
+      "text": "The renewal form should only ask for the minimum information required to determine Martin’s eligibility.",
+      "page": 16,
+      "bbox": [
+        432.419,
+        29.678,
+        632.073,
+        67.598
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 401,
+      "type": "paragraph",
+      "text": "See Next Slide",
+      "page": 16,
+      "bbox": [
+        667.457,
+        40.044,
+        706.31,
+        64.288
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Italic",
+      "font size": 11.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 407,
+      "type": "heading",
+      "text": "Martin Returns the Form, Household Eligibility Not Impacted",
+      "page": 17,
+      "bbox": [
+        12.142,
+        465.62,
+        714.741,
+        493.58
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "Calibri-BoldItalic",
+      "font size": 27.96,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 421,
+      "type": "paragraph",
+      "text": "Tina and Susie’s eligibility determinations are not impacted by the information returned on Martin’s renewal form because the information does not include updates to household information that indicates they may be ineligible. Tina and Susie’s Medicaid coverage is maintained.",
+      "page": 17,
+      "bbox": [
+        236.136,
+        296.931,
+        417.224,
+        417.651
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 411,
+      "type": "image",
+      "text": "",
+      "page": 17,
+      "bbox": [
+        37.32,
+        372.36,
+        72.84,
+        416.28
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile27.png"
+    },
+    {
+      "id": 417,
+      "type": "paragraph",
+      "text": "Tina and Susie’s coverage is renewed based on the ex parte determination.",
+      "page": 17,
+      "bbox": [
+        87.04,
+        300.776,
+        161.86,
+        377.576
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 412,
+      "type": "caption",
+      "text": "Tina",
+      "page": 17,
+      "bbox": [
+        42.343,
+        354.754,
+        67.279,
+        368.794
+      ],
+      "linked content id": 411,
+      "font": "Calibri-Bold",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 410,
+      "type": "paragraph",
+      "text": "RedeterminationActionsforHousehold",
+      "page": 17,
+      "bbox": [
+        2.169,
+        128.049,
+        16.209,
+        359.404
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Bold",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 413,
+      "type": "image",
+      "text": "",
+      "page": 17,
+      "bbox": [
+        36.84,
+        312.96,
+        72.72,
+        346.32
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile28.png"
+    },
+    {
+      "id": 414,
+      "type": "caption",
+      "text": "Susie",
+      "page": 17,
+      "bbox": [
+        39.464,
+        294.296,
+        69.808,
+        308.336
+      ],
+      "linked content id": 413,
+      "font": "Calibri-Bold",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 441,
+      "type": "paragraph",
+      "text": "State must provide Martin a minimum 10 days advance notice and fair hearing rights before his coverage is terminated.",
+      "page": 17,
+      "bbox": [
+        514.308,
+        245.161,
+        677.121,
+        296.041
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 435,
+      "type": "paragraph",
+      "text": "Martin completes and returns the renewal form with updated information regarding the factors of eligibility for which: (1) an inconsistency was identified; or (2) additional documentation or information is needed.",
+      "page": 17,
+      "bbox": [
+        239.736,
+        160.17,
+        413.553,
+        249.93
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 429,
+      "type": "image",
+      "text": "",
+      "page": 17,
+      "bbox": [
+        124.92,
+        208.32,
+        161.64,
+        244.32
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile29.png"
+    },
+    {
+      "id": 442,
+      "type": "paragraph",
+      "text": "The notice can be: (1) an individual eligibility determination notice for Martin if the state has already sent Tina and Susie a notice; or (2) a single eligibility determination notice for the household including Martin, Tina, and Susie’s coverage determinations.",
+      "page": 17,
+      "bbox": [
+        505.428,
+        136.441,
+        686.001,
+        239.161
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 423,
+      "type": "image",
+      "text": "",
+      "page": 17,
+      "bbox": [
+        33.72,
+        183.48,
+        69.96,
+        219.84
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile30.png"
+    },
+    {
+      "id": 427,
+      "type": "caption",
+      "text": "State sends renewal form.*",
+      "page": 17,
+      "bbox": [
+        87.393,
+        168.703,
+        161.889,
+        193.663
+      ],
+      "linked content id": 429,
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 424,
+      "type": "caption",
+      "text": "Martin",
+      "page": 17,
+      "bbox": [
+        30.062,
+        164.478,
+        70.247,
+        178.518
+      ],
+      "linked content id": 423,
+      "font": "Calibri-Bold",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 436,
+      "type": "paragraph",
+      "text": "He does not provide updated information that impacts eligibility for the household (e.g., no change in income).",
+      "page": 17,
+      "bbox": [
+        237.216,
+        103.29,
+        416.075,
+        154.17
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 437,
+      "type": "paragraph",
+      "text": "Martin is determined ineligible for Medicaid because, although he is income eligible, he does not meet all factors of eligibility.",
+      "page": 17,
+      "bbox": [
+        236.856,
+        46.41,
+        416.361,
+        97.29
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 431,
+      "type": "paragraph",
+      "text": "Martin has at least 30 days to respond.",
+      "page": 17,
+      "bbox": [
+        89.943,
+        48.127,
+        159.585,
+        81.126
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 11.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 447,
+      "type": "heading",
+      "text": "Scenario 2b: Renewal Form Sent",
+      "page": 18,
+      "bbox": [
+        16.511,
+        495.426,
+        392.014,
+        523.386
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "Calibri-Bold",
+      "font size": 27.96,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 448,
+      "type": "heading",
+      "text": "Martin Returns the Form, Information May Impact Household Eligibility",
+      "page": 18,
+      "bbox": [
+        16.511,
+        467.736,
+        698.076,
+        490.776
+      ],
+      "pdfua_tag": "H6",
+      "level": "Subtitle",
+      "heading level": 6,
+      "font": "Calibri-BoldItalic",
+      "font size": 23.04,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 468,
+      "type": "paragraph",
+      "text": "The verified household income is 140% FPL, which is above the state’s adult Medicaid eligibility level of 133% FPL. The state considers other bases of eligibility, but determines Tina is ineligible for Medicaid.",
+      "page": 18,
+      "bbox": [
+        330.905,
+        355.025,
+        521.285,
+        431.825
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 463,
+      "type": "paragraph",
+      "text": "The information returned on Martin’s renewal form includes updated household information that may impact eligibility for other household members.",
+      "page": 18,
+      "bbox": [
+        163.724,
+        339.51,
+        298.063,
+        416.31
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 452,
+      "type": "image",
+      "text": "",
+      "page": 18,
+      "bbox": [
+        25.68,
+        372.24,
+        61.2,
+        416.16
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile31.png"
+    },
+    {
+      "id": 497,
+      "type": "paragraph",
+      "text": "State must provide to both Tina and Martin the minimum 10 days advance notice and fair hearing rights before Medicaid coverage is terminated.",
+      "page": 18,
+      "bbox": [
+        569.981,
+        312.264,
+        683.488,
+        402.024
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 453,
+      "type": "caption",
+      "text": "Tina",
+      "page": 18,
+      "bbox": [
+        30.632,
+        354.636,
+        55.568,
+        368.676
+      ],
+      "linked content id": 452,
+      "font": "Calibri-Bold",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 460,
+      "type": "paragraph",
+      "text": "Tina and Susie’s coverage is renewed based on the ex parte determination.",
+      "page": 18,
+      "bbox": [
+        69.693,
+        307.447,
+        140.605,
+        366.003
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 11.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 454,
+      "type": "image",
+      "text": "",
+      "page": 18,
+      "bbox": [
+        25.2,
+        317.52,
+        61.08,
+        350.88
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile32.png"
+    },
+    {
+      "id": 464,
+      "type": "paragraph",
+      "text": "The state must act on the updated information as a change in circumstance and redetermine eligibility for Tina and Susie, as appropriate.",
+      "page": 18,
+      "bbox": [
+        163.484,
+        256.71,
+        298.423,
+        333.51
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 473,
+      "type": "paragraph",
+      "text": "The verified household income is 140% FPL, which is below the state’s child Medicaid eligibility level of 250% FPL. Susie’s eligibility determination is not impacted by the information returned on the renewal form.",
+      "page": 18,
+      "bbox": [
+        325.972,
+        251.886,
+        526.071,
+        328.686
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 451,
+      "type": "paragraph",
+      "text": "RedeterminationActions",
+      "page": 18,
+      "bbox": [
+        3.136,
+        169.533,
+        17.176,
+        315.067
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Bold",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 455,
+      "type": "caption",
+      "text": "Susie",
+      "page": 18,
+      "bbox": [
+        27.753,
+        294.177,
+        58.097,
+        308.217
+      ],
+      "linked content id": 454,
+      "font": "Calibri-Bold",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 498,
+      "type": "paragraph",
+      "text": "The notice can be: (1) an eligibility determination notice sent only to Tina and Martin if the state already sent a notice to Susie; or (2) a single eligibility determination for the household including Martin, Tina and Susie’s coverage determinations.",
+      "page": 18,
+      "bbox": [
+        568.421,
+        151.704,
+        685.12,
+        306.264
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 475,
+      "type": "paragraph",
+      "text": "Susie’s Medicaid coverage is maintained.",
+      "page": 18,
+      "bbox": [
+        327.052,
+        233.886,
+        525.072,
+        245.886
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 482,
+      "type": "image",
+      "text": "",
+      "page": 18,
+      "bbox": [
+        93.36,
+        167.04,
+        122.64,
+        195.84
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile33.png"
+    },
+    {
+      "id": 489,
+      "type": "paragraph",
+      "text": "Martin completes and returns the renewal form. While he provides updated information to verify other factors of eligibility, he also provides documentation that verifies the household income is 140% FPL.",
+      "page": 18,
+      "bbox": [
+        159.239,
+        130.461,
+        395.662,
+        194.301
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 476,
+      "type": "image",
+      "text": "",
+      "page": 18,
+      "bbox": [
+        24.6,
+        150.72,
+        60.84,
+        187.08
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile34.png"
+    },
+    {
+      "id": 477,
+      "type": "paragraph",
+      "text": "Martin sendsState",
+      "page": 18,
+      "bbox": [
+        20.324,
+        131.901,
+        109.769,
+        156.861
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 499,
+      "type": "paragraph",
+      "text": "The state transfers Tina and Martin’s accounts to the Marketplace.",
+      "page": 18,
+      "bbox": [
+        569.981,
+        107.784,
+        683.609,
+        145.704
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 480,
+      "type": "paragraph",
+      "text": "renewal form.*",
+      "page": 18,
+      "bbox": [
+        76.037,
+        105.981,
+        115.385,
+        130.941
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 490,
+      "type": "paragraph",
+      "text": "140% FPL is above the state’s adult Medicaid eligibility level of 133% FPL. Martin is not eligible on another basis and is determined ineligible.",
+      "page": 18,
+      "bbox": [
+        157.679,
+        86.541,
+        395.131,
+        124.461
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 484,
+      "type": "paragraph",
+      "text": "Martin has at least 30 days to respond.",
+      "page": 18,
+      "bbox": [
+        71.32,
+        39.504,
+        120.177,
+        70.464
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 505,
+      "type": "heading",
+      "text": "Martin Does Not Return the Renewal Form",
+      "page": 19,
+      "bbox": [
+        16.511,
+        468.846,
+        388.979,
+        489.846
+      ],
+      "pdfua_tag": "H",
+      "level": "Subtitle",
+      "heading level": 7,
+      "font": "Calibri-BoldItalic",
+      "font size": 21.0,
+      "text color": "[1.0]"
+    },
+    {
+      "id": 509,
+      "type": "image",
+      "text": "",
+      "page": 19,
+      "bbox": [
+        25.68,
+        399.96,
+        61.2,
+        444.0
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile35.png"
+    },
+    {
+      "id": 520,
+      "type": "paragraph",
+      "text": "Tina and Susie’s ex parte eligibility determination is not impacted because the state does not have information indicating the information used to renew his eligibility is inaccurate.",
+      "page": 19,
+      "bbox": [
+        227.266,
+        355.593,
+        393.021,
+        432.393
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 510,
+      "type": "caption",
+      "text": "Tina",
+      "page": 19,
+      "bbox": [
+        30.632,
+        382.422,
+        55.568,
+        396.462
+      ],
+      "linked content id": 509,
+      "font": "Calibri-Bold",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 515,
+      "type": "paragraph",
+      "text": "Tina and Susie’s coverage is renewed based on the ex parte determination.",
+      "page": 19,
+      "bbox": [
+        87.04,
+        315.633,
+        161.86,
+        392.433
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 539,
+      "type": "paragraph",
+      "text": "State must provide Martin a minimum 10 days advance notice and fair hearing rights before his coverage is terminated.",
+      "page": 19,
+      "bbox": [
+        514.308,
+        336.297,
+        677.121,
+        387.177
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 511,
+      "type": "image",
+      "text": "",
+      "page": 19,
+      "bbox": [
+        25.2,
+        345.24,
+        61.08,
+        378.6
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile36.png"
+    },
+    {
+      "id": 521,
+      "type": "paragraph",
+      "text": "Their coverage is maintained even though Martin did not respond to the form to renew his coverage.",
+      "page": 19,
+      "bbox": [
+        217.306,
+        311.673,
+        400.041,
+        349.593
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 512,
+      "type": "caption",
+      "text": "Susie",
+      "page": 19,
+      "bbox": [
+        27.753,
+        321.964,
+        58.097,
+        336.004
+      ],
+      "linked content id": 511,
+      "font": "Calibri-Bold",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 508,
+      "type": "paragraph",
+      "text": "RedeterminationActions",
+      "page": 19,
+      "bbox": [
+        2.344,
+        175.482,
+        16.384,
+        321.017
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Bold",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 540,
+      "type": "paragraph",
+      "text": "The notice can be: (1) an individual eligibility determination notice for Martin if the state has already sent notices to Tina and Susie; or (2) a single eligibility determination notice for the household including Martin, Tina, and Susie’s coverage determinations.",
+      "page": 19,
+      "bbox": [
+        505.428,
+        209.577,
+        686.001,
+        312.297
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 528,
+      "type": "image",
+      "text": "",
+      "page": 19,
+      "bbox": [
+        124.92,
+        223.2,
+        161.64,
+        259.2
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile37.png"
+    },
+    {
+      "id": 522,
+      "type": "image",
+      "text": "",
+      "page": 19,
+      "bbox": [
+        32.76,
+        191.16,
+        69.12,
+        227.52
+      ],
+      "pdfua_tag": "Figure",
+      "source": "state-ltr-ensuring-renewal-compliance_images/imageFile38.png"
+    },
+    {
+      "id": 526,
+      "type": "caption",
+      "text": "State sends renewal form.*",
+      "page": 19,
+      "bbox": [
+        87.393,
+        178.401,
+        161.889,
+        203.361
+      ],
+      "linked content id": 528,
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 535,
+      "type": "paragraph",
+      "text": "No form is returned.",
+      "page": 19,
+      "bbox": [
+        260.386,
+        185.232,
+        359.89,
+        197.232
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 523,
+      "type": "caption",
+      "text": "Martin",
+      "page": 19,
+      "bbox": [
+        29.148,
+        172.153,
+        69.334,
+        186.193
+      ],
+      "linked content id": 522,
+      "font": "Calibri-Bold",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 541,
+      "type": "paragraph",
+      "text": "Martin may return his renewal form within 90 days of termination and have his eligibility reconsidered without needing to complete a new application.",
+      "page": 19,
+      "bbox": [
+        508.428,
+        121.737,
+        682.893,
+        185.577
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 531,
+      "type": "paragraph",
+      "text": "Martin has at least 30 days to respond.",
+      "page": 19,
+      "bbox": [
+        89.765,
+        77.328,
+        159.407,
+        110.326
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 11.04,
+      "text color": "[0.0]"
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "id": "55231",
+  "elements": [
+    {
+      "id": 5,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        345.6,
+        656.75,
+        547.2,
+        737.4
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD11003_images/imageFile1.png"
+    },
+    {
+      "id": 6,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.024,
+        674.0,
+        283.965,
+        719.67
+      ],
+      "pdfua_tag": "P",
+      "font": "Book Antiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 7,
+      "type": "paragraph",
+      "text": "Center for Medicaid, CHIP, and Survey & Certification",
+      "page": 1,
+      "bbox": [
+        72.024,
+        648.344,
+        335.063,
+        661.654
+      ],
+      "pdfua_tag": "P",
+      "font": "Book Antiqua,Bold",
+      "font size": 11.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 8,
+      "type": "paragraph",
+      "text": "SMD #:11-003 ACA#: 16",
+      "page": 1,
+      "bbox": [
+        432.072,
+        607.584,
+        504.456,
+        634.673
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 9,
+      "type": "paragraph",
+      "text": "April 22, 2011",
+      "page": 1,
+      "bbox": [
+        72.024,
+        579.984,
+        142.332,
+        593.273
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 10,
+      "type": "heading",
+      "text": "Re: National Correct Coding Initiative: Appeals",
+      "page": 1,
+      "bbox": [
+        288.05,
+        552.148,
+        537.278,
+        562.864
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 11,
+      "type": "paragraph",
+      "text": "Dear State Medicaid Director: This letter clarifies earlier guidance the Centers for Medicare & Medicaid Services (CMS) provided in a September 1, 2010, State Medicaid Director letter regarding section 6507 of the Patient Protection and Affordable Care Act of 2010 (P.L. 111-148), as amended by the Health Care and Education Reconciliation Act of 2010 (P.L. 111-152) (together referred to as the Affordable Care Act). Section 6507 of the Affordable Care Act amends section 1903(r) of the Social Security Act, and no later than September 1, 2010, requires CMS to:",
+      "page": 1,
+      "bbox": [
+        72.024,
+        428.154,
+        525.108,
+        538.043
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 12,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        108.02,
+        276.334,
+        534.032,
+        413.843
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            108.02,
+            359.134,
+            513.92,
+            413.843
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(1) Notify States of the Medicare National Correct Coding Initiative (NCCI) methodologies that are “compatible” with claims filed with Medicaid to promote correct coding and control improper coding leading to inappropriate payment of claims under Medicaid;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            108.02,
+            303.934,
+            534.032,
+            358.623
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(2) Notify States of the NCCI methodologies (or any successor initiative to promote correct coding and to control improper coding leading to inappropriate payment) that should be incorporated for claims filed with Medicaid for which no national correct coding methodology has been established for Medicare; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            108.02,
+            276.334,
+            524.156,
+            303.423
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(3) Inform States as to how they must incorporate these methodologies for claims filed under Medicaid.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "The September 1, 2010, State Medicaid Director letter identifies the four components of each of the five NCCI methodologies. The fourth component involves the provider/supplier appeals of denied payments for services based on the edits. A number of States posted inquiries about the compatibility of the appeals component within each of the five NCCI methodologies. While we determined initially that this component was compatible with Medicaid, a number of States communicated to CMS that they have no formal process in place for provider appeals of denied claims in their Medicaid programs because CMS had not previously established Medicaid appeals requirements related to denials of payment to providers. These States indicated that establishing and operating a formal process specifically for NCCI denials that would parallel Medicare’s process would be a financial and operational hardship for them, particularly at this time.",
+      "page": 1,
+      "bbox": [
+        72.024,
+        110.704,
+        533.664,
+        262.023
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "After consideration of these comments, we have concluded that the appeals component of the five NCCI methodologies is not compatible with Medicaid at this time, and therefore States are not obligated to implement this component.",
+      "page": 2,
+      "bbox": [
+        72.024,
+        678.984,
+        529.572,
+        719.893
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "Nonetheless, we do encourage States to review their appeals procedures, and to ensure that providers have an adequate opportunity to alert States to potential errors associated with claims denials, including those generated by NCCI edits, and that providers have an avenue to resubmit claims or provide additional documentation to support their claims. The Medicare appeals process for NCCI may be instructive in this regard, and so we will continue to make information on that process available to States as they implement this requirement.",
+      "page": 2,
+      "bbox": [
+        72.024,
+        582.384,
+        535.392,
+        664.673
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "Furthermore, as stated in the September 1, 2010, State Medicaid Director letter, States may deactivate some or all NCCI edits due to a conflict with State laws, regulations, administrative rules, payment policies, and/or the State’s level of operational readiness.1 In order for States to seek deactivation of an edit, States must have a mechanism within the existing, or otherwise implemented, process to distinguish NCCI edits from other claim denial edits even if States do not use the Medicare appeals process for NCCI as a model.",
+      "page": 2,
+      "bbox": [
+        72.024,
+        485.754,
+        532.234,
+        568.073
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "We intend to continue conversations with States and providers about claims submissions, adjudications, and appeals to determine how best to simplify and streamline business practices and promote claims accuracy.",
+      "page": 2,
+      "bbox": [
+        72.024,
+        430.554,
+        525.332,
+        471.443
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "Please contact Rick Friedman, Director, Division of State Systems, of my staff, at 410-786-4451, or by email at Richard.friedman@cms.hhs.gov if you have any questions. We look forward to continuing our work together as we implement this important provision of the Affordable Care Act.",
+      "page": 2,
+      "bbox": [
+        72.024,
+        361.534,
+        538.656,
+        416.243
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "Sincerely, /s/ Cindy Mann Director",
+      "page": 2,
+      "bbox": [
+        288.048,
+        264.934,
+        348.264,
+        347.223
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 23,
+      "type": "paragraph",
+      "text": "cc: CMS Regional Administrators",
+      "page": 2,
+      "bbox": [
+        72.024,
+        195.904,
+        218.616,
+        236.823
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "1 As of April 1, 2011, lack of operational readiness will no longer be a permissible basis for deactivation of the edits. Instead, the only basis for deactivation will be a conflict with State laws, regulations, administrative rules and/or payment policies.",
+      "page": 2,
+      "bbox": [
+        72.024,
+        72.308,
+        516.602,
+        115.185
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "CMS Regional Administrators CMS Associate Regional Administrators Division of Medicaid and Children’s Health Matt Salo Executive Director National Association of Medicaid Directors Alan R. Weil, J.D., M.P.P. Executive Director National Academy for State Health Policy Director of Health Legislation National Governors Association Rick Fenton Acting Director Health Services Division American Public Human Services Association Christine Evans, M.P.H. Director, Government Relations Association of State and Territorial Health Officials Debra Miller Director for Health Policy Council of State Governments Joy Wilson Director, Health Committee National Conference of State Legislatures Christine Evans, M.P.H. Director, Government Relations Association of State and Territorial Health Officials Alan R. Weil, J.D., M.P.P. Executive Director National Academy for State Health Policy",
+      "page": 3,
+      "bbox": [
+        72.024,
+        154.504,
+        321.264,
+        706.073
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    }
+  ]
+}

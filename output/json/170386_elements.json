@@ -1,0 +1,1472 @@
+{
+  "id": "170386",
+  "elements": [
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        71.991,
+        704.023,
+        283.955,
+        748.47
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 17,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        405.5,
+        703.5,
+        538.5,
+        748.5
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib10102024_images/imageFile1.png"
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "CMCS Informational Bulletin DATE: October 10, 2024 FROM: Daniel Tsai, Deputy Administrator and Director",
+      "page": 1,
+      "bbox": [
+        72.0,
+        606.404,
+        374.436,
+        674.893
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "Center for Medicaid & CHIP Services",
+      "page": 1,
+      "bbox": [
+        144.0,
+        592.604,
+        327.467,
+        605.893
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "SUBJECT: Notice of Technology and Process Upgrades for Account Transfer Functionality for States Served by Marketplaces on the Federal Platform",
+      "page": 1,
+      "bbox": [
+        72.0,
+        551.204,
+        517.595,
+        578.293
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "Purpose",
+      "page": 1,
+      "bbox": [
+        72.0,
+        505.604,
+        114.048,
+        518.893
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "The purpose of this CMCS Informational Bulletin (CIB) is to announce that the Centers for Medicare & Medicaid Services (CMS) intends to replace the technology and processes supporting the coordination of eligibility and enrollment among insurance affordability programs1, as required under section 1943 of the Social Security Act and added by section 2201 and section 1413 of the Affordable Care Act (ACA). This CIB provides information to the Medicaid and Children’s Health Insurance Program (CHIP) agencies in states that utilize Marketplaces on the federal platform (hereafter referred to as the “Marketplace”)2 for eligibility and enrollment. This CIB reminds states of their ongoing responsibility to ensure state systems and technology are upgraded as needed to support seamless coordination and integration between the Medicaid and CHIP agency and the Marketplace3. It also highlights opportunities for state engagement in the design and development process of these system changes and outlines expectations for states to align with future CMS technical and process specifications.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        321.164,
+        539.76,
+        486.253
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 23,
+      "type": "heading",
+      "text": "Introduction",
+      "page": 1,
+      "bbox": [
+        72.0,
+        289.364,
+        137.232,
+        302.653
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "The expiration of the Medicaid continuous enrollment condition and the subsequent return to regular Medicaid and CHIP eligibility renewal operations4 (hereafter generally referred to as",
+      "page": 1,
+      "bbox": [
+        72.0,
+        242.804,
+        518.52,
+        269.893
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 26,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        71.994,
+        85.404,
+        538.011,
+        219.907
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 4,
+      "next list id": 35,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            209.613,
+            268.655,
+            219.907
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0]",
+          "content": "1 As defined in 45 CFR § 155.300(a); 42 CFR § 435.4.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            71.994,
+            188.97,
+            535.896,
+            209.587
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0]",
+          "content": "2 Marketplaces on the Federal platform include State-Based and Federal Marketplaces that utilize the Federal platform. This CIB references upcoming changes to the account transfer service for Marketplaces on the Federal platform only.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            137.124,
+            532.394,
+            188.827
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0]",
+          "content": "3 As required by 42 CFR § 433.112(b)(16), Federal Financial Participation (FFP) is available for design, development, installation, or enhancement of mechanized processing and information retrieval systems. The system must support seamless coordination and integration with the Marketplace, the Federal Data Services Hub, and allow interoperability with health information exchanges, public health agencies, human services programs, and community organizations providing outreach and enrollment assistance services as applicable.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            71.994,
+            85.404,
+            538.011,
+            137.107
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0]",
+          "content": "4 Under section 6008 of the Families First Coronavirus Response Act (FFCRA), states were able to claim a temporary 6.2 percentage point increase in the Federal Medical Assistance Percentage (FMAP) during the COVID-19 Public Health Emergency (PHE), under certain conditions. As one of the conditions of receiving this temporary FMAP increase, states were required to maintain continuous enrollment for most Medicaid beneficiaries who were enrolled in the program as of or after March 18, 2020. On December 29, 2022, the Consolidated Appropriations Act, 2023 (P.L. 117-328) (CAA, 2023) de-linked the end of the",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "“unwinding”) underscored the importance of effective coordination between state Medicaid programs, CHIPs, and the Marketplace. It also highlighted the shortcomings of the existing technology and processes intended to facilitate individuals’ transition between these programs. Throughout unwinding, CMS worked extensively with states to improve the quality of data sent to CMS from states. The partnership between CMS and states has been critical to ensuring Medicaid and CHIP eligible individuals retain their coverage, and in helping individuals who are no longer eligible for Medicaid and CHIP to find coverage elsewhere, whether through the Marketplace or an employer.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        619.604,
+        536.688,
+        729.493
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "As CMS looks ahead, ensuring eligible individuals maintain a source of quality, affordable health coverage, whether through Medicaid, CHIP, Medicare, or a Marketplace, remains an ongoing, long-term priority. The “No-Wrong-Door” mandate envisioned by the ACA requires effective coordination between state Medicaid and CHIP agencies and the Marketplace to ensure that eligible individuals have a seamless path to coverage in the program for which they are eligible. Throughout unwinding, it became evident that CMS and states must address the need for significant technology infrastructure improvements beyond regular system maintenance and updates, with the goal of facilitating seamless coverage transitions for eligible individuals in the manner required by the ACA. This presents a unique opportunity for states and the Marketplace to collaboratively define and build a new account transfer service that replaces existing infrastructure. Rather than a routine upgrade, these new services built by CMS will support better coverage outcomes for individuals and families and reduce costs for state eligibility and enrollment systems.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        426.404,
+        539.916,
+        605.293
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 30,
+      "type": "heading",
+      "text": "Background",
+      "page": 2,
+      "bbox": [
+        72.0,
+        394.604,
+        135.192,
+        407.893
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "The ACA and implementing regulations require coordination of eligibility and enrollment among insurance affordability programs, including Marketplace coverage with financial assistance, Medicaid, CHIP, and the Basic Health Program (BHP). Eligible individuals must be able to submit a single, streamlined application for coverage either to the Marketplace serving their state or the state Medicaid or CHIP agency, receive an eligibility determination, and be enrolled in the appropriate program. To operationalize the ACA and implementing regulations5, CMS established the Account Transfer (AT) service to facilitate the secure, bidirectional, electronic transfer of account information between the Marketplace and state Medicaid and CHIP agencies. This service (hereafter called “legacy AT”) ensures that an individual’s account information is appropriately transferred between the Marketplace and the state agency regardless of where the individual’s initial application was received.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        223.964,
+        538.2,
+        375.253
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "Regulations outline the conditions under which state Medicaid and CHIP agencies and the Marketplace must transfer accounts electronically, application information that must be included in the transfers, as well as the actions each program must take when the transfers are received.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        168.764,
+        535.32,
+        209.653
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "COVID-19 PHE from the continuous enrollment condition in the FFCRA. As a result, the Medicaid continuous enrollment provision ended on March 31, 2023, requiring states to restart renewals of Medicaid and CHIP eligibility for all individuals who were enrolled in their Medicaid program as of March 31, 2023. Consistent with federal requirements, individuals who are no longer eligible for Medicaid must be disenrolled. For these individuals, states must assess eligibility for other insurance affordability programs and then appropriately transfer the individual’s account.",
+      "page": 2,
+      "bbox": [
+        71.982,
+        82.284,
+        533.496,
+        133.66
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 35,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.0,
+        71.973,
+        355.915,
+        82.267
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 26,
+      "next list id": 41,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            71.973,
+            355.915,
+            82.267
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0]",
+          "content": "5 Described in 42 CFR § 435.1200, 42 CFR § 457.348, and 45 CFR § 155.345.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        367.484,
+        539.28,
+        730.024
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            591.164,
+            539.28,
+            730.024
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• When an individual submits an application to a state Medicaid or CHIP agency, or the agency is processing a current beneficiary’s renewal or a potential change in circumstance that may affect eligibility between regular renewals, if the agency determines the individual is not eligible for Medicaid or CHIP, the agency must promptly assess the individual’s potential eligibility for other insurance affordability programs and transfer the individual’s account to the Marketplace as outlined at 42 CFR § 435.1200(e) and § 457.350(b). CMS currently refers to this process as an “Inbound Account Transfer.” Regulations at 45 CFR § 155.345 outline the responsibilities of the Marketplace to determine applicants’ eligibility for enrollment in a QHP and advance payments of the premium tax credit (APTC) and cost-sharing reductions (CSRs) upon receipt of an Inbound AT from a state Medicaid or CHIP agency.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            452.324,
+            537.696,
+            577.384
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• When an individual submits an application to the Marketplace and is subsequently assessed or determined eligible for Modified Adjusted Gross Income (MAGI)-based Medicaid or CHIP, their account information must be transferred to the state Medicaid or CHIP agency as outlined at 45 CFR § 155.302(b), § 155.305(c), and § 155.345. The Marketplace also includes additional information in this account transfer, including if individuals should be screened for eligibility on a basis other than MAGI. CMS currently refers to this process as an “Outbound Account Transfer.” Regulations at 42 CFR §§ 435.1200(c), 435.1200(d) and 457.348(c) also outline the responsibilities of state Medicaid and CHIP agencies upon receipt of an Outbound AT from the Marketplace.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            367.484,
+            532.488,
+            437.344
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• After the state receives an account from the Marketplace and the state makes a final determination of eligibility for Medicaid or CHIP, the state must send back a response to the Marketplace that contains information about whether the individual was determined eligible or ineligible for Medicaid and CHIP by the state. CMS currently refers to this process as an “Outbound Response Account Transfer.”6",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "For individuals who initially apply for coverage at the Marketplace, states may either delegate authority to the Marketplace to make final MAGI-based determinations of Medicaid and CHIP eligibility7 (known as determination states) or choose to have the Marketplace make an initial assessment only of MAGI-based Medicaid and CHIP eligibility (known as assessment states).",
+      "page": 3,
+      "bbox": [
+        72.0,
+        298.484,
+        527.112,
+        353.173
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "• For determination states, the Marketplace makes the final MAGI-based Medicaid and/or CHIP eligibility determination when no verification issues are present. Outstanding verification issues include situations in which the Marketplace cannot verify an individual’s attestation of income, residency, U.S. citizenship, immigration status, and/or Social Security Number (SSN) because the attestation is inconsistent with information contained in certain records or electronic data sources used by the Marketplace. If an individual’s eligibility information was not fully verified by the Marketplace8, their information must be sent to the state to resolve any inconsistencies identified by the Marketplace. The state must promptly",
+      "page": 3,
+      "bbox": [
+        72.0,
+        173.444,
+        532.968,
+        284.704
+      ],
+      "pdfua_tag": "P",
+      "level": "3",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 41,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        71.964,
+        535.02,
+        154.747
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "previous list id": 35,
+      "next list id": 48,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            134.13,
+            533.109,
+            154.747
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0]",
+          "content": "6 The Outbound Response Account Transfer is a deferred response, as it is not sent until the state has made a final determination regarding the individual's eligibility for Medicaid and CHIP.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            123.693,
+            205.532,
+            133.987
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0]",
+          "content": "7 Per 42 CFR § 431.10(c)(1)(i)(A)(5)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            71.964,
+            535.02,
+            123.667
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0]",
+          "content": "8 As outlined in 42 CFR § 435.948 and § 435.956(c). Verification issues in the Marketplace related to Medicaid or CHIP eligibility may occur when an individual’s income, Social Security Number (SSN), residency, and/or citizenship/immigration status is unverified or if the Marketplace finds that information obtained by data source are not consistent with the individual’s attestation. States must ensure that any pending or inconsistency-related verification issues are resolved prior to a final Medicaid and CHIP eligibility determination.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "enroll an individual if that individual's eligibility information was fully verified by the Marketplace. If individuals are determined eligible, the state must enroll them in the appropriate eligibility group in a timely manner. Determination state status can provide a more seamless eligibility experience for the consumer in such states, in addition to reducing burden on state eligibility workers and systems. There are currently eight determination states.",
+      "page": 4,
+      "bbox": [
+        90.0,
+        647.204,
+        531.24,
+        729.493
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 44,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        72.0,
+        479.924,
+        536.28,
+        633.424
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            549.764,
+            536.28,
+            633.424
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• For assessment states, the state uses the Marketplace’s preliminary assessment of MAGIbased Medicaid and/or CHIP eligibility to make a final determination of eligibility. The state must complete any necessary verifications and conduct a final Medicaid and CHIP eligibility determination9.If individuals are determined eligible, the state must enroll them in the appropriate eligibility group in a timely manner. There are currently twenty-four assessment states.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            479.924,
+            533.28,
+            535.984
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• In all states served by the Marketplace (that is, in both determination and assessment states), the state Medicaid or CHIP agency must make final eligibility determinations for all nonMAGI referrals10. If individuals are determined eligible, the state must enroll them in the appropriate eligibility group in a timely manner.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "Prior to the launch of the Federal Marketplace in 2013, state Medicaid and CHIP agencies underwent system changes to integrate with the legacy AT service to comply with CMS regulations. The legacy AT service is still in use today to share account information between state agencies and the Marketplace. In the legacy AT service, states and the Marketplace transmit account information in accordance with a prescribed data model (also known as a payload). The payload of account information passes through the Federal Data Services Hub (Hub) for validation before it is received by either the state or the Marketplace for processing.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        369.524,
+        539.448,
+        465.613
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "Despite several enhancements since its inception, the legacy AT service has some technical challenges and operational gaps, which can lead to an often-complicated process for individuals transitioning between Medicaid, CHIP, and Marketplace coverage. Specifically, the legacy AT service utilizes a rigid Extensible Markup Language (XML)-based data model with insufficient data quality controls, leading to incomplete and inaccurate data. This results in individuals having to fill out a new application with the Marketplace to receive an eligibility determination for Marketplace coverage. Further, while account information can be transferred between the states and the Marketplace, there is variation among states regarding the circumstances and timing in which ATs are sent to the Marketplace. Finally, while the Marketplace and states routinely verify information prior to transferring an account, verification information is not consistently reused by the entity receiving the account, leading to potential unnecessary reverification of information. Collectively, these challenges serve as a barrier to continuous coverage, which in turn impacts eligible individuals’ access to care. As a result, the legacy AT service falls short of the ACA’s envisioned “No-Wrong-Door” mandate.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        162.524,
+        532.188,
+        355.213
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 48,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        72.0,
+        71.97,
+        537.021,
+        144.427
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 41,
+      "next list id": 57,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            103.047,
+            537.021,
+            144.427
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0]",
+          "content": "9 As outlined in 42 CFR § 435.948 and § 435.956(c). Verification issues at the Marketplace may occur when an individual’s income, Social Security Number (SSN), residency, and/or citizenship/immigration status is unverified or if the Marketplace finds that data sources are not aligned with the individual’s attestation. States must ensure that any pending or inconsistency-related verification issues are resolved prior to a final Medicaid and CHIP eligibility determination.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            71.97,
+            520.08,
+            103.027
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0]",
+          "content": "10 Accounts are automatically sent via Outbound AT from the Marketplace to the state Medicaid and CHIP agency for a nonMAGI Medicaid determination if an individual attests to certain screening questions, is receiving Title II income related to disability, or is at least 65 years old.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "type": "heading",
+      "text": "Account Transfer (AT) 2.0",
+      "page": 5,
+      "bbox": [
+        75.84,
+        716.204,
+        210.239,
+        729.493
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 51,
+      "type": "paragraph",
+      "text": "To address these challenges, CMS is working on a multi-year effort to overhaul the legacy AT service to ensure that eligible individuals have a greater chance of maintaining continuous coverage as they move between Medicaid, CHIP, and the Marketplace. Termed Account Transfer (AT) 2.0, these services aim to streamline the individuals’ experience, modernize technology associated with the AT process, and enhance technical assistance to states. New AT 2.0 services are envisioned as an eventual replacement for the legacy AT service.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        614.444,
+        537.156,
+        696.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 52,
+      "type": "caption",
+      "text": "To improve our communications and clarity in documentation regarding AT 2.0, CMS is updating how account transfer is described to plain language descriptions, as seen in the table below.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        559.244,
+        520.848,
+        600.133
+      ],
+      "linked content id": 53,
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 53,
+      "type": "table",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        142.92,
+        450.12,
+        468.96,
+        545.4
+      ],
+      "pdfua_tag": "Table",
+      "level": "2",
+      "number of rows": 4,
+      "number of columns": 2,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                144.54,
+                520.381,
+                307.86,
+                542.64
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 5,
+                  "bounding box": [
+                    150.6,
+                    527.084,
+                    205.284,
+                    540.373
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[1.0]",
+                  "content": "Legacy AT"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                307.86,
+                520.381,
+                467.34,
+                542.64
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 5,
+                  "bounding box": [
+                    314.04,
+                    527.084,
+                    347.64,
+                    540.373
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[1.0]",
+                  "content": "AT 2.0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                144.54,
+                496.32,
+                307.86,
+                520.381
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 5,
+                  "bounding box": [
+                    150.6,
+                    502.004,
+                    207.492,
+                    515.293
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Inbound AT"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                307.86,
+                496.32,
+                467.34,
+                520.381
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 5,
+                  "bounding box": [
+                    314.04,
+                    502.004,
+                    398.292,
+                    515.293
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "State-initiated AT"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                144.54,
+                473.16,
+                307.86,
+                496.32
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "page number": 5,
+                  "bounding box": [
+                    150.6,
+                    478.964,
+                    215.532,
+                    492.253
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Outbound AT"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                307.86,
+                473.16,
+                467.34,
+                496.32
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 12,
+                  "page number": 5,
+                  "bounding box": [
+                    314.04,
+                    478.964,
+                    434.172,
+                    492.253
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Marketplace-initiated AT"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                144.54,
+                452.4,
+                307.86,
+                473.16
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 14,
+                  "page number": 5,
+                  "bounding box": [
+                    150.6,
+                    455.804,
+                    264.492,
+                    469.093
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Outbound Response AT"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                307.86,
+                452.4,
+                467.34,
+                473.16
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 16,
+                  "page number": 5,
+                  "bounding box": [
+                    314.04,
+                    455.804,
+                    403.932,
+                    469.093
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "State Response AT"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "type": "paragraph",
+      "text": "Below are some planned improvements for these new AT 2.0 services:",
+      "page": 5,
+      "bbox": [
+        72.0,
+        408.764,
+        409.296,
+        422.053
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 55,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        72.0,
+        143.924,
+        538.414,
+        394.984
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            325.124,
+            523.92,
+            394.984
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Modernized Data Format: The AT 2.0 data model will use a JavaScript Object Notation (JSON)-based data model. This update not only ensures that the data model is flexible and easy to update, it also aligns the AT data format with the Marketplace’s eligibility system. This alignment is anticipated to speed up the time to make an eligibility determination and improve the experience for individuals.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            199.964,
+            531.228,
+            311.344
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Enhanced Data Quality: The AT 2.0 data model will have a core set of well-defined data elements that are consistently formatted. This core set of data will be accompanied by a robust set of data quality controls to ensure that data is consistent. Operationally, this means that the Marketplace and states will be able to reliably reuse AT data, where appropriate, to support business and process needs. For example, the Marketplace and states will be able to perform the required reuse of verification information as outlined under 42 CFR § 435.1200(d)(2) and 45 CFR § 155.345(g)(3), thereby minimizing redundant verification processing and requests for documentation.11",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            143.924,
+            538.414,
+            186.184
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Streamlined Eligibility: CMS is planning for improved eligibility processes at the Marketplace to effectively reuse data received from states through the AT process. The robust and consistent data received as a result of the new AT 2.0 data quality controls will support",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        71.979,
+        71.964,
+        535.79,
+        123.667
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 48,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            71.979,
+            71.964,
+            535.79,
+            123.667
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.0,
+          "text color": "[0.0]",
+          "content": "11 Per 42 CFR § 435.945(j) and § 457.380(j), state Medicaid and CHIP agencies must develop, and update as modified, a verification plan that describes verification policies adopted by the State agency to implement the provisions outlined in § 435.940 - 435.956. Additionally, as noted above, states must resolve all pending or inconsistency-related verification issues prior to a final Medicaid and CHIP eligibility determination. CMS encourages states to share feedback on how AT 2.0 services can better support state reuse of verification data.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "type": "paragraph",
+      "text": "accurate and streamlined eligibility determinations. Reliable data from the Marketplace may also provide information that states can leverage as part of their verification procedures, as applicable.",
+      "page": 6,
+      "bbox": [
+        90.0,
+        688.604,
+        532.679,
+        729.493
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 60,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        72.0,
+        424.724,
+        539.136,
+        674.824
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            577.364,
+            539.136,
+            674.824
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Reduced Burden on Individuals: AT 2.0 services will support smooth coverage transitions for eligible individuals. When AT data is reliable and reusable, CMS expects that individuals will be able to review and submit a pre-populated Marketplace application and enroll in Marketplace coverage without resubmitting information that was previously provided to the state. States may seek to adopt similar streamlined processes to ease the burden on individuals transitioning to Medicaid and CHIP coverage from the Marketplace. This process will result in a highly streamlined application review and submission process for individuals.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            424.724,
+            538.68,
+            563.584
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Improved Traceability: AT 2.0 services will support clearer traceability of individuals moving between Medicaid, CHIP, and the Marketplace coverage. Incorporating key lessons from unwinding, AT 2.0 services are anticipated to help prevent coverage overlaps, reduce coverage gaps for populations that disproportionately experience churn, and generally improve data analysis. AT 2.0 will include new data that will enhance the ability of CMS and states to track coverage and individuals’ applications across programs. Greater traceability will allow CMS and states to craft messaging and user experiences tailored to individuals’ specific circumstances, as well as to analyze coverage trends. Additionally, CMS is committed to providing clear guidelines and scenarios for when states and the Marketplace are expected to send ATs.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "type": "heading",
+      "text": "State Engagement",
+      "page": 6,
+      "bbox": [
+        72.0,
+        392.924,
+        164.917,
+        406.213
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 62,
+      "type": "paragraph",
+      "text": "Feedback from state Medicaid and CHIP agencies is a cornerstone of the AT 2.0 initiative. Given that AT 2.0 services will be used by all states that utilize the Marketplace on the Federal platform, robust state engagement ensures that CMS accounts for varying levels of state Medicaid and CHIP system modernization. In that vein, in 2024, CMS convened a group of six volunteer states – Alaska, Hawaii, Iowa, New Hampshire, South Carolina, and Tennessee – to gather early input on AT 2.0 services from both assessment and determination states. CMS is working directly with these states and their systems vendors to gather their initial and ongoing input to ensure that draft specifications for the AT 2.0 services are as responsive to state Medicaid and CHIP agency needs as possible.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        249.764,
+        536.879,
+        373.453
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 63,
+      "type": "paragraph",
+      "text": "Specifically, these volunteer states will help inform the AT 2.0 data model early in the design process, by reviewing and offering early input to the draft AT 2.0 data model. This first round of volunteer state review will include a focus on draft data elements, associated definitions, and data quality controls for both State-initiated and Marketplace-initiated AT. These six states and their systems vendors will also review draft technical documentation. In addition, these states will provide feedback on CMS’ notional timing for launching AT 2.0 services.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        153.164,
+        533.076,
+        235.453
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 64,
+      "type": "paragraph",
+      "text": "CMS is also planning additional opportunities to gather state perspectives on AT 2.0 and welcomes all states to participate in refining AT 2.0 materials. This multipronged engagement approach ensures that state feedback on feasibility, development, and implementation is woven into the structure and rollout of AT 2.0 services.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        84.164,
+        528.0,
+        138.853
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 66,
+      "type": "list",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        72.0,
+        590.204,
+        537.48,
+        716.224
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            660.164,
+            529.92,
+            716.224
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• In late 2025, CMS plans to release the full draft AT 2.0 data model for review by all states and their systems vendors. This second round of review prior to finalization will be focused on clarity and usability of AT 2.0 documentation. Input from all-state review will be taken into consideration as CMS finalizes the data model.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            590.204,
+            537.48,
+            646.384
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Beginning in 2027, states who have chosen to serve as early adopters will connect to and test AT 2.0 services. CMS will work closely with these states as they modernize their IT systems, conduct testing, and fully onboard to AT 2.0 services. These states will offer critical feedback regarding AT 2.0 timelines and will inform onboarding expectations for all states.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "type": "heading",
+      "text": "State Medicaid and CHIP Agency Responsibilities",
+      "page": 7,
+      "bbox": [
+        72.0,
+        558.404,
+        326.989,
+        571.693
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 68,
+      "type": "paragraph",
+      "text": "CMS anticipates that the AT 2.0 initiative can make meaningful improvements to individuals’ experience when they transition between the Marketplace and Medicaid and CHIP by ensuring that AT data is reliable and usable for eligibility and verification purposes. The AT 2.0 initiative will also ultimately reduce burden on state systems and workers. CMS acknowledges that states are working hard to comply with various regulatory requirements that require systems changes. To support a successful adoption of technical and process changes, CMS will offer in-depth technical assistance to states as they align with new AT 2.0 services. As technical data and process specifications for AT 2.0 services are finalized and shared, states can anticipate the following:",
+      "page": 7,
+      "bbox": [
+        72.0,
+        415.364,
+        531.828,
+        539.053
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 69,
+      "type": "list",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        72.0,
+        80.564,
+        536.772,
+        401.584
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            345.524,
+            536.772,
+            401.584
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• States should plan to include AT 2.0 and related system changes as part of their multi-year IT plans, including the possibility of supporting legacy AT and AT 2.0 services simultaneously. States will be expected to continue use of legacy AT until they can fully migrate to AT 2.0 services.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            137.684,
+            535.56,
+            331.744
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• States may need to identify whether AT 2.0 specifications require updates to state eligibility systems, processes, and/or state applications, including any funding needs. As a reminder, state Medicaid agency IT System costs may be eligible for enhanced federal financial participation (FFP). Approval for enhanced match requires the submission of an Advanced Planning Document (APD). A state may submit an APD requesting approval for a 90/10 enhanced match for the design, development and implementation of their Medicaid Enterprise Systems (MES) initiatives that contribute to the economic and efficient operation of the program and ensure compliance with the requirements reiterated in this CIB including the maintenance and operations of these services. Interested states should refer to 45 CFR Part 95 Subpart F – Automatic Data Processing Equipment and Services-Conditions for FFP for the specifics related to APD submission. States may also request a 75/25 enhanced match for ongoing operations of CMS approved systems. Interested states should refer to 42 CFR Part 433 Subpart C – Mechanized Claims Processing and Information Retrieval Systems for the specifics related to systems approval.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            80.564,
+            501.888,
+            122.824
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• All states will be required to test and onboard to all AT 2.0 services. CMS will outline minimum requirements and deadlines in the future. Following state cutover to AT 2.0 services, CMS will continue monitoring AT data quality and processing.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "type": "heading",
+      "text": "Conclusion",
+      "page": 8,
+      "bbox": [
+        72.0,
+        716.204,
+        129.432,
+        729.493
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 72,
+      "type": "paragraph",
+      "text": "Achieving the ACA’s “No-Wrong-Door” mandate will require continued close collaboration between CMS, state Medicaid and CHIP agencies, health insurance issuers, advocates, and others. Collectively, AT 2.0 services will embrace modernized technology, bolster systems efficiency, and reduce burden on eligible individuals, especially those who are disproportionately burdened by administrative processes of applying and maintaining coverage through Medicaid, CHIP, or the Marketplace. CMS values state Medicaid and CHIP agencies as trusted partners in creating seamless coverage transitions for eligible individuals between insurance affordability programs. CMS encourages states to share any initial questions or feedback by emailing CMS at AT2.0Feedback@cms.hhs.gov.",
+      "page": 8,
+      "bbox": [
+        72.0,
+        573.044,
+        538.44,
+        696.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    }
+  ]
+}

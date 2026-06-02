@@ -1,0 +1,1597 @@
+{
+  "id": "109396",
+  "elements": [
+    {
+      "id": 9,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        71.991,
+        702.823,
+        283.955,
+        765.99
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 11,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        398.95,
+        711.7,
+        540.02,
+        765.9
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib06282021_images/imageFile1.png"
+    },
+    {
+      "id": 10,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        72.0,
+        675.443,
+        246.503,
+        690.991
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 14.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "DATE: June 28, 2021 FROM: Anne Marie Costello, Acting Deputy Administrator and Director",
+      "page": 1,
+      "bbox": [
+        72.0,
+        610.844,
+        454.236,
+        651.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "Center for Medicaid and CHIP Services",
+      "page": 1,
+      "bbox": [
+        144.0,
+        597.044,
+        335.508,
+        610.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "SUBJECT: Medicaid and CHIP Managed Care Monitoring and Oversight Tools",
+      "page": 1,
+      "bbox": [
+        72.0,
+        569.324,
+        471.948,
+        582.613
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "The purpose of this Center for Medicaid and CHIP Services (CMCS) Informational Bulletin (CIB) is to introduce a series of tools for states and the Centers for Medicare & Medicaid Services (CMS) to utilize to improve the monitoring and oversight of managed care in Medicaid and the Children’s Health Insurance Program (CHIP). This CIB also provides guidance setting the content and format of the Annual Managed Care Program Report required by CMS regulations at 42 CFR § 438.66(e)(1)(i), and introduces additional resources and technical assistance toolkits that states can use to improve compliance with managed care standards and requirements. The annual report is part of CMS’s overall strategy to improve access to services by supporting Federal and state access monitoring for Medicaid beneficiaries within a managed care delivery system.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        403.844,
+        534.48,
+        541.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "Introduction Over the last decade, states have drastically increased their use of managed care to deliver Medicaid and CHIP benefits, becoming the dominant delivery system in both programs. For example:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        334.844,
+        517.476,
+        389.293
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 18,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        90.0,
+        214.364,
+        539.16,
+        321.064
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            291.404,
+            539.16,
+            321.064
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• As of July 2018, 53.9 million individuals were enrolled in Medicaid managed care, which represents 69 percent of the total Medicaid enrollment.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            260.804,
+            514.848,
+            290.344
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• In fiscal year 2018, total federal and state Medicaid managed care expenditures were $296 billion, which is approximately 50 percent of total Medicaid expenditures.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            245.043,
+            487.44,
+            259.744
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• In 31 states, about 79 percent of CHIP children were enrolled in managed care.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            214.364,
+            530.148,
+            244.024
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Twenty-two states had Managed Long-Term Supports and Services (MLTSS) programs in operation as of July 1, 2018.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "The increased prevalence in the use of managed care delivery systems underscores the continued need for strong federal and state oversight of managed care in Medicaid and CHIP. Over the last decade, CMS has engaged in numerous monitoring and oversight activities for Medicaid and CHIP managed care programs, and while these activities have been effective in assuring state compliance with specific regulatory and statutory requirements, CMS recognizes the need for additional tools to improve monitoring and oversight efforts. Accordingly, CMS has begun to develop several state tools described below.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        102.884,
+        537.696,
+        198.973
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "Development of a Web-Based Reporting Portal for the Collection of Required Managed Care Reports The May 2016 Medicaid and CHIP managed care final rule strengthened the federal oversight of state managed care programs in several ways, one of which was to create new reporting requirements for states on their managed care programs and operations. CMS is developing reporting templates for each of the following reports: the Annual Program Oversight Report required in 42 CFR § 438.66(e), the Medical Loss Ratio (MLR) Summary Report required in 42 CFR § 438.74(a), and the Access Standards Report required in 42 CFR § 438.207(d) and (e). CMS intends to develop these templates in a web-based reporting portal, thereby creating a single submission process and repository for all state reporting requirements related to managed care.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        568.484,
+        536.432,
+        719.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "The structured data captured by this system will allow CMS to generate and analyze statespecific and nationwide data across the universe of managed care programs and requirements. This data analysis will allow CMS to identify areas of technical assistance and to target efforts to assist states in improving their managed care programs while also ensuring compliance with managed care statutes and regulations, such as ensuring access to care.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        485.684,
+        537.841,
+        554.173
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 23,
+      "type": "paragraph",
+      "text": "Annual Managed Care Program Report CMS regulations at 42 CFR § 438.66(e) require states to submit an Annual Managed Care Program Report. Under the regulation, each state must submit to CMS, no later than 180 days after each contract year, a report on each managed care program administered by the state which will contain data from all involved plans. The initial report is due after the contract year following the release of CMS guidance on the content and form of the report and would cover that contract year. The information below and the template available on Medicaid.gov at https://www.medicaid.gov/medicaid/managed-care/guidance/medicaid-and-chip-managed-caremonitoring-and-oversight-initiative/index.html with instructions serves as the CMS guidance on the content and format of the required report so the initial report will be due for contract years starting on or after [insert date] and due 180 days after the end of that contract year.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        320.084,
+        534.96,
+        471.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "During the development of this report template, CMS consulted with states and other stakeholders on the content and form of the report. The final report template includes changes made to address comments and concerns from those entities.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        264.884,
+        525.108,
+        305.773
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "Timing of the Report The chart below clarifies the reporting period and due date of the first Annual Managed Care Program Report for each state, based on the contract year of each managed care program.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        209.684,
+        518.208,
+        250.573
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 29,
+      "type": "table",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        78.0,
+        81.24,
+        540.0,
+        195.6
+      ],
+      "pdfua_tag": "Table",
+      "level": "2",
+      "number of rows": 7,
+      "number of columns": 3,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                78.48,
+                167.28,
+                231.96,
+                195.12
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 2,
+                  "bounding box": [
+                    92.52,
+                    167.564,
+                    217.836,
+                    194.653
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Contract Year of the Managed Care Program"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                231.96,
+                167.28,
+                385.92,
+                195.12
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 2,
+                  "bounding box": [
+                    247.08,
+                    167.564,
+                    370.716,
+                    194.653
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Contract Period of First Report"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                385.92,
+                167.28,
+                539.52,
+                195.12
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 2,
+                  "bounding box": [
+                    419.16,
+                    181.364,
+                    506.447,
+                    194.653
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "First Report Due"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                78.48,
+                153.0,
+                231.96,
+                167.28
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 2,
+                  "bounding box": [
+                    83.64,
+                    153.524,
+                    169.008,
+                    166.813
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "July through June"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                231.96,
+                153.0,
+                385.92,
+                167.28
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "page number": 2,
+                  "bounding box": [
+                    237.36,
+                    153.524,
+                    340.8,
+                    166.813
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "7/1/2021 – 6/30/2022"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                385.92,
+                153.0,
+                539.52,
+                167.28
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 11,
+                  "page number": 2,
+                  "bounding box": [
+                    391.32,
+                    153.524,
+                    485.52,
+                    166.813
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "December 27, 2022"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                78.48,
+                138.721,
+                231.96,
+                153.0
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 12,
+                  "page number": 2,
+                  "bounding box": [
+                    83.64,
+                    139.244,
+                    212.976,
+                    152.533
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "September through August"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                231.96,
+                138.721,
+                385.92,
+                153.0
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 13,
+                  "page number": 2,
+                  "bounding box": [
+                    237.36,
+                    139.244,
+                    340.8,
+                    152.533
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "9/1/2021 – 8/31/2022"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                385.92,
+                138.721,
+                539.52,
+                153.0
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 14,
+                  "page number": 2,
+                  "bounding box": [
+                    391.32,
+                    139.244,
+                    479.52,
+                    152.533
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "February 27, 2023"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                78.48,
+                124.44,
+                231.96,
+                138.721
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 15,
+                  "page number": 2,
+                  "bounding box": [
+                    83.64,
+                    124.964,
+                    216.876,
+                    138.253
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "October through September"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                231.96,
+                124.44,
+                385.92,
+                138.721
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 16,
+                  "page number": 2,
+                  "bounding box": [
+                    237.36,
+                    124.964,
+                    346.8,
+                    138.253
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "10/1/2021 – 9/30/2022"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                385.92,
+                124.44,
+                539.52,
+                138.721
+              ],
+              "row number": 4,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 17,
+                  "page number": 2,
+                  "bounding box": [
+                    391.32,
+                    124.964,
+                    467.52,
+                    138.253
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "March 29, 2023"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                78.48,
+                110.16,
+                231.96,
+                124.44
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 18,
+                  "page number": 2,
+                  "bounding box": [
+                    83.64,
+                    110.684,
+                    213.516,
+                    123.973
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "January through December"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                231.96,
+                110.16,
+                385.92,
+                124.44
+              ],
+              "row number": 5,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 19,
+                  "page number": 2,
+                  "bounding box": [
+                    237.36,
+                    110.684,
+                    346.8,
+                    123.973
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "1/1/2022 – 12/31/2022"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                385.92,
+                110.16,
+                539.52,
+                124.44
+              ],
+              "row number": 5,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 20,
+                  "page number": 2,
+                  "bounding box": [
+                    391.32,
+                    110.684,
+                    458.4,
+                    123.973
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "June 29, 2023"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 6,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                78.48,
+                95.76,
+                231.96,
+                110.16
+              ],
+              "row number": 6,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 21,
+                  "page number": 2,
+                  "bounding box": [
+                    83.64,
+                    96.284,
+                    207.6,
+                    109.573
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "February through January"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                231.96,
+                95.76,
+                385.92,
+                110.16
+              ],
+              "row number": 6,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 22,
+                  "page number": 2,
+                  "bounding box": [
+                    237.36,
+                    96.284,
+                    340.8,
+                    109.573
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "2/1/2022 – 1/31/2023"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                385.92,
+                95.76,
+                539.52,
+                110.16
+              ],
+              "row number": 6,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 23,
+                  "page number": 2,
+                  "bounding box": [
+                    391.32,
+                    96.284,
+                    456.24,
+                    109.573
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "July 30, 2023"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 7,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                78.48,
+                81.72,
+                231.96,
+                95.76
+              ],
+              "row number": 7,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 24,
+                  "page number": 2,
+                  "bounding box": [
+                    83.64,
+                    82.004,
+                    183.48,
+                    95.293
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "April through March"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                231.96,
+                81.72,
+                385.92,
+                95.76
+              ],
+              "row number": 7,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 25,
+                  "page number": 2,
+                  "bounding box": [
+                    237.36,
+                    82.004,
+                    340.8,
+                    95.293
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "4/1/2022 – 3/31/2023"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                385.92,
+                81.72,
+                539.52,
+                95.76
+              ],
+              "row number": 7,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 26,
+                  "page number": 2,
+                  "bounding box": [
+                    391.32,
+                    82.004,
+                    487.56,
+                    95.293
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "September 27, 2023"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "Content of the Report Every state must submit a report for each managed care program administered by the state, including behavioral health plans and managed LTSS plans. As defined by the regulation, the report will collect information in the following categories:",
+      "page": 3,
+      "bbox": [
+        72.0,
+        665.084,
+        523.728,
+        719.773
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 33,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        90.0,
+        513.284,
+        352.92,
+        650.773
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 10,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            637.484,
+            352.92,
+            650.773
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "1. Program enrollment and service area expansions**",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            623.684,
+            216.168,
+            636.973
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "2. Financial performance",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            609.884,
+            227.28,
+            623.173
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "3. Encounter data reporting",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            596.084,
+            315.467,
+            609.373
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "4. Grievances, appeals, and state fair hearings",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            582.284,
+            344.76,
+            595.573
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "5. Availability, accessibility, and network adequacy",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            568.484,
+            194.268,
+            581.773
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "6. Delegated entities",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            554.684,
+            275.507,
+            567.973
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "7. Quality and performance measures",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            540.884,
+            298.56,
+            554.173
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "8. Sanctions and corrective action plans**",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            527.084,
+            271.596,
+            540.373
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "9. Beneficiary support system (BSS)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            513.284,
+            193.08,
+            526.573
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "10. Program integrity",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "All 10 categories apply to Managed Care Organizations (MCOs), Prepaid Inpatient Health Plans (PIHPs), and Prepaid Ambulatory Health Plans (PAHPs). Only those categories marked by ** apply to Primary Care Case Management (PCCM) entities. Each of the above categories have data indicators (data elements) that are organized by and will be reported at state, program, or plan levels for ease of data entry. The excel workbook is available on Medicaid.gov at https://www.medicaid.gov/medicaid/managed-care/guidance/medicaid-and-chip-managed-caremonitoring-and-oversight-initiative/index.html and provides the exact indicators that will be required, along with instructions on how to complete each field. Form of the Report The report will be collected electronically through a web-based submission portal. This portal will collect exactly the information that is included in the excel workbook. As presented in the workbook, each indicator will require a response in a specified format based on the indicator. The formats include selections for a drop down list, numerical counts, free text, percentages, and dates. CMS will make the web-based portal available to states at least 6 months prior to the date the first reports are due, no later than June 27, 2022. Technical Assistance on Completing the Report CMS strongly encourages states to review the attached excel workbook version of the report over the next few months and begin planning any changes to state data gathering or processes that will need to be implemented to complete the report. States could also use the excel version to collect information from individual managed care plans to facilitate data collection. As states are reviewing the tool or planning their data collection, CMS is available to provide one on one technical assistance. Please contact your CMCS managed care state lead or complete the Medicaid Managed Care – State Technical Assistance Request Form to request technical assistance. Appeals and Grievances Data Collection Pilot",
+      "page": 3,
+      "bbox": [
+        72.0,
+        112.844,
+        539.916,
+        498.973
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 40,
+      "type": "paragraph",
+      "text": "As required by 42 CFR § 438.66(a) and (b), all states must have a monitoring system for all managed care programs, including, among other things, appeals and grievances systems. In",
+      "page": 3,
+      "bbox": [
+        72.0,
+        85.484,
+        513.12,
+        112.573
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "addition, CMS regulations at 42 CFR § 438.66(d) require each state to conduct a readiness review of each MCO, PIHP, PAHP, or PCCM entity with which it contracts to assess the ability of each entity to perform satisfactorily in several areas, including appeals and grievances.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        678.884,
+        533.039,
+        719.773
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "CMS believes that appeals and grievances data can provide critical insight into the performance of a managed care program and managed care plans, especially during the first year of implementation. Such data could quickly reveal areas of weakness in a program or plan, and identifying those early will allow states to remedy the issue before plan members are disadvantaged or critical incidents occur.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        596.084,
+        531.408,
+        664.573
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 44,
+      "type": "paragraph",
+      "text": "To that end, CMS has developed a standard appeals and grievances data collection tool to be used for the first year of implementation as a second part of a readiness review. Through the CMCS Managed Care Technical Advisory Group, CMS consulted with states during the development of the tool, and incorporated state feedback into the final tool. Over the next 12 to 18 months, CMS will pilot the tool with states that are completing their readiness review process within that timeframe. Based on the results of the pilot, the tool will be edited as necessary. Once final, the tool will be incorporated into the web-based reporting portal described above and become a regular part of the readiness review process.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        471.884,
+        536.88,
+        581.773
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "Technical Assistance Toolkits to Improve State Compliance and Oversight CMS is also developing a series of technical assistance toolkits to assist states in complying with various managed care standards and regulations, and to help improve state monitoring and oversight of their managed care programs. The topics will include:",
+      "page": 4,
+      "bbox": [
+        72.0,
+        402.884,
+        536.88,
+        457.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 46,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        90.0,
+        280.844,
+        378.888,
+        389.104
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 7,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            374.403,
+            238.68,
+            389.104
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Behavioral Health Access*",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            358.683,
+            320.508,
+            373.384
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Managed Long-Term Services and Supports",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            342.963,
+            237.948,
+            357.664
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Managing Plan Transitions",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            327.123,
+            277.656,
+            341.824
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Provider Screening and Enrollment",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            311.403,
+            273.48,
+            326.104
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Managed Care Quality Strategies*",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            295.683,
+            193.8,
+            310.384
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Program Integrity",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            280.844,
+            378.888,
+            294.539
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Tribal Protections in Medicaid and CHIP Managed Care",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "type": "paragraph",
+      "text": "*See more detail below",
+      "page": 4,
+      "bbox": [
+        72.004,
+        253.331,
+        175.753,
+        265.556
+      ],
+      "pdfua_tag": "P",
+      "level": "3",
+      "font": "TimesNewRomanPSMT",
+      "font size": 11.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 48,
+      "type": "paragraph",
+      "text": "Tools to Assist States in Managed Care Monitoring and Oversight As part of the strategy described above, CMS is making the following resources and tools available to states:",
+      "page": 4,
+      "bbox": [
+        72.0,
+        197.204,
+        502.788,
+        237.853
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 49,
+      "type": "paragraph",
+      "text": "Behavioral Health (BH) Access Toolkit Recent increases in substance use disorders, as well as repercussions of the COVID-19 pandemic, have underscored the importance of behavioral health services that treat substance use and mental health disorders. Medicaid plays a critical role in the financing and delivery of behavioral health services. In 2015, Medicaid was the primary source of health coverage for 26 percent of adults with serious mental illness and 17 percent of adults with substance use disorders. State Medicaid agencies have increasingly covered behavioral health services through comprehensive managed care plans rather than paying for them on a fee-for-service (FFS) basis",
+      "page": 4,
+      "bbox": [
+        72.0,
+        73.004,
+        538.128,
+        182.893
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 52,
+      "type": "paragraph",
+      "text": "or covering them through limited-benefit managed care plans, sometimes called behavioral health organizations. The expanded role that Medicaid managed care plans play in delivering behavioral health services—and the greater demand for such services among Medicaid beneficiaries—raises the importance of access to these critical services through robust provider networks. This toolkit aims to help state Medicaid agencies and the managed care plans with which they contract meet the network adequacy requirements for behavioral health care providers. Numerous state Medicaid agencies have developed innovative approaches to strengthen their behavioral health workforce and improve access to services within Medicaid managed care. This toolkit highlights promising practices and strategies implemented by state Medicaid agencies and managed care plans and is available on Medicaid.gov at https://www.medicaid.gov/medicaid/managed-care/guidance/medicaid-and-chip-managed-caremonitoring-and-oversight-initiative/index.html.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        554.684,
+        532.356,
+        719.773
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 55,
+      "type": "paragraph",
+      "text": "Quality Strategy Toolkit Under regulations at 42 CFR §§ 438.340(a) and 457.1240(e), CMS requires state Medicaid and CHIP agencies that contract with MCOs, PIHPs, PAHPs, and certain PCCM entities to develop and maintain a Medicaid and CHIP quality strategy to assess and improve the quality of health care and services provided by managed care plans. To support states in implementing managed care quality strategy requirements, CMS has developed the Medicaid and CHIP Quality Strategy Toolkit. CMS recommends that states use this toolkit as a part of their quality strategy development, revision, and submission processes to ensure that their quality strategies address regulatory requirements and leverage best practices. This toolkit describes quality strategy regulatory requirements and provides considerations for states to improve their quality strategy and is available on Medicaid.gov at https://www.medicaid.gov/medicaid/managedcare/guidance/medicaid-and-chip-managed-care-monitoring-and-oversight-initiative/index.html..",
+      "page": 5,
+      "bbox": [
+        72.0,
+        375.284,
+        538.32,
+        540.373
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 59,
+      "type": "paragraph",
+      "text": "Closing CMS is committed to strengthening the monitoring and oversight of Medicaid and CHIP managed care programs. To do so, the agency is developing a series of reporting templates and technical assistance toolkits described above. CMS looks forward to engaging and collaborating with states on the implementation of these tools and anticipates issuing additional tools periodically over the next two years to improve its monitoring and oversight activities.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        278.684,
+        536.16,
+        360.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 60,
+      "type": "paragraph",
+      "text": "If you have any questions or need additional information, please contact John Giles, Director, Division of Managed Care Plans at 410-786-5545 or John.Giles1@cms.hhs.gov.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        237.284,
+        521.04,
+        264.373
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    }
+  ]
+}

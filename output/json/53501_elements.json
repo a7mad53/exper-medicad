@@ -1,0 +1,775 @@
+{
+  "id": "53501",
+  "elements": [
+    {
+      "id": 7,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        345.6,
+        692.76,
+        547.2,
+        773.4
+      ],
+      "pdfua_tag": "Figure",
+      "source": "smd100703_images/imageFile1.png"
+    },
+    {
+      "id": 8,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        710.139,
+        284.194,
+        755.73
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 9,
+      "type": "paragraph",
+      "text": "Center for Medicaid and State Operations",
+      "page": 1,
+      "bbox": [
+        72.0,
+        682.953,
+        283.64,
+        697.42
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 11,
+      "type": "paragraph",
+      "text": "SMDL #03-009",
+      "page": 1,
+      "bbox": [
+        432.0,
+        654.884,
+        505.632,
+        668.173
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "October 7, 2003",
+      "page": 1,
+      "bbox": [
+        324.0,
+        613.544,
+        398.221,
+        626.833
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "Dear State Medicaid Director: Enactment of a Medicare endorsed prescription drug program will have an impact on the administration of your state’s Medicaid program. While Congress continues its progress on this important legislation, it is likely that the prescription drug discount card with a transitional low income assistance program (referred to jointly as “drug card” activities) will become operational in the Spring of 2004. The purpose of this letter is only to alert you to the need for your attention to data-related activities to support the drug card and its related provisions. This letter does not address any non-drug card provisions of the legislation. We also ask you to identify a contact from your state so that we can begin preparations for your state’s training and information needs related to the Medicare-endorsed prescription drug discount card and transitional low-income assistance program, and so we can collect your preferred referral information to be provided to our 1-800-MEDICARE operators for those beneficiaries who inquire about state-funded pharmacy assistance programs. Data Systems Implications Based on what the bipartisan, bicameral Congressional Conference Committee has shared about its preliminary agreements on the drug card and low-income assistance program, there will likely be data systems process implications for your state. Implementation of the provisions being considered might require that states provide the Centers for Medicare & Medicaid Services (CMS) with potentially four pieces of information on a monthly basis, as follows: 1) the type of dual eligibility status for all Medicaid eligibles (including those participating in section 1115 waiver programs) also eligible for Medicare (full dual eligibles, QMB, SLMB, QI-1 and QDWI); 2) whether the dually eligible individual is receiving prescription drug coverage under Medicaid; 3) the dually eligible person’s unique Social Security Number (SSN); and 4) that individual’s date of birth (DOB) and gender. The DOB, SSN, and gender are required to perform a match with CMS’ Medicare systems, which is needed as part of the process to determine whether a Medicare beneficiary who is also eligible for Medicaid is or is not eligible for the prescription drug discount card. We have explored with members of the Medicaid Systems Technical Advisory Group (S-TAG) several approaches to how states could most efficiently and effectively provide CMS with needed data to identify which dually eligible individuals would and would not be eligible for the prescription drug discount card. From those discussions, it would appear that one approach would be for states to prepare a separate monthly file containing only those dual eligibles (including those participating in section 1115 waiver programs) for whom the state is paying for",
+      "page": 1,
+      "bbox": [
+        71.999,
+        89.565,
+        539.491,
+        571.634
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "prescription drugs and submit it electronically to CMS. CMS would then match that file with the Medicare Beneficiary Database in order to identify the remainder of the duals who would be eligible for the Medicare-endorsed prescription drug discount card (e.g., those duals for whom the state is NOT paying for prescription drugs). As part of this approach, it will be necessary for each state to ensure that it is accurately and completely populating the existing eligibility type code within the Third Party Medicare Premium Billing and Collection System. This will be necessary so that CMS will be able to distinguish the income levels of those dual eligibles who are not receiving full Medicaid (including drugs) in order for any co-insurance amounts to be properly determined. This step would require no new coding; it would be a “quality check” on the existing data.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        590.684,
+        538.958,
+        728.054
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "However, there are other more complex, labor-intensive approaches (for both the states and CMS) that are also possible, and we need to know from each state whether or not the above-mentioned approach is workable for you or if another approach is better for your state. Based on your feedback, we will decide how best to proceed from a systems perspective.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        521.745,
+        539.86,
+        576.434
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "Therefore, in an effort to act quickly when the final legislation is enacted, we ask that you complete the attached form and fax a copy to Mr. Harvey Heyman of my staff at (410) 786-0390 by October 15.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        466.484,
+        524.97,
+        507.494
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 23,
+      "type": "paragraph",
+      "text": "Our current estimate based on legislative enactment in Fall 2003 is that we would need to test files from all states in December 2003 and receive live files starting in late January 2004. If there are any states that would be willing to work with CMS on systems testing earlier in anticipation of the legislation being enacted, we would greatly appreciate knowing that as well.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        397.664,
+        529.553,
+        452.293
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "While this letter is not intended to direct the states to make changes now (we will need the final legislation first), we do want to alert you to what we think will be systems and resources challenges immediately after the legislation is passed in order for the states to be ready to implement any provisions establishing the prescription drug discount card by the implementation date specified in the legislation.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        314.925,
+        537.504,
+        383.354
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "Please meet with your staff who are expert in these areas and begin the process of evaluating what data systems readiness activities you may need in order to prepare for a rapid implementation of the Medicare-endorsed prescription drug discount card and its transitional low-income assistance program if it is adopted in the final legislation.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        245.985,
+        539.297,
+        300.674
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "Training, Information and Referral Information While we anticipate that most eligible Medicare beneficiaries will receive information regarding the prescription drug discount card through Medicare’s toll-free number and Web site, or through the assistance of a State Health Insurance Program counselor, the state will have an opportunity to provide information and a referral to those individuals who are applying for a dual eligible program and may also qualify for the prescription drug discount card. Additionally, states will play a key educational role for those Medicare beneficiaries who may also be eligible for a state-funded pharmacy assistance program. Therefore, we would like each state to identify one representative we can contact in order to begin discussing the training needs for your program managers and case managers, as well as the tools, resources, and information that we can help provide",
+      "page": 2,
+      "bbox": [
+        71.999,
+        80.565,
+        539.887,
+        231.734
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "in order to assist you and beneficiaries. Accordingly, please include this contact information on the bottom of page 2 of the enclosed state response form, or e-mail Gina Clemons at gclemons@cms.hhs.gov with the state contact’s name, phone number, address, e-mail, and fax number. We are working with the National Association of State Medicaid Directors (NASMD) to prepare for the work states will face as the prescription drug discount card is quickly implemented. Feel free to be in touch with Kathy Kotula at NASMD (202-682-0100, kkotula@aphsa.org), or you are welcome to contact Ginni Hain (410-786-6036, ghain@cms.hhs.gov) or Wayne Smith (410-786-2583, wsmith1@cms.hhs.gov) directly to discuss this further.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        590.684,
+        536.934,
+        728.054
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "Thank you for your immediate attention to this new data-related activity and for your identification of a state contact for training and education purposes.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        549.344,
+        535.512,
+        576.433
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 36,
+      "type": "paragraph",
+      "text": "Enclosure cc: CMS Regional Administrators CMS Associate Regional Administrators for Medicaid and State Operations",
+      "page": 3,
+      "bbox": [
+        72.0,
+        342.525,
+        268.339,
+        438.554
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 35,
+      "type": "paragraph",
+      "text": "Sincerely, /s/ Dennis G. Smith Director",
+      "page": 3,
+      "bbox": [
+        288.0,
+        452.805,
+        364.8,
+        535.033
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "Kathy Kotula Director, Health Policy Unit American Public Human Services Association",
+      "page": 3,
+      "bbox": [
+        72.0,
+        287.385,
+        294.646,
+        328.214
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "Joy Wilson Director, Health Committee National Conference of State Legislatures",
+      "page": 3,
+      "bbox": [
+        72.0,
+        232.185,
+        273.401,
+        273.074
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "Matt Salo Director of Health Legislation National Governors Association",
+      "page": 3,
+      "bbox": [
+        72.0,
+        177.046,
+        226.709,
+        217.934
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "Brent Ewig Senior Director, Access Policy Association of State and Territorial Health Officials",
+      "page": 4,
+      "bbox": [
+        72.0,
+        687.224,
+        321.254,
+        728.054
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "Jim Frogue Acting Director, Health and Human Services Task Force American Legislative Exchange Council",
+      "page": 4,
+      "bbox": [
+        72.0,
+        632.085,
+        344.644,
+        672.914
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "Trudi Matthews Senior Health Policy Analyst Council of State Governments",
+      "page": 4,
+      "bbox": [
+        72.0,
+        576.885,
+        217.658,
+        617.774
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 44,
+      "type": "paragraph",
+      "text": "According to the Paperwork Reduction Act of 1995, no persons are required to respond to a collection of information unless it displays a valid OMB control number. The valid OMB control number for this information collection is 0938-0909. The time required to complete this information collection is estimated to average two hours per response, including the time to review instructions, search existing data resources, gather the data needed, and complete and review the information collection. If you have comments concerning the accuracy of the time estimate(s) or suggestions for improving this form, please write to: CMS, 7500 Security Boulevard, Attn: PRA Reports Clearance Officer, Baltimore, Maryland 21244-1850.",
+      "page": 4,
+      "bbox": [
+        71.999,
+        423.953,
+        539.761,
+        507.049
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 10.02,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "Enclosure",
+      "page": 5,
+      "bbox": [
+        72.0,
+        743.485,
+        115.962,
+        755.644
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 10.98,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "Medicare-Endorsed Prescription Drug Discount Card and Transitional Low Income Assistance Program Response Form",
+      "page": 5,
+      "bbox": [
+        82.5,
+        705.505,
+        529.421,
+        730.325
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman,Bold",
+      "font size": 10.98,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 49,
+      "type": "paragraph",
+      "text": "(Please use additional pages if needed)",
+      "page": 5,
+      "bbox": [
+        212.82,
+        691.784,
+        399.187,
+        705.073
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 50,
+      "type": "heading",
+      "text": "STATE: _______________________",
+      "page": 5,
+      "bbox": [
+        72.0,
+        652.604,
+        259.31,
+        665.893
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 51,
+      "type": "heading",
+      "text": "From your state’s perspective please outline the Pros and Cons for the following approach:",
+      "page": 5,
+      "bbox": [
+        72.0,
+        627.385,
+        498.207,
+        639.545
+      ],
+      "pdfua_tag": "H3",
+      "level": "Subtitle",
+      "heading level": 3,
+      "font": "TimesNewRoman,Bold",
+      "font size": 10.98,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 53,
+      "type": "paragraph",
+      "text": "The state would prepare a separate monthly file, unrelated to any other current data exchange with CMS, consisting of only dual eligibles for whom Medicaid is paying for prescription drugs. The file would contain CMS-specified identifiers (e.g., SSN, birthdate, gender), and list only those individuals receiving prescription drug coverage under Medicaid. Our assumption in this approach is that the state would draw this file from its pharmacy billing system, NOT the eligibility files. Our further assumption is that this file would be virtually 100 percent accurate because the state knows which duals they accept prescription drug claims for, and which they do not. (Note: CMS would then match this file with the Medicare Beneficiary Database to identify both those eligible and those not eligible for the discount card and lowincome subsidy.)",
+      "page": 5,
+      "bbox": [
+        72.0,
+        499.886,
+        536.801,
+        613.144
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 10.98,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 55,
+      "type": "paragraph",
+      "text": "Pros:",
+      "page": 5,
+      "bbox": [
+        72.0,
+        474.626,
+        94.61,
+        486.786
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 10.98,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 56,
+      "type": "paragraph",
+      "text": "Cons:",
+      "page": 5,
+      "bbox": [
+        72.0,
+        411.447,
+        97.671,
+        423.607
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 10.98,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 57,
+      "type": "paragraph",
+      "text": "Further Comments:",
+      "page": 5,
+      "bbox": [
+        72.0,
+        348.208,
+        157.808,
+        360.368
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 10.98,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 58,
+      "type": "paragraph",
+      "text": "If the above approach is not workable for you, what approach would be better? For example, other approaches which we considered, but which are likely more complex and resource intensive, include: (1) use of the “finder file” process described in the January 8, 2002 State Medicaid Director letter, which 29 states currently use with varying degrees of frequency to identify whom their dual eligible beneficiaries are; (2) accurately and completely populating a new “eligibility type” field (using MSIS eligibility type codes) on the Third Party Medicare Premium Billing and Collection data exchange record, which is currently not required; or (3) submitting a separate file (not associated with the Third Party Medicare Premium Billing and Collection System or MSIS) to CMS with all dually eligible Medicaid beneficiaries identified by eligibility type (e.g., QMB+, QMB, SLMB+, SLMB, QI1, QDWI). Would any of these approaches be better for your state to use?",
+      "page": 5,
+      "bbox": [
+        72.0,
+        171.205,
+        538.98,
+        297.128
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 10.98,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 60,
+      "type": "paragraph",
+      "text": "Which approach?____________________________________________________________________ __________________________________________________________________________________",
+      "page": 5,
+      "bbox": [
+        72.0,
+        120.746,
+        523.232,
+        158.165
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 10.98,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 61,
+      "type": "paragraph",
+      "text": "Page 2 Pros:",
+      "page": 6,
+      "bbox": [
+        72.0,
+        718.225,
+        101.648,
+        755.644
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 10.98,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 62,
+      "type": "paragraph",
+      "text": "Cons:",
+      "page": 6,
+      "bbox": [
+        72.0,
+        667.646,
+        97.671,
+        679.805
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 10.98,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 63,
+      "type": "paragraph",
+      "text": "Further Comments:",
+      "page": 6,
+      "bbox": [
+        72.0,
+        617.127,
+        157.808,
+        629.286
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 10.98,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 64,
+      "type": "paragraph",
+      "text": "Is there any other approach which would work for you that has not been mentioned? Please describe.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        553.888,
+        521.374,
+        566.047
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 10.98,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 65,
+      "type": "paragraph",
+      "text": "Volunteer for early systems testing?:",
+      "page": 6,
+      "bbox": [
+        72.0,
+        440.129,
+        234.006,
+        452.289
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 10.98,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 67,
+      "type": "paragraph",
+      "text": "Yes",
+      "page": 6,
+      "bbox": [
+        260.325,
+        440.125,
+        277.432,
+        452.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 10.98,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 66,
+      "type": "table",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        245.64,
+        440.82,
+        256.8,
+        451.98
+      ],
+      "pdfua_tag": "Table",
+      "level": "1",
+      "number of rows": 1,
+      "number of columns": 1,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                246.0,
+                441.18,
+                256.44,
+                451.62
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "type": "paragraph",
+      "text": "No",
+      "page": 6,
+      "bbox": [
+        334.125,
+        440.125,
+        347.489,
+        452.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 10.98,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 68,
+      "type": "table",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        319.44,
+        440.82,
+        330.6,
+        451.98
+      ],
+      "pdfua_tag": "Table",
+      "level": "2",
+      "number of rows": 1,
+      "number of columns": 1,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                319.8,
+                441.18,
+                330.24,
+                451.62
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "type": "paragraph",
+      "text": "Data Systems Contact State Lead Data Systems Contact: _____________________________ Tel. Number: ( )___-_____ e-mail address:___________________________________ Certifying State Official’s Signature: __________________________ Date: _______________ Title: ______________________________________ Training and Education Contact State Lead Training and Education Contact:____________________________ Tel. Number: (___)____-______ Fax Number: (___)____-______ e-mail address:_________________________________",
+      "page": 6,
+      "bbox": [
+        72.0,
+        187.345,
+        522.941,
+        427.025
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 10.98,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

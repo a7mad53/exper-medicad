@@ -1,0 +1,932 @@
+{
+  "id": "57141",
+  "elements": [
+    {
+      "id": 15,
+      "type": "caption",
+      "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        713.991,
+        287.229,
+        757.2
+      ],
+      "linked content id": 16,
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 17,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        404.2,
+        705.5,
+        535.0,
+        757.7
+      ],
+      "pdfua_tag": "Figure",
+      "source": "smd17002_images/imageFile1.png"
+    },
+    {
+      "id": 16,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        74.5,
+        689.65,
+        537.5,
+        697.7
+      ],
+      "pdfua_tag": "Figure",
+      "source": "smd17002_images/imageFile2.png"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "SMD# 17-002 RE: Implications of the ABLE Act for State Medicaid Programs",
+      "page": 1,
+      "bbox": [
+        396.0,
+        603.024,
+        515.689,
+        674.832
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "September 7, 2017 Dear State Medicaid Director: The Stephen Beck, Jr., Achieving a Better Life Experience Act of 2014 (the ABLE Act), enacted as Division B of Pub. L. No. 113-295, and as amended by the Protecting America from Tax Hikes Act of 2015 (Pub. L. No. 114-113), enables individuals with disabilities to save money in tax-advantaged accounts which they can later use for meeting their disability-related needs, with limited impact on their eligibility for certain means-tested benefits.1 The purpose of this letter is to provide guidance to states on the implications of the ABLE Act for state Medicaid programs. Background",
+      "page": 1,
+      "bbox": [
+        72.0,
+        409.824,
+        537.48,
+        578.28
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "The ABLE Act amended the Internal Revenue Code of 1986 to create section 529A (“Qualified ABLE Programs”), permitting states to establish ABLE programs within which people with disabilities can open accounts that will generally be exempt from taxation. The purpose of the ABLE Act is to permit people with disabilities to save money in and withdraw funds from their ABLE accounts to pay for disability-related expenses, in support of their efforts to maintain health, independence and quality of life. The law states that ABLE accounts should “supplement, but not supplant” benefits available to ABLE account beneficiaries under Medicaid, the Supplemental Security Income program (SSI), and other programs.2",
+      "page": 1,
+      "bbox": [
+        72.0,
+        286.116,
+        531.12,
+        398.88
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "Section 103 of the ABLE Act (hereinafter referred to as “section 103”) provides that, for the purpose of determining an individual’s eligibility to receive, or the amount of, any assistance provided by a needs-based federal program (such as Medicaid), amounts in, contributions to, and certain distributions from, ABLE accounts shall be disregarded. This letter provides guidance to states on the treatment of funds in, contributions to, and distributions from an ABLE account, under section 103, for purposes of Medicaid eligibility. We also address the treatment of funds in an ABLE account for purposes of the post-eligibility treatment of income, and the disposition of amounts remaining in a Medicaid beneficiary’s ABLE account upon the death of the beneficiary.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        148.116,
+        537.96,
+        274.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 22,
+      "type": "heading",
+      "text": "Eligibility to Participate in a Qualified ABLE Program",
+      "page": 1,
+      "bbox": [
+        72.0,
+        120.024,
+        352.956,
+        136.632
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 24,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.0,
+        71.462,
+        536.755,
+        107.798
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "next list id": 32,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            82.978,
+            536.755,
+            107.798
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1 State agencies should apply the guidance set forth in this letter to the Children’s Health Insurance Program (CHIP) where applicable to determine the income of the family unit to which the applicant belongs.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            71.462,
+            183.316,
+            84.878
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2 ABLE Act, section 101(2)",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "Section 103 applies to individuals who have an ABLE account in a qualified ABLE program. Eligibility for an ABLE account is open to an individual of any age who has blindness or a disability, provided, however, that the individual’s blindness or disability occurred before the age of 26. An individual is permitted to have only one ABLE account. The individual may open the account in the program of the state of which the individual is a resident, or in another state’s ABLE program. The determination of eligibility for an ABLE account is the responsibility of the ABLE program in which an individual seeks to establish the account.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        617.316,
+        539.448,
+        716.28
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "Under section 102(a) of the ABLE Act (codified at 26 U.S.C. §529A(e)), an individual is eligible for an ABLE account if the individual is receiving SSI or Social Security Disability Insurance (SSDI) benefits based on a disability or blindness that occurred before age 26. Alternatively, an individual (or a parent or guardian acting on the individual’s behalf) may establish eligibility by filing a disability certification (and obtaining a signed physician’s diagnosis) with the qualified ABLE program indicating that the individual has a medically determinable impairment meeting certain criteria that occurred before age 26. However, while sufficient to establish eligibility to participate in an ABLE program, section 102(a) of the ABLE Act provides that “no inference” may be drawn from a disability certification for purposes of establishing eligibility for Medicaid.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        479.316,
+        538.848,
+        605.88
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "Although the statute refers to “qualified” ABLE programs, the ABLE Act does not provide for formal federal certification of a state ABLE program as a “qualified” program. Moreover, the Department of Treasury and Internal Revenue Service (IRS) have not proposed to establish a formal certification process in a proposed rule that is designed to implement the ABLE act.3 We have concluded that state Medicaid agencies should presume that an ABLE program established by a state is a qualified program in the absence of evidence to the contrary (CMS will issue additional guidance if a formal certification process for ABLE programs is established).",
+      "page": 2,
+      "bbox": [
+        72.0,
+        368.916,
+        536.928,
+        467.88
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 29,
+      "type": "heading",
+      "text": "Treatment of Funds in an ABLE Account",
+      "page": 2,
+      "bbox": [
+        72.0,
+        340.824,
+        284.796,
+        357.432
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "Generally, an account containing funds that a Medicaid applicant or beneficiary can access is considered a resource in determining Medicaid eligibility if a resource test is applied, as is generally the case in determining eligibility for individuals excepted from application of Modified Adjusted Gross Income (MAGI)-based methodologies. Section 103 requires that funds in an ABLE account, including earnings on the account (e.g., interest), be disregarded in determining eligibility for Medicaid and other federal need-based programs.4 We interpret section 103 to mean that state Medicaid agencies must disregard all funds in an ABLE account in determining the resource eligibility of Medicaid applicants and beneficiaries who are subject to a resource test.5 Additionally, although earnings generated by funds in an account generally will",
+      "page": 2,
+      "bbox": [
+        72.0,
+        203.316,
+        539.28,
+        329.88
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 32,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.0,
+        71.451,
+        534.634,
+        189.998
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "previous list id": 24,
+      "next list id": 39,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            141.414,
+            533.558,
+            189.998
+          ],
+          "font": "Calibri",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "3 “Guidance Under Section 529A: Qualified ABLE Programs,” 80 F.R. 35602 (June 22, 2015). We note that a proposed rule does not have the force of law and is not legally effective. Moreover, an agency may make changes from a proposed rule based on the timely public comments and other factors. The Department of Treasury and IRS have not issued a final rule at this time.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            117.42,
+            534.634,
+            142.598
+          ],
+          "font": "Calibri",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "4 We interpret section 103 to apply to an individual’s ABLE account, regardless of whether the individual opens his or her ABLE account in the state of which the individual is a resident or in another state’s ABLE program.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            71.451,
+            528.405,
+            119.318
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "5 Section 103(a)(1) and (2) state that, “in the case of the supplemental security income program . . . , a distribution for housing expenses . . . shall not be so disregarded,” and “any amount . . . in [an] ABLE account shall be considered a resource to the designated beneficiary to the extent that such amount exceeds $100,000.” However, while SSI methodologies are typically applied for non-MAGI eligibility determinations, these limitations on the",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "be countable income in determining eligibility for both MAGI and non-MAGI based eligibility groups, the disregard required under the ABLE Act applies “notwithstanding any other provision of Federal law,” which we interpret as including the general prohibition on application of disregards in determining income eligibility using MAGI-based methods under section 1902(e)(14)(B) of the Social Security Act (“the Act”). Accordingly, under section 103, earnings on the account should be excluded from income for both individuals subject to and those excepted from application of MAGI-based methodologies.6",
+      "page": 3,
+      "bbox": [
+        72.0,
+        631.116,
+        537.48,
+        730.08
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 35,
+      "type": "paragraph",
+      "text": "Contributions to ABLE Accounts Contributions by a Third Party For MAGI and SSI-based eligibility determinations, under section 103, third party contributions to an ABLE account are disregarded in determining Medicaid eligibility. This is different than the treatment of such contributions in determining financial eligibility using SSI-based methodologies and, in narrow circumstances, different than the treatment of such contributions under MAGI-based methodologies. Under SSI-based methodologies, applied to most non-MAGI eligibility groups, money contributed by a third party to an account which an individual can access generally is considered countable income in the month in which the contribution is received and, if not spent, a resource in the month following. Per section 103, however, third party contributions to an ABLE account are not counted either as income or included in total resources of the account beneficiary. For MAGI-based individuals, a third-party contribution to an account that is accessible to the individual would generally qualify as a gift which usually is not taxable to the gift recipient. Even in the rare circumstance in which a gift could be subject to a gift tax lien against the recipient (e.g., where the donor does not pay a tax due on gifts), section 103 directs that its disregards apply “notwithstanding any other provision of Federal law,” which means the third party contribution must be disregarded in a MAGI-based income determination.7",
+      "page": 3,
+      "bbox": [
+        72.0,
+        313.716,
+        536.376,
+        619.632
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "disregard of distributions from or funds in an ABLE account are expressly described as applying exclusively “in the case of the [SSI] program.” In fact, section 103(b)(2), entitled “No Impact on Medicaid Eligibility,” requires that SSI beneficiaries whose benefits are suspended on the basis of resources exceeding the $100,000 limit shall be considered to be receiving SSI for purposes of Medicaid eligibility. Therefore, we interpret section 103 to require that states, in determining Medicaid eligibility of ABLE account beneficiaries, disregard distributions used for housing expenses (provided the expense is a qualified disability expense, as discussed below), and all funds in an ABLE account, regardless of the amount in the account.",
+      "page": 3,
+      "bbox": [
+        71.998,
+        210.171,
+        536.019,
+        292.598
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 39,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        71.993,
+        71.452,
+        539.1,
+        212.078
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 32,
+      "next list id": 46,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            71.993,
+            118.116,
+            538.283,
+            212.078
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "6 For SSI-based individuals, we also interpret the disregard to apply to the ABLE accounts of individuals whose income or resources are deemed available to a Medicaid applicant. Under the SSI program’s rules, which apply in most states to individuals who seek Medicaid on the basis of being 65 years old or older, or having blindness or a disability, the income and resources of a spouse or parent (a “deemor”) are generally disregarded in the applicant’s SSI eligibility determination where such income or resources would be disregarded if received or owned exclusively by the SSI applicant. We consider this to be the most reasonable approach, as we believe it would be inconsistent with the ABLE Act’s goals to count as available to a Medicaid applicant the ABLE account of the applicant’s deemor.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            71.993,
+            71.452,
+            539.1,
+            119.558
+          ],
+          "font": "Calibri",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "7 Section 529A(b)(2)(B) of the Internal Revenue Code generally limits aggregate annual contributions to an individual’s ABLE account to the annual gift tax exclusion, which means a third-party’s accepted contribution to an ABLE account, when it is the third party’s only gift during the taxable year, will not be taxable to either the donor or ABLE account beneficiary.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "Some ABLE account beneficiaries may also be a beneficiary of a special needs trust (SNT) or pooled trust, as described in section 1917(d)(4) of the Act. Distributions from such trusts made on behalf of the trust beneficiary to the beneficiary’s ABLE account should be treated the same as contributions to ABLE accounts from any other third party. Thus, while disbursements from an SNT or pooled trust can be considered in some circumstances income to the trust beneficiary,8 disbursements from an SNT or pooled trust to the ABLE account of the trust beneficiary are not counted as income under section 103. Therefore, states should disregard as income a distribution from an SNT or pooled trust that is deposited into the ABLE account of the SNT or pooled trust beneficiary.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        589.716,
+        539.82,
+        716.28
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "Contributions by the ABLE Account Beneficiary Designated beneficiaries of an ABLE account can contribute their own income or resources to their ABLE account. If an ABLE account beneficiary transfers some of his or her own (otherwise countable) resources to his or her ABLE account, the effect would be a corresponding reduction in total countable resources. By contrast, if a beneficiary of an ABLE account transfers some of his or her income in the month received to his or her ABLE account, the effect would not be a reduction in countable income. This is because how an individual uses income generally does not change its designation as income at the point of its receipt, and there is nothing in the ABLE Act which supersedes this general rule. Consistent with this interpretation, the Treasury’s and IRS’s NPRM does not propose that income contributed to an ABLE account by the designated beneficiary reduces the individual’s taxable income. Similarly, SSA’s Program Operations Manual System (POMS) directs that income contributed to an ABLE account by the account beneficiary is counted as available income.9 Therefore, income contributed to an ABLE account by the applicant or beneficiary him- or herself is not disregarded from income, unless the state utilizes its authority under section 1902(r)(2) of the Act and 42 CFR §435.601(d) (regarding less restrictive methodologies), if available.10 Contributions by Third Parties who Apply for Medicaid It is possible that a third party who has made a contribution to an ABLE account of someone else may apply for Medicaid and seek coverage of long-term services and supports (LTSS). Section 103 of the ABLE Act does not provide for any special treatment of contributions made to an ABLE account benefiting another person. Thus, for example, a contribution from a grandfather to the ABLE account of his grandchild, whether from the grandfather’s income or resources, would constitute a transfer of assets from the grandfather to his grandchild’s account which may need to be evaluated under the requirements in section 1917(c)(1) of the Act (depending on when the transfer occurred), if the grandfather subsequently seeks Medicaid coverage of LTSS. The",
+      "page": 4,
+      "bbox": [
+        72.0,
+        190.716,
+        539.4,
+        579.48
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 46,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        71.986,
+        71.459,
+        538.821,
+        165.638
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "previous list id": 39,
+      "next list id": 59,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            71.993,
+            117.412,
+            530.325,
+            165.638
+          ],
+          "font": "Calibri",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "8 This determination is generally made under the rules of SI 01120.200 of the Social Security Administration’s Program Operations Manual System (POMS) (“Trusts, General – Including Trusts Established Prior to 1/1/00, Trusts Established with the Asset of Third Parties and Trusts Not Subject to Section 1613(e) of the Social Security Act,” available at https://secure.ssa.gov/apps10/poms.nsf/lnx/0501120200 )).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            94.379,
+            529.863,
+            119.318
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "9 See “Achieving a Better Life Experience (ABLE) Accounts, Program Operations Manual Systems, SI 01130.740 available at https://secure.ssa.gov/apps10/poms.nsf/lnx/0501130740",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            71.986,
+            71.459,
+            538.821,
+            96.398
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "10 Per section 1902(e)(14)(B) of the Act, states cannot disregard in MAGI-based eligibility determinations income as a less restrictive methodology under the authority of section 1902(r)(2) of the Act and 42 CFR §435.601(d).",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "type": "paragraph",
+      "text": "amount transferred by the grandfather to his grandchild’s ABLE account would not be an exempt transfer by virtue of section 103 in the determination of the grandfather’s eligibility for Medicaid coverage of LTSS.11",
+      "page": 5,
+      "bbox": [
+        72.0,
+        686.316,
+        539.136,
+        730.08
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 49,
+      "type": "heading",
+      "text": "Distributions from ABLE Accounts",
+      "page": 5,
+      "bbox": [
+        72.0,
+        658.224,
+        253.668,
+        674.832
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "Like funds in and contributions to ABLE accounts, distributions from ABLE accounts are not included in the beneficiary’s taxable income or counted as income in eligibility determinations for federal programs such as Medicaid as long as they are used for “qualified disability expenses” (QDEs). Section 529A(e)(5) of the Internal Revenue Code broadly defines QDEs as any expenses related to the eligible individual’s blindness or disability which may include, but are not limited to, expenses incurred for education, housing, transportation, employment training and support, and assistive technology. The Treasury’s and IRS’s NPRM explains that QDEs can include ones not identified in the statute, and that the term should be broadly construed “in order to implement the legislative purpose” of the ABLE Act.12 As long as distributions from an ABLE account are used for QDEs of the designated beneficiary, they are not included as income for purposes of determining Medicaid eligibility for MAGI-based and non-MAGI eligibility categories.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        479.316,
+        537.24,
+        647.28
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 55,
+      "type": "paragraph",
+      "text": "In some cases, however, ABLE account beneficiaries may receive distributions that exceed their QDEs in a taxable year or are paid toward expenses that do not qualify as QDEs. Distributions from an ABLE account that are not for QDEs do not fall within the scope of the protection afforded by section 103, and may be countable as income under both MAGI-based and nonMAGI financial methodologies. The extent to which distributions exceeding total QDEs are countable as income for Medicaid eligibility purposes depends on whether the individual is being evaluated for eligibility under a MAGI-based or non-MAGI category.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        368.916,
+        539.64,
+        467.88
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 56,
+      "type": "paragraph",
+      "text": "Treatment of Distributions Exceeding QDEs for Non-MAGI Determinations For individuals whose financial eligibility is determined using SSI-based methodologies, receipt of cash from a resource, whether the resource itself is counted or excluded, generally is not considered to be income, but rather the conversion of a resource from one form to another. The protection afforded under section 103, however, does not require that distributions from an ABLE account be used within the month the distribution is made, or within any particular time frame. Accordingly, a distribution from an ABLE account may be countable as a resource only if (1) it is retained beyond the month in which the distribution is made and (2) it is used for something other than a QDE in that or a subsequent month. Thus, we interpret section 103 to mean that states should continue to disregard ABLE account distributions retained after the month of receipt unless used for a non-qualifying expense. For example, if an SSI-based individual receives an ABLE account distribution in August, but does not spend the distribution until December (and uses the distribution for a QDE in that month), the amount of the distribution is not counted in any month. If the individual uses the",
+      "page": 5,
+      "bbox": [
+        72.0,
+        134.316,
+        534.096,
+        357.48
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 59,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        72.0,
+        71.462,
+        531.421,
+        107.798
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 46,
+      "next list id": 69,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            82.978,
+            531.421,
+            107.798
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "11 Section 1917(c) would not apply to a Medicaid applicant’s contribution of income or resources to his or her own ABLE account, as the individual retains the ability to use the funds for his or her own needs.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            71.462,
+            150.57,
+            84.878
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "12 80 F.R. at 35608.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "type": "paragraph",
+      "text": "distribution in December for a non-QDE, the distribution would be counted as a resource in the month of December.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        700.116,
+        529.128,
+        730.08
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 62,
+      "type": "paragraph",
+      "text": "Treatment of Distributions Exceeding QDEs for MAGI-Based Eligibility A portion of ABLE account distributions which exceed the QDEs incurred by the account beneficiary in a taxable year is taxable and therefore, per section 1902(e)(14)(A) of the Act and 42 CFR §435.603(e), included in determining MAGI-based income eligibility. The taxable portion will be determined based upon Department of Treasury and IRS rulemaking. Based on the formula proposed and preamble discussion in Treasury’s and IRS’s NPRM, we expect that, in nearly all circumstances, the taxable portion of such distributions will be de minimus;13 nonetheless, however small, the taxable portion is included in an individual’s MAGI-based income. Under 42 CFR §435.945(a), states may accept self-attestation of income for which no electronic data for verification purposes is available. Because the amount of taxable income from ABLE account distributions exceeding QDEs is likely to be negligible, a state may want to consider exercising the option to take self-attestation. If additional verification is necessary, documentation should only be required in accordance with 42 CFR §435.952. Pursuant to 42 CFR §435.945(j), a state must update its verification plan to reflect its procedure for verifying taxable income from ABLE account distributions. Post-Eligibility Treatment of Income",
+      "page": 6,
+      "bbox": [
+        72.0,
+        437.424,
+        534.479,
+        688.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 64,
+      "type": "paragraph",
+      "text": "Under regulations at 42 CFR §435.700 et. seq. and §435.832, the extent of medical assistance provided to certain individuals receiving LTSS in institutions or through home and communitybased services (HCBS) waivers under sections 1915(c) or (d) of the Act is reduced by the amount of the individual's available income. Under these regulations, the Medicaid agency determines the beneficiary’s total income. After making certain deductions, the individual is required to apply the remaining income toward the cost of LTSS received. The requirement that affected individuals apply most of their total available income to the cost of LTSS before federal financial participation for medical assistance is available is referred to as post-eligibility treatment of income (PETI).",
+      "page": 6,
+      "bbox": [
+        72.0,
+        299.916,
+        536.136,
+        426.48
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 66,
+      "type": "paragraph",
+      "text": "Under long-standing CMS policy, reflected in section 3701.2 of the State Medicaid Manual, all income is taken into account for purposes of PETI, including types or amounts of income that are not counted in making an initial eligibility determination. Consistent with this policy, distributions from an ABLE account, including earnings, typically would be counted. However, section 103 of the ABLE Act provides that its provisions apply “notwithstanding any other provision of Federal law.” Accordingly, for purposes of PETI, states should disregard from an individual’s total income any ABLE account distributions that are used for a QDE. To the extent that a distribution is counted as income in determining the individual’s eligibility for other Medicaid benefits, discussed above, the distribution also would be counted for purposes of PETI.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        161.916,
+        539.328,
+        288.48
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 67,
+      "type": "heading",
+      "text": "Transfers of ABLE Account Funds to States and Estate Recovery",
+      "page": 6,
+      "bbox": [
+        72.0,
+        133.824,
+        406.2,
+        150.432
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 69,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        72.0,
+        71.462,
+        188.846,
+        84.878
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 59,
+      "next list id": 79,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            71.462,
+            188.846,
+            84.878
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "13 See 80 Fed. Reg. at 35607.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "type": "paragraph",
+      "text": "Section 529A(f) requires that certain amounts remaining in an ABLE account upon the death of the account beneficiary, subject to any outstanding payments due for QDEs, shall be distributed to a state that provided medical assistance to the beneficiary after the establishment of the ABLE account upon the filing of a claim for payment by such state (“section 529A claim”). The amount that may be so distributed is limited to the excess of the total medical assistance paid for the account beneficiary after the establishment of the ABLE account over the amount of premiums paid from the ABLE account or paid by or on behalf of the beneficiary to a Medicaid “Buy-In program” under the state’s Medicaid plan.14",
+      "page": 7,
+      "bbox": [
+        72.0,
+        617.316,
+        536.771,
+        730.08
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 72,
+      "type": "paragraph",
+      "text": "The Treasury’s and IRS’s NPRM does not propose mandating that states file section 529A claims. However, even in the absence of a Treasury and IRS mandate regarding claims against ABLE accounts, pursuant to section 1917(b) of the Act, states are required to seek recovery against the estates of certain deceased Medicaid beneficiaries.15 Thus, consistent with section 1917(b) of the Act, states are required to seek recovery of funds in an ABLE account that have become part of an estate subject to recovery under the statute. If the estate of an ABLE account beneficiary is not subject to Medicaid estate recovery, states have discretion whether to file a section 529A claim against the ABLE account of a deceased individual who had been enrolled in a Medicaid Buy In program.",
+      "page": 7,
+      "bbox": [
+        72.0,
+        479.316,
+        538.2,
+        605.88
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 73,
+      "type": "paragraph",
+      "text": "CMS is committed to realizing the goals of the ABLE program and facilitating the program’s implementation. If you have questions about this guidance, please contact Gene Coffey at 410786-2234, or gene.coffey@cms.hhs.gov, or contact your SOTA team lead.",
+      "page": 7,
+      "bbox": [
+        72.0,
+        424.116,
+        530.436,
+        467.88
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 75,
+      "type": "paragraph",
+      "text": "Sincerely, /s/",
+      "page": 7,
+      "bbox": [
+        306.0,
+        368.916,
+        354.24,
+        412.68
+      ],
+      "pdfua_tag": "P",
+      "level": "2",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 76,
+      "type": "paragraph",
+      "text": "Brian Neale Director",
+      "page": 7,
+      "bbox": [
+        306.0,
+        327.516,
+        363.528,
+        357.48
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 77,
+      "type": "paragraph",
+      "text": "cc: National Association of Medicaid Directors National Academy for State Health Policy National Governors Association American Public Human Services Association Association of State Territorial Health Officials Council of State Governments National Conference of State Legislatures Academy Health",
+      "page": 7,
+      "bbox": [
+        72.0,
+        191.196,
+        303.109,
+        317.16
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 79,
+      "type": "list",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        71.996,
+        71.459,
+        539.498,
+        119.558
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 69,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            71.996,
+            94.38,
+            539.498,
+            119.558
+          ],
+          "font": "Calibri",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "14 Neither the ABLE Act nor the Treasury’s and IRS’s NPRM define a Medicaid “buy in” program. We are working with the Treasury and IRS to provide clarification to stakeholders on the scope of this language.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            71.996,
+            71.459,
+            528.065,
+            96.398
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "15 The specific individuals whose estates state Medicaid agencies must seek recovery from are those who received Medicaid at the age of 55 or older, or who received coverage for certain LTSS and were subject to PETI rules.",
+          "kids": []
+        }
+      ]
+    }
+  ]
+}

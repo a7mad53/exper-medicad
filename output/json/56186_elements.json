@@ -1,0 +1,2508 @@
+{
+  "id": "56186",
+  "elements": [
+    {
+      "id": 49,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        73.535,
+        656.865,
+        115.685,
+        699.365
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-13-07-11_images/imageFile1.png"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES",
+      "page": 1,
+      "bbox": [
+        124.44,
+        679.051,
+        387.446,
+        693.557
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "__________________________________________________________________",
+      "page": 1,
+      "bbox": [
+        124.44,
+        665.316,
+        520.44,
+        681.084
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 44,
+      "type": "paragraph",
+      "text": "July 11, 2013 Dear State Director, We deeply appreciate the work you do to help vulnerable children, youth and families. At the federal level, we strive to collaborate and provide resources to support you and your colleagues in that critical work. This guidance letter is intended to encourage the integrated use of traumafocused screening, functional assessments and evidence-based practices (EBPs) in child-serving settings for the purpose of improving child well-being. The Department of Health and Human Services’ (HHS) Administration for Children and Families (ACF), Centers for Medicare & Medicaid Services (CMS) and Substance Abuse and Mental Health Services Administration (SAMHSA) are engaged in an ongoing partnership to address complex, interpersonal trauma and improve social-emotional health among children known to child welfare systems. We look to state and tribal governments to further this important work.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        408.156,
+        537.6,
+        595.764
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 45,
+      "type": "heading",
+      "text": "I. Background",
+      "page": 1,
+      "bbox": [
+        72.0,
+        360.276,
+        146.112,
+        376.272
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "Complex trauma is a common yet serious concern for children, especially those referred to child welfare services. Rates of trauma exposure are approximately 90 percent among children in foster care.1 These high rates of trauma have far-reaching consequences. The term “complex trauma” describes children's exposure to multiple or prolonged traumatic events, which are often invasive and interpersonal in nature. Complex trauma exposure involves the simultaneous or sequential occurrence of child maltreatment, including psychological maltreatment, neglect, exposure to violence and physical and sexual abuse. In addition to these traumatic events, a child’s experience of these events can create wide-ranging and lasting adverse effects on developmental functioning, and physical, social, emotional or spiritual well-being. These adverse effects can include a child’s physiological responses; emotional responses; ability to think, learn, and concentrate; impulse control; self-image; and relationships with others. Across the life span, complex trauma is linked to a wide range of problems, including addiction, chronic",
+      "page": 1,
+      "bbox": [
+        72.0,
+        185.076,
+        536.568,
+        352.644
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 48,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        71.993,
+        84.894,
+        525.522,
+        121.965
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 54,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            71.993,
+            84.894,
+            525.522,
+            121.965
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1 Stein, B., Zima, B., Elliott, M., Burnam, M., Shahinfar, A., Fox, N., et al. (2001). Violence exposure among school-age children in foster care: Relationship to distress symptoms. Journal of the American Academy of Child and Adolescent Psychiatry, 40(5), 588–594.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "physical conditions, depression and anxiety, self-harming behaviors and other psychiatric disorders.2",
+      "page": 2,
+      "bbox": [
+        72.0,
+        691.596,
+        501.408,
+        721.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 51,
+      "type": "paragraph",
+      "text": "A focus on complex trauma has important implications for how screening, functional assessment and effective treatments are essential to improve child outcomes. Medicaid is an important source of reimbursement for services and support to children and youth who have experienced complex trauma and have behavioral health needs requiring treatment.3 The Early and Periodic Screening, Diagnostic and Treatment (EPSDT) benefit is Medicaid’s comprehensive preventive child health service designed to make health care services available and accessible and to assist eligible children and their families in effectively using their health care resources. The preventive thrust of EPSDT helps to ensure that health problems, including behavioral health issues, are identified and treated early, before problems become more complex and their treatment more costly. EPSDT benefit requirements apply to Medicaid-eligible children under age 21, and include Medicaid reimbursement for covered services.4",
+      "page": 2,
+      "bbox": [
+        72.0,
+        529.956,
+        536.856,
+        683.724
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 52,
+      "type": "paragraph",
+      "text": "Complex trauma affects a child’s sense of safety, ability to regulate emotions and capacity to relate well to others. Since complex trauma often occurs in the context of the child’s relationship with a caregiver, it interferes with the child’s ability to form a secure attachment. Consequently, an important aim of service delivery is to help children and youth develop positive socialemotional functioning, restore appropriate developmental functioning and reestablish healthy relationships. New legislation, the Child and Family Services Improvement and Innovation Act of 2011, requires states to include details of how trauma associated with maltreatment and removal from home will be monitored and treated in their Child and Family Services Plans. The landmark Adverse Childhood Experiences (ACE) Study demonstrated long-term consequences in adulthood of multiple adverse experiences that occur in childhood,5 including increased likelihood of stroke, diabetes, cardiovascular disease, cancer, and early death, as well as lower job performance and employment.6 ACEs are quite common. In this study, half of the over 17,000 participants had been exposed to at least one adverse childhood experience. However, when multiple ACEs were experienced, the results are compounded. Adults who experienced six or more ACEs were likely to die 20 years sooner than those with no ACEs.7 These consequences represent unfulfilled human potential and significant costs to public systems.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        271.476,
+        539.4,
+        518.124
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 54,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        71.993,
+        84.899,
+        536.936,
+        248.445
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 6,
+      "previous list id": 48,
+      "next list id": 64,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            222.898,
+            441.997,
+            248.445
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2 National Child Traumatic Stress Network. (n.d.). Types of traumatic stress. Retrieved from http://www.nctsn.org/trauma-types#q2",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            199.859,
+            528.171,
+            225.525
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "3 Teich, J.L., Buck, J.A., Graver, L. and Zheng, D. (2003). Utilization of public mental health services by children with serious emotional disturbances. Administration and Policy in Mental Health 30(6): 523-534.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            188.342,
+            489.785,
+            202.485
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "4 Section 1905(a)(4)(b) of the Social Security Act. http://www.ssa.gov/OP_Home/ssact/title19/1905.htm",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            142.371,
+            536.936,
+            190.965
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "5 Ten ACEs were identified: emotional abuse, physical abuse, sexual abuse, emotional neglect, physical neglect, witnessing mother being treated violently, growing up with someone in the household abusing alcohol or drugs, growing up with a mentally ill person in the household, losing a parent due to separation or divorce, and growing up with a household member in prison.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            107.815,
+            528.679,
+            145.005
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "6 Anda, R.F., Fleisher, V.I., Felitti, V.J., Edwards, V.J., Whitfield, C.L., Dube, S.R., and Williamson, D.F. (2004). Childhood abuse, household dysfunction, and indicators of impaired adult worker performance. The Permanente Journal, 8(1):30.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            71.993,
+            84.899,
+            533.041,
+            110.565
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "7 Brown, D.W. et al. (2009). Adverse childhood experiences and the risk of premature mortality. American Journal of Preventive Medicine. 37(5):389-396",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "type": "paragraph",
+      "text": "Without regard to foster care status, children with disabilities comprise approximately one-third of maltreated children between the ages of birth to nine years, almost one-fourth in the middle school years, and around one-sixth in the high school years. Furthermore, studies indicate that children with communication or sensory impairments and learning disabilities are at increased risk for abuse.8 These studies underscore the need for a collaborative response to identify and meet the treatment needs of all children who have experienced trauma.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        636.396,
+        531.84,
+        721.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 57,
+      "type": "paragraph",
+      "text": "Many of these children will demonstrate complex symptoms and/or behaviors that may not map directly to the Diagnostic and Statistical Manual of Mental Disorders (DSM) or the International Classification of Diseases (ICD). For example, there is currently no DSM diagnosis that adequately captures the range of child trauma effects.9 Many children who have experienced complex trauma will not meet the criteria for a diagnosis of Post-Traumatic Stress Disorder (PTSD). Yet, trauma-related symptoms are identifiable, can be clinically significant and can be addressed with appropriate interventions. For these children, appropriate screening, assessment and referral to evidence-based practices are clearly indicated. To this end, ACF released an Information Memorandum (ACYF-CB-IM-12-04",
+      "page": 3,
+      "bbox": [
+        72.0,
+        502.356,
+        535.536,
+        628.524
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 58,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        460.836,
+        523.44,
+        504.324
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 107,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            460.836,
+            523.44,
+            504.324
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 1.0]",
+          "content": "http://www.acf.hhs.gov/programs/cb/resource/im1204) to encourage child welfare agencies to focus on improving the behavioral and social-emotional outcomes for children who have experienced abuse and/or neglect.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "type": "heading",
+      "text": "II. The Interplay between Child Trauma and Psychotropic Medications: HHS Response",
+      "page": 3,
+      "bbox": [
+        72.0,
+        412.956,
+        524.208,
+        428.952
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 61,
+      "type": "paragraph",
+      "text": "The focus on improving child well-being through screening, assessment and evidence-based practices cannot be achieved without a discussion of the use of psychotropic medications with this population. Children and youth in foster care are far more likely than their peers to receive psychotropic medications, including atypical antipsychotic medications, which carry a high risk of side effects.10 There is reason to believe that such widespread and at times problematic use of these drugs is a reaction to the clinical complexity of symptoms among children exposed to complex trauma and the lack of appropriate screening, assessment and treatment.11",
+      "page": 3,
+      "bbox": [
+        72.0,
+        306.636,
+        537.156,
+        405.324
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 62,
+      "type": "paragraph",
+      "text": "There has been increasing concern at HHS and among stakeholders, families and youth about the safe, appropriate and effective use of psychotropic medications among children in foster care. Multiple divisions within HHS, including ACF, CMS, Food and Drug Administration (FDA), and SAMHSA, have been working together for nearly two years to strengthen oversight and monitoring of psychotropic medications with this population.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        227.676,
+        538.248,
+        298.764
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 64,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        71.996,
+        84.894,
+        535.266,
+        215.445
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 4,
+      "previous list id": 54,
+      "next list id": 74,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            189.779,
+            508.181,
+            215.445
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "8 Stalker, K., & McArthur, K. (2012). Child abuse, child protection and disabled children: A review of recent research. Child Abuse Review, 21(1), 24-40.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            166.02,
+            510.462,
+            190.87
+          ],
+          "font": "Calibri",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "9 Griffin, G. (2010). Illinois Childhood Trauma Coalition White Paper: Child Trauma as a Lens for the Public Sector. Chicago, IL: ICTC.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            71.996,
+            119.573,
+            535.266,
+            168.765
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "10 Medicaid Medical Directors Learning Network and Rutgers Center for Education and Research on Mental Health Therapeutics. Antipsychotic Medication Use in Medicaid Children and Adolescents: Report and Resource Guide from a 16-State Study. MMDLN/Rutgers CERTs Publication #1. July 2010. Distributed by Rutgers CERTs at http://rci.rutgers.edu/~cseap/MMDLNAPKIDS.html.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            84.894,
+            520.764,
+            121.965
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "11 Raghavan, R., Inoue, M., Ettner, S.L., Hamilton, B.H. and Landsverk, J. (2010). A preliminary analysis of the receipt of mental health services consistent with national standards among children in the child welfare system. American Journal of Public Health. 100(4): 742",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "type": "paragraph",
+      "text": "A Dear State Director letter to directors of state child welfare, Medicaid and mental health authorities (November 2011) and an ACF Information Memorandum12 were released concerning the safe, appropriate and effective use of these medications among children in foster care. In August 2012, a two day state summit, “Because Minds Matter: Collaborating to Strengthen Psychotropic Medication Management for Children and Youth in Foster Care,” brought together child welfare, mental health and Medicaid leaders from across the country to address the issue. Additionally, child welfare agencies are now required to submit information on how psychotropic medications will be overseen and monitored as part of their Child and Family Services Plan (CFSP) and provide updates in the Annual Progress and Services Report (ASPR).13",
+      "page": 4,
+      "bbox": [
+        72.0,
+        581.196,
+        539.196,
+        721.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 67,
+      "type": "paragraph",
+      "text": "The Center for Medicaid and CHIP Services (CMCS) in CMS issued an Informational Bulletin (http://www.medicaid.gov/Federal-Policy-Guidance/downloads/CIB-08-24-12.pdf) encouraging states to use “drug utilization review” to address the use of psychotropic medications in vulnerable populations. The technical assistance resources provided states with additional tools to promote the appropriate use and enhanced oversight of psychotropic medications for children in foster care.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        488.436,
+        534.48,
+        573.324
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 69,
+      "type": "paragraph",
+      "text": "This letter describes the importance of making research-based, psychosocial interventions readily available to meet the needs of children who have experienced complex trauma.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        450.756,
+        539.64,
+        480.444
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 70,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        72.0,
+        389.196,
+        538.68,
+        419.112
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "roman numbers",
+      "number of list items": 1,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            389.196,
+            538.68,
+            419.112
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "III. Components of a Cross-system Approach for Promoting Child Well-being: Integrating Screening, Assessment, Referrals, and Interventions",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "type": "paragraph",
+      "text": "Achieving well-being among children and youth who have experienced complex trauma requires tools and practices to identify service needs, an array of effective interventions to meet those needs, and periodic data on outcomes to track whether interventions are effective in helping young people. This section describes the essential components of an approach for promoting the health and well-being of children served by child-welfare systems, mental-health systems and Medicaid. These components include functional assessment, trauma screening, mental-health assessment, evidence-based practices and individual outcome measurement:",
+      "page": 4,
+      "bbox": [
+        72.0,
+        282.876,
+        537.348,
+        381.564
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 72,
+      "type": "paragraph",
+      "text": "• Functional assessment involves periodic evaluation of a child’s well-being using standardized, valid and reliable measurement tools. These tools are not diagnostic; rather, they provide individual-level data on child strengths and needs to inform case planning. Functional assessment is used to determine outcomes for children regardless of the specific referrals or treatments they receive. These assessments allow for standardized monitoring by child welfare personnel and the treatment team of child outcomes over time and across service experiences. Functional assessment tools can be administered by a range of professionals, depending on the requirements of the particular",
+      "page": 4,
+      "bbox": [
+        90.0,
+        161.676,
+        538.836,
+        274.116
+      ],
+      "pdfua_tag": "P",
+      "level": "3",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 74,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        71.986,
+        84.899,
+        520.968,
+        145.005
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 64,
+      "next list id": 93,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            71.996,
+            107.822,
+            520.968,
+            145.005
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "12 Dear State Director letter: https://www.childwelfare.gov/systemwide/mentalhealth/effectiveness/jointlettermeds.pdf and ACF Information Memorandum ACYF-CB-IM-12-03: http://www.acf.hhs.gov/programs/cb/resource/im1203",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            71.986,
+            84.899,
+            506.312,
+            110.565
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "13 ACF Information Memorandum ACYF-CB-IM-11-06 - The Child and Family Services Improvement and Innovation Act (Public Law (Pub. L.) 112-34: http://www.acf.hhs.gov/programs/cb/resource/im1106",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "type": "paragraph",
+      "text": "tool, and they can involve child, caregiver and/or professional reporters. Functional assessment data can inform broader outcomes monitoring and system-level decisions about service array planning and contracts. Examples of functional assessment tools for young children and adolescents can be found at the following ACF links: http://www.acf.hhs.gov/programs/cb/resource/well-being-instruments-early-childhood and http://www.acf.hhs.gov/programs/cb/resource/well-being-instruments-adolescence.",
+      "page": 5,
+      "bbox": [
+        108.0,
+        622.476,
+        531.516,
+        721.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 80,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        90.0,
+        150.636,
+        538.476,
+        623.556
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.0,
+            524.916,
+            537.48,
+            623.556
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Trauma screening involves brief evaluation of potential trauma symptoms and/or history. Such screening can indicate a potential need for further assessment and treatment. Trauma screening instruments can be administered quickly by a range of professionals and can be conducted independently or as part of a broader screening and/or assessment process. Information on trauma screening tools can be found at SAMHSA’s National Child Traumatic Stress Network’s Measures Review Database: http://www.nctsn.org/resources/online-research/measures-review.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.0,
+            261.876,
+            538.476,
+            526.116
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Mental health assessment involves an in-depth clinical evaluation of an individual’s mental health status. These more intensive assessments may include a diagnostic interview in combination with standardized mental emotional and behavioral assessment tools. Mental health assessments allow for evaluation of symptoms and the possible determination of a mental diagnosis or condition. A mental health assessment may also take into consideration experiences of traumatic events, previous and current risk factors, and emotional strengths and needs. A mental health assessment includes an evaluation of symptoms and is the basis for treatment planning. Mental health assessments can more deeply inform the use of evidence-based practices (EBPs) for trauma-related needs and mental, emotional, or behavioral disorders or conditions. The ACF Information Memorandum (ACYF-CB-IM-12-04 http://www.acf.hhs.gov/programs/cb/resource/im1204) on social-emotional well-being identifies a number of EBP’s, including Trauma-Focused Cognitive Behavioral Therapy, Multi-Systemic Therapy and Parent-Child Interaction Therapy, among others. Many of the EBPs designed to address child trauma include parents as part of the treatment in order to provide parenting strategies and supports that improve outcomes for their children. More information on trauma-related EBPs can be found through SAMHSA’s National Child Traumatic Stress Network (www.nctsn.org) and the National Registry of Evidence-based Programs and Practices (http://www.nrepp.samhsa.gov/) websites.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.0,
+            150.636,
+            532.8,
+            263.076
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Outcome Measurement and Progress Monitoring: Measuring success by tracking childlevel well-being outcomes allows systems to ensure that services are achieving desired improvements in children’s health and functioning. Using data from screening and assessments, systems can gauge the effectiveness of interventions with both individual children and the population served. At the child level, these data allow for the matching of specific characteristics and needs of individual children with appropriate, responsive interventions. At the system level, an iterative process of reviewing aggregated data can be used to tailor and refine an array of services to address the needs of the population.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "type": "paragraph",
+      "text": "One cross-systems example that includes the core components described above is the Comprehensive Community Mental Health Services for Children and Their Families Program (Children’s Mental Health Initiative, or CMHI) administered by SAMHSA. CMHI is based on the System of Care (SOC) approach, which is an organizing philosophy and framework designed",
+      "page": 5,
+      "bbox": [
+        72.0,
+        81.636,
+        537.84,
+        138.804
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 83,
+      "type": "paragraph",
+      "text": "to create a coordinated array of effective community-based services and supports. The SOC approach builds meaningful partnerships between families and youth who have or are at risk of serious mental health conditions and community-based providers and supports. Developing an individualized treatment plan and a “wraparound approach,” the SOC approach uses evidencebased practices to help children, youth, and families function better at home, in school, and in the community. This work is highlighted in SAMHSA’s 2012 Short Report “Promoting Recovery and Resilience for Children and Youth Involved in Juvenile Justice and Child Welfare Systems” (http://www.samhsa.gov/children/SAMHSA_ShortReport_2012.pdf).",
+      "page": 6,
+      "bbox": [
+        72.0,
+        608.916,
+        539.088,
+        721.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 85,
+      "type": "heading",
+      "text": "IV. Financial Resources for Addressing Child Trauma",
+      "page": 6,
+      "bbox": [
+        72.0,
+        570.996,
+        350.16,
+        586.992
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 86,
+      "type": "paragraph",
+      "text": "Children who have experienced complex trauma are served by numerous systems through a number of funding sources. A trauma-informed approach also recognizes that children are best served when services meet individual needs, gaps and duplication are eliminated, and funders communicate effectively to coordinate and reimburse providers for the right services and treatments. The following describes how comprehensive approaches for serving children who have experienced trauma can be funded or reimbursed by three federal sources: Child Welfare, Mental Health and Medicaid.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        464.556,
+        529.92,
+        563.244
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 87,
+      "type": "heading",
+      "text": "Child Welfare",
+      "page": 6,
+      "bbox": [
+        72.0,
+        440.556,
+        145.128,
+        456.552
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 88,
+      "type": "paragraph",
+      "text": "National child welfare policy focuses on three general outcomes for children: safety, permanency and well-being. Although significant progress has been made on advancing the safety and permanency of children known to child-welfare systems, their well-being outcomes lag behind.14 Through legislative actions by Congress and through recent HHS actions described below, the federal government has increased its efforts to better integrate safety, permanency and well-being, including more of a focus on the impact of trauma on children who have been maltreated and strategies to improve social-emotional well-being outcomes.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        334.236,
+        539.16,
+        432.924
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 89,
+      "type": "paragraph",
+      "text": "Child Welfare IV-B and IV-E Legislative Authority and Financing",
+      "page": 6,
+      "bbox": [
+        72.0,
+        310.476,
+        389.28,
+        326.436
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 90,
+      "type": "paragraph",
+      "text": "Title IV-B and title IV-E of the Social Security Act (SSA) are the primary sources of federal child welfare funding. For the purposes of this letter, the distinction between titles IV-B and IVE relates to how the funds may be used in the provision of services.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        258.996,
+        536.556,
+        302.484
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 91,
+      "type": "paragraph",
+      "text": "Title IV-B funds may be used for family or individual counseling, and, to this end, states can use these funds to provide counseling that delivers evidence-based interventions to meet the traumarelated needs of its population. Title IV-B funds are primarily distributed via two formula grant programs, the Stephanie Tubbs Jones Child Welfare Services (CWS) program and the Promoting Safe and Stable Families (PSSF) program. The CWS and PSSF programs have overlapping purposes and can be used to fund similar types of services, including scaling up EBPs for children with complex trauma. However, each program has its own set of federal requirements. Through the CWS funds, states may provide services to support, preserve, and/or reunite",
+      "page": 6,
+      "bbox": [
+        72.0,
+        138.756,
+        538.2,
+        251.124
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 93,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        72.0,
+        107.822,
+        527.467,
+        121.965
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 74,
+      "next list id": 151,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            107.822,
+            527.467,
+            121.965
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "14 Children’s Bureau, Administration on Children, Youth and Families, Administration for Children and Families,",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        71.996,
+        84.894,
+        524.17,
+        109.506
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "english letters",
+      "number of list items": 1,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            71.996,
+            84.894,
+            524.17,
+            109.506
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "U.S. Department of Health and Human Services. (2011). Child and Family Services Reviews: Aggregate Report: Findings for Round 2 Fiscal Years 2007-2010. Washington, DC: Author",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "type": "paragraph",
+      "text": "children and their families. States, territories, and tribes may provide training, professional development, and support to ensure a well-qualified child-welfare workforce. The approach encouraged in this letter is consistent with the requirement that states must describe, in their CFSPs, their efforts to provide child-welfare services on a statewide basis, to expand and strengthen the range of services available, and to develop and implement services that improve child outcomes (SSA section 422(b)(4)(A)) in order to receive title IV-B funding.",
+      "page": 7,
+      "bbox": [
+        72.0,
+        636.396,
+        527.088,
+        721.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 97,
+      "type": "paragraph",
+      "text": "Through the PSSF program, states are required to spend 90 percent or more of the funding they receive on four specified categories of services: community-based family support, family preservation, time-limited reunification and adoption promotion and support. These services prevent maltreatment among at-risk families, address problems in a timely manner with families whose children have been placed in foster care so reunification can occur and support adoptive families to enable them to make a lifetime commitment to children.",
+      "page": 7,
+      "bbox": [
+        72.0,
+        543.636,
+        534.108,
+        628.524
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 98,
+      "type": "paragraph",
+      "text": "Title IV-E funding use is limited to certain costs of providing for the care of children whom the title IV-E agency determines to be eligible. Funds are available for monthly maintenance payments for the daily care and supervision of eligible children and administrative costs to manage the program, such as recruiting foster parents and costs related to designing, implementing, and operating a statewide data collection system.",
+      "page": 7,
+      "bbox": [
+        72.0,
+        464.556,
+        530.088,
+        535.644
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 99,
+      "type": "paragraph",
+      "text": "Under the title IV-E Foster Care and Adoption and Guardianship Assistance Programs, title IV-E agencies can also use title IV-E funding to support targeted child welfare training activities. Relevant allowable training topics can include referral to services, placement of the child, development of the case plan, case reviews and case management and supervision. Title IV-E agencies may offer training on the nature and consequences of child trauma, the use of screening and assessment tools and practices, and the array of EBPs to address trauma, including when they might best be applied.",
+      "page": 7,
+      "bbox": [
+        72.0,
+        357.996,
+        538.452,
+        456.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 100,
+      "type": "paragraph",
+      "text": "Although these funds can be used to provide training to title IV-E child welfare staff, foster/adoptive parents, employees of private child placing and child care agencies, and other individuals listed in section 474(a)(3)(B) of the SSA, these dollars cannot be used to train individuals to treat child or family problems or behaviors. That type of training would support the delivery of social services rather than the administration of the title IV-E plan. More details on opportunities and limitations for using this authority to support training needs are provided in the Child Welfare Policy Manual (http://www.acf.hhs.gov/cwpm/programs/cb/laws_policies/ laws/cwpm/policy_dsp.jsp?citID=116#2541).",
+      "page": 7,
+      "bbox": [
+        72.0,
+        237.636,
+        535.2,
+        350.124
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 103,
+      "type": "paragraph",
+      "text": "New Child Welfare Legislative Authority New child welfare legislative authority was provided through the Child and Family Services Improvement and Innovation Act (P.L. 112-34), which allows HHS to approve up to ten waiver demonstration projects in each of federal fiscal years (FFYs) 2012, 2013 and 2014. These demonstration projects, while providing no additional funding, allow child welfare agencies greater flexibility in using titles IV-E and IV-B funding to implement services that are likely to improve outcomes for children and families involved in the child welfare system.",
+      "page": 7,
+      "bbox": [
+        72.0,
+        120.996,
+        529.476,
+        229.836
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 104,
+      "type": "paragraph",
+      "text": "States can choose to use this flexibility to build capacity related to training, screening, assessment and EBPs to improve the well-being of children who have experienced complex",
+      "page": 7,
+      "bbox": [
+        72.0,
+        83.556,
+        512.52,
+        113.124
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 106,
+      "type": "paragraph",
+      "text": "trauma. The development and implementation of these demonstration projects can be strengthened through partnerships with state Medicaid programs and by leveraging other federal, state, and local resources in order to effectively and efficiently serve children. In its guidance inviting proposals under the renewed waiver authority, ACF encouraged child welfare agencies to explore partnerships with state mental health authorities and Medicaid to improve outcomes for children and families. Read ACF’s Information Memorandum (ACYF-CB-IM-12-05",
+      "page": 8,
+      "bbox": [
+        72.0,
+        636.516,
+        537.12,
+        721.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 107,
+      "type": "list",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        72.0,
+        608.796,
+        530.076,
+        638.484
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 58,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            72.0,
+            608.796,
+            530.076,
+            638.484
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 1.0]",
+          "content": "http://www.acf.hhs.gov/programs/cb/resource/im1205) that announces the child welfare waiver demonstration projects for FFYs 2012 – 2014 and includes information about applying.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "type": "paragraph",
+      "text": "Proposals and summaries of projects that were approved in FFY 2012, along with technical assistance documents can be found at: http://www.acf.hhs.gov/programs/cb/programs/childwelfare-waivers.",
+      "page": 8,
+      "bbox": [
+        72.0,
+        557.436,
+        517.236,
+        600.924
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 112,
+      "type": "paragraph",
+      "text": "Additionally, the Child and Family Services Improvement and Innovation Act includes new requirements concerning the social-emotional and mental health of children who have experienced maltreatment. State CFSP, five-year strategic plans setting forth goals to strengthen each state’s child welfare system, must now include details about how the agency will monitor and treat emotional trauma associated with a child’s maltreatment and removal, as well as a description of how the use of psychotropic medications will be monitored. Read ACF’s recent Information Memorandum (ACYF-CB-IM-11-06 http://www.acf.hhs.gov/programs/cb/resource/im1106) on the new law.",
+      "page": 8,
+      "bbox": [
+        72.0,
+        437.076,
+        536.4,
+        549.636
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 114,
+      "type": "paragraph",
+      "text": "Discretionary Funding Awards",
+      "page": 8,
+      "bbox": [
+        72.0,
+        413.196,
+        221.988,
+        429.156
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 115,
+      "type": "paragraph",
+      "text": "ACF is aligning its discretionary grant making to advance the guidance in this letter: building capacity to deliver screening, assessment, and EBPs related to trauma and social-emotional wellbeing. Examples of grants made in 2011 include five new discretionary awards for projects to integrate trauma-informed practice in child protective service delivery with a focus on strengthening capacity to deliver EBPs.",
+      "page": 8,
+      "bbox": [
+        72.0,
+        334.236,
+        537.036,
+        405.324
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 116,
+      "type": "paragraph",
+      "text": "In 2012, ACF announced nine new discretionary awards to improve children’s access to an evidence-based service array to meet behavioral health needs identified through screening and assessment. In addition, ACF released new funding opportunity announcements in the late spring and early summer, which can be accessed through the HHS Grants Forecast.",
+      "page": 8,
+      "bbox": [
+        72.0,
+        269.076,
+        524.04,
+        326.364
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 117,
+      "type": "paragraph",
+      "text": "Links to resources: Summary of FFY 2011 discretionary grants related to trauma-informed practice: Integrating Trauma-Informed and Trauma-Focused Practice in Child Protective Services (http://www.acf.hhs.gov/grants/open/foa/view/HHS-2011-ACF-ACYF-CO-0169) Summary of all FFY 2012 grants: Integrating Safety, Permanency and Well-being for Children and Families in Foster Care: A Summary of Administration on Children, Youth and Families Projects in FY 2012 (https://www.acf.hhs.gov/sites/default/files/cb/acyf_fy2012_projects_summary.pdf) New funding opportunities: HHS Grants Forecast",
+      "page": 8,
+      "bbox": [
+        72.0,
+        83.556,
+        516.504,
+        260.964
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 121,
+      "type": "paragraph",
+      "text": "(http://www.acf.hhs.gov/hhsgrantsforecast/index.cfm). Mental Health and Substance Abuse",
+      "page": 9,
+      "bbox": [
+        72.0,
+        677.556,
+        334.92,
+        721.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 1.0]"
+    },
+    {
+      "id": 123,
+      "type": "paragraph",
+      "text": "In 2011, SAMHSA designated trauma as one of its key strategic initiatives, recognizing the central role that traumatic experiences play in mental health, physical health, and substance use disorders. During the past decade, SAMHSA has made significant investments in understanding different types of trauma across the life span, developing trauma-specific therapeutic interventions, and developing and implementing the concept of trauma-informed care in caregiving organizations. SAMHSA is continuing to develop and refine its working concept of trauma and guidance for a trauma-informed approach, which will be the foundation for establishing measures for population surveillance, clinical encounters, quality measures and a standardized approach to training on trauma.",
+      "page": 9,
+      "bbox": [
+        72.0,
+        543.636,
+        536.52,
+        669.924
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 124,
+      "type": "paragraph",
+      "text": "Since 2001, SAMHSA has funded the National Child Traumatic Stress Initiative (NCTSI) to develop, disseminate, implement, and evaluate screening, assessment, and treatments for children, adolescents, and families experiencing a wide range of traumas. These include child physical and sexual abuse, community violence, homelessness, disaster, and medical and wartime and refugee related traumas. The NCTSI has brought improved access and availability of trauma screening, assessment and treatment interventions across the child age range for states and local communities and to children in multiple service sectors, including mental health, child welfare, juvenile justice, education, primary care and homeless/runaway settings.",
+      "page": 9,
+      "bbox": [
+        72.0,
+        423.276,
+        533.64,
+        535.644
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 125,
+      "type": "paragraph",
+      "text": "SAMHSA’s National Center for Trauma Informed Care (NCTIC) has promoted the implementation of a trauma-informed approach to care that prevents the re-traumatizing of individuals who enter treatment systems and recognizes the pervasiveness of trauma in lives of individuals in care-giving systems, whether health, human services, criminal justice, or primary care.",
+      "page": 9,
+      "bbox": [
+        72.0,
+        344.196,
+        531.0,
+        415.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 126,
+      "type": "paragraph",
+      "text": "While SAMHSA does not have specific authorities or funding mechanisms focusing on children in the child-welfare system, it has significant funding efforts that focus on children with mental health needs that are inclusive of children who may be child-welfare connected. Children who have experienced trauma often have complex clinical presentations and thus qualify for mental health-funded programs and practices. Relevant SAMHSA funds are described below in the categories of State Block Grants funds and Discretionary Funding Awards.",
+      "page": 9,
+      "bbox": [
+        72.0,
+        251.436,
+        534.6,
+        336.324
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 127,
+      "type": "paragraph",
+      "text": "SAMHSA Block Grants",
+      "page": 9,
+      "bbox": [
+        72.0,
+        227.676,
+        183.948,
+        243.636
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 128,
+      "type": "paragraph",
+      "text": "SAMHSA awards formula-driven Mental Health Block Grants and Substance Abuse Block Grants to states and territories. The parameters for funding are established by law. However, there has been significant flexibility for states to determine how these funds are used. States use the Block Grant funding for treatment, recovery supports, prevention and other services that are not covered by Medicaid, Medicare or private insurance, or for services for individuals who are not insured. Specifically, the Block Grant funds priority treatment and support services for individuals without insurance or for whom coverage is terminated for short periods of time; and, priority treatment and support services not covered by Medicaid, Medicare, or private insurance for low-income individuals and that demonstrate success in improving outcomes and/or supporting recovery.",
+      "page": 9,
+      "bbox": [
+        72.0,
+        79.596,
+        534.888,
+        219.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 130,
+      "type": "paragraph",
+      "text": "The revised Mental Health SAMHSA Block Grant Application (http://www.samhsa.gov/grants/blockgrant/) for 2014-2015 prioritizes trauma, children, and expanded SOC approaches for children and youth with mental health and substance use disorders. Through the Block Grant applications, SAMHSA encourages states to leverage mental health funds to develop and identify strategies that will build state and provider capacity to provide evidence-based trauma-specific interventions in the context of a trauma-informed delivery system.",
+      "page": 10,
+      "bbox": [
+        72.0,
+        622.596,
+        531.36,
+        721.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 132,
+      "type": "paragraph",
+      "text": "Discretionary Funding Awards",
+      "page": 10,
+      "bbox": [
+        72.0,
+        598.836,
+        221.988,
+        614.796
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 133,
+      "type": "paragraph",
+      "text": "SAMHSA has multiple funding opportunities well positioned to address the trauma and mental health needs of children in the child welfare system. SAMHSA’s Children’s Mental Health Initiative (http://www.samhsa.gov/children/) supports states, jurisdictions, the District of Columbia, territories, tribes and tribal organizations, in developing integrated home and community-based services and supports for children and youth with serious emotional disturbances and their families by encouraging the development and expansion of effective and enduring SOC. In 2012, in addition to the ongoing CMHI grants, SAMHSA developed the System of Care Expansion Grants aimed at state recipients with the intent to take the SOC approach statewide. A subset of these state grantees were then awarded SOC Implementation Grants to implement state plans developed in the SOC-Expansion grants. Information regarding System of Care Expansion Implementation Cooperative Agreements grants can be found at: http://www.samhsa.gov/grants/2012/sm_12_003.aspx. These grant programs focus on developing and implementing cross-systems infrastructure and services and providing support to states for EBPs for children and youth, including programs focused on trauma. The SOC framework inherently involves cross-sector collaboration, of which child welfare is a critical and consistently named partner by many of the state grantees.",
+      "page": 10,
+      "bbox": [
+        72.0,
+        365.916,
+        536.76,
+        588.804
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 136,
+      "type": "paragraph",
+      "text": "As described earlier, the NCTSI is a significant part of SAMHSA’s effort to address and treat trauma experienced by children and adolescents and to further a public health approach to trauma that strengthens surveillance, prevention, screening and treatment and supports trauma-informed systems. The initiative is designed to address child trauma by supporting a national network of grantees, the National Child Traumatic Stress Network (NCTSN), which works collaboratively to develop and disseminate effective community-based practices for children and adolescents exposed to a wide array of traumatic events. Grantees provide an extensive array of traumaspecific interventions in community-based provider settings and a comprehensive series of trainings in trauma and trauma treatments to build the provider capacity in states and communities. Historically, many of these grantees have focused on youth in the child-welfare system.",
+      "page": 10,
+      "bbox": [
+        72.0,
+        204.156,
+        539.808,
+        358.044
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 137,
+      "type": "paragraph",
+      "text": "The 2012 NCTSI funding awards continue to address the trauma-related needs of children and youth involved with child welfare and juvenile justice systems. These new grantees support increased capacity to address the complex trauma issues of youth in these systems. The list of 2012 NCTSI awardees is available online at: http://www.samhsa.gov/grants/2012/index.aspx.",
+      "page": 10,
+      "bbox": [
+        72.0,
+        138.996,
+        524.88,
+        196.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 139,
+      "type": "paragraph",
+      "text": "Future SAMHSA grant announcements will be posted on the HHS Grants Forecast online (http://www.acf.hhs.gov/hhsgrantsforecast/index.cfm).",
+      "page": 10,
+      "bbox": [
+        72.0,
+        101.316,
+        503.328,
+        131.004
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 142,
+      "type": "heading",
+      "text": "Medicaid",
+      "page": 11,
+      "bbox": [
+        72.0,
+        705.156,
+        119.952,
+        721.152
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 143,
+      "type": "paragraph",
+      "text": "CMS is committed to working in partnership with states to ensure coverage of needed benefits and establish effective service delivery options for children and youth who have experienced complex trauma. CMS is prepared to offer technical assistance to states pursuing the opportunities described below and throughout this letter.",
+      "page": 11,
+      "bbox": [
+        72.0,
+        640.356,
+        525.348,
+        697.524
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 144,
+      "type": "paragraph",
+      "text": "Under the EPSDT benefit, eligible individuals are entitled to periodic screening services (wellchild exams) as defined by the statute. One required element of such screening services under section 1905(r) of the Social Security Act (the Act) is “a comprehensive health and developmental history (including assessment of both physical and mental health development).” CMS expects that part of this assessment should include an age-appropriate behavioral health screening. Early detection and treatment of behavioral health issues, including mental illness and substance use disorders, is important in the overall health of a child and may reduce or eliminate the effects of a condition when identified and treated early. Additionally, as the statute specifies, other necessary health care, diagnostic services, treatment and other measures coverable under section 1905(a) of the Act must be made available to “correct or ameliorate” any physical and mental illnesses or conditions discovered by the screening services, whether or not the services are covered under the state plan.",
+      "page": 11,
+      "bbox": [
+        72.0,
+        460.956,
+        539.64,
+        628.524
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 145,
+      "type": "paragraph",
+      "text": "In addition to the required periodic screenings, Medicaid-eligible children are entitled to interperiodic screenings in order to identify a suspected illness or condition not present or discovered during the periodic exam.15 An inter-periodic screening may also trigger the need for further diagnostic or treatment services, including services related to behavioral health issues. A change in living circumstance (like a foster care placement move), a change or presentation of acute behavioral health needs (like a school suspension due to behavior, an inpatient psychiatric admission, or a referral to residential psychiatric care), and entry into the foster care system are all events that may elicit the need for an inter-periodic screening.",
+      "page": 11,
+      "bbox": [
+        72.0,
+        336.756,
+        537.408,
+        449.124
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 146,
+      "type": "paragraph",
+      "text": "We describe below a variety of authorities and service-delivery approaches. Under some of these authorities, enhanced Federal Financial Participation (FFP) is available.",
+      "page": 11,
+      "bbox": [
+        72.0,
+        295.356,
+        513.036,
+        324.924
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 147,
+      "type": "paragraph",
+      "text": "State Plan Services Described in Section 1905(a) of the Act",
+      "page": 11,
+      "bbox": [
+        72.0,
+        267.756,
+        357.576,
+        283.716
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 148,
+      "type": "paragraph",
+      "text": "Services to meet children’s behavioral health needs may be covered under several service categories described under section 1905(a) of the Act. For example, certain behavioral health services may be covered under rehabilitative services at 42 CFR 440.130(d), including interventions such as cognitive behavioral therapy, crisis management services, peer supports, or family therapy. Other service categories support reimbursement for targeted case management or services provided by licensed practitioners such as psychiatrists, psychologists, or clinical social workers.",
+      "page": 11,
+      "bbox": [
+        72.0,
+        157.356,
+        536.436,
+        255.924
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 149,
+      "type": "paragraph",
+      "text": "Beginning in 2013, enhanced FFP is authorized under section 1905(b) of the Act, as amended by section 4106 of the Affordable Care Act, if states elect to provide coverage of preventive",
+      "page": 11,
+      "bbox": [
+        72.0,
+        115.956,
+        537.0,
+        145.524
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 151,
+      "type": "list",
+      "text": "",
+      "page": 11,
+      "bbox": [
+        72.0,
+        84.902,
+        248.248,
+        99.045
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 93,
+      "next list id": 163,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 11,
+          "bounding box": [
+            72.0,
+            84.902,
+            248.248,
+            99.045
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "15 Section 5140(B), State Medicaid Manual.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 153,
+      "type": "paragraph",
+      "text": "services that are assigned a grade of A or B by the U.S. Preventive Services Task Force (USPSTF). Coverage includes adult vaccines recommended by the Advisory Committee on Immunization Practices (ACIP). Cost sharing for such services must not be imposed on beneficiaries. Included among clinical preventive health care services are a broad variety of mental health services and supports. (http://www.uspreventiveservicestaskforce.org/3rduspstf/behavior/behsum1.htm).",
+      "page": 12,
+      "bbox": [
+        72.0,
+        636.516,
+        514.356,
+        721.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 155,
+      "type": "paragraph",
+      "text": "Alternative Benefit Plans",
+      "page": 12,
+      "bbox": [
+        72.0,
+        608.916,
+        192.588,
+        624.876
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 156,
+      "type": "paragraph",
+      "text": "Section 1937 of the Act provides states with significant flexibility to design Medicaid Alternative Benefit Plans (ABP) to provide specially designed benefit packages. ABPs must include coverage of EPSDT and must comply with the Paul Wellstone and Pete Domenici Mental Health Parity and Addictions Equity Act of 2008 in the same manner as group health plans.16 Beginning January 1, 2014, ABPs must also include essential health benefits, including mental health and substance use disorder benefits. States can design ABPs that are based on certain public employee or commercially available health care coverage plans, or are based on the standard Medicaid package, supplemented as necessary to provide coverage of essential health benefits and EPSDT. States can add services to meet the needs of certain populations or residents of certain geographic areas. While there are some populations who may not be required to enroll in an ABP, they can still be enrolled in an ABP on a voluntary basis. For example, children in foster care or children who have serious emotional disturbances as a result of trauma may participate in ABPs designed to comprehensively meet their unique needs. This link provides a description of a state serving children in foster care through section 1937 authority: http://www.dhs.wisconsin.gov/mareform/foster/FosterCareMedicalHome.pdf.",
+      "page": 12,
+      "bbox": [
+        72.0,
+        387.756,
+        536.28,
+        597.084
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 158,
+      "type": "paragraph",
+      "text": "Home and Community-Based Services",
+      "page": 12,
+      "bbox": [
+        72.0,
+        363.996,
+        256.188,
+        379.956
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 159,
+      "type": "paragraph",
+      "text": "In addition to the EPSDT benefit covered under section 1905(a) of the Act, other Medicaid authorities provide states with opportunities to further meet individuals’ behavioral health needs. Section 1915(i) of the Act, State Plan Home and Community-Based Services, permits states to provide a full array of home and community-based services to individuals whether or not they qualify for an institutional level of care, as long as they have significant need. This can include individuals with mental health or substance use disorders. This link provides a description of a state’s program for serving children in foster care through section 1915(i) authority: http://www.dphhs.mt.gov/mentalhealth/children/i-home/PolicyManual.pdf",
+      "page": 12,
+      "bbox": [
+        72.0,
+        239.796,
+        536.52,
+        352.164
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 161,
+      "type": "paragraph",
+      "text": "A state can also use section 1915(c) home and community-based services waiver programs to cover similar services and serve individuals with significant needs who meet institutional level of care criteria. Examples of services and supports beyond those covered under EPSDT may include psychosocial rehabilitation, respite care, transition services and social skill development.",
+      "page": 12,
+      "bbox": [
+        72.0,
+        170.796,
+        539.556,
+        227.964
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 163,
+      "type": "list",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        72.0,
+        84.902,
+        525.663,
+        125.096
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 151,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 12,
+          "bounding box": [
+            72.0,
+            84.902,
+            525.663,
+            125.096
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "16 State Health Official/State Medicaid Director Letter describing the application of the Mental Health Parity and Addiction Equity Act of 2008 to Alternative Benefit Plans, http://www.medicaid.gov/Federal-PolicyGuidance/downloads/SHO-13-001.pdf.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 167,
+      "type": "paragraph",
+      "text": "Health Homes",
+      "page": 13,
+      "bbox": [
+        72.0,
+        705.516,
+        140.868,
+        721.476
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 168,
+      "type": "paragraph",
+      "text": "Section 2703 of the Affordable Care Act provides states with the option to cover health home services for beneficiaries. Health homes provide comprehensive care management; care coordination; health promotion; comprehensive transitional care from inpatient to other settings, including appropriate follow-up care; individual and family support; referral to community and support services; and the use of health information technology to link services. States can target health home models to specific populations based on specified chronic conditions, including serious or persistent mental health conditions. While age is not an allowable targeting criteria for health home participation, CMS recognizes that the available providers and the treatment modalities and protocols may involve different approaches for children as compared to adults for key health home activities such as coordinating, managing, and monitoring services; therefore, states may develop different qualifications and protocols for health home providers that serve different age groups based on distinctions between the health home needs of the population.",
+      "page": 13,
+      "bbox": [
+        72.0,
+        526.116,
+        539.676,
+        693.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 169,
+      "type": "paragraph",
+      "text": "To assist states in the development of health homes, health home services receive enhanced FFP of 90 percent for the first eight quarters following establishment of a specific health home model. States have significant flexibility in the design of health home models, including in the development of payment methodologies. For example, states may structure a tiered payment methodology that accounts for the severity of each individual’s chronic conditions and the capabilities of the designated providers. States may submit alternative models that are designed to improve service delivery, provide for quality health outcomes for participants and help document evaluative measures.",
+      "page": 13,
+      "bbox": [
+        72.0,
+        401.916,
+        539.04,
+        514.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 170,
+      "type": "paragraph",
+      "text": "In collaboration with SAMHSA, CMS has developed a guiding document (http://www.samhsa.gov/healthreform/docs/Guidance_Doc_Health_Homes_Consultation_Proces s.pdf) to assist states to prepare for implementing health homes for individuals with behavioral health needs. Links to states with health homes include the following: http://www.medicaid.gov/StateResource-Center/Medicaid-State-Technical-Assistance/Health-Homes-TechnicalAssistance/Approved-Health-Home-State-Plan-Amendments.html. Managed Care",
+      "page": 13,
+      "bbox": [
+        72.0,
+        250.116,
+        539.268,
+        390.084
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 1.0]"
+    },
+    {
+      "id": 176,
+      "type": "paragraph",
+      "text": "States may deliver Medicaid-covered services through managed care plans. States must continue to assure access to the full set of state plan services, including EPSDT. In addition, managed care plans may be required by contract to provide care management and coordination activities. States receive approval from CMS to operate a managed care delivery system through a variety of authorities, including under a state plan option, section 1915 waivers, and section 1115 demonstration projects. While 42 CFR Part 438 provides that children in foster care out-ofhome placements and children receiving foster care adoption assistance cannot be mandated into managed care under the state plan option, some states have used waiver authority to mandate enrollment for this population. Currently, states are using three managed care models to serve children in foster care: plans that serve the general Medicaid population; plans with special",
+      "page": 13,
+      "bbox": [
+        72.0,
+        98.316,
+        538.968,
+        238.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 178,
+      "type": "paragraph",
+      "text": "networks qualified to meet the behavioral health needs of children; and plans that serve only individuals with special needs.",
+      "page": 14,
+      "bbox": [
+        72.0,
+        691.716,
+        515.4,
+        721.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 179,
+      "type": "paragraph",
+      "text": "The following is a link to a state using managed care authority for children in foster care: http://www.dhs.wisconsin.gov/badgercareplus/faq.htm",
+      "page": 14,
+      "bbox": [
+        72.0,
+        650.316,
+        499.776,
+        679.884
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 181,
+      "type": "paragraph",
+      "text": "Integrated Care Models",
+      "page": 14,
+      "bbox": [
+        72.0,
+        622.596,
+        187.188,
+        638.556
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 182,
+      "type": "paragraph",
+      "text": "Integrated care models (ICMs) can be adopted to promote coordinated, person-centered and comprehensive care. Section 1905(a)(25) and, by reference, 1905(t)(1) of the Act allow states to provide coverage and payment for case management services that coordinate, locate and monitor health care services. Payment methods include fee-for-service; per-member per-month rates; incentive payments for meeting certain goals; and shared savings based on the total cost of care measured against performance periods. ICM providers include individual practitioners, physicians, nurse practitioners, certified nurse-midwives, or physician assistants. Providers may also include physician group practices, or entities employing or having arrangements with physicians to provide such services.",
+      "page": 14,
+      "bbox": [
+        72.0,
+        488.436,
+        536.76,
+        614.724
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 183,
+      "type": "paragraph",
+      "text": "State Medicaid Directors Letters on Integrated Care Models can be found at",
+      "page": 14,
+      "bbox": [
+        72.0,
+        464.676,
+        436.296,
+        480.444
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 184,
+      "type": "list",
+      "text": "",
+      "page": 14,
+      "bbox": [
+        72.0,
+        413.196,
+        480.6,
+        466.644
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 14,
+          "bounding box": [
+            72.0,
+            450.876,
+            480.6,
+            466.644
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 1.0]",
+          "content": "http://www.medicaid.gov/Federal-Policy-Guidance/downloads/SMD-12-001.pdf and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 14,
+          "bounding box": [
+            72.0,
+            413.196,
+            463.32,
+            452.844
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 1.0]",
+          "content": "http://www.medicaid.gov/Federal-Policy-Guidance/downloads/SMD-12-002.pdf. Section 1115 Research and Demonstration Programs",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 186,
+      "type": "paragraph",
+      "text": "States seeking to implement an experimental Medicaid pilot or demonstration project may use the authority of section 1115(a) of the SSA. To promote the purpose of the Medicaid program, certain sections of Medicaid statute may be waived or federal financial participation may be made available for costs not otherwise within the scope of the Medicaid program. Through section 1115 demonstrations, many states have been approved to implement innovative, budgetneutral concepts for expanding who may be served, covering new services or other approaches for improving their Medicaid programs.",
+      "page": 14,
+      "bbox": [
+        72.0,
+        306.636,
+        533.316,
+        405.324
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 187,
+      "type": "paragraph",
+      "text": "A State Health Official Letter concerning the section 1115 application process can be found at the following link: http://www.medicaid.gov/Federal-Policy-Guidance/Downloads/SHO-12001.pdf.",
+      "page": 14,
+      "bbox": [
+        72.0,
+        255.036,
+        524.376,
+        298.764
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 190,
+      "type": "paragraph",
+      "text": "Moving forward, CMS is releasing a series of Informational Bulletins to provide additional information regarding services and supports to meet the health, behavioral health, and long-term services and support needs of individuals with mental health or substance use disorders. Of particular note are the recently released bulletins regarding services and good practices for individuals with behavioral and mental health disorders: Coverage and Service Design Opportunities for Individuals with Mental Illness and Substance Use Disorders, (http://content.govdelivery.com/attachments/USCMS/2012/12/03/file_attachments/178580/CIB12-03-2012.pdf) and Coverage of Behavioral Health Services for Children, Youth, and Young Adults with Significant Mental Health Conditions (http://www.medicaid.gov/Federal-PolicyGuidance/Downloads/CIB-05-07-2013.pdf ).",
+      "page": 14,
+      "bbox": [
+        72.0,
+        106.836,
+        535.836,
+        246.924
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 194,
+      "type": "paragraph",
+      "text": "CMS also recently released the Center for Medicaid and CHIP Services CMCS Informational Bulletin on Prevention and Early Identification of Mental Health and Substance Use Conditions, which addresses prevention of and early intervention for mental health conditions in children, youth, and adults; see (http://www.medicaid.gov/federal-policy-guidance/downloads/CIB-03-272013.pdf). This bulletin includes information regarding screens that can be used to identify the early onset of mental illness (encompassing conditions related to trauma and suicide), or substance use, including strategies for enhancing states’ efforts to comply with EPSDT requirements.",
+      "page": 15,
+      "bbox": [
+        72.0,
+        608.916,
+        538.236,
+        721.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 197,
+      "type": "heading",
+      "text": "V. Quality Impact of Addressing Child Trauma",
+      "page": 15,
+      "bbox": [
+        72.0,
+        580.956,
+        318.72,
+        596.952
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 198,
+      "type": "paragraph",
+      "text": "For children and youth exposed to adverse events and involved with the child welfare system, integrated use of trauma-focused screening, functional assessments, and EBPs in child-serving settings will likely result in improved social, emotional and health outcomes. When care coordination is optimal, mechanisms for seamless information sharing and assessment-driven treatment planning create a system in which youth are regularly screened and assessed for needs and receive high-quality, efficacious interventions that improve social and emotional well-being.",
+      "page": 15,
+      "bbox": [
+        72.0,
+        488.556,
+        536.4,
+        573.324
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 199,
+      "type": "paragraph",
+      "text": "Key to success is measuring outcomes and using on-going progress monitoring to determine the extent to which the approach taken is making a difference. Quality improvements may include:",
+      "page": 15,
+      "bbox": [
+        72.0,
+        447.156,
+        532.968,
+        476.724
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 200,
+      "type": "list",
+      "text": "",
+      "page": 15,
+      "bbox": [
+        72.0,
+        247.116,
+        538.128,
+        434.364
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 8,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 15,
+          "bounding box": [
+            72.0,
+            418.596,
+            507.816,
+            434.364
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Reduction in the number of children with a clinical level of need receiving no services;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 15,
+          "bounding box": [
+            72.0,
+            390.276,
+            508.08,
+            419.724
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Increase in the number of children receiving evidence-based screening, assessment and treatment;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 15,
+          "bounding box": [
+            72.0,
+            361.716,
+            538.128,
+            391.284
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Reduction in the use of “deep-end” services, including emergency department visits for acute crisis stabilization and residential treatment for extended periods;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 15,
+          "bounding box": [
+            72.0,
+            333.276,
+            523.176,
+            362.724
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Reduction in the use of psychotropic medication prescribing practices that do not conform with the American Academy of Child and Adolescent Psychiatrists Practice Parameters;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 15,
+          "bounding box": [
+            72.0,
+            304.836,
+            532.296,
+            334.284
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Reduction in the number of psychotropic medications prescribed and a reduction in the total number of youth with prescriptions for psychotropic medications;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 15,
+          "bounding box": [
+            72.0,
+            290.076,
+            465.096,
+            305.844
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Reduction in the use of foster home placements to include re-entries into care;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 15,
+          "bounding box": [
+            72.0,
+            275.436,
+            410.52,
+            291.204
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Net increase of Medicaid-participating EBP-trained clinicians; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 15,
+          "bounding box": [
+            72.0,
+            247.116,
+            509.928,
+            276.564
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Improvements in child functioning across well-being domains and reductions in trauma symptoms.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 201,
+      "type": "paragraph",
+      "text": "Integrated approaches in the area of child behavioral health have had success in reducing costs while improving care. The following link describes a state’s cost-effective innovations based on collaboration among agencies serving children in foster care who have experienced complex trauma: http://www.wsipp.wa.gov/rptfiles/12-04-1201.pdf.",
+      "page": 15,
+      "bbox": [
+        72.0,
+        178.116,
+        535.8,
+        235.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 203,
+      "type": "heading",
+      "text": "VI. Conclusion",
+      "page": 15,
+      "bbox": [
+        72.0,
+        150.156,
+        148.752,
+        166.152
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 204,
+      "type": "paragraph",
+      "text": "The impact of complex trauma for children who have experienced maltreatment can be profound, derailing them from healthy development, impairing social and emotional functioning, and compromising health. These effects can be addressed, however, and children can heal and recover. CMS, SAMHSA, and ACF are committed to improving the life outcomes for children",
+      "page": 15,
+      "bbox": [
+        72.0,
+        85.236,
+        539.64,
+        142.404
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 206,
+      "type": "paragraph",
+      "text": "who have experienced the complex trauma associated with child abuse and neglect and exposure to violence and are prepared to offer technical assistance as needed.",
+      "page": 16,
+      "bbox": [
+        72.0,
+        691.596,
+        536.208,
+        721.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 207,
+      "type": "paragraph",
+      "text": "We are encouraged by the growing interest and action in states, territories, and tribes to implement effective approaches to address the specific needs of this vulnerable group of children and their families. This letter has been provided in an effort to help further that work, and we hope the information is both helpful in your current efforts and spurs new thinking, new partnerships, and increased capacity to deliver the screening, assessment, and evidence-based practices that can help children and youth get back on track developmentally.",
+      "page": 16,
+      "bbox": [
+        72.0,
+        598.836,
+        538.08,
+        683.724
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 208,
+      "type": "paragraph",
+      "text": "Sincerely,",
+      "page": 16,
+      "bbox": [
+        72.0,
+        575.076,
+        120.24,
+        590.844
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 209,
+      "type": "paragraph",
+      "text": "/s/ /s/ George H. Sheldon, Acting Assistant Secretary Marilyn Tavenner, Administrator Administration for Children and Families Centers for Medicare and Medicaid Services",
+      "page": 16,
+      "bbox": [
+        72.0,
+        492.276,
+        533.748,
+        549.444
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 210,
+      "type": "paragraph",
+      "text": "/s/ Pamela S. Hyde, J.D., Administrator Substance Abuse and Mental Health Services",
+      "page": 16,
+      "bbox": [
+        72.0,
+        409.596,
+        290.148,
+        466.644
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 211,
+      "type": "paragraph",
+      "text": "Administration",
+      "page": 16,
+      "bbox": [
+        81.0,
+        395.796,
+        153.72,
+        411.564
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 212,
+      "type": "paragraph",
+      "text": "cc: CMS Regional Administrators",
+      "page": 16,
+      "bbox": [
+        72.0,
+        356.436,
+        241.668,
+        372.204
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 213,
+      "type": "paragraph",
+      "text": "CMS Associate Regional Administrators Division of Medicaid and Children’s Health Operations",
+      "page": 16,
+      "bbox": [
+        94.56,
+        303.036,
+        361.908,
+        332.604
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 214,
+      "type": "paragraph",
+      "text": "Ron Smith Director Legislative Affairs American Public Human Services Association 1133 Nineteenth Street, NW",
+      "page": 16,
+      "bbox": [
+        94.56,
+        220.236,
+        317.04,
+        291.204
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 215,
+      "type": "paragraph",
+      "text": "Suite 400 Washington, D.C. 20036",
+      "page": 16,
+      "bbox": [
+        94.56,
+        192.636,
+        214.2,
+        222.204
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 216,
+      "type": "paragraph",
+      "text": "Matt Salo Executive Director National Association of Medicaid Directors 444 North Capitol Street, #309 Washington, D.C. 20001",
+      "page": 16,
+      "bbox": [
+        94.56,
+        96.036,
+        304.428,
+        167.004
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 218,
+      "type": "paragraph",
+      "text": "Joy Wilson Director, Health Committee National Conference of State Legislatures Hall of the States Suite 515 444 N. Capitol Street, NW Washington, D.C. 20001",
+      "page": 17,
+      "bbox": [
+        94.56,
+        622.716,
+        295.668,
+        721.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 219,
+      "type": "paragraph",
+      "text": "Heather E. Hogsett Director, Committee on Health & Homeland Security National Governors Association 444 North Capitol Street, NW, Suite 267 Washington, DC 20001-1512",
+      "page": 17,
+      "bbox": [
+        94.56,
+        539.916,
+        352.32,
+        610.884
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 220,
+      "type": "paragraph",
+      "text": "Debra Miller Director for Health Policy Council of State Governments 2670 Research Park Drive P.O. Box 11910 Lexington, KY 40578-1910",
+      "page": 17,
+      "bbox": [
+        94.56,
+        443.316,
+        240.228,
+        528.084
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 221,
+      "type": "paragraph",
+      "text": "Christopher Gould Director, Government Relations Association of State and Territorial Health Officials 2231 Crystal Drive Suite 450 Arlington, VA 22202",
+      "page": 17,
+      "bbox": [
+        94.56,
+        346.716,
+        343.908,
+        431.484
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 222,
+      "type": "paragraph",
+      "text": "Alan R. Weil, J.D., M.P.P. Executive Director National Academy for State Health Policy 1233 20th Street NW, Suite 303 Washington, DC 20036-230",
+      "page": 17,
+      "bbox": [
+        94.56,
+        263.916,
+        297.72,
+        334.884
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "id": "53531",
+  "elements": [
+    {
+      "id": 5,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.024,
+        674.0,
+        283.964,
+        719.65
+      ],
+      "pdfua_tag": "P",
+      "font": "Book Antiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 20,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        345.6,
+        656.75,
+        547.2,
+        737.4
+      ],
+      "pdfua_tag": "Figure",
+      "source": "CIB-11-15-11_images/imageFile1.png"
+    },
+    {
+      "id": 6,
+      "type": "paragraph",
+      "text": "Center for Medicaid and CHIP Services",
+      "page": 1,
+      "bbox": [
+        72.024,
+        638.384,
+        261.357,
+        651.694
+      ],
+      "pdfua_tag": "P",
+      "font": "Book Antiqua,Bold",
+      "font size": 11.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 7,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        72.024,
+        610.213,
+        270.981,
+        624.465
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Times New Roman,BoldItalic",
+      "font size": 15.96,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 8,
+      "type": "paragraph",
+      "text": "DATE: November 15, 2011 FROM: Cindy Mann",
+      "page": 1,
+      "bbox": [
+        72.024,
+        557.502,
+        228.233,
+        594.523
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 11.52,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 9,
+      "type": "paragraph",
+      "text": "Director Center for Medicaid and CHIP Services (CMCS)",
+      "page": 1,
+      "bbox": [
+        138.264,
+        531.102,
+        364.364,
+        554.773
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 11.52,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 10,
+      "type": "heading",
+      "text": "SUBJECT: Medicaid Information Technology Architecture Guidance – Draft Version 3.0",
+      "page": 1,
+      "bbox": [
+        72.024,
+        503.154,
+        530.566,
+        516.443
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 11,
+      "type": "paragraph",
+      "text": "This informational bulletin announces the release of the Medicaid Information Technology Architecture (MITA) Framework, draft Version 3.0, for public comment through December 16.",
+      "page": 1,
+      "bbox": [
+        72.024,
+        461.758,
+        530.794,
+        486.466
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 12,
+      "type": "heading",
+      "text": "Background",
+      "page": 1,
+      "bbox": [
+        72.024,
+        433.918,
+        135.408,
+        444.634
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "MITA is an evolving CMS initiative that fosters an integrated business, information and technological approach to building management systems that are client-based and capable of sharing information across organizational silos based upon nationally recognized standards.",
+      "page": 1,
+      "bbox": [
+        72.024,
+        378.938,
+        516.814,
+        417.446
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "MITA provides a common framework for all Medicaid stakeholders to focus on opportunities to build common and shared services by decoupling legacy systems and processes, and liberating data previously stored and contained in inaccessible silos. By providing such a framework for the Medicaid enterprise to plan, architect, engineer, and implement new and changing business requirements, the effort to modernize Medicaid Information Technology (IT) systems and processes becomes more stable, uniform, and lowers the risk of poor implementation.",
+      "page": 1,
+      "bbox": [
+        72.024,
+        282.308,
+        539.788,
+        362.246
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 16,
+      "type": "heading",
+      "text": "Major Changes to MITA",
+      "page": 1,
+      "bbox": [
+        72.024,
+        254.468,
+        200.288,
+        265.184
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "This version takes into account the new legislative requirements outlined in the Health Information Technology for Economic and Clinical Health Act, the Children’s Health Insurance Program Reauthorization Act, and the Affordable Care Act, all of which went into effect since",
+      "page": 1,
+      "bbox": [
+        72.024,
+        199.508,
+        533.616,
+        238.016
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 19,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.024,
+        89.088,
+        539.248,
+        196.616
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 25,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.024,
+            89.088,
+            539.248,
+            196.616
+          ],
+          "font": "Times New Roman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "MITA 2.0 was published in 2006. In addition, the draft MITA 3.0 reflects the use of newer technologies such as cloud computing and our recent policies described in IT Guidance 2.0. A new section to the Framework has been added to assist states in the preparation of the MITA State Self Assessment, as well as Advanced Planning Documents that are used by states to obtain Federal Financial Participation to match state expenditures on eligible Medicaid systems, Lastly, the Framework is consistent with our final rule entitled, Medicaid Program; Federal Funding for Medicaid Eligibility Determination and Enrollment Activities (Federal Register Vol. 76, No. 75) effective April 19, 2011, which provides states with the authority to receive",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "type": "paragraph",
+      "text": "enhanced Federal funding in order to achieve a higher degree of interaction and interoperability across the Medicaid enterprise and the Health Insurance Exchanges.",
+      "page": 2,
+      "bbox": [
+        72.024,
+        692.788,
+        530.82,
+        717.496
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "Because the Final Rule associated with the requirements for Health Insurance Exchanges and Medicaid Eligibility and Enrollment Systems is still under development in response to comments we have received on our Notice of Proposed Rule Making, we are not, at this time, updating",
+      "page": 2,
+      "bbox": [
+        72.024,
+        637.588,
+        538.476,
+        676.096
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 25,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.024,
+        568.318,
+        516.092,
+        634.696
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 19,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.024,
+            568.318,
+            516.092,
+            634.696
+          ],
+          "font": "Times New Roman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "MITA 3.0 to include member eligibility and enrollment business processes or capability matrices. We will however, update MITA 3.0 to include this information once final rules are promulgated for the Exchanges and Medicaid eligibility changes. Request for Comments on the Draft",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "Individuals who wish to review the draft MITA 3.0 Framework should contact Ms. Leslie Flaherty for an orientation guide detailing how to access the websites and detailing how to submit comments at leslie.flaherty@cms.hhs.gov. Comments will be accepted through December 16.",
+      "page": 2,
+      "bbox": [
+        72.024,
+        499.558,
+        539.798,
+        551.866
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "The final MITA 3.0 will be released in early 2012 following consideration of the comments, and we look forward to continuing our work together to improve systems development across the Medicaid enterprise. We also anticipate holding future orientation conference calls on MITA 3.0 to ensure everyone has a clear understanding of what it is and how it can benefit Medicaid programs across the country.",
+      "page": 2,
+      "bbox": [
+        72.024,
+        416.738,
+        538.808,
+        482.866
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "I hope you find this information helpful. Should you have questions regarding MITA 3.0, or the information contained herein, please feel free to contact Rick Friedman, Director, or Donna Schmidt, Deputy Director, of our Division of State Systems at 410-786-4451 or 410-786-5532, or by email addressed to either richard.friedman@cms.hhs.gov or donna.schmidt@cms.hhs.gov.",
+      "page": 2,
+      "bbox": [
+        72.024,
+        347.738,
+        534.46,
+        400.046
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    }
+  ]
+}

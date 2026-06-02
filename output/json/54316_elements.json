@@ -1,0 +1,555 @@
+{
+  "id": "54316",
+  "elements": [
+    {
+      "id": 1,
+      "type": "paragraph",
+      "text": "May 1, 1997",
+      "page": 1,
+      "bbox": [
+        90.0,
+        707.906,
+        152.863,
+        720.0
+      ],
+      "pdfua_tag": "P",
+      "font": "Verdana",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 2,
+      "type": "paragraph",
+      "text": "TO: ALL STATE MEDICAID DIRECTORS",
+      "page": 1,
+      "bbox": [
+        90.0,
+        675.746,
+        285.348,
+        687.84
+      ],
+      "pdfua_tag": "P",
+      "font": "Verdana",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 3,
+      "type": "paragraph",
+      "text": "The purpose of this letter is to inform you of a new procedure governing State submission of information related to Section 1915(b) Medicaid managed care waivers in electronic format.",
+      "page": 1,
+      "bbox": [
+        90.0,
+        619.277,
+        521.164,
+        655.68
+      ],
+      "pdfua_tag": "P",
+      "font": "Verdana",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 4,
+      "type": "heading",
+      "text": "Background",
+      "page": 1,
+      "bbox": [
+        90.0,
+        587.116,
+        156.947,
+        599.22
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Verdana-Bold",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 5,
+      "type": "paragraph",
+      "text": "Since the inception of the Section 1915(b) waiver process, the submission of these waivers by States has been in hard copy format. States have been required to submit 5 hard copies of the initial waiver request to HCFA. All subsequent activity on the waivers, including additional information requests (AIRs) and State responses to AIRs, have also been submitted in hard copy format.",
+      "page": 1,
+      "bbox": [
+        90.0,
+        506.349,
+        517.715,
+        567.06
+      ],
+      "pdfua_tag": "P",
+      "font": "Verdana",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 6,
+      "type": "paragraph",
+      "text": "This process has proven burdensome and time consuming for both Federal and State staff charged with reviewing requests and responding to requests for information. Given the near universal use of PC-based word processing and spreadsheet software packages among Federal and State governments, it makes little sense to continue the practice of a paper driven process. In fact, the electronic submission of waivers is already being strongly encouraged as part of the 1115 waiver process and has greatly enhanced the ability of staff to expedite their review and negotiation of issues both internally and with the States.",
+      "page": 1,
+      "bbox": [
+        90.0,
+        389.095,
+        521.884,
+        486.299
+      ],
+      "pdfua_tag": "P",
+      "font": "Verdana",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 7,
+      "type": "paragraph",
+      "text": "Given the time constraints associated with the 1915(b) process (i.e., 90 day clock), too much valuable time is wasted in copying and distributing waiver requests from States to HCFA, and among the Federal agencies which concurrently review waiver submissions. Moving to a paperless process would result in additional time for actual waiver review thus adding time for working with the States to resolve issues identified during the review process.",
+      "page": 1,
+      "bbox": [
+        89.988,
+        296.221,
+        517.068,
+        369.057
+      ],
+      "pdfua_tag": "P",
+      "font": "Verdana",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 8,
+      "type": "paragraph",
+      "text": "The drawbacks associated with electronic submission are mostly technical in nature. These technical issues include: software compatibility (ensuring that the information submitted is readily transmitted, downloaded, and readable); security and confidentiality; and the availability of documents in electronic format.",
+      "page": 1,
+      "bbox": [
+        89.998,
+        227.588,
+        515.831,
+        276.175
+      ],
+      "pdfua_tag": "P",
+      "font": "Verdana",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 9,
+      "type": "heading",
+      "text": "Technical Submission Specifications",
+      "page": 1,
+      "bbox": [
+        90.0,
+        195.436,
+        292.498,
+        207.54
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "Verdana-Bold",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 10,
+      "type": "paragraph",
+      "text": "The following instructions pertain to documentation associated with an initial, modification, or renewal waiver request, along with the responses to additional information requests (both formal and informal):",
+      "page": 1,
+      "bbox": [
+        90.0,
+        138.977,
+        488.737,
+        175.38
+      ],
+      "pdfua_tag": "P",
+      "font": "Verdana",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 11,
+      "type": "heading",
+      "text": "Software",
+      "page": 1,
+      "bbox": [
+        90.0,
+        106.816,
+        140.867,
+        118.92
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "Verdana-Bold",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "For States that choose to submit their waiver information in electronic format, the following are the software requirements that submissions need to follow:",
+      "page": 2,
+      "bbox": [
+        90.0,
+        695.722,
+        504.301,
+        720.0
+      ],
+      "pdfua_tag": "P",
+      "font": "Verdana",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "Word processing - We request that you save and submit your document(s) in WordPerfect 5.0/5.1 format.",
+      "page": 2,
+      "bbox": [
+        90.0,
+        651.441,
+        480.485,
+        675.72
+      ],
+      "pdfua_tag": "P",
+      "font": "Verdana",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "Spreadsheets - We request that you save and submit your document(s) in Microsoft Excel 5.0 format.",
+      "page": 2,
+      "bbox": [
+        90.0,
+        607.161,
+        514.081,
+        631.379
+      ],
+      "pdfua_tag": "P",
+      "font": "Verdana",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 15,
+      "type": "heading",
+      "text": "Submissions On Diskette Or Via The Internet",
+      "page": 2,
+      "bbox": [
+        90.0,
+        574.996,
+        342.197,
+        587.1
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "Verdana-Bold",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "Proposals can be submitted on 3.5\" diskettes and/or via the Internet. For States considering submitting waiver documents via the Internet, please note that some Internet provider's software has been known to scramble certain documents during transmission. As a precaution, the document(s) should be saved in diskette format",
+      "page": 2,
+      "bbox": [
+        89.99,
+        506.353,
+        510.735,
+        554.94
+      ],
+      "pdfua_tag": "P",
+      "font": "Verdana",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 17,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        89.99,
+        494.229,
+        396.638,
+        506.323
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "english letters",
+      "number of list items": 1,
+      "next list id": 28,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            89.99,
+            494.229,
+            396.638,
+            506.323
+          ],
+          "font": "Verdana",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "as a back-up should Internet transmission not be successful.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "A copy of the core Section 1915(b)(1) waiver application is now available on HCFA's Home Page at http://www.hcfa.gov/medicaid/omchmpg.htm. The application is available in WordPerfect 5.0/5.1 format which is compatible with WordPerfect versions 5.0/5.1 or higher and Microsoft Word versions 6.0 or higher. To download the file, simply click on the file name and download it to your computer. For States that have access to e-mail, you can submit your completed waiver application (those elements that meet the above technical specifications) to HCFA via e-mail at the following address - 1915bwaiver@hcfa.gov.",
+      "page": 2,
+      "bbox": [
+        89.999,
+        376.975,
+        519.037,
+        474.179
+      ],
+      "pdfua_tag": "P",
+      "font": "Verdana",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 19,
+      "type": "heading",
+      "text": "File Names",
+      "page": 2,
+      "bbox": [
+        90.0,
+        344.836,
+        151.692,
+        356.94
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Verdana-Bold",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "We recommend that in naming a file a State use a State name-date combination (i.e., for a waiver (word processing section) submitted by the State of Maryland on April 14, 1997 the file would be named MD041497.wp). Although newer software packages (i.e., Windows 95) permit file names longer than eight characters, we strongly recommend that you keep your file names to eight characters or less in order to ensure compatibility.",
+      "page": 2,
+      "bbox": [
+        90.0,
+        251.885,
+        508.863,
+        324.78
+      ],
+      "pdfua_tag": "P",
+      "font": "Verdana",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 21,
+      "type": "heading",
+      "text": "Documents Not Available Electronically",
+      "page": 2,
+      "bbox": [
+        90.0,
+        219.736,
+        310.323,
+        231.84
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "Verdana-Bold",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "We recognize that despite our best efforts, some materials may not be available in electronic format or have been created in software packages that are incompatible with the technical standards outlined above. In those circumstances where materials are only available in hard copy, they should be submitted at the same time as the electronic information and will be processed in the same manner as they have been in the past (including five hard copies of each non-electronic document).",
+      "page": 2,
+      "bbox": [
+        90.0,
+        126.845,
+        517.375,
+        199.68
+      ],
+      "pdfua_tag": "P",
+      "font": "Verdana",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 23,
+      "type": "heading",
+      "text": "Impact On The Review Process",
+      "page": 2,
+      "bbox": [
+        90.0,
+        94.696,
+        264.48,
+        106.8
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "Verdana-Bold",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "As is the case with hard copy submissions, the 90-day review clock will begin on the date your electronically submitted waiver is received by either HCFA Regional or Central offices and deemed a complete submission. Further, all materials submitted to HCFA in electronic format will be treated in a manner consistent with HCFA's February 21, 1996 guidance issued to State Medicaid Directors on what 1915(b) waiver materials would and would not be considered subject to Freedom of Information Requests.",
+      "page": 3,
+      "bbox": [
+        90.0,
+        634.98,
+        515.845,
+        720.0
+      ],
+      "pdfua_tag": "P",
+      "font": "Verdana",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "Finally, HCFA will begin to transmit its requests for additional information (both formal and informal) to each State in electronic format using the word processing and spreadsheet software specifications detailed above. A hard copy of all signed and dated cover letters (formal requests for additional information and approval letters) will be transmitted to each State as currently takes place. Finally, once the waiver process has been completed, a single hard copy of the final package, dated and signed, will be compiled for the record to secure against any potential, future computer systems failures.",
+      "page": 3,
+      "bbox": [
+        90.001,
+        517.734,
+        521.508,
+        614.938
+      ],
+      "pdfua_tag": "P",
+      "font": "Verdana",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 26,
+      "type": "heading",
+      "text": "Technical Questions",
+      "page": 3,
+      "bbox": [
+        90.0,
+        485.596,
+        202.55,
+        497.7
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "Verdana-Bold",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "For technical questions only concerning software compatibility or transmission of electronic files, please contact either Tom Wilmer at (410) 786-4647 or Joe Dulany",
+      "page": 3,
+      "bbox": [
+        90.0,
+        441.322,
+        508.981,
+        465.54
+      ],
+      "pdfua_tag": "P",
+      "font": "Verdana",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 28,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        90.0,
+        404.829,
+        513.831,
+        441.231
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "english letters",
+      "number of list items": 1,
+      "previous list id": 17,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            404.829,
+            513.831,
+            441.231
+          ],
+          "font": "Verdana",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "at (410) 786-0665. For all other non-technical waiver-related inquiries, continue to contact HCFA's Regional (Division of Medicaid) or Central Offices (Office of Managed Care/Medicaid Managed Care Team).",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "We strongly encourage you to take full advantage of this effort and begin using electronic submission of your materials as soon as it is technically feasible for your State to meet the technical submission requirements note above.",
+      "page": 3,
+      "bbox": [
+        90.0,
+        348.376,
+        507.398,
+        384.779
+      ],
+      "pdfua_tag": "P",
+      "font": "Verdana",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "Rachel Block, Director Medicaid Managed Care Team",
+      "page": 3,
+      "bbox": [
+        90.0,
+        304.04,
+        240.453,
+        328.318
+      ],
+      "pdfua_tag": "P",
+      "font": "Verdana",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "cc: All HCFA ARAs for Medicaid American Public Welfare Association National Governors Association National Conference of State Legislatures",
+      "page": 3,
+      "bbox": [
+        90.0,
+        223.266,
+        298.376,
+        284.038
+      ],
+      "pdfua_tag": "P",
+      "font": "Verdana",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    }
+  ]
+}

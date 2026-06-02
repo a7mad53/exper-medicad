@@ -1,0 +1,1925 @@
+{
+  "id": "57351",
+  "elements": [
+    {
+      "id": 13,
+      "type": "caption",
+      "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        702.613,
+        293.767,
+        753.96
+      ],
+      "linked content id": 14,
+      "font": "Calibri",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 15,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        404.2,
+        705.5,
+        535.0,
+        757.7
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib110918_images/imageFile1.png"
+    },
+    {
+      "id": 14,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        74.5,
+        678.1,
+        537.5,
+        686.15
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib110918_images/imageFile2.png"
+    },
+    {
+      "id": 16,
+      "type": "heading",
+      "text": "Joint Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        72.0,
+        655.7,
+        260.35,
+        677.071
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 15.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 17,
+      "type": "heading",
+      "text": "DATE: FROM:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        599.784,
+        112.596,
+        644.712
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "November 9, 2018 Adam Boehler Deputy Administrator and Director Center for Medicare and Medicaid Innovation Mary C. Mayhew Deputy Administrator and Director Center for Medicaid & CHIP Services",
+      "page": 1,
+      "bbox": [
+        144.0,
+        514.836,
+        364.793,
+        644.52
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 19,
+      "type": "heading",
+      "text": "SUBJECT: Strong Start for Mothers and Newborns initiative (Strong Start)",
+      "page": 1,
+      "bbox": [
+        72.0,
+        485.904,
+        472.596,
+        502.512
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "This informational bulletin describes the improved outcomes and substantial savings associated with Birth Center care as reported in the final Strong Start for Mothers and Newborns (Strong Start) evaluation. Strong Start was a Center for Medicare and Medicaid Innovation initiative for pregnant women enrolled in Medicaid or the Children’s Health Insurance program (CHIP). The initiative intended to test psychosocial approaches to reducing preterm birth, improving overall pregnancy outcomes for mothers and infants, and reducing costs to Medicaid and CHIP during pregnancy and the year following birth.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        375.276,
+        531.876,
+        474.36
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "From 2013-2017, model participants received care in one of three models: Maternity Care Homes, Group Prenatal Care, or Birth Centers, and found significantly improved outcomes among the Birth Center participants. Given these results, states may wish to consider studying the availability of Birth Center care in their states, and state Medicaid programs can use these evaluation results when considering how to improve care for pregnant women. Given the long-term repercussions of preterm births and the maternal morbidity and mortality risks associated with multiple cesareans, improved outcomes observed among Birth Center participants may offer health benefits and cost savings that are realized long past the infant’s first year.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        235.956,
+        538.66,
+        363.12
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 23,
+      "type": "heading",
+      "text": "Background",
+      "page": 1,
+      "bbox": [
+        72.0,
+        207.024,
+        135.432,
+        223.632
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "Rates of preterm birth and low birth weight are high in the United States, especially among births to Medicaid beneficiaries. Research consistently shows that infants born preterm (before 37 completed weeks of gestation) have higher mortality risks and may endure a lifetime of developmental and health problems when compared to infants born at term. The Center for Medicare and Medicaid Innovation’s Strong Start initiative tested three models of prenatal care to find successful ways to improve birth outcomes among Medicaid beneficiaries. Strong Start was designed to test which prenatal care models might improve maternal-infant health and reduce costs to Medicaid through pregnancy and the infant’s first year.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        72.876,
+        539.508,
+        194.04
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 36,
+      "type": "paragraph",
+      "text": "Strong Start made 27 awards to organizations that operated more than 200 provider sites in 32 states, Washington, D.C., and Puerto Rico. From 2013-2017, the program provided enhanced prenatal care services to almost 46,000 women through three approaches:",
+      "page": 2,
+      "bbox": [
+        72.0,
+        682.596,
+        523.56,
+        728.76
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 40,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.0,
+        567.516,
+        527.735,
+        673.68
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            642.516,
+            527.735,
+            673.68
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Maternity Care Homes, which offered standard clinical care enhanced with a consistent care coordinator and sometimes additional health education or other services;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            612.516,
+            527.52,
+            643.68
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Group Care, which offered clinical care in a group setting, followed by extended health education and peer support; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            567.516,
+            514.44,
+            613.68
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Birth Centers, which offered the midwives’ model of care, a time-intensive holistic approach, supplemented with peer counseling for additional education, referrals, and support.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "Strong Start programs adjusted to meet needs of participants, who commonly faced issues such as unstable housing, unemployment, depression and anxiety, food insecurity, barriers to care (e.g. transportation), and a lack of social support.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        507.516,
+        528.6,
+        553.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 49,
+      "type": "paragraph",
+      "text": "Results showed particular promise in the Birth Center model. Birth Centers, which were all freestanding facilities that were members of the American Association of Birth Centers (AABC), employ certified nurse midwives and other state-licensed midwives who practice the midwifery model of care. These facilities follow standards for Birth Centers established by AABC (https://www.birthcenters.org/page/Standards). The midwifery model, a holistic and patientcentered model, is distinct from the medical model that is usually employed by both physicians and midwives in typical clinical settings. Best practices associated with the Birth Centers’ midwifery model include prenatal care appointments that generally last at least 30 minutes, far longer than typical maternity care appointments, which usually last 15 minutes or less. These prenatal care appointments include extensive education on nutrition, exercise, childbirth preparation, breastfeeding, infant care and self-care. Most Birth Centers offer multiple postpartum visits, often including at least one home visit. .During the Strong Start initiative, many Birth Centers offered classes on topics such as childbirth and breastfeeding free of charge to Medicaid patients. In addition, Strong Start Birth Centers employed peer counselors, who offered additional support and referrals prenatally and postpartum. Although the addition of peer counseling did not appear to impact outcomes, patients reported positive care experiences with the peer counselors, and many Birth Centers used their own funds to sustain them at the end of the Strong Start program.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        227.556,
+        538.08,
+        498.72
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 68,
+      "type": "paragraph",
+      "text": "The evaluation compared participants in Strong Start to other women enrolled in Medicaid, with similar demographic characteristics and medical risks (identified in birth certificates and Medicaid claims), and who lived in the same counties but received care in non-Strong Start practices. Regardless of where they gave birth (birth center or hospital) Birth Center participants had costs that were $2,010 lower on average from birth through the first year for each motherinfant dyad. Birth Center participants had preterm birth rates that were 25% lower than those of comparators, along With better birth outcomes in other multiple areas, described in Table 1:",
+      "page": 2,
+      "bbox": [
+        72.0,
+        112.596,
+        534.948,
+        218.76
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 79,
+      "type": "caption",
+      "text": "Table 1: Birth outcomes in Birth Center Participants and Comparison Group",
+      "page": 3,
+      "bbox": [
+        72.0,
+        712.596,
+        438.72,
+        728.76
+      ],
+      "linked content id": 81,
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 81,
+      "type": "table",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        332.88,
+        540.0,
+        698.4
+      ],
+      "pdfua_tag": "Table",
+      "level": "2",
+      "number of rows": 10,
+      "number of columns": 4,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                72.48,
+                652.68,
+                189.121,
+                697.92
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 3,
+                  "bounding box": [
+                    77.64,
+                    682.116,
+                    121.608,
+                    698.28
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Outcome"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                189.121,
+                652.68,
+                306.0,
+                697.92
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 3,
+                  "bounding box": [
+                    194.52,
+                    667.116,
+                    254.076,
+                    698.28
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Birth Center Participants"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                306.0,
+                652.68,
+                422.88,
+                697.92
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 3,
+                  "page number": 3,
+                  "bounding box": [
+                    311.4,
+                    667.116,
+                    403.68,
+                    698.28
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Risk-matched Comparison Group"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                422.88,
+                652.68,
+                539.52,
+                697.92
+              ],
+              "row number": 1,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 3,
+                  "bounding box": [
+                    428.28,
+                    652.116,
+                    485.16,
+                    698.28
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Statistically significant difference?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                72.48,
+                622.08,
+                189.121,
+                652.68
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 3,
+                  "bounding box": [
+                    77.64,
+                    636.516,
+                    161.568,
+                    652.68
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "preterm birth rate"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                189.121,
+                622.08,
+                306.0,
+                652.68
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 7,
+                  "page number": 3,
+                  "bounding box": [
+                    194.52,
+                    636.516,
+                    219.516,
+                    652.68
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "6.3%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                306.0,
+                622.08,
+                422.88,
+                652.68
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 3,
+                  "bounding box": [
+                    311.4,
+                    636.516,
+                    336.396,
+                    652.68
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "8.5%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                422.88,
+                622.08,
+                539.52,
+                652.68
+              ],
+              "row number": 2,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 3,
+                  "bounding box": [
+                    428.28,
+                    636.516,
+                    491.676,
+                    652.68
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Yes (p < .01)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                72.48,
+                591.601,
+                189.121,
+                622.08
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "page number": 3,
+                  "bounding box": [
+                    77.64,
+                    591.036,
+                    155.16,
+                    622.2
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "rate of low birth weight infants"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                189.121,
+                591.601,
+                306.0,
+                622.08
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 11,
+                  "page number": 3,
+                  "bounding box": [
+                    194.52,
+                    606.036,
+                    219.516,
+                    622.2
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "5.9%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                306.0,
+                591.601,
+                422.88,
+                622.08
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 12,
+                  "page number": 3,
+                  "bounding box": [
+                    311.4,
+                    606.036,
+                    336.396,
+                    622.2
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "7.4%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                422.88,
+                591.601,
+                539.52,
+                622.08
+              ],
+              "row number": 3,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 13,
+                  "page number": 3,
+                  "bounding box": [
+                    428.28,
+                    606.036,
+                    491.676,
+                    622.2
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Yes (p < .05)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                72.48,
+                561.12,
+                189.121,
+                591.601
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 14,
+                  "page number": 3,
+                  "bounding box": [
+                    77.64,
+                    560.556,
+                    169.776,
+                    591.72
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "average gestational age"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                189.121,
+                561.12,
+                306.0,
+                591.601
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 15,
+                  "page number": 3,
+                  "bounding box": [
+                    194.52,
+                    575.556,
+                    239.388,
+                    591.72
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "39 weeks"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                306.0,
+                561.12,
+                422.88,
+                591.601
+              ],
+              "row number": 4,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 16,
+                  "page number": 3,
+                  "bounding box": [
+                    311.4,
+                    575.556,
+                    365.268,
+                    591.72
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "38.6 weeks"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                422.88,
+                561.12,
+                539.52,
+                591.601
+              ],
+              "row number": 4,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 17,
+                  "page number": 3,
+                  "bounding box": [
+                    428.28,
+                    575.556,
+                    491.676,
+                    591.72
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Yes (p < .01)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                72.48,
+                545.64,
+                189.121,
+                561.12
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 18,
+                  "page number": 3,
+                  "bounding box": [
+                    77.64,
+                    545.076,
+                    176.136,
+                    561.24
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "average birth weight"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                189.121,
+                545.64,
+                306.0,
+                561.12
+              ],
+              "row number": 5,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 19,
+                  "page number": 3,
+                  "bounding box": [
+                    194.52,
+                    545.076,
+                    256.788,
+                    561.24
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "3, 342 grams"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                306.0,
+                545.64,
+                422.88,
+                561.12
+              ],
+              "row number": 5,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 20,
+                  "page number": 3,
+                  "bounding box": [
+                    311.4,
+                    545.076,
+                    370.668,
+                    561.24
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "3,263 grams"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                422.88,
+                545.64,
+                539.52,
+                561.12
+              ],
+              "row number": 5,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 21,
+                  "page number": 3,
+                  "bounding box": [
+                    428.28,
+                    545.076,
+                    491.676,
+                    561.24
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Yes (p < .01)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 6,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                72.48,
+                515.16,
+                189.121,
+                545.64
+              ],
+              "row number": 6,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 22,
+                  "page number": 3,
+                  "bounding box": [
+                    77.64,
+                    514.596,
+                    164.04,
+                    545.76
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Cesarean delivery rate"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                189.121,
+                515.16,
+                306.0,
+                545.64
+              ],
+              "row number": 6,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 23,
+                  "page number": 3,
+                  "bounding box": [
+                    194.52,
+                    529.596,
+                    225.516,
+                    545.76
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "17.5%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                306.0,
+                515.16,
+                422.88,
+                545.64
+              ],
+              "row number": 6,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 24,
+                  "page number": 3,
+                  "bounding box": [
+                    311.4,
+                    529.596,
+                    333.396,
+                    545.76
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "29%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                422.88,
+                515.16,
+                539.52,
+                545.64
+              ],
+              "row number": 6,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 25,
+                  "page number": 3,
+                  "bounding box": [
+                    428.28,
+                    529.596,
+                    491.676,
+                    545.76
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Yes (p < .01)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 7,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                72.48,
+                469.68,
+                189.121,
+                515.16
+              ],
+              "row number": 7,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 26,
+                  "page number": 3,
+                  "bounding box": [
+                    77.64,
+                    469.116,
+                    176.556,
+                    515.28
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "vaginal birth rate for women with a previous Cesarean"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                189.121,
+                469.68,
+                306.0,
+                515.16
+              ],
+              "row number": 7,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 27,
+                  "page number": 3,
+                  "bounding box": [
+                    194.52,
+                    499.116,
+                    225.516,
+                    515.28
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "24.2%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                306.0,
+                469.68,
+                422.88,
+                515.16
+              ],
+              "row number": 7,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 28,
+                  "page number": 3,
+                  "bounding box": [
+                    311.4,
+                    499.116,
+                    342.396,
+                    515.28
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "12.5%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                422.88,
+                469.68,
+                539.52,
+                515.16
+              ],
+              "row number": 7,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 29,
+                  "page number": 3,
+                  "bounding box": [
+                    428.28,
+                    499.116,
+                    491.676,
+                    515.28
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Yes (p < .01)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 8,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                72.48,
+                409.081,
+                189.121,
+                469.68
+              ],
+              "row number": 8,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 30,
+                  "page number": 3,
+                  "bounding box": [
+                    77.64,
+                    408.516,
+                    183.528,
+                    469.68
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "weekend delivery rate (indicates fewer scheduled inductions or Cesareans)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                189.121,
+                409.081,
+                306.0,
+                469.68
+              ],
+              "row number": 8,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 31,
+                  "page number": 3,
+                  "bounding box": [
+                    194.52,
+                    453.516,
+                    225.516,
+                    469.68
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "23.7%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                306.0,
+                409.081,
+                422.88,
+                469.68
+              ],
+              "row number": 8,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 32,
+                  "page number": 3,
+                  "bounding box": [
+                    311.4,
+                    453.516,
+                    342.396,
+                    469.68
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "19.8%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                422.88,
+                409.081,
+                539.52,
+                469.68
+              ],
+              "row number": 8,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 33,
+                  "page number": 3,
+                  "bounding box": [
+                    428.28,
+                    453.516,
+                    491.676,
+                    469.68
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Yes (p < .01)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 9,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                72.48,
+                378.6,
+                189.121,
+                409.081
+              ],
+              "row number": 9,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 34,
+                  "page number": 3,
+                  "bounding box": [
+                    77.64,
+                    378.036,
+                    161.4,
+                    409.2
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "infant emergency department visits"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                189.121,
+                378.6,
+                306.0,
+                409.081
+              ],
+              "row number": 9,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 35,
+                  "page number": 3,
+                  "bounding box": [
+                    194.52,
+                    393.036,
+                    215.52,
+                    409.2
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "0.86"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                306.0,
+                378.6,
+                422.88,
+                409.081
+              ],
+              "row number": 9,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 36,
+                  "page number": 3,
+                  "bounding box": [
+                    311.4,
+                    393.036,
+                    332.4,
+                    409.2
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "0.99"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                422.88,
+                378.6,
+                539.52,
+                409.081
+              ],
+              "row number": 9,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 37,
+                  "page number": 3,
+                  "bounding box": [
+                    428.28,
+                    393.036,
+                    491.676,
+                    409.2
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Yes (p < .01)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 10,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                72.48,
+                333.36,
+                189.121,
+                378.6
+              ],
+              "row number": 10,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 38,
+                  "page number": 3,
+                  "bounding box": [
+                    77.64,
+                    332.556,
+                    153.108,
+                    378.72
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "post-birth hospitalizations among infants"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                189.121,
+                333.36,
+                306.0,
+                378.6
+              ],
+              "row number": 10,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 39,
+                  "page number": 3,
+                  "bounding box": [
+                    194.52,
+                    362.556,
+                    215.52,
+                    378.72
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "0.07"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                306.0,
+                333.36,
+                422.88,
+                378.6
+              ],
+              "row number": 10,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 40,
+                  "page number": 3,
+                  "bounding box": [
+                    311.4,
+                    362.556,
+                    332.4,
+                    378.72
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "0.08"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                422.88,
+                333.36,
+                539.52,
+                378.6
+              ],
+              "row number": 10,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 41,
+                  "page number": 3,
+                  "bounding box": [
+                    428.28,
+                    362.556,
+                    491.676,
+                    378.72
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Yes (p < .05)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "type": "paragraph",
+      "text": "All findings were robust to alternative specifications. Lower costs for Birth Center participants were likely driven by lower cesarean rates and shorter birth facility (birth center or hospital) stays, with added savings from reduced infant emergency department and hospital utilization in the year following birth.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        257.076,
+        530.4,
+        318.24
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 89,
+      "type": "paragraph",
+      "text": "A comparison of participants in the three models allowed controls for psychosocial risks (e.g intimate partner violence, depression, food insecurity) in addition to medical risks and demographics. This comparison showed that relative to similar Maternity Care Home participants, Birth Center participants had lower rates of preterm birth, low birth weight infants, and cesarean sections. All findings were statistically significant at p < .01. Birth Centers also showed a higher VBAC rate (p< .05).",
+      "page": 3,
+      "bbox": [
+        72.0,
+        157.116,
+        531.84,
+        248.28
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 96,
+      "type": "paragraph",
+      "text": "Interviews with Birth Center staff and providers and with Medicaid officials in 20 states indicated that, in many cases, Birth Centers face barriers to serving Medicaid beneficiaries. State Medicaid officials in many states reported paying lower rates to midwives than to physicians for the same services (reported rates ranged from 70-92%). Birth Center facility fees for uncomplicated vaginal birth were also reported to be less than those paid to hospitals in many",
+      "page": 3,
+      "bbox": [
+        72.0,
+        72.036,
+        536.442,
+        148.2
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 103,
+      "type": "paragraph",
+      "text": "states, with reported rates from 15% to 70% lower. Many Birth Centers reported having difficulties in contracting with Managed Care Organizations (MCOs) providing Medicaid coverage because of inadequate reimbursement, state licensure requirements connected to inclusion in the contract, burdensome paperwork, or lack of interest on the part of the MCO.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        667.596,
+        515.16,
+        728.76
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 108,
+      "type": "paragraph",
+      "text": "Laws regulating the scope of practice for midwives and licensure of Birth Centers differ among states. Regulations, such as those requiring a hospital-affiliated physician to serve as a Birth Center's medical director or requiring that midwives practice under direct supervision of physicians, can make it difficult to establish and operate a Birth Center.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        597.516,
+        530.64,
+        658.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 113,
+      "type": "paragraph",
+      "text": "For states wishing to use these results to consider changes or enhancements to their prenatal care benefits and networks, a summary of federally mandated and optional coverage for midwifery and birth center care for Medicaid and CHIP programs is summarized below.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        542.556,
+        536.207,
+        588.72
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 116,
+      "type": "heading",
+      "text": "Medicaid and CHIP Coverage of Midwives",
+      "page": 4,
+      "bbox": [
+        72.0,
+        492.384,
+        292.308,
+        508.992
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 117,
+      "type": "paragraph",
+      "text": "Nurse-midwife Services are a mandatory benefit described in regulations at 42 CFR 440.165. These are services furnished by a nurse midwife within the scope of practice authorized by state law or regulation and, in the case of inpatient or outpatient hospital services or clinic services, are furnished by or under the direction of a nurse-midwife to the extent permitted by the facility. These services are reimbursed without regard to whether the nurse-midwife is under the supervision of, or associated with, a physician or other healthcare provider, unless such supervision is required by state law or regulations. Furthermore, to the extent nurse-midwives are authorized to practice independently under state law or regulation, Federal regulations at 42 CFR 441.21 require that the plan must provide that the nurse-midwife may enter into an independent provider agreement, without regard to whether the nurse-midwife is under the supervision of, or associated with, a physician or other health care provider. In CHIP, nurse midwife services are an optional benefit that may be provided as child health assistance as a component of nursing care services as described in regulations at 42 CFR 457.402(o).",
+      "page": 4,
+      "bbox": [
+        72.0,
+        276.636,
+        534.72,
+        483.24
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 118,
+      "type": "paragraph",
+      "text": "Licensed midwives are another type of practitioner that may be covered in the Medicaid program based upon regulations for Other Licensed Practitioner Services at 42 CFR 440.60. This optional benefit allows coverage of midwives who are not registered professional nurses, but are otherwise licensed by the state to furnish midwifery services. Additionally, there may be other Medicaid benefits a state may use to cover services should a practitioner possess other state established qualifications. There is also flexibility to provide coverage of licensed midwives in CHIP if they are recognized to practice under state law and meet the additional requirements at 42 CFR 457.402(x). Decisions regarding the inclusion of other licensed practitioners in the Medicaid benefit are left up to states, and CMS is not making any specific recommendations about the inclusion of a particular provider type in the State Plan.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        107.916,
+        538.416,
+        266.88
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 120,
+      "type": "heading",
+      "text": "Medicaid Coverage of Freestanding Birth Center Services",
+      "page": 5,
+      "bbox": [
+        72.0,
+        713.304,
+        368.507,
+        729.912
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 121,
+      "type": "paragraph",
+      "text": "Section 2301 of the Affordable Care Act requires states that recognize freestanding birth centers in their state to provide coverage and separate payments under Medicaid for freestanding birth center facility services and services rendered by certain professionals providing services in a freestanding birth center, to the extent the state licenses or otherwise recognizes such providers under state law. This authority gives specific reference to birth attendant services, which is interpreted to mean any non-licensed practitioner (such as lactation consultants, doulas, etc.) recognized by the state to provide prenatal, labor, and delivery or postpartum care in a freestanding birth center. In general and specifically for freestanding birth centers, states have considerable discretion in setting provider payment rates that are reasonable, economic and efficient, and sufficient to encourage provider participation in the program. CMS issued a State Health Official’s letter (SHO#16-006) on April 26, 2016 clarifying (in part) how freestanding birth centers are incorporated in managed care contracts. Unlike Medicaid, coverage of free standing birth centers under CHIP is not required, but states may provide coverage of services provided in these facilities to the extent the state licenses or otherwise recognizes such providers under state law.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        465.756,
+        535.068,
+        704.04
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 125,
+      "type": "paragraph",
+      "text": "Full results of the Strong Start evaluation, including a state-by-state assessment of outcomes, are available in the final evaluation report, which can be accessed at https://innovation.cms.gov/initiatives/strong-start/",
+      "page": 5,
+      "bbox": [
+        72.0,
+        408.636,
+        535.607,
+        454.8
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

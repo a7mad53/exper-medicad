@@ -1,0 +1,247 @@
+{
+  "id": "54961",
+  "elements": [
+    {
+      "id": 3,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        345.696,
+        656.66,
+        547.296,
+        737.31
+      ],
+      "pdfua_tag": "Figure",
+      "source": "CIB-HIPAA-11-17-11_images/imageFile1.png"
+    },
+    {
+      "id": 1,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        674.026,
+        283.959,
+        719.67
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 2,
+      "type": "paragraph",
+      "text": "Center for Medicaid and CHIP Services",
+      "page": 1,
+      "bbox": [
+        72.0,
+        647.133,
+        279.288,
+        661.6
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua-Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 4,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        72.0,
+        609.266,
+        277.182,
+        630.541
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 15.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 5,
+      "type": "paragraph",
+      "text": "DATE: November 17, 2011 FROM: Cindy Mann, Director",
+      "page": 1,
+      "bbox": [
+        72.0,
+        538.504,
+        245.987,
+        580.138
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 11.52,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 6,
+      "type": "paragraph",
+      "text": "Center for Medicaid and CHIP Services",
+      "page": 1,
+      "bbox": [
+        144.0,
+        525.302,
+        327.606,
+        540.44
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 11.52,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 7,
+      "type": "paragraph",
+      "text": "SUBJECT: Enforcement Discretion Regarding Compliance with New HIPAA Standards",
+      "page": 1,
+      "bbox": [
+        72.0,
+        498.657,
+        519.967,
+        514.013
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 11.52,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 8,
+      "type": "paragraph",
+      "text": "The Centers for Medicare & Medicaid Services (CMS) has announced today that it would not initiate enforcement action with respect to any HIPAA covered entity non-compliant with the ASC X12 Version 5010 (Version 5010), NCPDP Telecom D.0 (NCPDP D.0), and NCPDP Medicaid Subrogation 3.0 (NCPDP 3.0) standards until 90 days after the January 1, 2012 compliance date. Notwithstanding CMS’ discretionary application of its enforcement authority, the compliance date for use of these new standards remains January 1, 2012.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        388.596,
+        533.04,
+        473.364
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 9,
+      "type": "paragraph",
+      "text": "The announcement can be found at http://www.cms.gov/ICD10, under “Latest News” link. Background",
+      "page": 1,
+      "bbox": [
+        72.0,
+        333.156,
+        508.44,
+        376.764
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "By law, all covered entities, including health plans, providers and clearinghouses, must be in compliance with the updated versions of the transaction standards by January 1, 2012. The updated versions of the X12 Version 5010 and NCPDP Telecommunication D.0 and Medicaid Subrogation 3.0 standards must be used by covered entities to exchange electronic transactions between trading partners. Small health plans have until January 1, 2013 to implement NCPDP 3.0.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        236.796,
+        527.628,
+        321.564
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 13,
+      "type": "heading",
+      "text": "What the 90-Day Enforcement Discretionary Period Means for Medicaid",
+      "page": 1,
+      "bbox": [
+        72.0,
+        208.956,
+        445.392,
+        224.952
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "During the 90-day period immediately following January 1, 2012, State Medicaid Agencies, plans, providers and clearinghouses may exercise discretion in Version 5010 transactions, and NCPDP 5.1 and D.0 standards without being subject to CMS’ enforcement actions against HIPAA-covered entities that have made good faith efforts to become compliant and deploy contingency plans.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        126.396,
+        523.44,
+        197.364
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "Additional information and Frequently Asked Questions are available at http://www.cms.gov/ICD10",
+      "page": 1,
+      "bbox": [
+        72.0,
+        84.996,
+        418.416,
+        114.564
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "We strongly encourage State Medicaid agencies to continue working with their trading partners to become compliant with the new HIPAA standards. CMS will continue to accept complaints associated with compliance with the new standards and, if requested, covered entities that are the subject of a complaint (known as filed-against entities) must produce evidence of either compliance or a good faith effort to become compliant.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        636.516,
+        537.768,
+        707.484
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "If you have questions about this Informational Bulletin, please contact Elizabeth Reed at Elizabeth.Reed@cms.hhs.gov or 410-786-5307.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        595.116,
+        496.776,
+        624.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

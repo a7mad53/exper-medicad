@@ -1,0 +1,830 @@
+{
+  "id": "101421",
+  "elements": [
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.955,
+        663.233,
+        335.957,
+        728.612
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 25,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        404.2,
+        676.55,
+        534.875,
+        728.7
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib082420_images/imageFile1.png"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "C!NTER> FOR MEDICARE 6< MEDICAID SERVIC!S",
+      "page": 1,
+      "bbox": [
+        424.27,
+        682.823,
+        527.825,
+        688.849
+      ],
+      "pdfua_tag": "P",
+      "font": "Times-Roman",
+      "font size": 5.4,
+      "text color": "[0.306, 0.4, 0.561]"
+    },
+    {
+      "id": 23,
+      "type": "paragraph",
+      "text": "CENTER FOR MEDICAID & CHIP SERVICE~",
+      "page": 1,
+      "bbox": [
+        416.58,
+        675.022,
+        535.19,
+        681.94
+      ],
+      "pdfua_tag": "P",
+      "font": "Times-Bold",
+      "font size": 6.0,
+      "text color": "[0.165, 0.29, 0.498]"
+    },
+    {
+      "id": 21,
+      "type": "caption",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        69.96,
+        634.716,
+        219.432,
+        650.784
+      ],
+      "linked content id": 20,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 20,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        63.2,
+        625.006,
+        552.05,
+        633.506
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib082420_images/imageFile2.png"
+    },
+    {
+      "id": 27,
+      "type": "heading",
+      "text": "DATE: FROM:",
+      "page": 1,
+      "bbox": [
+        66.96,
+        554.064,
+        107.556,
+        598.272
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "August 24, 2020 Anne Marie Costello Acting Center Director",
+      "page": 1,
+      "bbox": [
+        138.96,
+        540.516,
+        249.256,
+        598.08
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "SUBJECT: Nursing Home Strategies for COVID-19 Only Isolation of COVID-19 Residents",
+      "page": 1,
+      "bbox": [
+        66.96,
+        498.624,
+        493.08,
+        529.032
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "This Center for Medicaid & CHIP Services Informational Bulletin (CIB) identifies flexibilities available to state Medicaid agencies to enhance payment for nursing facilities (also referred to as nursing homes throughout this CIB) during the COVID-19 public health emergency to account for potentially increased resident acuity levels and to support any necessary actions that facilities are implementing to mitigate the further spread of COVID-19, such as isolation or quarantine of residents and adherence to Federal infection control guidelines. This CIB also highlights specific actions that certain states have already taken to better support the nursing facilities’ ability to safely care for all residents, including COVID-19 positive residents, during this public health emergency, and how enhanced nursing facility payment supported those efforts. With this CIB, the Centers for Medicare & Medicaid Services (CMS) is encouraging states to utilize these flexibilities to improve care for Medicaid beneficiaries residing in nursing facilities.",
+      "page": 1,
+      "bbox": [
+        66.96,
+        307.116,
+        525.24,
+        475.08
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 31,
+      "type": "heading",
+      "text": "Background",
+      "page": 1,
+      "bbox": [
+        66.96,
+        279.276,
+        128.4,
+        295.344
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "Since the outset of the COVID-19 public health emergency the Federal government made it a priority to offer assistance to providers of America’s healthcare system, including $100 billion to establish a provider relief fund, which Congress subsequently augmented with an additional $75 billion. In March 2020, CMS created a Medicaid Disaster Relief State Plan Amendment (SPA) template1 to assist states in responding to the COVID-19 public health emergency. This streamlined SPA template combines multiple, time-limited state plan options into a single template, eliminating the need to submit multiple SPA requests. States have utilized this new SPA template to implement temporary changes to eligibility, enrollment, benefits, premiums, cost sharing, and provider payments including: coverage of the new eligibility group for COVID-19-testing, temporary elimination of cost sharing, expansion of telehealth for covered Medicaid services and temporary rate increases to providers to recognize higher costs related to",
+      "page": 1,
+      "bbox": [
+        66.96,
+        113.916,
+        525.719,
+        268.08
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 33,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        66.96,
+        87.062,
+        497.141,
+        100.478
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 51,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            66.96,
+            87.062,
+            497.141,
+            100.478
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1 https://www.medicaid.gov/resources-for-states/disaster-response-toolkit/state-plan-flexibilities/index.html",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "COVID-19 treatment. One of the key authorities approved through the use of the Medicaid Disaster Relief SPA template has been to increase nursing facility payment rates.",
+      "page": 2,
+      "bbox": [
+        66.96,
+        700.596,
+        503.4,
+        730.56
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "States generally have significant flexibility in modifying state plan payment rates and methodologies for nursing facilities consistent with Section 1902(a)(30)(A) of the Social Security Act. States can increase payments to recognize additional costs incurred in delivering Medicaid services, including additional labor costs and supply costs such as costs for personal protective equipment. States can further target payment increases to nursing facilities that are treating residents diagnosed with COVID-19, or to nursing facilities in geographic areas that are experiencing an outbreak. Through the Medicaid Disaster Relief SPA process, CMS has prioritized the review and approval of state proposals to enhance payment to nursing facilities so that they may be better able to provide quality care to all residents during the public health emergency. CMS has already approved numerous Medicaid disaster relief SPAs that provide for increases or add-ons to nursing facility payment rates to account for the impact of the public health emergency, including increased costs of operation and higher resident acuity.",
+      "page": 2,
+      "bbox": [
+        66.953,
+        522.996,
+        517.188,
+        689.16
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 39,
+      "type": "heading",
+      "text": "Examples of nursing facility payment enhancements available to states",
+      "page": 2,
+      "bbox": [
+        66.96,
+        495.156,
+        416.988,
+        511.224
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 40,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        84.96,
+        214.716,
+        520.92,
+        483.0
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 5,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            84.96,
+            439.236,
+            512.388,
+            483.0
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Per diem dollar increases or percentage increases to existing base rates – some states have increased payment rates across-the-board, while others are targeted for facilities with residents who are diagnosed with COVID-19.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            84.96,
+            396.876,
+            520.92,
+            426.84
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Establishment of new payment methodologies for nursing facilities serving as isolation centers.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            84.96,
+            313.116,
+            508.56,
+            384.48
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Temporarily modifying existing rate setting methodologies (such as allowing additional costs to be considered), removing certain state plan-established payment penalties (for example, penalties for not filing cost reports timely, or for not meeting state-determined metrics), or creating an option for facilities to apply for specialized payment adjustments under extraordinary circumstances.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            84.96,
+            270.876,
+            505.177,
+            300.84
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Creation of new targeted supplemental payments or modified existing supplemental payments to accelerate the timing of the payments.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            84.96,
+            214.716,
+            505.309,
+            258.48
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Modifications to state bed hold policies under 42 C.F.R. § 447.40, to adjust the maximum number of reimbursable leave of absence days or other policy limitations established in their state plans, or to increase the payment rate for bed hold days.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "type": "paragraph",
+      "text": "Flexibilities available in managed care",
+      "page": 2,
+      "bbox": [
+        66.96,
+        188.076,
+        258.888,
+        204.144
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "In states that have a managed care delivery system, states can direct specific payments made by managed care plans to providers through a state-directed payment. Under 42 C.F.R. § 438.6(c), states can include contractual requirements for their managed care plans to pay a specific minimum fee schedule or a specific uniform dollar or percentage increase for a class of providers, including nursing facilities. While the actuarial soundness and rate development requirements under 42 C.F.R. §§ 438.6(c)(2), 438.4, and 438.5 still apply to these payment arrangements, CMS has implemented an expedited review and approval process for states",
+      "page": 2,
+      "bbox": [
+        66.96,
+        77.916,
+        525.632,
+        176.88
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 47,
+      "type": "paragraph",
+      "text": "seeking to implement these state directed payments. Additional details on CMS’ approval framework and an example preprint are available in the May 14, 2020 CMCS Informational Bulletin.2",
+      "page": 3,
+      "bbox": [
+        66.96,
+        686.796,
+        508.056,
+        730.56
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 48,
+      "type": "paragraph",
+      "text": "Consistent with previously published FAQs3, states can also consider paying for services outside of the managed care capitation rates as a non-risk payment arrangement. This arrangement can be structured as either a separate non-risk contract with the managed care plans (see the definition of “non-risk contract” at 42 C.F.R. § 438.2) or as an amendment to existing managed care plan contracts to include a non-risk payment. The state will need to be able to identify relevant costs and/or beneficiaries accurately within the managed care plan contracts. The state would then need to amend their contracts to clearly define the benefits the plans must cover on a risk ba sis and the benefits that are excluded from the capitation rates and will be covered on a non-risk basis. The state and its actuary will also need to determine if a rate amendment is necessary (i.e., to address any services previously included in capitation rate development that now need to be removed and paid on a non-risk basis). If a state chooses to amend its existing contracts to include a non-risk payment, the state would need to comply with the upper payment limits specified in 42 C.F.R. § 447.362 for non-risk contracts.",
+      "page": 3,
+      "bbox": [
+        66.96,
+        493.596,
+        523.962,
+        675.802
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 49,
+      "type": "heading",
+      "text": "Examples of flexibilities states have implemented:",
+      "page": 3,
+      "bbox": [
+        66.96,
+        465.756,
+        313.236,
+        481.824
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "• Ohio provides tiered payments, based on an individual resident's level of COVID-19 quarantine or isolation, to nursing facility health care isolation centers (HCIC) for COVID-19 (see https://www.medicaid.gov/State-resource-center/Medicaid-State-PlanAmendments/Downloads/OH/OH-20-0012.pdf). These payments differ for quarantine ($250 per patient day) or level of isolation needed (from $300 per patient day, to $984 per patient day if mechanical ventilation is needed). Although Ohio originally submitted a state directed payment proposal to operationalize this payment arrangement in its managed care contracts, t hey have decided to implement a non-risk payment arrangement for these payments. Rather than designating certain facilities as COVID-19 only, Ohio developed policies and practices based around designating specific sections of a facility for quarantine or isolation, which many facilities were already equipped for, and would allow residents to remain in their home facility. In a case where there is a primary payer other than Medicaid, the provider bills the primary payer first, and then the state Medicaid agency reimburses the difference between that payment and the COVID-19 enhanced rate.",
+      "page": 3,
+      "bbox": [
+        84.96,
+        244.356,
+        520.836,
+        453.72
+      ],
+      "pdfua_tag": "P",
+      "level": "3",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "• Michigan implemented increased payment rates for nursing facilities that are designated by the state as a “COVID-19 Regional Hub” (see https://www.medicaid.gov/State-resource-center/Medicaid-State-PlanAmendments/Downloads/MI/MI-20-0005.pdf). These nursing facilities receive an initial $5000 per bed payment in the first month to address staffing needs and infrastructure changes required to assure the facilities are able to meet the patient safety protocols necessary with higher level of care. Nursing facilities were required to demonstrate the ability to physically separate patients by submitting their floor plans",
+      "page": 3,
+      "bbox": [
+        84.96,
+        119.196,
+        519.72,
+        231.96
+      ],
+      "pdfua_tag": "P",
+      "level": "3",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 51,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        66.96,
+        73.262,
+        464.845,
+        98.198
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 33,
+      "next list id": 69,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            66.96,
+            84.782,
+            464.845,
+            98.198
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2 https://www.medicaid.gov/sites/default/files/Federal-Policy-Guidance/Downloads/cib051420.pdf.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            66.96,
+            73.262,
+            387.565,
+            86.678
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "3 https://www.medicaid.gov/state-resource-center/downloads/covid-19-faqs.pdf.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "type": "paragraph",
+      "text": "for state review. After the first month, a supplemental payment of $200 per resident per day will be built into the per diem rates for these nursing facilities. In order to qualify for admission into a regional hub bed, patients had to either be discharged from a hospital or transferred from another nursing facility that was unable to safely isolate the patient. Like Ohio, Michigan utilized the fact that many facilities already had isolation and quarantine areas to create areas within a facility for COVID-19 quarantine and isolation with enhanced procedures and requirements such as dedicated staff for that unit. Michigan is also piloting in 11 counties a long-term care emergency support staffing initiative, to assist long-term care facilities experiencing staffing shortages due to COVID-19 (see https://www.michigan.gov/coronavirus/0,9753,7406-98158-533608--,00.html).",
+      "page": 4,
+      "bbox": [
+        102.96,
+        576.396,
+        519.36,
+        730.56
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 56,
+      "type": "paragraph",
+      "text": "• Iowa will provide COVID-19 Relief Rate (CRR) payments to nursing facilities that either have a designated isolation unit for COVID-19 treatment or have been designated in their entirety for COVID-19 treatment (see https://www.medicaid.gov/State-resource-center/Medicaid-State-PlanAmendments/Downloads/IA/IA-20-0013.pdf). CRR payments are an add-on payment of $300 per day to eligible nursing facilities for each resident in one of the designated units who is discharged from a hospital to the nursing facility, is pending test results for COVID-19, or has received a positive COVID-19 result. Iowa submitted a state directed payment proposal to operationalize this payment arrangement in its managed care contracts.",
+      "page": 4,
+      "bbox": [
+        84.96,
+        424.836,
+        518.616,
+        565.2
+      ],
+      "pdfua_tag": "P",
+      "level": "3",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 57,
+      "type": "heading",
+      "text": "Additional Resources for nursing facilities",
+      "page": 4,
+      "bbox": [
+        66.96,
+        396.996,
+        277.068,
+        413.064
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 58,
+      "type": "paragraph",
+      "text": "Through the Coronavirus Aid, Relief, and Economic Security (CARES) Act and the Paycheck Protection Program and Health Care Enhancement Act (PPPCHE), the federal government has allocated $175 billion in payments to be distributed through the Provider Relief Fund to support healthcare-related expenses or lost revenue attributable to the COVID-19 pandemic. These payments do not need to be repaid to the US government if providers comply with the terms and conditions. The funds are being distributed to eligible providers through a series of distributions that include:",
+      "page": 4,
+      "bbox": [
+        66.96,
+        286.836,
+        521.506,
+        385.8
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 59,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        84.96,
+        131.436,
+        514.08,
+        288.24
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            84.96,
+            258.276,
+            510.108,
+            288.24
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• $50 billion general distribution for providers that bill Medicare fee-for-service (Parts A or B);",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            84.96,
+            216.036,
+            508.152,
+            259.8
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• $15 billion general distribution for providers that participate in state Medicaid/CHIP programs, Medicaid managed care plans, or provide dental care, that did not qualify for $50 billion general distribution for Medicare fee-for-service providers;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            84.96,
+            187.476,
+            514.08,
+            217.44
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• $4.9 billion targeted distribution for Medicare- and Medicaid-certified skilled nursing facilities with at least six beds; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            84.96,
+            131.436,
+            505.56,
+            189.0
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• $5 billion targeted distribution for nursing facilities and long-term care facilities, including $2.5 billion to support increased testing, staffing, and PPE needs and $2.5 billion based on performance with minimizing the spread of COVID and COVIDrelated fatalities among the facility’s residents.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "type": "paragraph",
+      "text": "A portion of the Provider Relief Fund funds are also being distributed to healthcare providers who have provided treatment for uninsured COVID-19 patients on or after February 4, 2020. Providers can request claims reimbursement and will be reimbursed at Medicare rates, subject",
+      "page": 4,
+      "bbox": [
+        66.96,
+        76.236,
+        518.374,
+        120.0
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 64,
+      "type": "paragraph",
+      "text": "to available funding. Nursing facilities may also be eligible for future allocations of the Provider Relief Fund. Additional information on future distributions will be made available on HHS’ Provider Relief Fund webpage at www.hhs.gov/providerrelief.",
+      "page": 5,
+      "bbox": [
+        66.96,
+        686.796,
+        524.16,
+        730.56
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 65,
+      "type": "paragraph",
+      "text": "Previously, CMS had issued a toolkit for states to mitigate COVID-19 prevalence in nursing facilities (https://www.cms.gov/files/document/covid-toolkit-states-mitigate-covid-19-nursinghomes.pdf). Additionally, in July, HHS announced an initiative to distribute rapid point-ofcare testing devices to nursing homes in COVID-19 hotspot geographic areas in the United States (https://www.hhs.gov/about/news/2020/07/14/trump-administration-announcesinitiative-more-faster-covid-19-testing-nursing-homes.html). CMS has also provided guidance for other congregate setting provider types to mitigate the spread of COVID-19.4",
+      "page": 5,
+      "bbox": [
+        66.96,
+        576.396,
+        522.636,
+        675.36
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 66,
+      "type": "heading",
+      "text": "Conclusion",
+      "page": 5,
+      "bbox": [
+        66.96,
+        548.556,
+        123.672,
+        564.624
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 67,
+      "type": "paragraph",
+      "text": "CMS encourages states to utilize the flexibilities available to support the nursing facilities’ ability to safely care for all residents, including COVID-19 positive residents, during this public health emergency. CMS encourages states to do so through close alignment with applicable CDC guidance and in close coordination with the state agency responsible for survey and certification of nursing facilities.",
+      "page": 5,
+      "bbox": [
+        66.96,
+        465.996,
+        502.236,
+        537.36
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 68,
+      "type": "paragraph",
+      "text": "If states have questions about this informational bulletin or need technical assistance regarding these flexibilities, please contact Todd McMillion, Director of the Division of Reimbursement Review, at Todd.McMillion@cms.hhs.gov or John Giles, Director of the Division of Managed Care Policy, at John.Giles1@cms.hhs.gov.",
+      "page": 5,
+      "bbox": [
+        66.96,
+        396.996,
+        521.64,
+        454.56
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 69,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        66.953,
+        73.259,
+        518.589,
+        98.198
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 51,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            66.953,
+            73.259,
+            518.589,
+            98.198
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "4 See https://www.cms.gov/files/document/qso-20-20-allpdf.pdf and https://www.cms.gov/files/document/covidfaqs-non-long-term-care-facilities-and-intermediate-care-facilities-individuals-intellectual.pdf.",
+          "kids": []
+        }
+      ]
+    }
+  ]
+}

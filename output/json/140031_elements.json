@@ -1,0 +1,4131 @@
+{
+  "id": "140031",
+  "elements": [
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.471,
+        648.36,
+        284.622,
+        703.993
+      ],
+      "pdfua_tag": "P",
+      "font": "Palatino-Roman",
+      "font size": 9.12,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 36,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        423.141,
+        648.558,
+        564.341,
+        702.808
+      ],
+      "pdfua_tag": "Figure",
+      "source": "smd22005_images/imageFile1.png"
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "SMD# 22-005 RE: Guidance on Nursing Facility State Plan Payment and Upper Payment Limit Approaches in Medicaid Relying on the Medicare Patient-Driven Payment Model",
+      "page": 1,
+      "bbox": [
+        360.468,
+        527.574,
+        537.12,
+        642.727
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "September 21, 2022",
+      "page": 1,
+      "bbox": [
+        72.468,
+        469.014,
+        168.792,
+        482.303
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 40,
+      "type": "paragraph",
+      "text": "Dear State Medicaid Director:",
+      "page": 1,
+      "bbox": [
+        72.468,
+        418.374,
+        217.428,
+        431.663
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "This letter provides guidance to states as they consider transitioning from the Resource Utilization Groups (RUGs) to the Patient-Driven Payment Model (PDPM) to pay Medicaid nursing facilities, as well as incorporating PDPM payments as the basis for nursing facility upper payment limit (UPL) demonstrations. The guidance herein is important for states, since CMS will no longer support the Medicare RUGs systems after October 1, 2023, as CMS is ending support for RUG-III and RUG-IV on federally required assessments for patients residing in Nursing Facilities and Skilled Nursing Facilities as of October 1, 2023. The ending of this support was previously communicated in a 2018 Medicaid Informational Bulletin1 which had signaled that this support would end on October 1, 2020, however, as a result of the COVID-19 Public Health Emergency, the end date was delayed to provide stakeholders additional time to make necessary systems changes.",
+      "page": 1,
+      "bbox": [
+        72.468,
+        169.974,
+        538.752,
+        390.143
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "In an August 2018 Medicare final rule, the Centers for Medicare & Medicaid Services (CMS) announced that the RUG-IV case-mix classification model used under the Medicare skilled",
+      "page": 1,
+      "bbox": [
+        72.469,
+        120.534,
+        522.701,
+        154.463
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 43,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.471,
+        71.509,
+        389.662,
+        83.064
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 51,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.471,
+            71.509,
+            389.662,
+            83.064
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.08,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1 https://www.medicaid.gov/federal-policy-guidance/downloads/cib120618.pdf",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "nursing facility (SNF) prospective payment system (PPS) was being replaced with the PDPM case-mix classification model beginning on October 1, 2019.2 CMS designed implementation of PDPM to be budget neutral relative to total payments that would have been made under RUGs, had it continued.",
+      "page": 2,
+      "bbox": [
+        72.471,
+        643.494,
+        534.147,
+        718.943
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 47,
+      "type": "paragraph",
+      "text": "In accordance with 42 C.F.R. § 447.272, Medicaid payments for nursing facility services are limited in the aggregate by provider ownership category, as specified in 42 C.F.R. 447.272(a), to a reasonable estimate of the amount that would be paid for the services furnished by the group of facilities under Medicare payment principles. The Medicaid UPL is calculated on an aggregate basis, and described in an annual demonstration submitted by states for each of the following categories of provider: state government-owned or operated, non-state government-owned or operated, and privately-owned and operated facilities. Within Medicaid UPL demonstrations, most states historically used the RUGs categories and the Minimum Data Set (MDS) data for all SNF residents to categorize Medicaid patients and calculate the Medicare-equivalent payment amount. The MDS is part of the federally mandated process for clinical assessment of all residents in Medicare- and Medicaid-certified nursing homes. This process provides a comprehensive assessment of each resident’s functional capabilities and helps nursing home staff identify health problems.3",
+      "page": 2,
+      "bbox": [
+        72.471,
+        366.534,
+        540.051,
+        628.223
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 48,
+      "type": "paragraph",
+      "text": "In light of the transition from RUG-IV to PDPM, states will need to consider whether to transition Medicaid payments to nursing facilities to PDPM, and whether to transition the Medicaid UPL calculations to the PDPM methodology.",
+      "page": 2,
+      "bbox": [
+        72.471,
+        284.214,
+        502.128,
+        339.023
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 49,
+      "type": "heading",
+      "text": "Background",
+      "page": 2,
+      "bbox": [
+        72.471,
+        226.854,
+        135.819,
+        240.143
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "In establishing the PDPM system in the August 2018 Medicare SNF PPS final rule, CMS clarified that it distinctly recognizes the nursing, therapy, and ancillary care that patients are",
+      "page": 2,
+      "bbox": [
+        72.471,
+        177.414,
+        514.039,
+        211.343
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 51,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.454,
+        71.508,
+        539.914,
+        140.664
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 43,
+      "next list id": 58,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.454,
+            94.545,
+            537.203,
+            140.664
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.08,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2 Medicare Program; Prospective Payment System and Consolidated Billing for Skilled Nursing Facilities (SNF) Final Rule for FY 2019, SNF Value-Based Purchasing Program, and SNF Quality Reporting Program, 83 FR 39162 (August 8, 2018); the final rule is available at: https://www.govinfo.gov/content/pkg/FR-2018-08-08/pdf/201816570.pdf.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.454,
+            71.508,
+            539.914,
+            94.584
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.08,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "3 https://www.cms.gov/Research-Statistics-Data-and-Systems/Computer-Data-and-Systems/Minimum-Data-Set-3-0Public-Reports",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "type": "paragraph",
+      "text": "likely to receive during SNF stays, and that the provision of those services is based upon the specific needs of an individual patient. Under RUGs, the nursing and therapy components were linked together by one RUGs code per resident, resulting in payment rates that did not necessarily recognize the distinction between providing therapy and nursing services in the SNF. In the August 2018 Medicare SNF PPS final rule, CMS characterized the differences between RUGs and PDPM by saying:",
+      "page": 3,
+      "bbox": [
+        72.471,
+        602.214,
+        537.406,
+        718.943
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 56,
+      "type": "paragraph",
+      "text": "“[while] the RUG-IV model utilizes a host of service-based metrics (type and amount of care the SNF decides to provide) to classify the resident into a single RUG-IV group, the proposed PDPM would separately identify and adjust for the varied needs and characteristics of a resident’s care and combine this information together to determine payment. We stated we believe the proposed PDPM would improve the SNF PPS by basing payments predominantly on clinical characteristics rather than service provision, thereby enhancing payment accuracy and strengthening incentives for appropriate care.”4",
+      "page": 3,
+      "bbox": [
+        108.471,
+        449.334,
+        536.991,
+        586.703
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 57,
+      "type": "paragraph",
+      "text": "The PDPM rate is based on six components that determine the payment rate: nursing, physical therapy (PT), occupational therapy (OT), speech-language pathology (SLP), non-therapy ancillary (NTA), and non-case-mix related expenses (e.g., room and board, capital cost, overhead). The non-case-mix-related component is the only rate component that is not dependent upon resident characteristics or services received. Through the MDS clinical assessment, a casemix value is calculated and assigned for each individual rate component for a patient, which is then added together to determine the overall payment amount Medicare will make to the facility for the patient day. PDPM accounts for payments for a maximum length of stay of 100 days for each Medicare patient based on the length of stay limit of the Medicare SNF benefit. In addition to the case-mix assigned to each of five case-mix payment components based on the resident’s MDS clinical assessment form, a variable per diem adjustment is further applied to the PT, OT, and NTA components to account for how long the resident has been in the facility (e.g., for therapy, days 1-20 are paid at a factor of 1.0, while days 21-27 are paid at a factor of 0.98, and later days are paid at a still lower factor). Under the RUGs system, an individual is assigned one case-mix group, which informs the amount of payment for both nursing and therapy services.",
+      "page": 3,
+      "bbox": [
+        72.471,
+        118.134,
+        539.362,
+        421.103
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 58,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.454,
+        71.508,
+        500.249,
+        94.584
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 51,
+      "next list id": 66,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.454,
+            71.508,
+            500.249,
+            94.584
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.08,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "4 83 FR 39162 at 39194 (August 8, 2018); available at: https://www.govinfo.gov/content/pkg/FR-2018-0808/pdf/2018-16570.pdf.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "type": "paragraph",
+      "text": "Under PDPM, the patient is assigned to a PDPM group for each of the five case-mix components, each of which affect the payment rate for therapy and nursing services separately.",
+      "page": 4,
+      "bbox": [
+        72.471,
+        685.014,
+        528.69,
+        718.943
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 62,
+      "type": "paragraph",
+      "text": "CMS indicated in the August 2018 Medicare SNF PPS final rule that PDPM would be budget neutral relative to payments that would have been made under the SNF PPS were it not for the implementation of PDPM. Moreover, given that payments under RUG-IV were weighted heavily toward therapy services, CMS indicated that, when developing the PDPM case-mix weights, this would cause a shift in payments from the therapy component to the nursing component. In other words, given that the shift to PDPM was not intended to raise or lower total SNF PPS payments, shifting payments from therapy to nursing meant higher nursing CMIs, relative to those under RUG-IV, and lower therapy CMIs, relative to those under RUG-IV.",
+      "page": 4,
+      "bbox": [
+        72.471,
+        511.254,
+        539.41,
+        669.503
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 63,
+      "type": "paragraph",
+      "text": "Conversely, the Medicaid nursing facility services benefit is nursing services-focused, with patients often living in the facility well after any rehabilitation or other therapy interventions show improvement for the patient. As a result, a large portion of the Medicaid patient population would fall into that non-rehabilitation case-mix distribution. By virtue of the differences in the patient populations and covered benefits between the two programs, the Medicaid population often would not be expected to receive the same scope of services as the Medicare population and would be expected to have much longer lengths of stay than the Medicare benefit allows. To arrive at a reasonable estimate of what Medicare would pay for the same services, the PDPM rates may need to be adjusted to account for different utilization of the five case-mix components by Medicaid beneficiaries.5",
+      "page": 4,
+      "bbox": [
+        72.471,
+        296.454,
+        539.299,
+        495.983
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 64,
+      "type": "heading",
+      "text": "Differences in Medicare Skilled Nursing and Medicaid Nursing Facility Benefits",
+      "page": 4,
+      "bbox": [
+        72.471,
+        247.014,
+        481.467,
+        260.303
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 65,
+      "type": "paragraph",
+      "text": "The scope of services in the Medicare program under the SNF benefit defined in section 1819(a) of the Social Security Act (the Act) is typically different from a state’s Medicaid nursing facility benefit under section 1905(a)(4)(A) of the Act. Under the Medicare program, the SNF benefit includes both nursing care and rehabilitation services provided in the facility and pays for those services as one comprehensive benefit, with these benefits being limited to a 100-day length of stay for a given benefit period. As such, the Medicare SNF payment methodology includes most",
+      "page": 4,
+      "bbox": [
+        72.471,
+        114.774,
+        536.023,
+        231.503
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 66,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        72.471,
+        71.462,
+        133.328,
+        83.939
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 58,
+      "next list id": 100,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.471,
+            71.462,
+            133.328,
+            83.939
+          ],
+          "font": "Calibri",
+          "font size": 10.08,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "5 See Appendix",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "type": "paragraph",
+      "text": "of the services provided to an individual residing in the SNF, with only a limited set of services excluded from SNF consolidated billing.",
+      "page": 5,
+      "bbox": [
+        72.471,
+        685.014,
+        530.446,
+        718.943
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 69,
+      "type": "paragraph",
+      "text": "Conversely, the Medicaid nursing facility services benefit specifically describes the nursing care component provided in the nursing facility. Physical therapy and related services and rehabilitation services, are defined separately from nursing facility services as Medicaid benefits under section 1905(a)(11) and 1905(a)(13) of the Act, respectively. There is no defined limit to the nursing facility services benefit in Medicaid. While this distinction does not preclude a state from defining the nursing facility benefit similarly to Medicare (i.e., as a comprehensive state plan benefit that covers and pays for nursing, therapy and rehabilitation services), it provides states with the option to pay for each component benefit separately. Nothing in this guidance precludes states from continuing their preferred practice under their state plans. However, based on this flexibility, this guidance acknowledges that states’ payment methodologies for the care provided within nursing facilities may vary significantly depending on how the state has defined the scope of the nursing facility benefit.",
+      "page": 5,
+      "bbox": [
+        72.471,
+        428.694,
+        535.714,
+        669.503
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 70,
+      "type": "heading",
+      "text": "PDPM as a Payment System in the Medicaid State Plan",
+      "page": 5,
+      "bbox": [
+        72.471,
+        371.094,
+        356.115,
+        384.383
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 71,
+      "type": "paragraph",
+      "text": "While states have broad flexibility to establish Medicaid payment rates and methodologies, the state plan must comply with section 1902(a)(30)(A) of the Act, including that payments must be consistent with efficiency, economy, and quality of care, as well as sufficient to enlist enough providers to meet the statutory access standard for Medicaid beneficiaries. It follows that payment rates for services must be consistent with how the state has defined the relevant benefit under the Medicaid state plan. As discussed above, states have the flexibility to define their nursing facility benefit to either include or exclude therapy services and rehabilitation services provided in the nursing facility, and the state’s nursing facility payment methodology must be reflective of the services the state has chosen to include under the benefit category. For example, it would not be economic and efficient for a state to provide for Medicaid payments to nursing facilities that are calculated based on payment amounts that include payment for physical therapy services, if physical therapy services are not included in the nursing facility benefit (and instead are paid separately).",
+      "page": 5,
+      "bbox": [
+        72.471,
+        94.134,
+        540.06,
+        355.823
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 73,
+      "type": "paragraph",
+      "text": "As discussed above, the Medicare PDPM rate is based on six components that determine the payment: nursing, PT, OT, SLP, NTA, and non-case-mix-related expenses. This means that PDPM as a potential Medicaid state plan payment methodology presents options to states for rate setting that aligns with how the state defines its Medicaid nursing facility benefit. For states that define the Medicaid nursing facility benefit to include only a portion of the benefits paid under the Medicare PDPM rate (e.g., the state defines its Medicaid nursing facility benefit only to include nursing services, and the state plan separately covers and pays for therapy services and other services included within the Medicare PDPM rate), the state would not adopt the unadjusted Medicare PDPM rate, and would instead need to adjust the Medicare PDPM payment to account for the differences between state plan nursing facility benefit and Medicare SNF benefit definitions. Such an adjustment is necessary because it would not be economic and efficient as required by section 1902(a)(30)(A) of the Act for the state to use the full Medicare PDPM rate when the state plan only covers the nursing care component and separately covers and pays for therapy services and other services included within the Medicare PDPM rate. Paying the full Medicare PDPM rate in addition to making separate payments for therapy services and other services included within the Medicare PDPM rate (but not within the state’s Medicaid nursing facility benefit) would duplicate payments for Medicaid-covered services. Simply put: state Medicaid payment rates for nursing facility services should reflect the services that the facility is expected to provide under the approved Medicaid state plan benefit categories.",
+      "page": 6,
+      "bbox": [
+        72.475,
+        333.174,
+        539.788,
+        718.943
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 74,
+      "type": "paragraph",
+      "text": "As states consider changing their nursing facility payment methodologies to be based on the Medicare PDPM, states should be mindful that all of the relevant state plan submission rules apply under 42 C.F.R. part 430, subpart B. The state plan is a comprehensive written statement submitted by the agency describing the nature and scope of its Medicaid program and giving assurance that it will be administered in conformity with the specific requirements of title XIX, its implementing regulations in 42 C.F.R. chapter IV, and other applicable official issuances of the Department of Health and Human Services. The state plan must contain all information necessary for CMS to determine whether the plan can be approved to serve as a basis for federal financial participation in the state program. States must determine the Medicaid services that are included in the state plan nursing facility benefit package, and establish payment rates accordingly. States have broad discretion in establishing their state plan payment methodologies and are not required to use a methodology based on Medicare PDPM as their payment",
+      "page": 6,
+      "bbox": [
+        72.475,
+        76.614,
+        535.073,
+        317.663
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 76,
+      "type": "paragraph",
+      "text": "methodology for Medicaid services. However, the absence of CMS support for RUGs-based payment systems going forward will mean that any states that continue using RUGs-based payment methodologies in their Medicaid programs will have to maintain appropriate data systems and claim pricing processes separately, apart from that which has been previously supported by the Centers for Clinical Standards and Quality within CMS. States may already have the appropriate systems in place to do so, in which case those states may continue to use their current Medicaid payment methodologies for nursing facility services.",
+      "page": 7,
+      "bbox": [
+        72.466,
+        581.574,
+        521.741,
+        718.943
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 77,
+      "type": "heading",
+      "text": "Using PDPM as the UPL Demonstration Methodology in Medicaid",
+      "page": 7,
+      "bbox": [
+        72.466,
+        524.694,
+        413.122,
+        537.983
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 78,
+      "type": "paragraph",
+      "text": "Similar to the section above related to state plan payment methodologies for Medicaid nursing facility services, a state’s UPL demonstration methodology must align with the services provided under the Medicaid state plan nursing facility benefit definition. As noted above and described in regulations at 42 C.F.R. 447.272, the UPL is “a reasonable estimate of the amount that would be paid for the services furnished by the group of facilities under Medicare payment principles in [42 C.F.R. chapter IV, subchapter B].” The term “services furnished by the group of facilities” is limited to those services that the facilities provide under the Medicaid state plan benefit definition, not the Medicare package of services available under section 1819(a) of the Act. As such, states, in their Medicaid nursing facility UPL demonstrations, account for (1) the amount that would be paid “under Medicare payment principles in [42 C.F.R. chapter IV, subchapter B]” to reflect only the Medicaid services defined under the state’s Medicaid nursing facility benefit, and (2) the amounts Medicaid pays for those services under the associated payment rates and methods under the approved state plan.",
+      "page": 7,
+      "bbox": [
+        72.466,
+        247.494,
+        539.398,
+        509.183
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 79,
+      "type": "paragraph",
+      "text": "A state that provides a nursing facility services benefit and payment rate for the nursing facility that fully aligns with the Medicare scope of benefits included in PDPM would not need to adjust the Medicare PDPM rate in performing its Medicaid nursing facility UPL demonstration. This is because the coextensive set of services under the Medicaid and Medicare benefit definitions already would result in an “apples-to-apples” comparison. To align with the Medicare benefit and PDPM methodology, the Medicaid nursing facility services payment methodology in Attachment 4.19D of the Medicaid state plan must comprehensively describe a payment rate",
+      "page": 7,
+      "bbox": [
+        72.466,
+        94.614,
+        535.77,
+        232.223
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 81,
+      "type": "paragraph",
+      "text": "methodology that includes nursing services, PT, OT, SLP, NTA, and non-case-mix-adjusted overhead, to be paid to the facility under the nursing facility benefit of the state plan.",
+      "page": 8,
+      "bbox": [
+        72.463,
+        685.014,
+        515.398,
+        718.943
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 82,
+      "type": "paragraph",
+      "text": "Conversely, a state that provides less than the full scope of Medicare’s SNF benefit as its Medicaid nursing facility benefit as specified in Attachment 4.19D of the Medicaid state plan would only use the matching components of the Medicare PDPM payment system in its Medicaid nursing facility UPL methodology to create a reasonable comparison to the amount that Medicare would have paid for the applicable Medicaid services provided under the state plan benefit definition. UPL methodologies that are not designed to produce an “apples-to-apples” comparison of Medicaid and Medicare payment for the same set of services would distort the UPL demonstration, potentially resulting in a significant overstatement of the Medicare payment estimate and artificially inflating the Medicaid UPL. For example, if a state only provides and pays for Medicaid nursing services and non-case-mix overhead in the approved Medicaid payment rates for the nursing facility services benefit of the state plan, it would not be reasonable to include the full scope of the benefits for which Medicare PDPM pays (including nursing services, PT, OT, SLP, NTA, and non-case-mix-adjusted overhead) as a reasonable estimate of what Medicare would have paid for the same services. In that case, the estimate of what Medicare would have paid would be for a significantly expanded suite of services beyond what the state includes in its Medicaid nursing facility services benefit definition.",
+      "page": 8,
+      "bbox": [
+        72.463,
+        345.894,
+        540.355,
+        669.503
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 83,
+      "type": "paragraph",
+      "text": "To provide an illustration, see the table below. In this scenario, a facility provides Medicaid nursing facility services in a state in which the nursing facility benefit is limited to nursing services, NTA services, and non-case-mix related expenses. Other types of therapy services (i.e., PT, OT, and SLP services) included in the Medicare SNF services definition and PDPM rate are covered, paid, and claimed on the Form CMS-64 under other, non-NF benefit categories under the Medicaid state plan.",
+      "page": 8,
+      "bbox": [
+        72.463,
+        213.654,
+        536.993,
+        330.383
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 88,
+      "type": "list",
+      "text": "",
+      "page": 9,
+      "bbox": [
+        72.471,
+        441.894,
+        129.471,
+        718.943
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "english letters",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            72.471,
+            705.654,
+            129.471,
+            718.943
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Example A",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            72.471,
+            441.894,
+            128.811,
+            455.183
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Example B",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "type": "table",
+      "text": "",
+      "page": 9,
+      "bbox": [
+        72.471,
+        484.569,
+        540.471,
+        696.729
+      ],
+      "pdfua_tag": "Table",
+      "level": "2",
+      "number of rows": 8,
+      "number of columns": 3,
+      "next table id": 86,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                72.951,
+                600.729,
+                313.431,
+                696.249
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 9,
+                  "bounding box": [
+                    77.991,
+                    682.374,
+                    207.303,
+                    695.663
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "PDPM Rate Components"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                313.431,
+                600.729,
+                433.911,
+                696.249
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 9,
+                  "bounding box": [
+                    319.478,
+                    682.374,
+                    428.126,
+                    695.663
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "State Medicaid Rates"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 3,
+                  "page number": 9,
+                  "bounding box": [
+                    324.787,
+                    618.774,
+                    422.803,
+                    663.743
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Nursing, NTA, and Non-Case-Mix Only"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                433.911,
+                600.729,
+                539.991,
+                696.249
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 9,
+                  "bounding box": [
+                    462.861,
+                    682.374,
+                    511.509,
+                    695.663
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Medicare"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 9,
+                  "bounding box": [
+                    449.001,
+                    602.934,
+                    525.333,
+                    663.743
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Nursing, NTA, and Non-CaseMix Only"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                72.951,
+                584.409,
+                313.431,
+                600.729
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 9,
+                  "bounding box": [
+                    77.991,
+                    586.614,
+                    116.655,
+                    599.903
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Nursing"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                313.431,
+                584.409,
+                433.911,
+                600.729
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 7,
+                  "page number": 9,
+                  "bounding box": [
+                    352.8,
+                    586.614,
+                    394.8,
+                    599.903
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$ 135.00"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                433.911,
+                584.409,
+                539.991,
+                600.729
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 9,
+                  "bounding box": [
+                    466.181,
+                    586.614,
+                    508.181,
+                    599.903
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$ 149.27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                72.951,
+                567.849,
+                313.431,
+                584.409
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 9,
+                  "bounding box": [
+                    77.991,
+                    570.294,
+                    295.287,
+                    583.583
+                  ],
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "PT (Not covered as NF service in State Plan)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                313.431,
+                567.849,
+                433.911,
+                584.409
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "page number": 9,
+                  "bounding box": [
+                    364.467,
+                    570.294,
+                    383.139,
+                    583.583
+                  ],
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "N/A"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                433.911,
+                567.849,
+                539.991,
+                584.409
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 11,
+                  "page number": 9,
+                  "bounding box": [
+                    477.847,
+                    570.294,
+                    496.519,
+                    583.583
+                  ],
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "N/A"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                72.951,
+                551.529,
+                313.431,
+                567.849
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 12,
+                  "page number": 9,
+                  "bounding box": [
+                    77.991,
+                    553.734,
+                    296.619,
+                    567.023
+                  ],
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "OT (Not covered as NF service in State Plan)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                313.431,
+                551.529,
+                433.911,
+                567.849
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 13,
+                  "level": "1",
+                  "page number": 9,
+                  "bounding box": [
+                    371.802,
+                    553.734,
+                    375.798,
+                    567.023
+                  ],
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "-"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                433.911,
+                551.529,
+                539.991,
+                567.849
+              ],
+              "row number": 4,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 14,
+                  "level": "1",
+                  "page number": 9,
+                  "bounding box": [
+                    485.183,
+                    553.734,
+                    489.179,
+                    567.023
+                  ],
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "-"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                72.951,
+                535.209,
+                313.431,
+                551.529
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 15,
+                  "page number": 9,
+                  "bounding box": [
+                    77.991,
+                    537.414,
+                    301.287,
+                    550.703
+                  ],
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "SLP (Not covered as NF service in State Plan)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                313.431,
+                535.209,
+                433.911,
+                551.529
+              ],
+              "row number": 5,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 16,
+                  "level": "1",
+                  "page number": 9,
+                  "bounding box": [
+                    371.802,
+                    537.414,
+                    375.798,
+                    550.703
+                  ],
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "-"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                433.911,
+                535.209,
+                539.991,
+                551.529
+              ],
+              "row number": 5,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 17,
+                  "level": "1",
+                  "page number": 9,
+                  "bounding box": [
+                    485.183,
+                    537.414,
+                    489.179,
+                    550.703
+                  ],
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "-"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 6,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                72.951,
+                518.889,
+                313.431,
+                535.209
+              ],
+              "row number": 6,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 18,
+                  "page number": 9,
+                  "bounding box": [
+                    77.991,
+                    521.094,
+                    286.287,
+                    534.383
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "NTA (Covered as NF service in State Plan)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                313.431,
+                518.889,
+                433.911,
+                535.209
+              ],
+              "row number": 6,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 19,
+                  "page number": 9,
+                  "bounding box": [
+                    355.8,
+                    521.094,
+                    391.8,
+                    534.383
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$ 50.00"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                433.911,
+                518.889,
+                539.991,
+                535.209
+              ],
+              "row number": 6,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 20,
+                  "page number": 9,
+                  "bounding box": [
+                    469.181,
+                    521.094,
+                    505.181,
+                    534.383
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$ 88.28"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 7,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                72.951,
+                501.129,
+                313.431,
+                518.889
+              ],
+              "row number": 7,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 21,
+                  "page number": 9,
+                  "bounding box": [
+                    77.991,
+                    504.774,
+                    149.984,
+                    518.063
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Non-Case-Mix"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                313.431,
+                501.129,
+                433.911,
+                518.889
+              ],
+              "row number": 7,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 22,
+                  "page number": 9,
+                  "bounding box": [
+                    355.8,
+                    504.774,
+                    391.8,
+                    518.063
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$ 85.00"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                433.911,
+                501.129,
+                539.991,
+                518.889
+              ],
+              "row number": 7,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 23,
+                  "page number": 9,
+                  "bounding box": [
+                    469.181,
+                    504.774,
+                    505.181,
+                    518.063
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$ 96.85"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 8,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                72.951,
+                485.049,
+                313.431,
+                501.129
+              ],
+              "row number": 8,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 24,
+                  "page number": 9,
+                  "bounding box": [
+                    77.991,
+                    487.014,
+                    105.327,
+                    500.303
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Total"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                313.431,
+                485.049,
+                433.911,
+                501.129
+              ],
+              "row number": 8,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 25,
+                  "page number": 9,
+                  "bounding box": [
+                    352.8,
+                    487.014,
+                    394.8,
+                    500.303
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$ 270.00"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                433.911,
+                485.049,
+                539.991,
+                501.129
+              ],
+              "row number": 8,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 26,
+                  "page number": 9,
+                  "bounding box": [
+                    466.181,
+                    487.014,
+                    508.181,
+                    500.303
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$ 334.40"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "type": "table",
+      "text": "",
+      "page": 9,
+      "bbox": [
+        72.471,
+        230.649,
+        540.471,
+        426.969
+      ],
+      "pdfua_tag": "Table",
+      "level": "2",
+      "number of rows": 8,
+      "number of columns": 3,
+      "previous table id": 85,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                72.951,
+                347.049,
+                313.431,
+                426.489
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 27,
+                  "page number": 9,
+                  "bounding box": [
+                    78.231,
+                    412.614,
+                    207.543,
+                    425.903
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "PDPM Rate Components"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                313.431,
+                347.049,
+                433.911,
+                426.489
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 28,
+                  "page number": 9,
+                  "bounding box": [
+                    319.478,
+                    412.614,
+                    428.126,
+                    425.903
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "State Medicaid Rates"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 29,
+                  "page number": 9,
+                  "bounding box": [
+                    325.805,
+                    349.254,
+                    421.805,
+                    394.223
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "NF-only w/ NonState Plan Services Added"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                433.911,
+                347.049,
+                539.991,
+                426.489
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 30,
+                  "page number": 9,
+                  "bounding box": [
+                    462.836,
+                    412.614,
+                    511.484,
+                    425.903
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Medicare"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 31,
+                  "page number": 9,
+                  "bounding box": [
+                    457.988,
+                    380.934,
+                    516.313,
+                    394.223
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Full PDPM"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                72.951,
+                330.729,
+                313.431,
+                347.049
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 32,
+                  "page number": 9,
+                  "bounding box": [
+                    78.231,
+                    332.934,
+                    116.895,
+                    346.223
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Nursing"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                313.431,
+                330.729,
+                433.911,
+                347.049
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 33,
+                  "page number": 9,
+                  "bounding box": [
+                    354.3,
+                    332.934,
+                    393.3,
+                    346.223
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$135.00"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                433.911,
+                330.729,
+                539.991,
+                347.049
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 34,
+                  "page number": 9,
+                  "bounding box": [
+                    466.156,
+                    332.934,
+                    508.156,
+                    346.223
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$ 149.27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                72.951,
+                314.169,
+                313.431,
+                330.729
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 35,
+                  "page number": 9,
+                  "bounding box": [
+                    78.231,
+                    316.374,
+                    295.527,
+                    329.663
+                  ],
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "PT (Not covered as NF service in State Plan)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                313.431,
+                314.169,
+                433.911,
+                330.729
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 36,
+                  "page number": 9,
+                  "bounding box": [
+                    355.8,
+                    316.374,
+                    391.8,
+                    329.663
+                  ],
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$ 45.00"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                433.911,
+                314.169,
+                539.991,
+                330.729
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 37,
+                  "page number": 9,
+                  "bounding box": [
+                    469.156,
+                    316.374,
+                    505.156,
+                    329.663
+                  ],
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$ 62.25"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                72.951,
+                297.849,
+                313.431,
+                314.169
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 38,
+                  "page number": 9,
+                  "bounding box": [
+                    78.231,
+                    300.054,
+                    296.859,
+                    313.343
+                  ],
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "OT (Not covered as NF service in State Plan)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                313.431,
+                297.849,
+                433.911,
+                314.169
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 39,
+                  "page number": 9,
+                  "bounding box": [
+                    355.8,
+                    300.054,
+                    391.8,
+                    313.343
+                  ],
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$ 45.00"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                433.911,
+                297.849,
+                539.991,
+                314.169
+              ],
+              "row number": 4,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 40,
+                  "page number": 9,
+                  "bounding box": [
+                    469.156,
+                    300.054,
+                    505.156,
+                    313.343
+                  ],
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$ 58.69"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                72.951,
+                281.529,
+                313.431,
+                297.849
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 41,
+                  "page number": 9,
+                  "bounding box": [
+                    78.231,
+                    283.734,
+                    301.527,
+                    297.023
+                  ],
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "SLP (Not covered as NF service in State Plan)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                313.431,
+                281.529,
+                433.911,
+                297.849
+              ],
+              "row number": 5,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 42,
+                  "page number": 9,
+                  "bounding box": [
+                    355.8,
+                    283.734,
+                    391.8,
+                    297.023
+                  ],
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$ 35.00"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                433.911,
+                281.529,
+                539.991,
+                297.849
+              ],
+              "row number": 5,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 43,
+                  "page number": 9,
+                  "bounding box": [
+                    469.156,
+                    283.734,
+                    505.156,
+                    297.023
+                  ],
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$ 41.33"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 6,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                72.951,
+                265.209,
+                313.431,
+                281.529
+              ],
+              "row number": 6,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 44,
+                  "page number": 9,
+                  "bounding box": [
+                    78.231,
+                    267.414,
+                    286.527,
+                    280.703
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "NTA (Covered as NF service in State Plan)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                313.431,
+                265.209,
+                433.911,
+                281.529
+              ],
+              "row number": 6,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 45,
+                  "page number": 9,
+                  "bounding box": [
+                    355.8,
+                    267.414,
+                    391.8,
+                    280.703
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$ 50.00"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                433.911,
+                265.209,
+                539.991,
+                281.529
+              ],
+              "row number": 6,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 46,
+                  "page number": 9,
+                  "bounding box": [
+                    469.156,
+                    267.414,
+                    505.156,
+                    280.703
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$ 88.28"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 7,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                72.951,
+                247.449,
+                313.431,
+                265.209
+              ],
+              "row number": 7,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 47,
+                  "page number": 9,
+                  "bounding box": [
+                    78.231,
+                    251.094,
+                    150.224,
+                    264.383
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Non-Case-Mix"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                313.431,
+                247.449,
+                433.911,
+                265.209
+              ],
+              "row number": 7,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 48,
+                  "page number": 9,
+                  "bounding box": [
+                    355.8,
+                    251.094,
+                    391.8,
+                    264.383
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$ 85.00"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                433.911,
+                247.449,
+                539.991,
+                265.209
+              ],
+              "row number": 7,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 49,
+                  "page number": 9,
+                  "bounding box": [
+                    469.156,
+                    251.094,
+                    505.156,
+                    264.383
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$ 96.85"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 8,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                72.951,
+                231.129,
+                313.431,
+                247.449
+              ],
+              "row number": 8,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 50,
+                  "page number": 9,
+                  "bounding box": [
+                    78.231,
+                    233.334,
+                    105.567,
+                    246.623
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Total"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                313.431,
+                231.129,
+                433.911,
+                247.449
+              ],
+              "row number": 8,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 51,
+                  "page number": 9,
+                  "bounding box": [
+                    352.8,
+                    233.334,
+                    394.8,
+                    246.623
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$ 395.00"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 9,
+              "bounding box": [
+                433.911,
+                231.129,
+                539.991,
+                247.449
+              ],
+              "row number": 8,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 52,
+                  "page number": 9,
+                  "bounding box": [
+                    466.156,
+                    233.334,
+                    508.156,
+                    246.623
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$ 496.67"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "type": "paragraph",
+      "text": "Examples A and B illustrate two processes for demonstrating that the Medicaid NF payment does not exceed the UPL.",
+      "page": 9,
+      "bbox": [
+        72.471,
+        167.574,
+        516.087,
+        201.503
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 90,
+      "type": "paragraph",
+      "text": "In example A, when the benefits actually covered under the Medicaid nursing facility benefit and the corresponding elements of the Medicare SNF benefit are accurately aligned, the result is a UPL gap of $64.40 ($334.40 minus $270.00). The state has appropriately calculated the UPL and demonstrated that the NF payment is within the UPL.",
+      "page": 9,
+      "bbox": [
+        72.471,
+        76.614,
+        539.739,
+        152.063
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 92,
+      "type": "paragraph",
+      "text": "Example B, however, illustrates that counterfactual Medicaid services have been added in to match the services included in the Medicare SNF benefit definition, with corresponding amounts paid under Medicare PDPM, even though these services (identified in italics) are not included in the state’s Medicaid nursing facility benefit definition and are not paid under the Medicaid nursing facility rate. Here, we see a UPL gap of $226.67 ($496.67 minus $270.00), if the state’s UPL demonstration methodology were to compare the full Medicare PDPM payment estimate to the amount actually paid by Medicaid. Alternatively, if the state’s UPL demonstration methodology attempted to create an “apples-to-apples” comparison by adding to the Medicaid payment the amounts Medicaid would have paid for Medicaid services covered under other benefit categories (which, as non-NF services, should not be included in the NF UPL demonstration), we would see a UPL gap of $101.67 ($496.67 minus $395.00). In both examples A and B, the same services are provided to a Medicaid beneficiary by the nursing facility, which received Medicaid payment of $270.00 under the state plan. Yet, the resulting UPL gap for example B could be approximately $101 or even $226.67, depending on the state’s UPL demonstration methodology, in comparison to the $64.40 gap that results from a true “apples-toapples” comparison. The effect occurs when therapy and other rehabilitation services are covered and paid outside of the state plan nursing facility benefit, but the UPL demonstration assumes that all of the Medicare PDPM component services are covered and paid under the Medicaid program as a comprehensive nursing facility service payment.",
+      "page": 10,
+      "bbox": [
+        72.499,
+        333.174,
+        540.019,
+        718.943
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 93,
+      "type": "paragraph",
+      "text": "In summary, the state’s UPL may include all services and rate components in the Medicare PDPM rate so long as the state covers and pays for all of those same services under Medicaid nursing facility benefit and so specifies in Attachment 4.19D of the Medicaid state plan. To the extent that the state provides a nursing facility services benefit that is different in scope from Medicare SNF benefit, the state must make necessary adjustments to the Medicare PDPM rate to ensure that the adjusted amount used in the Medicaid UPL demonstration reflects a Medicare payment estimate corresponding only to the suite of services covered and paid under the Medicaid nursing facility services benefit.",
+      "page": 10,
+      "bbox": [
+        72.499,
+        159.414,
+        537.427,
+        317.663
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 94,
+      "type": "heading",
+      "text": "Other Adjustments to PDPM in Medicaid Payments and UPL Demonstration Methodology Acuity Adjustments",
+      "page": 10,
+      "bbox": [
+        72.499,
+        73.494,
+        538.471,
+        115.343
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 98,
+      "type": "paragraph",
+      "text": "Consistent with other state plan payment methodology and UPL demonstration guidance, states should make acuity adjustments to account for the characteristics of the state’s Medicaid population to reflect differences in the services provided to Medicaid beneficiaries and Medicare beneficiaries.6 Our historical policy related to the Medicaid NF UPL allows states to calculate a case-mix index differential to account for the differences in acuity reflected in the RUGs score between the Medicare population and the Medicaid population. These case-mix indices are indicative of the level of services provided to patients in the facilities. The resulting adjustments amount to a percentage increase or decrease to the Medicare payment side of the Medicaid NF UPL calculation, depending upon whether the Medicaid population had a higher or lower average patient acuity than the Medicare population.",
+      "page": 11,
+      "bbox": [
+        72.47,
+        519.414,
+        537.024,
+        718.943
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 99,
+      "type": "paragraph",
+      "text": "Length-of-Stay Adjustments As noted in the Background section, PDPM includes a number of variable rates that decrease over the course of a patient’s length of stay in a facility. The variable per diem adjustments are only applied to the PT, OT, and NTA components of the PDPM rate. To the extent any of the components of PDPM used by the state are adjusted by patient length of stay, CMS requires that the state use the PDPM rate at day 100 as the state’s starting point within the Medicaid UPL calculation. The reason for this adjustment is two-fold. The first is due to the fact that the Medicare SNF benefit does not cover or pay for services after the 100th day of a patient’s stay in the SNF, with most Medicare stays ranging from 27 to 31 days.7 Medicaid patients often reside in nursing facilities well beyond the 100-day limit, and this approach would reflect a reasonable proxy for the amount that Medicare would pay for those patient days, which eventually would outweigh the first 100 days for the many Medicaid beneficiaries with extended nursing facility stays.8 The second is that Medicare PDPM assumes that the initial intake of the patient and the initial volume of PT, OT, and NTA services the patient receives will be quite high and will decrease over the course of a Medicare patient’s stay due to the rehabilitation-intensive nature of",
+      "page": 11,
+      "bbox": [
+        72.466,
+        172.854,
+        537.69,
+        475.823
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 100,
+      "type": "list",
+      "text": "",
+      "page": 11,
+      "bbox": [
+        72.464,
+        71.506,
+        534.634,
+        151.944
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "previous list id": 66,
+      "next list id": 107,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 11,
+          "bounding box": [
+            72.471,
+            129.109,
+            531.296,
+            151.944
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.08,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "6 Medicaid Nursing Facility UPL guidance document. Available at: https://www.medicaid.gov/medicaid/financialmanagement/downloads/nursing-facility-upl-guidnce-2022.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 11,
+          "bounding box": [
+            72.471,
+            106.068,
+            534.634,
+            129.144
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.08,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "7 Medicare Payment Advisory Commission. Report to the Congress: Medicare Payment Policy, March 2021. Chapter 7. Available at: https://www.medpac.gov/wp-content/uploads/2021/10/mar21_medpac_report_ch7_sec.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 11,
+          "bounding box": [
+            72.464,
+            71.506,
+            532.726,
+            106.104
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.08,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "8 White, A. and Zheng, Q. Comparison of Nursing Facility Acuity Adjustment Methods. November 2020. Page 10. Available at: https://www.macpac.gov/wp-content/uploads/2020/11/Comparison-of-Nursing-Facility-AcuityAdjustment-Methods.pdf",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "type": "paragraph",
+      "text": "the Medicare SNF benefit under section 1819(a) of the Act. We do not anticipate that the Medicaid population typically will have the same therapy needs as the Medicare population. Likewise, we do not anticipate that up-front intake activities (involving, e.g., a potentially high volume of PT, OT, and NTA services) necessarily will be paid for by Medicaid, as a large portion of Medicaid beneficiaries residing in nursing facilities are also enrolled in Medicare, which pays for the early part of the nursing facility stay before the Medicare SNF benefit is exhausted and Medicaid becomes the beneficiary’s primary payer.",
+      "page": 12,
+      "bbox": [
+        72.471,
+        581.574,
+        527.771,
+        718.943
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 105,
+      "type": "paragraph",
+      "text": "Services for Which Medicaid is not the Primary Payer Longstanding CMS policy recommends that states exclude cross-over claims, for which Medicare or another third-party payer is the primary payer, from the UPL calculation.9 The UPL requirements in 42 C.F.R. § 447.272 state that the UPL “refers to a reasonable estimate of the amount that would be paid for the services furnished by a group of facilities under Medicare payment principles in [the Medicare program].” Where a state’s payment obligation for those claims is governed by the state’s third-party liability policies rather than the state’s primary Medicaid nursing facility payment methodology, it is difficult to develop an estimate for those particular claims that would reasonably compare to a Medicare-equivalent payment amount to Medicaid’s paid co-insurance and deductible amounts, which we expect would be the Medicaid payment in this circumstance, without overstating the UPL.",
+      "page": 12,
+      "bbox": [
+        72.471,
+        333.174,
+        535.722,
+        553.343
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 106,
+      "type": "paragraph",
+      "text": "Other Adjustments, as Needed There may be other adjustments that are necessary as CMS reviews states’ UPL demonstration methodologies based on PDPM payments, to ensure that the UPL demonstrations reflect a reasonable estimate of the amount that Medicare would pay for the applicable Medicaid services. For example, CMS has considered state-proposed volume adjustments when there have been drastic increases or decreases in expected patient care volume from one year to the next. To the extent that the state has proper documentation or justification, this type of adjustment may be considered in the state’s UPL demonstration methodology. Other adjustments could be appropriate based on expansion of service delivery through managed care in the state, changes in",
+      "page": 12,
+      "bbox": [
+        72.474,
+        126.054,
+        539.034,
+        304.943
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 107,
+      "type": "list",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        72.471,
+        83.509,
+        531.056,
+        95.459
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 100,
+      "next list id": 125,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 12,
+          "bounding box": [
+            72.471,
+            83.509,
+            531.056,
+            95.459
+          ],
+          "font": "Calibri",
+          "font size": 10.08,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "9 Medicaid Nursing Facility UPL guidance document. Available at: https://www.medicaid.gov/medicaid/financial-",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "type": "paragraph",
+      "text": "the Medicare SNF PPS, or other factors. CMS is available to provide technical assistance to states with questions about their Medicaid payment and UPL demonstration methodologies through the Medicaid UPL resource mailbox, identified below.",
+      "page": 13,
+      "bbox": [
+        72.471,
+        664.374,
+        513.087,
+        718.943
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 112,
+      "type": "heading",
+      "text": "Timeline for Implementation and Alternative Methodologies",
+      "page": 13,
+      "bbox": [
+        72.471,
+        622.854,
+        382.119,
+        636.143
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 113,
+      "type": "paragraph",
+      "text": "CMS has indicated in the recent interim final rule with comment, “Medicare and Medicaid Programs, Basic Health Program, and Exchanges; Additional Policy and Regulatory Revisions in Response to COVID-19 Public Health Emergency” (85 FR 27550, 27596 (May 8, 2020)), that CMS will transition away from supporting the MDS data associated with the RUGs system for SNFs and, shortly after the public health emergency for COVID-19 ends, plans to work with stakeholders to develop a mutually agreeable timeline for releasing the updated MDS that provides sufficient time for SNFs to incorporate the updated version into their operations. Based on this transition, states should consider whether adjustments in their Medicaid payment and UPL demonstration methodologies are necessary.",
+      "page": 13,
+      "bbox": [
+        72.471,
+        428.694,
+        539.439,
+        607.343
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 114,
+      "type": "paragraph",
+      "text": "As noted above, CMS is ending support for RUG-III and RUG-IV on federally required assessments for patients residing in Nursing Facilities and Skilled Nursing Facilities as of October 1, 2023. As noted in the 2018 Medicaid Informational Bulletin, additional resources are available for states to continue to use RUGs for an additional two-years after the October 1, 2023 date. States that wish to continue to use RUG-III or RUG-IV after October 1, 2023, for either state plan payment methodologies or UPL demonstrations, will need to implement a new process called “Optional State Assessments” or OSAs to gather the needed assessment data which will allow the states to calculate a RUGs payment amount for the services provided to the Medicaid beneficiaries. States that are interested in pursing the use of OSAs should direct their questions to the OSA resource mailbox at OSAMedicaidinfo@cms.hhs.gov.",
+      "page": 13,
+      "bbox": [
+        72.459,
+        213.654,
+        539.376,
+        413.183
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 115,
+      "type": "paragraph",
+      "text": "As discussed above, while there is no requirement for states to pay nursing facilities based on Medicare PDPM in their Medicaid programs, the data limitations associated with the ending of the data infrastructure supporting the RUGs system may present issues for states in calculating RUGs-based payments. Absent available RUGs MDS data from CMS, states will likely have to consider collecting data independently from providers to support RUGs state plan payment methodologies. States may also consider trending available RUGs data to a current payment",
+      "page": 13,
+      "bbox": [
+        72.459,
+        81.414,
+        531.423,
+        198.143
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 119,
+      "type": "paragraph",
+      "text": "period to establish state plan payment rates. However, this approach should only be used as an interim measure for UPL methodologies, since CMS generally expects UPL demonstrations to use data that are no more than two years old in order to present a reasonable estimate.10",
+      "page": 14,
+      "bbox": [
+        72.471,
+        664.374,
+        526.431,
+        718.943
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 120,
+      "type": "heading",
+      "text": "Conclusion",
+      "page": 14,
+      "bbox": [
+        72.471,
+        635.574,
+        129.819,
+        648.863
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 121,
+      "type": "paragraph",
+      "text": "As stated at the beginning of this letter, CMS will no longer support the Medicare RUGs systems after October 1, 2023. CMS is available to assist states as Medicare RUGs transition to PDPM. Initial readiness determinations should be made by the states in collaboration with their provider communities. States that decide to transition to PDPM for purposes of Medicaid payment and UPL demonstrations should carefully review their currently approved state plan benefits and payment methodologies, as well as their UPL demonstration methodology for nursing facility services. States that include references to RUGs in the state plan and wish to change their payment methodologies to be based on Medicare PDPM or a different payment system must conduct public process and notices in accordance with statute and regulation and submit a state plan amendment to CMS for approval.",
+      "page": 14,
+      "bbox": [
+        72.471,
+        420.534,
+        538.786,
+        620.063
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 122,
+      "type": "paragraph",
+      "text": "For technical assistance, please contact Andrew Badaracco, Acting Director for the Division of Reimbursement Policy at Andrew.Badaracco@cms.hhs.gov, or the Medicaid UPL resource mailbox at MedicaidUPL@cms.hhs.gov.",
+      "page": 14,
+      "bbox": [
+        72.471,
+        350.454,
+        529.034,
+        405.263
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 123,
+      "type": "paragraph",
+      "text": "Sincerely,",
+      "page": 14,
+      "bbox": [
+        324.471,
+        288.294,
+        372.795,
+        301.583
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 124,
+      "type": "paragraph",
+      "text": "Daniel Tsai Deputy Administrator and Director",
+      "page": 14,
+      "bbox": [
+        324.471,
+        189.858,
+        493.443,
+        223.787
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 125,
+      "type": "list",
+      "text": "",
+      "page": 14,
+      "bbox": [
+        72.471,
+        83.509,
+        534.416,
+        95.459
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 107,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 14,
+          "bounding box": [
+            72.471,
+            83.509,
+            534.416,
+            95.459
+          ],
+          "font": "Calibri",
+          "font size": 10.08,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "10 Medicaid Nursing Facility UPL guidance document. Available at: https://www.medicaid.gov/medicaid/financial-",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "type": "paragraph",
+      "text": "Appendix",
+      "page": 15,
+      "bbox": [
+        72.471,
+        705.654,
+        122.503,
+        718.943
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 131,
+      "type": "paragraph",
+      "text": "Why is PDPM so much different for Medicaid if PDPM was supposed to be budget neutral?",
+      "page": 15,
+      "bbox": [
+        72.471,
+        635.574,
+        495.123,
+        669.503
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 132,
+      "type": "paragraph",
+      "text": "This is one of the central questions we have considered, and the answer can be found in the Medicare final rule for PDPM:",
+      "page": 15,
+      "bbox": [
+        72.471,
+        573.414,
+        510.375,
+        607.343
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 133,
+      "type": "heading",
+      "text": "83 FR 39258",
+      "page": 15,
+      "bbox": [
+        274.467,
+        552.774,
+        338.463,
+        566.063
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 129,
+      "type": "table",
+      "text": "",
+      "page": 15,
+      "bbox": [
+        72.471,
+        269.289,
+        527.751,
+        546.009
+      ],
+      "pdfua_tag": "Table",
+      "level": "2",
+      "number of rows": 7,
+      "number of columns": 4,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                73.431,
+                441.369,
+                216.711,
+                545.409
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 15,
+                  "bounding box": [
+                    78.471,
+                    510.774,
+                    158.139,
+                    544.943
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Most Common Therapy Levels"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                216.711,
+                441.369,
+                347.271,
+                545.409
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 15,
+                  "bounding box": [
+                    222.231,
+                    490.134,
+                    317.883,
+                    544.943
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Medicare National Case Distribution Percentage"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                347.271,
+                441.369,
+                446.151,
+                545.409
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 3,
+                  "page number": 15,
+                  "bounding box": [
+                    352.551,
+                    469.494,
+                    424.863,
+                    544.943
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "% Change in Payment Rate from RUG to PDPM"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                446.151,
+                441.369,
+                526.791,
+                545.409
+              ],
+              "row number": 1,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 15,
+                  "bounding box": [
+                    451.671,
+                    448.854,
+                    521.868,
+                    544.943
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "One State’s Medicaid Case Distribution Percentage*"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                73.431,
+                399.129,
+                216.711,
+                441.369
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 15,
+                  "bounding box": [
+                    78.471,
+                    406.374,
+                    186.471,
+                    440.303
+                  ],
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "RU (Highest “Rehab” RUG)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                216.711,
+                399.129,
+                347.271,
+                441.369
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 15,
+                  "bounding box": [
+                    222.231,
+                    427.014,
+                    259.227,
+                    440.303
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "58.40%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                347.271,
+                399.129,
+                446.151,
+                441.369
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 7,
+                  "level": "1",
+                  "page number": 15,
+                  "bounding box": [
+                    352.551,
+                    427.014,
+                    387.543,
+                    440.303
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "-8.40%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                446.151,
+                399.129,
+                526.791,
+                441.369
+              ],
+              "row number": 2,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 15,
+                  "bounding box": [
+                    451.671,
+                    427.014,
+                    482.667,
+                    440.303
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "0.34%"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                73.431,
+                377.289,
+                216.711,
+                399.129
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 15,
+                  "bounding box": [
+                    78.471,
+                    384.774,
+                    95.139,
+                    398.063
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "RV"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                216.711,
+                377.289,
+                347.271,
+                399.129
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "page number": 15,
+                  "bounding box": [
+                    222.231,
+                    384.774,
+                    259.227,
+                    398.063
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "22.40%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                347.271,
+                377.289,
+                446.151,
+                399.129
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 11,
+                  "page number": 15,
+                  "bounding box": [
+                    352.551,
+                    384.774,
+                    389.547,
+                    398.063
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "11.40%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                446.151,
+                377.289,
+                526.791,
+                399.129
+              ],
+              "row number": 3,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 12,
+                  "page number": 15,
+                  "bounding box": [
+                    451.671,
+                    384.774,
+                    482.667,
+                    398.063
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "1.97%"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                73.431,
+                355.689,
+                216.711,
+                377.289
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 13,
+                  "page number": 15,
+                  "bounding box": [
+                    78.471,
+                    362.934,
+                    95.139,
+                    376.223
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "RH"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                216.711,
+                355.689,
+                347.271,
+                377.289
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 14,
+                  "page number": 15,
+                  "bounding box": [
+                    222.231,
+                    362.934,
+                    253.227,
+                    376.223
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "6.80%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                347.271,
+                355.689,
+                446.151,
+                377.289
+              ],
+              "row number": 4,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 15,
+                  "page number": 15,
+                  "bounding box": [
+                    352.551,
+                    362.934,
+                    389.547,
+                    376.223
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "27.40%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                446.151,
+                355.689,
+                526.791,
+                377.289
+              ],
+              "row number": 4,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 16,
+                  "page number": 15,
+                  "bounding box": [
+                    451.671,
+                    362.934,
+                    482.667,
+                    376.223
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "4.84%"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                73.431,
+                334.089,
+                216.711,
+                355.689
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 17,
+                  "page number": 15,
+                  "bounding box": [
+                    78.471,
+                    341.334,
+                    97.143,
+                    354.623
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "RM"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                216.711,
+                334.089,
+                347.271,
+                355.689
+              ],
+              "row number": 5,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 18,
+                  "page number": 15,
+                  "bounding box": [
+                    222.231,
+                    341.334,
+                    253.227,
+                    354.623
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "3.30%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                347.271,
+                334.089,
+                446.151,
+                355.689
+              ],
+              "row number": 5,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 19,
+                  "page number": 15,
+                  "bounding box": [
+                    352.551,
+                    341.334,
+                    389.547,
+                    354.623
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "41.10%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                446.151,
+                334.089,
+                526.791,
+                355.689
+              ],
+              "row number": 5,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 20,
+                  "page number": 15,
+                  "bounding box": [
+                    451.671,
+                    341.334,
+                    488.667,
+                    354.623
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "18.63%"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 6,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                73.431,
+                291.609,
+                216.711,
+                334.089
+              ],
+              "row number": 6,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 21,
+                  "page number": 15,
+                  "bounding box": [
+                    78.471,
+                    298.854,
+                    181.815,
+                    332.783
+                  ],
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "RL (Lowest “Rehab” RUG)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                216.711,
+                291.609,
+                347.271,
+                334.089
+              ],
+              "row number": 6,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 22,
+                  "page number": 15,
+                  "bounding box": [
+                    222.231,
+                    319.494,
+                    253.227,
+                    332.783
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "0.01%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                347.271,
+                291.609,
+                446.151,
+                334.089
+              ],
+              "row number": 6,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 23,
+                  "page number": 15,
+                  "bounding box": [
+                    352.551,
+                    319.494,
+                    389.547,
+                    332.783
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "67.50%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                446.151,
+                291.609,
+                526.791,
+                334.089
+              ],
+              "row number": 6,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 24,
+                  "page number": 15,
+                  "bounding box": [
+                    451.671,
+                    319.494,
+                    482.667,
+                    332.783
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "0.73%"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 7,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                73.431,
+                270.249,
+                216.711,
+                291.609
+              ],
+              "row number": 7,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 25,
+                  "page number": 15,
+                  "bounding box": [
+                    78.471,
+                    277.254,
+                    133.791,
+                    290.543
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Non-Rehab"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                216.711,
+                270.249,
+                347.271,
+                291.609
+              ],
+              "row number": 7,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 26,
+                  "page number": 15,
+                  "bounding box": [
+                    222.231,
+                    277.254,
+                    253.227,
+                    290.543
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "9.10%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                347.271,
+                270.249,
+                446.151,
+                291.609
+              ],
+              "row number": 7,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 27,
+                  "page number": 15,
+                  "bounding box": [
+                    352.551,
+                    277.254,
+                    389.547,
+                    290.543
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "50.50%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                446.151,
+                270.249,
+                526.791,
+                291.609
+              ],
+              "row number": 7,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 28,
+                  "page number": 15,
+                  "bounding box": [
+                    451.671,
+                    277.254,
+                    488.667,
+                    290.543
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "73.49%"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 134,
+      "type": "paragraph",
+      "text": "* This state was selected based on the availability of data sufficient to enable the Medicaid case distribution breakout necessary for this example.",
+      "page": 15,
+      "bbox": [
+        72.471,
+        234.774,
+        531.711,
+        268.703
+      ],
+      "pdfua_tag": "P",
+      "level": "3",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 135,
+      "type": "paragraph",
+      "text": "The largest portion of Medicare’s SNF population falls into the “RU” RUG category, which is the highest therapy RUG in the RUG methodology: 58.4% of the national Medicare population falls into this category. When calculating the PDPM payment rate for a patient previously classified into an RU group Medicare reduced the payment rate by -8.4%. This price reduction only affected 0.34% of the sample state’s Medicaid population. Likewise, the largest Medicaid NF population in the sample state falls into the “Non-Rehab” population, which is the population",
+      "page": 15,
+      "bbox": [
+        72.471,
+        89.814,
+        538.787,
+        206.783
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 137,
+      "type": "paragraph",
+      "text": "that largely receives nursing services and little, if any, rehabilitation. When calculating the PDPM payment for a patient previously classified into a non-rehab group under RUG-IV, Medicare increased the payment rate by 50.5%. This was done to maintain the budget neutrality which Medicare set out to achieve by shifting some of the 8.4% reduction in therapy payments to the other components of the PDPM rate.",
+      "page": 16,
+      "bbox": [
+        72.459,
+        622.854,
+        539.401,
+        718.943
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 138,
+      "type": "paragraph",
+      "text": "This illustrates how the budget neutrality design for PDPM was tailored specifically to the Medicare population, for which budget neutrality effectively was achieved, while potential consequences for Medicaid upper payment limit calculations were not considered in the Medicare rulemaking.",
+      "page": 16,
+      "bbox": [
+        72.459,
+        511.254,
+        508.323,
+        586.703
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

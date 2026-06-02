@@ -1,0 +1,309 @@
+{
+  "id": "53891",
+  "elements": [
+    {
+      "id": 1,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        385.02,
+        723.78,
+        532.972,
+        782.76
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD021706_images/imageFile1.png"
+    },
+    {
+      "id": 2,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        36.0,
+        712.858,
+        238.695,
+        756.903
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 3,
+      "type": "paragraph",
+      "text": "Center for Medicaid and State Operations",
+      "page": 1,
+      "bbox": [
+        36.0,
+        700.664,
+        202.952,
+        713.83
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 5,
+      "type": "paragraph",
+      "text": "SMDL # 06-002",
+      "page": 1,
+      "bbox": [
+        509.82,
+        687.764,
+        575.942,
+        700.93
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 6,
+      "type": "paragraph",
+      "text": "February 17, 2006 Dear State Medicaid and State Pharmaceutical Assistance Program Directors:",
+      "page": 1,
+      "bbox": [
+        36.0,
+        657.523,
+        346.561,
+        689.41
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 7,
+      "type": "paragraph",
+      "text": "As you help people with Medicare compare Medicare drug plans and make a choice that works for them, or enroll them in plans as their authorized representative under state law, it is also important to consider the timing of each enrollment.",
+      "page": 1,
+      "bbox": [
+        36.0,
+        621.221,
+        559.74,
+        645.91
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 8,
+      "type": "paragraph",
+      "text": "Generally, if a person with Medicare enrolls in a Medicare drug plan, or changes plans, at the beginning of the month, he or she will be able to get the most out of their coverage from the first day it is effective. Enrollments early in the month give Medicare and drug plans time to update their systems, and mail important information like a membership card, acknowledgement letter, and welcome package to enrollees before their coverage becomes effective. In these cases, even if a person with Medicare goes to the pharmacy on the first day of coverage, they can get their prescriptions quickly and accurately.",
+      "page": 1,
+      "bbox": [
+        35.999,
+        557.732,
+        569.374,
+        616.93
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 9,
+      "type": "paragraph",
+      "text": "Enrollments and plan changes later in the month make it far less likely that all of the information needed to file the claim correctly will be available at the pharmacy or the plan on the first day of coverage. For enrollments being processed later in the month, it is important to provide the enrollee with some extra information to help manage expectations and help the person successfully fill prescriptions. This information is especially important because a person who enrolls late in the month might not receive an acknowledgement or confirmation letter, or a membership card by the day the coverage starts. In these cases, if the enrollee needs to fill a prescription, he or she should be provided with the following advice:",
+      "page": 1,
+      "bbox": [
+        35.999,
+        482.73,
+        575.782,
+        553.451
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 10,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        35.999,
+        334.541,
+        571.784,
+        477.671
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 5,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            36.0,
+            452.981,
+            542.054,
+            477.671
+          ],
+          "font": "SymbolMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "• If the enrollee has received one, bring any acknowledgement, confirmation, or welcome letter to the pharmacy until a membership card arrives.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            36.0,
+            426.281,
+            545.607,
+            450.91
+          ],
+          "font": "SymbolMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "• If he or she has not received a letter confirming enrollment, obtain an enrollment confirmation number or membership number from the plan, and give the number to the pharmacy.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            35.999,
+            387.998,
+            555.02,
+            424.151
+          ],
+          "font": "SymbolMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "• If the enrollee has both Medicare and Medicaid, or has been approved for the low income subsidy (extra help paying for prescriptions), bring a copy of the yellow automatic enrollment letter from Medicare, a Medicaid card, an approval letter from the Social Security Administration, or other proof that he or she qualifies for extra help.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            35.999,
+            361.241,
+            571.784,
+            385.93
+          ],
+          "font": "SymbolMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "• If the enrollee needs to get a prescription before receiving a letter or membership card, let the pharmacist know the Medicare drug plan name and bring one of the items above to get prescriptions filled, and be aware that it may take some extra time.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            36.0,
+            334.541,
+            566.309,
+            359.17
+          ],
+          "font": "SymbolMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "• As a last resort, if the enrollee must pay out-of-pocket for the prescription, he or she should save the receipts and work with the Medicare drug plan to be reimbursed.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "type": "paragraph",
+      "text": "We recognize that some beneficiaries will become entitled late in the month and that we cannot avoid some enrollments being processed late in the month. We are working to streamline the process so that these beneficiaries will have the information they need to get their prescriptions filled as quickly as possible. However, systems processing takes some time and we are hopeful that by enrolling as many as we can early in the month, and providing additional information to those enrolling in the second half of the month, we will make the process work as smoothly as possible for our beneficiaries.",
+      "page": 1,
+      "bbox": [
+        36.001,
+        273.992,
+        566.93,
+        333.19
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "Thank you again for your continued assistance as we work to implement the new Medicare prescription drug coverage.",
+      "page": 1,
+      "bbox": [
+        36.0,
+        256.544,
+        512.671,
+        269.71
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "Sincerely,",
+      "page": 1,
+      "bbox": [
+        244.38,
+        226.004,
+        284.713,
+        239.17
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "/s/ Dennis G. Smith Director",
+      "page": 1,
+      "bbox": [
+        244.38,
+        180.044,
+        311.354,
+        216.191
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "Enclosures cc: CMS Regional Administrators CMS Associate Regional Administratorsfor Medicaid and State Operations HHS Regional Directors Martha Roherty, Director, Health Policy Unit, American Public Human Services Association Joy Wilson, Director, Health Committee, National Conference of State Legislatures Matt Salo, Director of Health Legislation, National Governors Association Jacalyn Bryan Carden, Director of Policy and Programs, Association of State and Territorial Health Officials Lynne Flynn, Director for Health Policy, Council of State Governments Christie Ramszewski Herrera, Director, Health and Human Task Force, American Legislative Exchange Council",
+      "page": 1,
+      "bbox": [
+        36.0,
+        37.304,
+        487.363,
+        180.49
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    }
+  ]
+}

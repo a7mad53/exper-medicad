@@ -1,0 +1,1401 @@
+{
+  "id": "56726",
+  "elements": [
+    {
+      "id": 8,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        713.991,
+        287.229,
+        756.903
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 7,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        404.2,
+        705.5,
+        535.0,
+        757.7
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SHO15004_images/imageFile1.png"
+    },
+    {
+      "id": 9,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        74.5,
+        690.0,
+        537.5,
+        698.05
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SHO15004_images/imageFile2.png"
+    },
+    {
+      "id": 10,
+      "type": "caption",
+      "text": "SHO# 15-004 Affordable Care Act # 35",
+      "page": 1,
+      "bbox": [
+        301.56,
+        658.836,
+        432.0,
+        688.632
+      ],
+      "linked content id": 9,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 11,
+      "type": "paragraph",
+      "text": "RE: Payment Error Rate Measurement (PERM) eligibility reviews, Medicaid Eligibility Quality Control (MEQC) Program, and extension of an interim approach for assessing payment error for eligibility",
+      "page": 1,
+      "bbox": [
+        301.56,
+        576.276,
+        535.594,
+        647.472
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "October 7, 2015",
+      "page": 1,
+      "bbox": [
+        72.0,
+        548.676,
+        150.24,
+        564.444
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "Dear State Health Official: Dear State Medicaid Director:",
+      "page": 1,
+      "bbox": [
+        74.04,
+        493.476,
+        218.736,
+        523.044
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "This letter is one of a series intended to provide guidance on implementation of the Patient Protection and Affordable Care Act of 2010 (Pub. L. No. 111-148), as amended by the Health Care and Education Reconciliation Act of 2010 (Pub. L. No. 111-152) (collectively referred to as the Affordable Care Act). The purpose of this letter is to provide guidance to states on eligibility reviews under the Payment Error Rate Measurement (PERM) and the Medicaid Eligibility Quality Control (MEQC) programs. This letter provides additional information to the guidance provided in SHO letter #13-005, Affordable Care Act #27, dated August 15, 2013, about the interim approach for eligibility reviews for the PERM and MEQC programs. In order to conduct additional testing of PERM eligibility review models and explore options to develop a robust PERM methodology, CMS will be extending the Medicaid and CHIP Eligibility Review Pilots to cover one additional fiscal year.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        327.876,
+        539.4,
+        481.644
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "Background on Medicaid and CHIP Eligibility Review Pilots substitution for PERM and MEQC The Affordable Care Act made significant changes to Medicaid and CHIP eligibility. The changes required states to redesign many Medicaid business operations, systems, and interactions with other state and federal partners. Updates were needed to PERM eligibility review methodologies applied to measurement of eligibility accuracy in order to reflect these changes. SHO letter #13-005, Affordable Care Act #27, dated August 15, 2013, established a 50-state pilot program strategy with rapid feedback for improvement (known as the Medicaid and CHIP Eligibility Review Pilots), in place of the PERM and MEQC eligibility reviews for fiscal years (FYs) 2014 - 2016. All states are required to participate in the Medicaid and CHIP Eligibility Review Pilots to provide more targeted, detailed information on the accuracy of eligibility determinations. The Medicaid and CHIP Eligibility Review Pilots use targeted measurements to:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        120.996,
+        539.498,
+        316.044
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "(1) provide state-by-state programmatic assessments of the performance of new processes and systems in adjudicating eligibility; (2) identify strengths and weaknesses in operations and systems leading to errors; and (3) test the effectiveness of corrections and improvements in",
+      "page": 1,
+      "bbox": [
+        72.0,
+        79.596,
+        523.439,
+        122.964
+      ],
+      "pdfua_tag": "P",
+      "level": "1",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "reducing or eliminating those errors. States are required to conduct four rounds of pilot measurements over the three-year period.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        691.716,
+        489.216,
+        721.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "For FYs 2014 - 2016, the Medicaid and CHIP Eligibility Review Pilots take the place of the PERM state eligibility determination reviews; except for reporting comprehensive Medicaid and CHIP program error rates. PERM managed care and fee-for-service payment reviews continue, and CMS will continue to report Medicaid and CHIP improper payment rates based on that data as well as a historical eligibility component rate based on each state’s eligibility error rate from the most recently completed PERM cycle.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        595.116,
+        535.2,
+        679.884
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "The pilots also provide a testing ground for different approaches and methodologies for producing reliable results and help inform CMS’s approach to rulemaking prior to the resumption of the PERM eligibility measurement component previously scheduled for FY 2017.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        539.916,
+        535.2,
+        583.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "States are in various stages of developing and implementing new Medicaid and CHIP eligibility systems and operations designed to implement the provisions of the Affordable Care Act. States have reported informative results for the first two rounds of eligibility review pilots. The pilots have been useful in future planning for the new PERM regulations; however, CMS needs more feedback from piloting different approaches and methodologies. An additional round of eligibility pilots, covering a review period of one year, will provide CMS with the information needed to develop a sound and accurate proposed rule.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        429.516,
+        536.148,
+        528.084
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 23,
+      "type": "paragraph",
+      "text": "Extending Medicaid and CHIP Eligibility Review Pilots for one year and resuming PERM eligibility",
+      "page": 2,
+      "bbox": [
+        72.0,
+        388.116,
+        506.628,
+        417.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "In light of the need to obtain more information as we continue to develop the framework for the new PERM regulations, CMS is extending the FY 2014-2016 Medicaid and CHIP Eligibility Review Pilots for one additional year. All states will be required to participate in a fifth round of the Medicaid and CHIP Eligibility Review Pilots, which will take the place of the PERM and MEQC eligibility reviews for FY 2017. Results for the fifth round of pilots should be reported to CMS by the last day of June 2017. The PERM eligibility measurement component will resume following this one-year extension of the pilots.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        277.716,
+        539.88,
+        376.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "To maintain transparency regarding the accuracy of Medicaid and CHIP enrollment, CMS will continue to provide an overall analysis of the Medicaid and CHIP Eligibility Review Pilot results through the FY 2018 Agency Financial Report (AFR) and Medicaid and CHIP improper payments report that will be posted to the CMS PERM website. Additionally, CMS will continue to report comprehensive Medicaid and CHIP program error rates in the FY 2018 AFR based on the FFS and managed care PERM reviews and a historical eligibility component rate based on each state’s eligibility error rate from the most recently completed PERM cycle.1",
+      "page": 2,
+      "bbox": [
+        72.0,
+        166.716,
+        538.548,
+        265.884
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "Federal Eligibility Review Contractor (ERC) Conducting Eligibility Reviews for Round 5 Pilots in Cycle 3 states",
+      "page": 2,
+      "bbox": [
+        72.0,
+        125.076,
+        534.467,
+        154.644
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "1 CMS was already planning to report pilot results and a historical eligibility component rate in the FY 2015 to 2017 AFRs and Medicaid and CHIP improper payments report, and given the one-year extension, will continue this practice through FY 2018.",
+      "page": 2,
+      "bbox": [
+        71.993,
+        71.454,
+        537.514,
+        108.525
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "To reduce the burden on the states and improve the consistency of the eligibility reviews, CMS anticipates implementing the use of a federal contractor to conduct PERM eligibility reviews upon resumption of the PERM eligibility measurement component.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        664.116,
+        528.432,
+        707.484
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 35,
+      "type": "paragraph",
+      "text": "PERM cycle 3 states were originally scheduled to resume participation in the PERM eligibility component in FY 2017, which is now covered by a fifth round of the pilots. In order to refine the federal Eligibility Review Contractor (ERC) process prior to calculating the next PERM eligibility error rate, a federal ERC will conduct the eligibility pilot reviews for the fifth round of the Medicaid and CHIP Eligibility Review Pilots in these 17 cycle 3 states. Cycle 1 and cycle 2 states will conduct their own reviews for the fifth round of eligibility pilots in accordance with CMS issued guidance.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        553.716,
+        537.516,
+        652.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 36,
+      "type": "caption",
+      "text": "In general, states have been following and will continue to follow the schedule below for completing the Medicaid and CHIP eligibility review pilots and restarting PERM eligibility.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        512.316,
+        514.679,
+        541.884
+      ],
+      "linked content id": 37,
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 37,
+      "type": "table",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        66.36,
+        280.2,
+        545.641,
+        499.201
+      ],
+      "pdfua_tag": "Table",
+      "level": "2",
+      "number of rows": 7,
+      "number of columns": 4,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                66.84,
+                473.16,
+                112.56,
+                498.72
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 3,
+                  "bounding box": [
+                    73.68,
+                    472.531,
+                    105.491,
+                    499.847
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Pilot Round"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                112.56,
+                473.16,
+                261.0,
+                498.72
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 3,
+                  "bounding box": [
+                    152.52,
+                    478.771,
+                    220.822,
+                    493.487
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Review Period"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                261.0,
+                473.16,
+                452.64,
+                498.72
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 3,
+                  "page number": 3,
+                  "bounding box": [
+                    319.08,
+                    478.771,
+                    394.701,
+                    493.487
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "States Impacted"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                452.64,
+                473.16,
+                545.16,
+                498.72
+              ],
+              "row number": 1,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 3,
+                  "bounding box": [
+                    464.279,
+                    478.771,
+                    533.728,
+                    493.487
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Reporting Due"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                66.84,
+                460.08,
+                112.56,
+                473.16
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 3,
+                  "bounding box": [
+                    86.76,
+                    459.571,
+                    92.28,
+                    474.077
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "1"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                112.56,
+                460.08,
+                261.0,
+                473.16
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 3,
+                  "bounding box": [
+                    117.84,
+                    459.571,
+                    240.72,
+                    474.077
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "October 2013 - March 2014"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                261.0,
+                460.08,
+                452.64,
+                473.16
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 7,
+                  "page number": 3,
+                  "bounding box": [
+                    266.4,
+                    459.571,
+                    307.792,
+                    474.077
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "All states"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                452.64,
+                460.08,
+                545.16,
+                473.16
+              ],
+              "row number": 2,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 3,
+                  "bounding box": [
+                    458.04,
+                    459.571,
+                    503.04,
+                    474.077
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "June 2014"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                66.84,
+                446.881,
+                112.56,
+                460.08
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 3,
+                  "bounding box": [
+                    86.76,
+                    446.371,
+                    92.28,
+                    460.877
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "2"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                112.56,
+                446.881,
+                261.0,
+                460.08
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "page number": 3,
+                  "bounding box": [
+                    117.84,
+                    446.371,
+                    246.84,
+                    460.877
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "April 2014 - September 2014"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                261.0,
+                446.881,
+                452.64,
+                460.08
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 11,
+                  "page number": 3,
+                  "bounding box": [
+                    266.4,
+                    446.371,
+                    307.792,
+                    460.877
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "All states"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                452.64,
+                446.881,
+                545.16,
+                460.08
+              ],
+              "row number": 3,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 12,
+                  "page number": 3,
+                  "bounding box": [
+                    458.04,
+                    446.371,
+                    528.12,
+                    460.877
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "December 2014"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                66.84,
+                433.68,
+                112.56,
+                446.881
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 13,
+                  "page number": 3,
+                  "bounding box": [
+                    86.76,
+                    433.291,
+                    92.28,
+                    447.797
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "3"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                112.56,
+                433.68,
+                261.0,
+                446.881
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 14,
+                  "page number": 3,
+                  "bounding box": [
+                    117.84,
+                    433.291,
+                    240.72,
+                    447.797
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "October 2014 - March 2015"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                261.0,
+                433.68,
+                452.64,
+                446.881
+              ],
+              "row number": 4,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 15,
+                  "page number": 3,
+                  "bounding box": [
+                    266.4,
+                    433.291,
+                    307.792,
+                    447.797
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "All states"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                452.64,
+                433.68,
+                545.16,
+                446.881
+              ],
+              "row number": 4,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 16,
+                  "page number": 3,
+                  "bounding box": [
+                    458.04,
+                    433.291,
+                    503.04,
+                    447.797
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "June 2015"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                66.84,
+                420.6,
+                112.56,
+                433.68
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 17,
+                  "page number": 3,
+                  "bounding box": [
+                    86.76,
+                    420.091,
+                    92.28,
+                    434.597
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "4"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                112.56,
+                420.6,
+                261.0,
+                433.68
+              ],
+              "row number": 5,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 18,
+                  "page number": 3,
+                  "bounding box": [
+                    117.84,
+                    420.091,
+                    228.6,
+                    434.597
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "April 2015 - March 2016"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                261.0,
+                420.6,
+                452.64,
+                433.68
+              ],
+              "row number": 5,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 19,
+                  "page number": 3,
+                  "bounding box": [
+                    266.4,
+                    420.091,
+                    307.792,
+                    434.597
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "All states"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                452.64,
+                420.6,
+                545.16,
+                433.68
+              ],
+              "row number": 5,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 20,
+                  "page number": 3,
+                  "bounding box": [
+                    458.04,
+                    420.091,
+                    503.04,
+                    434.597
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "June 2016"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 6,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                66.84,
+                369.48,
+                112.56,
+                420.6
+              ],
+              "row number": 6,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 21,
+                  "page number": 3,
+                  "bounding box": [
+                    86.76,
+                    407.011,
+                    92.28,
+                    421.517
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "5"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                112.56,
+                369.48,
+                261.0,
+                420.6
+              ],
+              "row number": 6,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 22,
+                  "page number": 3,
+                  "bounding box": [
+                    117.84,
+                    407.011,
+                    228.6,
+                    421.517
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "April 2016 - March 2017"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                261.0,
+                369.48,
+                452.64,
+                420.6
+              ],
+              "row number": 6,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 23,
+                  "page number": 3,
+                  "bounding box": [
+                    266.4,
+                    368.971,
+                    430.297,
+                    421.517
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "PERM cycle 1 & 2 states – conduct pilots PERM cycle 3 states - ERC conducts reviews"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                452.64,
+                369.48,
+                545.16,
+                420.6
+              ],
+              "row number": 6,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 24,
+                  "page number": 3,
+                  "bounding box": [
+                    458.04,
+                    407.011,
+                    503.04,
+                    421.517
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "June 2017"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 7,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                66.84,
+                280.681,
+                112.56,
+                369.48
+              ],
+              "row number": 7,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 25,
+                  "page number": 3,
+                  "bounding box": [
+                    74.52,
+                    355.891,
+                    104.495,
+                    370.397
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "PERM"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                112.56,
+                280.681,
+                452.64,
+                369.48
+              ],
+              "row number": 7,
+              "column number": 2,
+              "row span": 1,
+              "column span": 2,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 26,
+                  "page number": 3,
+                  "bounding box": [
+                    117.84,
+                    343.291,
+                    424.696,
+                    370.397
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "PERM eligibility component recommences with PERM cycle 1 states ERC conducts eligibility reviews"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                452.64,
+                280.681,
+                545.16,
+                369.48
+              ],
+              "row number": 7,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 27,
+                  "page number": 3,
+                  "bounding box": [
+                    458.04,
+                    279.931,
+                    535.46,
+                    370.397
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "CMS publishes Medicaid and CHIP error rates (including the revised eligibility component) in November 2019"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "CMS will continue to work collaboratively with states to provide ongoing assistance and feedback on the pilots. Detailed guidance on future pilot rounds will be distributed as in previous rounds. For a list of states in each PERM cycle and more information on the eligibility pilot and PERM programs please visit www.cms.gov/perm.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        215.131,
+        537.101,
+        268.764
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "We hope this guidance is helpful and if you have questions, please contact Stacey Krometis at (410) 7860241 or Judith Cash at (410) 786-4473.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        694.052,
+        535.276,
+        721.155
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "Sincerely, /s/",
+      "page": 4,
+      "bbox": [
+        346.8,
+        638.796,
+        395.04,
+        682.164
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "Megan Worstell Vikki Wachino Acting Director and Chief Financial Officer Director",
+      "page": 4,
+      "bbox": [
+        72.0,
+        569.796,
+        469.32,
+        599.364
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 44,
+      "type": "paragraph",
+      "text": "cc:",
+      "page": 4,
+      "bbox": [
+        72.0,
+        519.219,
+        84.917,
+        533.726
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "National Association of Medicaid Directors National Academy for State Health Policy American Public Human Services Association National Governors Association Council of State Governments Association of State and Territorial Health Officials",
+      "page": 4,
+      "bbox": [
+        72.0,
+        354.756,
+        321.347,
+        508.524
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

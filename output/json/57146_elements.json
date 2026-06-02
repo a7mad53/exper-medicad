@@ -1,0 +1,726 @@
+{
+  "id": "57146",
+  "elements": [
+    {
+      "id": 15,
+      "type": "caption",
+      "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        702.613,
+        293.767,
+        753.96
+      ],
+      "linked content id": 16,
+      "font": "Calibri",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 17,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        404.2,
+        705.5,
+        535.0,
+        757.7
+      ],
+      "pdfua_tag": "Figure",
+      "source": "faq101117_images/imageFile1.png"
+    },
+    {
+      "id": 16,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        74.5,
+        678.1,
+        537.5,
+        686.15
+      ],
+      "pdfua_tag": "Figure",
+      "source": "faq101117_images/imageFile2.png"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "Frequently Asked Questions: Mental Health and Substance Use Disorder Parity Final Rule for Medicaid and CHIP October 11, 2017 General",
+      "page": 1,
+      "bbox": [
+        72.0,
+        605.304,
+        451.776,
+        677.112
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 19,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.0,
+        582.384,
+        354.96,
+        598.992
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 21,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            582.384,
+            354.96,
+            598.992
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Q1. What benefits are subject to the parity analysis?",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 12,
+              "level": "2",
+              "page number": 1,
+              "bounding box": [
+                72.0,
+                128.916,
+                538.655,
+                576.192
+              ],
+              "numbering style": "arabic numbers",
+              "number of list items": 3,
+              "next list id": 13,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 1,
+                  "bounding box": [
+                    72.0,
+                    470.676,
+                    532.676,
+                    576.192
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A1. All medical/surgical (M/S) and mental health and substance use disorder (MH/SUD) benefits that are provided through an Alternative Benefit Plan (ABP) in a state Medicaid program; through the Children’s Health Insurance Program (CHIP); or to enrollees of a Managed Care Organization (MCO) (regardless whether the services are furnished by that MCO, a prepaid inpatient health plan (PIHP), a prepaid ambulatory health plan (PAHP), or through a fee-for-service (FFS) delivery mechanism) are subject to parity requirements, regardless of the statutory authority under which they are provided.",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 1,
+                      "page number": 1,
+                      "bounding box": [
+                        72.0,
+                        447.264,
+                        522.359,
+                        463.872
+                      ],
+                      "font": "TimesNewRomanPS-BoldMT",
+                      "font size": 12.0,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "Q2. Is non-emergency medical transportation (NEMT) subject to the parity analysis?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 1,
+                  "bounding box": [
+                    72.0,
+                    320.556,
+                    538.655,
+                    441.072
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A2. Medicaid managed care regulations specifically exempt NEMT PAHPs from parity requirements (42 CFR § 438.9(b)(iv)), in addition to a variety of other regulatory requirements that do apply to PAHPs that provide medical services. Consistent with the unique nature of the NEMT requirement under the state plan and the specific exemption of NEMT PAHPs from parity, the Centers for Medicare & Medicaid Services (CMS) will not pursue enforcement of parity requirements with regard to NEMT provided through other delivery systems, including MCOs, the state plan brokerage option, Medicaid FFS, or as a Medicaid administrative activity.",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 2,
+                      "page number": 1,
+                      "bounding box": [
+                        72.0,
+                        281.184,
+                        522.959,
+                        313.752
+                      ],
+                      "font": "TimesNewRomanPS-BoldMT",
+                      "font size": 12.0,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "Q3. If a separate CHIP provides all benefits through an MCO, does the MCO have to complete the parity analysis?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 1,
+                  "bounding box": [
+                    72.0,
+                    128.916,
+                    537.116,
+                    272.232
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A3. For separate CHIPs using an MCO to provide all benefits to enrollees, there is flexibility for either the MCO or the state (i.e. the CHIP agency) to conduct the parity analysis. In either case, the state should work closely with the MCO to ensure compliance with parity requirements. States with a separate CHIP program must submit a title XXI/CHIP state plan amendment (SPA), but may request deemed compliance with parity requirements if early and periodic screening, diagnostic and treatment (EPSDT) is provided, consistent with the requirements of §457.496(b). States with a Medicaid expansion CHIP will not need to submit a title XXI/CHIP SPA, and must follow all Medicaid managed care rules related to parity.",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "Defining MH/SUD",
+      "page": 2,
+      "bbox": [
+        72.0,
+        704.904,
+        167.064,
+        721.512
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 21,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.0,
+        663.144,
+        530.881,
+        695.592
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 19,
+      "next list id": 23,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            663.144,
+            530.881,
+            695.592
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Q4. How should definitions of MH/SUD benefits and M/S benefits apply to long term supports and services that can be provided for both MH/SUD and M/S conditions?",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 13,
+              "level": "2",
+              "page number": 2,
+              "bounding box": [
+                72.0,
+                77.556,
+                535.2,
+                654.192
+              ],
+              "numbering style": "arabic numbers",
+              "number of list items": 3,
+              "previous list id": 12,
+              "next list id": 14,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 2,
+                  "bounding box": [
+                    72.0,
+                    510.876,
+                    535.2,
+                    654.192
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A4. The parity rules for Medicaid and CHIP define MH benefits, SUD benefits, and M/S benefits to include long-term services and supports (LTSS) (42 CFR §§ 438.900, 440.395, and 457.396). LTSS are defined for Medicaid managed care programs as “services and supports provided to beneficiaries of all ages who have functional limitations and/or chronic illnesses that have the primary purpose of supporting the ability of the beneficiary to live or work in the setting of their choice, which may include the individual's home, a worksite, a provider-owned or controlled residential setting, a nursing facility, or other institutional setting” (42 CFR § 438.2). LTSS include home and community-based services (HCBS).",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 3,
+                      "page number": 2,
+                      "bounding box": [
+                        108.0,
+                        373.836,
+                        537.276,
+                        501.12
+                      ],
+                      "font": "TimesNewRomanPSMT",
+                      "font size": 12.0,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "A variety of LTSS benefits, such as personal care and respite care, could be defined as either MH/SUD or medical/surgical (M/S), depending on the condition of the beneficiary being treated. For these benefits, the state may define the benefit as MH/SUD or M/S for the entire beneficiary population using a reasonable method, such as whether the service is most commonly or frequently provided due to a MH/SUD or M/S condition. For example, if more than 50% of spending on personal care is for beneficiaries who are receiving the service due to M/S conditions, the state may reasonably define personal care services as a M/S benefit for the purposes of the parity analysis."
+                    },
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 4,
+                      "page number": 2,
+                      "bounding box": [
+                        72.0,
+                        323.904,
+                        514.32,
+                        364.152
+                      ],
+                      "font": "TimesNewRomanPS-BoldMT",
+                      "font size": 12.0,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "Non-Quantitative Treatment Limits (NQTLs) Q5. Are states required to apply the NQTL analysis to Medicaid program eligibility"
+                    },
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 5,
+                      "page number": 2,
+                      "bounding box": [
+                        108.0,
+                        296.184,
+                        533.148,
+                        326.712
+                      ],
+                      "font": "TimesNewRomanPS-BoldMT",
+                      "font size": 12.0,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "criteria for participation in a program, such as participation in an array of services offered under a 1915(i) or 1915(k) state plan amendment?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 2,
+                  "bounding box": [
+                    72.0,
+                    162.396,
+                    534.719,
+                    289.272
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A5. No, states are not required to apply the NQTL analysis to eligibility determinations and eligibility criteria for participation in a Medicaid program. For example, eligibility criteria for participation in a suite of services offered under a 1915(i) or 1915(k) state plan or Medicaid rehabilitation optional state plan services, or for enrollment in a Medicaid Health Home or similar program, do not require an NQTL analysis. Waiver programs and other benefit packages such as these are generally created to offer a set of intensive services for acute or high-need populations to supplement the core services offered through the state plan. Eligibility criteria for these programs may be restricted to beneficiaries with certain diagnoses or assessed as meeting a certain level of need.",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 6,
+                      "page number": 2,
+                      "bounding box": [
+                        72.0,
+                        124.464,
+                        537.888,
+                        154.872
+                      ],
+                      "font": "TimesNewRomanPS-BoldMT",
+                      "font size": 12.0,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "Q6. Does the implementation of National Correct Coding Initiative (NCCI) edits require an NQTL analysis?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 2,
+                  "bounding box": [
+                    72.0,
+                    77.556,
+                    531.72,
+                    121.512
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A6. No; the NCCI promotes national correct coding methodologies and reduces improper coding which may result in inappropriate payments of Medicare Part B claims and Medicaid claims. Section 6507 of the Affordable Care Act requires each state Medicaid",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        588.624,
+        532.964,
+        721.68
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 21,
+      "next list id": 25,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "id": 22,
+          "page number": 3,
+          "bounding box": [
+            108.0,
+            664.116,
+            524.928,
+            721.68
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "program to implement compatible methodologies of the NCCI, to promote correct coding, and to control improper coding leading to inappropriate payment. Compliance with federal requirements for implementing NCCI methodologies does not require an NQTL analysis under the Medicaid and CHIP parity rules.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            588.624,
+            532.964,
+            660.432
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Q7. If a state or managed care plan has a prior authorization requirement for some outpatient medical/surgical benefits, and a prior authorization requirement for some outpatient MH/SUD benefits, does the state or the managed care plan have to conduct the NQTL analysis to determine if the prior authorization requirement for outpatient MH/SUD benefits complies with parity?",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 14,
+              "level": "2",
+              "page number": 3,
+              "bounding box": [
+                72.0,
+                84.396,
+                537.277,
+                585.672
+              ],
+              "numbering style": "arabic numbers",
+              "number of list items": 4,
+              "previous list id": 13,
+              "next list id": 26,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    527.796,
+                    534.624,
+                    585.672
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A7. Yes. It is not sufficient to note that prior authorization applies to both M/S and MH/SUD benefits. Instead, it is necessary to analyze the processes, strategies and evidentiary standards as written and in operation associated with prior authorization for M/S and MH/SUD benefits within the same classification.",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 7,
+                      "page number": 3,
+                      "bounding box": [
+                        72.0,
+                        448.344,
+                        536.113,
+                        520.272
+                      ],
+                      "font": "TimesNewRomanPS-BoldMT",
+                      "font size": 12.0,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "Q8. Some states/MCOs restrict beneficiaries who are not already on the state agency or provider’s caseload from receiving MH or SUD counseling from an unlicensed practitioner. This is required because under state licensure laws, unlicensed practitioners are not permitted to diagnose or establish a treatment plan that would be necessary for new Medicaid patients. Would this NQTL be impermissible?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    369.996,
+                    537.277,
+                    441.552
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A8. To the extent the scope of practice of a health care provider is limited in order to comply with state licensure laws, it is not an impermissible NQTL. State/MCO limits on scope of practice that are more restrictive than state licensure requirements or that are only applicable to Medicaid/CHIP providers would be subject to the NQTL analysis under the Medicaid and CHIP parity rules.",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 8,
+                      "page number": 3,
+                      "bounding box": [
+                        72.0,
+                        301.704,
+                        531.516,
+                        346.512
+                      ],
+                      "font": "TimesNewRomanPS-BoldMT",
+                      "font size": 12.0,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "Availability of Information Q9. If an MCO already provides notices of adverse benefit determinations for payment"
+                    },
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 9,
+                      "page number": 3,
+                      "bounding box": [
+                        108.0,
+                        274.104,
+                        526.392,
+                        304.512
+                      ],
+                      "font": "TimesNewRomanPS-BoldMT",
+                      "font size": 12.0,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "denials in accordance with managed care regulations, does this have to be verified and/or documented as part of the parity analysis?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    204.996,
+                    533.436,
+                    262.752
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A9. If the managed care contract(s) specify that the plan(s) is required to provide a notice for adverse benefit determinations in the event of payment denials pursuant to 42 CFR § 438.404, this is sufficient in documenting compliance in this area. State monitoring of these notices through external quality review is recommended.",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 10,
+                      "page number": 3,
+                      "bounding box": [
+                        72.0,
+                        145.104,
+                        505.044,
+                        181.512
+                      ],
+                      "font": "TimesNewRomanPS-BoldMT",
+                      "font size": 12.0,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "Documentation of Compliance Q10. Does a state have to document authorization denial rates as part of the NQTL"
+                    },
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 11,
+                      "page number": 3,
+                      "bounding box": [
+                        108.0,
+                        131.304,
+                        154.8,
+                        147.912
+                      ],
+                      "font": "TimesNewRomanPS-BoldMT",
+                      "font size": 12.0,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "analysis?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    84.396,
+                    536.76,
+                    128.352
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A10. No. While highly disparate authorization denial rates for MH/SUD services as compared to M/S services may be an indication that utilization management protocols are not meeting NQTL requirements (in writing and/or in operation), states are not required to",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        72.0,
+        602.424,
+        535.2,
+        721.68
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 23,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "id": 24,
+          "page number": 4,
+          "bounding box": [
+            108.0,
+            636.516,
+            535.2,
+            721.68
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "document these differences for all services for the submission of MCO contracts or contract amendments. However, if concerns exist about whether a particular NQTL is in compliance with parity, a comparison of service denial rates may provide clarifying information. We recommend that states develop monitoring strategies to ensure ongoing parity compliance, and states may choose to track data on denial rates as an important component of that strategy.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            602.424,
+            527.376,
+            632.832
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Q11. What documentation does a state need to provide to CMS if the MCO provides all medical/surgical and MH/SUD benefits?",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        72.0,
+        514.116,
+        536.182,
+        599.472
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 14,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            514.116,
+            536.182,
+            599.472
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A11. All MCO contracts must require parity compliance. CMS will review parity provisions in MCO contracts as part of the normal contract review process. For more information about the requirements for parity compliance that must be included in MCO contracts, please see the State Guide to CMS Criteria for Medicaid Managed Care Contract Review and Approval: https://www.medicaid.gov/medicaid/managed-care/downloads/mcechecklist-state-user-guide.pdf",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "In addition to the requirements outlined in the Contract Review tool, states may also wish to consider including provisions in their contracts with MCOs to ensure adequate oversight of the MCO’s parity-related monitoring and compliance activities. The state’s oversight process and documentation requirements should be sufficient to ensure that enrollees are receiving services in compliance with the federal Medicaid and CHIP parity rules. For example, in situations where the MCO has responsibility for offering all medical/surgical and MH/SUD benefits and is responsible for undertaking the parity analysis, the state may wish to include language in their contracts with MCOs to ensure the state can see the results of the MCO’s analysis. This may help the state to work with the MCO to implement any changes to the MCO contract that are necessary for compliance with parity requirements.",
+      "page": 4,
+      "bbox": [
+        108.0,
+        356.316,
+        538.2,
+        510.48
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "Note that for separate CHIPs using an MCO to provide all benefits to enrollees, there is flexibility for either the MCO or the state to conduct the parity analysis. In either case, the state should work closely with the MCO to ensure compliance with parity requirements.",
+      "page": 4,
+      "bbox": [
+        108.0,
+        295.116,
+        527.868,
+        352.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

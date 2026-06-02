@@ -1,0 +1,2752 @@
+{
+  "id": "187741",
+  "elements": [
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        680.73,
+        261.511,
+        729.835
+      ],
+      "pdfua_tag": "P",
+      "font": "SegoeUIHistoric",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 44,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        392.5,
+        675.031,
+        533.7,
+        729.281
+      ],
+      "pdfua_tag": "Figure",
+      "source": "sho25005_images/imageFile1.png"
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "SHO # 25-005 RE: 2027 Updates to the Child and Adult Core Health Care Quality Measurement Sets and Mandatory Reporting Guidance",
+      "page": 1,
+      "bbox": [
+        324.0,
+        586.724,
+        535.37,
+        654.853
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 39,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.0,
+        353.984,
+        539.964,
+        571.633
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            529.964,
+            200.916,
+            571.633
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "December 30, 2025 Dear State Health Official:",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 36,
+              "page number": 1,
+              "bounding box": [
+                72.0,
+                446.744,
+                538.2,
+                515.233
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "The Centers for Medicare & Medicaid Services (CMS) is issuing this annual State Health Official (SHO) letter to provide the 2027 updates to the Core Set of Children’s Health Care Quality Measures for Medicaid and the Children’s Health Insurance Program (CHIP) (Child Core Set) and the Core Set of Adult Health Care Quality Measures for Medicaid (Adult Core Set) and to provide the expectations for 2027 Core Set quality measure reporting, due to CMS by"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            353.984,
+            539.964,
+            446.233
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "December 31, 2027. This letter also includes updates to the 2026 Core Sets. Throughout the SHO letter, the term “states” is used to refer collectively to the 50 states, the District of Columbia, Puerto Rico, the U.S. Virgin Islands, and Guam, which are all subject to mandatory reporting requirements. American Samoa and the Mariana Islands may, but are not required to, report Child and Adult Core Set measures. Specifically, this letter addresses:",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        90.0,
+        238.383,
+        527.616,
+        354.004
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 6,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            325.484,
+            517.008,
+            354.004
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Mandatory reporting of the Child Core Set and the behavioral health measures on the Adult Core Set;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            310.803,
+            372.996,
+            325.504
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Annual updates to the 2027 Child and Adult Core Sets;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            296.163,
+            257.016,
+            310.864
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Updates to the 2026 Core Sets;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            281.523,
+            323.256,
+            296.224
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Adherence to mandatory reporting guidance;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            253.064,
+            527.616,
+            281.524
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Populations that states must include in reporting and the population exemption process; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            238.383,
+            524.219,
+            253.084
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Data stratification categories and measures for which stratified reporting is mandatory.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "The Quality Measure Reporting (QMR) system will open for 2027 Core Set reporting in September 2027. Additional materials will be released in early 2027 including resource manuals and technical specifications, value sets, technical assistance (TA) briefs, and updates to the reporting system.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        169.424,
+        534.168,
+        224.113
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "Background Data reported on the Child and Adult Core Sets assist CMS and states in understanding the quality of health care provided in Medicaid and CHIP and monitoring access to health care for beneficiaries. CMS and states use core set data to inform and drive quality improvement, leading to improved access to health care services for Medicaid and CHIP beneficiaries. The Medicaid and CHIP Child Core Set was established by Section 401 of the Children’s Health Insurance",
+      "page": 1,
+      "bbox": [
+        72.0,
+        73.544,
+        537.24,
+        156.913
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "Program Reauthorization Act of 2009 (CHIPRA) (Pub. L. 111-3, enacted February 4, 2009), which added section 1139A to the Social Security Act (the Act). Section 2701 of the Patient Protection and Affordable Care Act (Pub. L. 111-148, enacted March 23, 2010) as amended and revised by the Healthcare and Education Reconciliation Act (Pub. L. 111-152, enacted March 30, 2010), referred to collectively as the Affordable Care Act (ACA), added section 1139B to the Act establishing the Medicaid Adult Core Set.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        645.164,
+        539.52,
+        727.453
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 47,
+      "type": "paragraph",
+      "text": "Mandatory Reporting of the Child Core Set and Behavioral Health Measures on the Adult Core Set Section 50102(b) of the Bipartisan Budget Act of 20181 (Pub. L. 115-123, enacted February 9,",
+      "page": 2,
+      "bbox": [
+        72.0,
+        589.604,
+        534.336,
+        632.653
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 48,
+      "type": "paragraph",
+      "text": "2018) made state reporting of the Child Core Set mandatory starting in 2024, and section 5001 of the Substance Use-Disorder Prevention that Promotes Opioid Recovery and Treatment for Patients and Communities Act (SUPPORT Act)2(Pub. L. 115–271, enacted October 24, 2018) made state reporting of the behavioral health measures on the Adult Core Set mandatory starting in 2024. The remainder of the measures on the Adult Core Set are voluntary for states to report. In 2023, CMS published the Mandatory Medicaid and CHIP Core Set Reporting final rule (88 FR 60278) to provide requirements for mandatory reporting of the Core Sets.3Since issuance of the final rule, CMS has provided subsequent guidance through annual SHO letters.4 Measures that are mandatory for states to report in 2027 will be referred to in this letter as “mandatory measures.”",
+      "page": 2,
+      "bbox": [
+        72.0,
+        451.604,
+        538.896,
+        589.093
+      ],
+      "pdfua_tag": "P",
+      "level": "3",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 49,
+      "type": "paragraph",
+      "text": "Annual Updates to the Core Sets Periodic reassessment of measures is an essential part of implementing an effective quality reporting program, as changes in clinical guidelines, experiences with reporting, and performance rates may warrant modification of the measure sets. Section 1139A of the Act provides that, beginning in January 2013 and annually thereafter, the Secretary of Health and Human Services shall, following consultation with stakeholders, publish recommended changes to the core measures.5 Section 1139B of the Act provides that the Secretary shall issue updates to the Adult Core Set beginning in January 2014 and annually thereafter.6",
+      "page": 2,
+      "bbox": [
+        72.0,
+        328.124,
+        538.68,
+        439.093
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "The 2027 Child and Adult Core Set Annual Review Workgroup, which represented a diverse array of affiliations and expertise, including state Medicaid and CHIP agencies, health care providers, health plans, and patient advocates, met in February 2025 to recommend updates to the 2027 Core Sets.7 CMS tested the workgroup’s recommendations with state Medicaid and CHIP agencies and other federal agency partners with the goal of releasing Core Set measures that are evidence-based, feasible for state-level reporting, and are aligned within CMS and across",
+      "page": 2,
+      "bbox": [
+        72.0,
+        231.524,
+        538.788,
+        313.813
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 52,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.0,
+        64.793,
+        535.118,
+        214.214
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "arabic numbers",
+      "number of list items": 7,
+      "next list id": 68,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            191.273,
+            487.112,
+            214.214
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "1 Bipartisan Budget Act of 2018 (Pub. L. 115-123): https://www.congress.gov/115/bills/hr1892/BILLS115hr1892enr.xml",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            168.29,
+            531.481,
+            191.234
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "2 Substance Use-Disorder Prevention that Promotes Opioid Recovery and Treatment for Patients and Communities Act (SUPPORT Act) (Pub. L. 115–271): https://www.congress.gov/115/bills/hr6/BILLS-115hr6enr.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            145.313,
+            515.96,
+            168.194
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "3 Final Rule: https://www.federalregister.gov/documents/2023/08/31/2023-18669/medicaid-program-and-chipmandatory-medicaid-and-childrens-health-insurance-program-chip-core-set",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            110.813,
+            535.118,
+            145.214
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "4 Historical Policy Guidance: https://www.medicaid.gov/medicaid/quality-of-care/performance-measurement/adultand-child-health-care-quality-measures/compilation-of-annual-updates-child-and-adult-core-health-care-qualitymeasurement-sets",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            99.293,
+            303.066,
+            110.714
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "5 https://www.ssa.gov/OP_Home/ssact/title11/1139A.htm",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            87.773,
+            302.524,
+            99.194
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "6 https://www.ssa.gov/OP_Home/ssact/title11/1139B.htm",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            64.793,
+            522.944,
+            87.734
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "7 2027 Annual Workgroup Final Report: https://www.mathematica.org/-/media/internet/features/2025/child-andadult-core-set/2027coresetreview-finalreport.pdf",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "type": "paragraph",
+      "text": "the federal government where possible.8 Moving forward, CMS will place an increased focus on Core Set measures that tackle major chronic conditions and foster measurable improvements in health outcomes. CMS also plans to encourage clinicians to invest appropriate time into patient education and shared clinical decision-making.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        672.764,
+        535.38,
+        728.371
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 57,
+      "type": "paragraph",
+      "text": "Summary of Annual Updates",
+      "page": 3,
+      "bbox": [
+        72.0,
+        645.164,
+        210.348,
+        658.453
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 58,
+      "type": "paragraph",
+      "text": "Based on the input received through this annual review process, CMS is making the following updates to the Child and Adult Core Sets:",
+      "page": 3,
+      "bbox": [
+        72.0,
+        603.824,
+        524.28,
+        630.913
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 59,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        90.0,
+        420.944,
+        538.772,
+        603.313
+      ],
+      "pdfua_tag": "L",
+      "level": "5",
+      "numbering style": "arabic numbers",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            590.024,
+            413.88,
+            603.313
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "1) There are no additions to the Child Core Set for 2027 reporting.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            576.224,
+            493.596,
+            589.513
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "2) Two measures will be added to the 2027 Adult Core Set for voluntary reporting:",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 15,
+              "level": "6",
+              "page number": 3,
+              "bounding box": [
+                108.0,
+                546.843,
+                380.492,
+                576.244
+              ],
+              "numbering style": "unordered",
+              "number of list items": 2,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 3,
+                  "bounding box": [
+                    108.0,
+                    561.543,
+                    349.17,
+                    576.244
+                  ],
+                  "font": "SymbolMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "• Evaluation of Hepatitis B and C (EHBC-AD)9",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 3,
+                  "bounding box": [
+                    108.0,
+                    546.843,
+                    380.492,
+                    561.544
+                  ],
+                  "font": "SymbolMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "• Adults with Diabetes—Oral Evaluation (DOE-AD)10",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            519.284,
+            520.482,
+            546.373
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "3) Two measures are being retired by the measure steward and will be removed from the Core Sets:",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 16,
+              "level": "6",
+              "page number": 3,
+              "bounding box": [
+                108.0,
+                476.163,
+                538.956,
+                519.304
+              ],
+              "numbering style": "unordered",
+              "number of list items": 2,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 3,
+                  "bounding box": [
+                    108.0,
+                    490.844,
+                    538.956,
+                    519.304
+                  ],
+                  "font": "SymbolMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "• Adult Core Set: Medical Assistance with Smoking and Tobacco Use Cessation (MSCAD)",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 3,
+                  "bounding box": [
+                    108.0,
+                    476.163,
+                    512.676,
+                    490.864
+                  ],
+                  "font": "SymbolMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "• Child and Adult Core Sets: Asthma Medication Ratio (AMR-CH and AMR-AD)",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            420.944,
+            538.772,
+            476.551
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "4) The Prenatal Depression Screening and Follow-up measure (PND-CH and PND-AD)11 and Postpartum Depression Screening and Follow-up measure (PDS-CH and PDS-AD)12 will remain provisional for 2027. Provisional measures are not considered part of the 2027 Child or Adult Core Sets.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "type": "paragraph",
+      "text": "Discussion of Annual Updates",
+      "page": 3,
+      "bbox": [
+        72.0,
+        397.184,
+        217.728,
+        410.473
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 62,
+      "type": "paragraph",
+      "text": "Measures added to the 2027 Adult Core Set The following measures are being added to the 2027 Adult Core Set for voluntary state reporting:",
+      "page": 3,
+      "bbox": [
+        72.0,
+        341.984,
+        490.008,
+        382.873
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 64,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        90.0,
+        216.044,
+        528.9,
+        342.004
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            285.944,
+            525.962,
+            342.004
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Evaluation of Hepatitis B and C (EHBC-AD).13 This measure assesses the number and percentage of adult, non-dually eligible Medicaid beneficiaries who were tested for hepatitis B, tested for hepatitis C, and treated for hepatitis C. Timely testing, diagnosis, and treatment of hepatitis can prevent serious liver damage and improve outcomes.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            216.044,
+            528.9,
+            285.964
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Adults with Diabetes-Oral Evaluation (DOE-AD).14 This measure assesses the percentage of enrolled adults aged 18 years and older with diabetes who received a comprehensive or periodic oral evaluation or a comprehensive periodontal evaluation within the reporting year. This measure supports improved integration and coordination of care between medical and dental care systems that promote whole-person health.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "type": "paragraph",
+      "text": "Provisional Measures",
+      "page": 3,
+      "bbox": [
+        72.0,
+        192.284,
+        175.668,
+        205.573
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 68,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        64.793,
+        526.861,
+        168.194
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "arabic numbers",
+      "number of list items": 7,
+      "previous list id": 52,
+      "next list id": 78,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            145.313,
+            449.918,
+            168.194
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "8 CMS Annual Review and Selection Process: https://www.medicaid.gov/medicaid/quality-ofcare/downloads/annual-core-set-review.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            122.27,
+            526.861,
+            145.214
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "9 Measure Steward: Medicaid Outcomes Distributed Research Network’s (MODRN) Data Coordinating Center at the University of Pittsburgh",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            110.813,
+            282.337,
+            122.234
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "10 Measure Steward: Dental Quality Alliance (DQA)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            99.293,
+            365.583,
+            110.714
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "11 Measure Steward: National Committee for Quality Assurance (NCQA)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            87.773,
+            184.294,
+            99.194
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "12 Measure Steward: NCQA",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            76.313,
+            422.627,
+            87.734
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "13 Measure Steward: MODRN Data Coordinating Center at the University of Pittsburgh",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            64.793,
+            177.638,
+            76.214
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "14 Measure Steward: DQA",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "type": "paragraph",
+      "text": "CMS will continue to categorize the Prenatal Depression Screening and Follow-up (PND-CH and PND-AD) measures 15 and Postpartum Depression Screening and Follow-up (PDS-CH and PDS-AD) measures16 as provisional, voluntary measures for state reporting in 2027. Public comments on the 2026 Workgroup Report and additional partner input raised significant state concerns about feasibility, including (1) limited access to the clinical data needed to calculate both the prenatal and postpartum depression screening and follow-up measures and (2) the fact that many state Medicaid programs, plans, and providers do not use the codes required in the technical specifications. Because the prenatal and postpartum depressing screening and followup measures were included in the 2025 and 2026 Core Sets only as provisional, voluntary measures, states have not yet reported them. CMS therefore lacks sufficient information to determine whether these measures would yield valid, reliable performance results. Accordingly, CMS will maintain their provisional status for 2027 and re-evaluate them in future annual updates.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        548.624,
+        532.86,
+        727.453
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 71,
+      "type": "paragraph",
+      "text": "Retired Measures The Medical Assistance with Smoking and Tobacco Use Cessation (MSC-AD) measure on the Adult Core Set and the Asthma Medication Ratio (AMR-CH and AMR-AD) measure on both the Child and Adult Core Sets are being retired by the measure steward for the 2027 Core Set year.17 Retirement of these measures results in the absence of Core Set measures addressing tobacco use and asthma, both of which are prevalent conditions among Medicaid and CHIP beneficiaries.18, 19 CMS will request that the 2028 Annual Core Set Workgroup address these priority areas and will consider updating the 2027 Core Sets pursuant to Workgroup recommendations.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        424.424,
+        538.607,
+        534.313
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 73,
+      "type": "paragraph",
+      "text": "Updates to the 2026 Core Sets",
+      "page": 4,
+      "bbox": [
+        72.0,
+        396.824,
+        218.388,
+        410.113
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 74,
+      "type": "paragraph",
+      "text": "Under section 1139A(b)(5) of the Act, the Secretary has discretion to make changes to the Core Sets that he deems best to improve and strengthen the Core Sets. Pursuant to this discretion, CMS is removing the following four measures related to pediatric and prenatal immunization status from the 2026 Child and Adult Core Sets.20",
+      "page": 4,
+      "bbox": [
+        72.0,
+        327.824,
+        531.168,
+        382.513
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 75,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        90.0,
+        269.163,
+        395.616,
+        327.844
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            313.143,
+            311.616,
+            327.844
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Childhood Immunization Status (CIS-CH)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            298.503,
+            313.596,
+            313.204
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Immunizations for Adolescents (IMA-CH)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            283.803,
+            377.196,
+            298.504
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Prenatal Immunization Status: Under Age 21 (PRS-CH)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            269.163,
+            395.616,
+            283.864
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Prenatal Immunization Status: Age 21 and Older (PRS-AD)",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "type": "paragraph",
+      "text": "Although not part of the Core Sets, states may voluntarily report on the results of these four Utilization Measures to CMS to allow CMS to maintain a longitudinal dataset while exploring alternative immunization measures. The Childhood Immunization Status (CIS-CH) and Immunizations for Adolescents (IMA-CH) measures will be removed from 2026 mandatory stratification requirements.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        200.204,
+        524.94,
+        268.693
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 78,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        71.997,
+        64.79,
+        538.097,
+        179.714
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "arabic numbers",
+      "number of list items": 6,
+      "previous list id": 68,
+      "next list id": 88,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            168.293,
+            184.294,
+            179.714
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "15 Measure Steward: NCQA",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            156.773,
+            184.294,
+            168.194
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "16 Measure Steward: NCQA",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            145.313,
+            184.294,
+            156.734
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "17 Measure Steward: NCQA",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            122.27,
+            530.13,
+            145.214
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "18 Cornelius ME, Loretan CG, Jamal A, et al. Tobacco Product Use Among Adults – United States, 2021. MMWR Morb Mortal Wkly Rep 2023;72:475–483. DOI: http://dx.doi.org/10.15585/mmwr.mm7218a1.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            71.997,
+            87.767,
+            527.069,
+            122.234
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "19 Pruitt K, Yu A, Kaplan BM, Hsu J, Collins P. Medicaid Coverage of Guidelines-Based Asthma Care Across 50 States, the District of Columbia, and Puerto Rico, 2016-2017. Prev Chronic Dis 2018;15:180116. DOI: http://dx.doi.org/10.5888/pcd15.180116.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            64.79,
+            538.097,
+            87.734
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "20 The following measures were formerly mandatory for state reporting: CIS-CH, IMA-CH, PRS-CH. The following measure was formerly voluntary for state reporting: PRS-AD.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "type": "paragraph",
+      "text": "In 2026 and beyond, CMS will explore options to facilitate the development of new vaccine measures that capture information about whether parents and families were informed about vaccine choices, vaccine safety and side effects, and alternative vaccine schedules. CMS plans to engage with stakeholders, including states, quality measure stewards, immunization registry managers, providers, and electronic health record vendors to learn how new measures could capture person and family preferences related to vaccines. CMS will also explore how religious exemptions for vaccinations can be accounted for in the data and the subsequent measures.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        617.624,
+        537.84,
+        713.653
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 81,
+      "type": "paragraph",
+      "text": "CMS does not tie payment to performance on immunization quality measures in Medicaid and CHIP at the federal level. While states have flexibility and discretion to use quality measures in state developed value-based purchasing and payment incentive fee for service or managed care programs, CMS strongly discourages states from using immunization measures in payment arrangements.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        534.824,
+        530.58,
+        603.313
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 82,
+      "type": "paragraph",
+      "text": "Adherence to Mandatory Reporting Guidance In order to meet the mandatory reporting requirements, states must report on all mandatory measures by December 31, 2027.21 States must also adhere to guidance detailed in the resource manuals and TA briefs issued by CMS, which include how to calculate and report to CMS the Core Sets’ measures data using CMS’ QMR system.22 CMS expects that the 2027 reporting resources will be available on Medicaid.gov in early 2027, and will notify states when they are posted. If states need individualized TA to support Core Set Reporting, please send a request to MACQualityTA@cms.hhs.gov.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        411.344,
+        529.619,
+        522.313
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 84,
+      "type": "paragraph",
+      "text": "To reduce state burden associated with measure reporting, CMS has identified alternate data sources that CMS will use to calculate certain measures on behalf of states. CMS will report the following 2027 Core Set measures on behalf of states:",
+      "page": 5,
+      "bbox": [
+        72.0,
+        356.144,
+        532.248,
+        397.033
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 85,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        90.0,
+        228.464,
+        536.616,
+        356.164
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.0,
+            327.644,
+            532.906,
+            356.164
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Live Births Weighing Less Than 2,500 Grams (LBW-CH) – calculated using the Centers for Disease Control and Prevention’s (CDC) data;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.0,
+            312.963,
+            530.676,
+            327.664
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Low-Risk Cesarean Delivery (LRCD-CH and LRCD-AD) – calculated using CDC data;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.0,
+            256.964,
+            529.08,
+            313.024
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Measures from the Consumer Assessment of Healthcare Providers and Systems (CAHPS®) Health Plan Survey 5.1H – Child Version Including Medicaid and Children with Chronic Conditions Supplemental Items (CPC-CH) – calculated in part using Agency for Healthcare Research and Quality’s (AHRQ) CAHPS Database; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.0,
+            228.464,
+            536.616,
+            256.984
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Measures from the CAHPS® Health Plan Survey 5.1H, Adult Version (Medicaid) (CPAAD) –– calculated in part using AHRQ’s CAHPS Database.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "type": "paragraph",
+      "text": "Populations and Population Exemption Process States are required to report the mandatory measures for all Medicaid and CHIP beneficiaries. As provided in the final rule, through this annual guidance, CMS will identify any populations for whom reporting is not required for a specific year due to the difficulties states face in accessing data. While not required, states may voluntarily report on these exempted populations.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        146.384,
+        539.502,
+        215.953
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 88,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        72.0,
+        64.793,
+        520.302,
+        99.194
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 78,
+      "next list id": 101,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            87.773,
+            152.403,
+            99.194
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "21 42 CFR § 437.15.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            64.793,
+            520.302,
+            87.734
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "22 Core Set reporting guidance and resources: https://www.medicaid.gov/medicaid/quality-of-care/performancemeasurement/adult-and-child-health-care-quality-measures/index.html",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "type": "paragraph",
+      "text": "CMS will continue to exempt the following populations, which were identified in the Initial Mandatory Core Set SHO Letter, from mandatory reporting for 2027:23,24",
+      "page": 6,
+      "bbox": [
+        72.0,
+        700.364,
+        512.556,
+        727.453
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 93,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        90.0,
+        643.484,
+        535.26,
+        700.384
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            90.0,
+            671.924,
+            530.492,
+            700.384
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Beneficiaries who have other insurance coverage as a primary payer before Medicaid or CHIP, including individuals dually eligible for Medicare and Medicaid; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            90.0,
+            643.484,
+            535.26,
+            671.944
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Individuals whose Medicaid or CHIP coverage is limited to payment of liable third-party coverage premiums and/or cost sharing.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "type": "paragraph",
+      "text": "If states are unable to report on a specific population, other than those mentioned above, for any mandatory measure, states may request a one-year exemption.25 The population exemption request for 2027 Core Set reporting must be submitted by the State Medicaid or CHIP Director by September 1, 2027. Please submit the request to (MACqualityTA@cms.hhs.gov).",
+      "page": 6,
+      "bbox": [
+        72.0,
+        574.484,
+        532.56,
+        629.173
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 96,
+      "type": "paragraph",
+      "text": "CMS is available for TA and to review draft submissions. CMS is committed to responding to these requests in a timely manner before the close of the mandatory reporting period to ensure states have time to complete reporting by December 31, 2027. If CMS denies a state’s request for exemption, the state will be expected to include the relevant population in that year’s annual Child and Adult Core Sets’ reporting.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        491.684,
+        539.854,
+        560.173
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 97,
+      "type": "paragraph",
+      "text": "Measure Stratification Since the inception of the Child and Adult Core Sets, CMS has collaborated with state Medicaid and CHIP programs to collect, report, and use Core Set measures to drive quality improvement.26 As part of these efforts, the statute provides for stratification and use of Core Set data “to estimate the overall national quality of health care for children, including children with special needs, and to perform comparative analyses of pediatric health care quality and racial, ethnic, and socioeconomic disparities in child health and health care for children.”27",
+      "page": 6,
+      "bbox": [
+        72.0,
+        382.004,
+        539.432,
+        479.173
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 98,
+      "type": "paragraph",
+      "text": "As set out in regulation and further detailed in the Initial Mandatory Core Set SHO Letter, states will be required to report stratified data for 50% of the mandatory 2027 Core Set measures.28 These measures are identified in Table 1. CMS selected this subset of measures because they cover the lifespan, from birth through adulthood, and reflect high priority areas for improvement in health care delivery and health outcomes. CMS also prioritized measures included in other quality programs, such as the Medicaid & CHIP Scorecard and the CMS Universal Foundation measure set.29,30",
+      "page": 6,
+      "bbox": [
+        72.0,
+        275.384,
+        535.477,
+        371.473
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 99,
+      "type": "paragraph",
+      "text": "For 2027, states will be expected to stratify the mandatory measures in Table 1 by race and ethnicity, sex, and geography, using established data standards.31 CMS has updated the required",
+      "page": 6,
+      "bbox": [
+        72.0,
+        233.984,
+        533.16,
+        261.073
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 101,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        72.0,
+        78.593,
+        539.2,
+        216.494
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "arabic numbers",
+      "number of list items": 9,
+      "previous list id": 88,
+      "next list id": 113,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            205.073,
+            163.5,
+            216.494
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "23 42 CFR § 437.10(c).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            193.553,
+            477.867,
+            204.974
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "24 Initial Core Set SHO: https://www.medicaid.gov/federal-policy-guidance/downloads/sho23005.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            182.093,
+            254.892,
+            193.514
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "25 42 CFR §§ 437.10(c), 437.15(a)(4) and (6).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            170.573,
+            334.521,
+            181.994
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "26 https://www.medicaid.gov/medicaid/quality-of-care/index.html",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            159.113,
+            222.357,
+            170.534
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "27 Section 1139A(a)(3)(D) of the Act.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            147.593,
+            206.836,
+            159.014
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "28 42 CFR § 437.10(b)(7) and (d).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            136.073,
+            384.811,
+            147.494
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "29 Scorecard: https://www.medicaid.gov/state-overviews/scorecard/index.html",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            124.613,
+            490.282,
+            136.034
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "30 Universal Foundation: https://www.nejm.org/doi/full/10.1056/NEJMp2215539?query=featured_home",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            78.593,
+            539.2,
+            124.514
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "31 For race and ethnicity, states should refer to the 2024 Office of Management and Budget (OMB) Statistical Policy Directive No. 15 (Directive No. 15): Standards for Maintaining, Collecting, and Presenting Federal Data on Race and Ethnicity https://www.federalregister.gov/d/2024-06469. States have until 2029 to bring their agency collections and publications into compliance with Directive No.15. For geography, states should use a minimum standard of",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "type": "paragraph",
+      "text": "categories for reporting in accordance with the 2024 updates to the Office of Management and Budget (OMB) standards and CMS will note any future changes to the standards in subsequent SHO letters. The annual resource manuals and TA briefs will provide additional details on the uniform data collection standards for the required stratification categories and the process to report these data in the QMR system. Stratification of measures by additional factors will be phased in as data standards are established and data becomes available. CMS is exploring stratifying quality measures across additional stratification categories, which could include by eligibility group such as the adult expansion group.",
+      "page": 7,
+      "bbox": [
+        72.0,
+        617.624,
+        527.974,
+        727.453
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 106,
+      "type": "caption",
+      "text": "Table 1",
+      "page": 7,
+      "bbox": [
+        72.0,
+        590.024,
+        108.36,
+        603.313
+      ],
+      "linked content id": 107,
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 107,
+      "type": "table",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        71.76,
+        190.32,
+        522.241,
+        584.04
+      ],
+      "pdfua_tag": "Table",
+      "level": "3",
+      "number of rows": 13,
+      "number of columns": 1,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 7,
+              "bounding box": [
+                73.125,
+                549.75,
+                520.875,
+                581.549
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "heading",
+                  "pdfua_tag": "H1",
+                  "id": 2,
+                  "level": "Doctitle",
+                  "page number": 7,
+                  "bounding box": [
+                    89.7,
+                    565.724,
+                    504.36,
+                    579.013
+                  ],
+                  "heading level": 1,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Child Core Set Measures for Stratification for 2026 and 2027 Core Set Reporting"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 7,
+                  "bounding box": [
+                    269.34,
+                    553.105,
+                    324.613,
+                    565.264
+                  ],
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "12 measures"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 7,
+              "bounding box": [
+                73.125,
+                524.82,
+                520.875,
+                549.75
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "level": "1",
+                  "page number": 7,
+                  "bounding box": [
+                    94.02,
+                    528.783,
+                    397.716,
+                    543.484
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "• Well-Child Visits in the First 30 Months of Life (W30-CH)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 7,
+              "bounding box": [
+                73.125,
+                501.66,
+                520.875,
+                524.82
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "level": "1",
+                  "page number": 7,
+                  "bounding box": [
+                    94.02,
+                    505.623,
+                    359.616,
+                    520.324
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "• Child and Adolescent Well-Care Visits (WCV-CH)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 7,
+              "bounding box": [
+                73.125,
+                478.5,
+                520.875,
+                501.66
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "level": "1",
+                  "page number": 7,
+                  "bounding box": [
+                    94.02,
+                    482.463,
+                    326.256,
+                    497.164
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "• Oral Evaluation, Dental Services (OEV-CH)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 7,
+              "bounding box": [
+                73.125,
+                455.34,
+                520.875,
+                478.5
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 12,
+                  "level": "1",
+                  "page number": 7,
+                  "bounding box": [
+                    94.02,
+                    459.303,
+                    480.576,
+                    474.004
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "• Follow-Up After Hospitalization for Mental Illness: Ages 6 to 17 (FUH-CH)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 6,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 7,
+              "bounding box": [
+                73.125,
+                432.18,
+                520.875,
+                455.34
+              ],
+              "row number": 6,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 14,
+                  "level": "1",
+                  "page number": 7,
+                  "bounding box": [
+                    94.02,
+                    436.143,
+                    385.236,
+                    450.844
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "• Prenatal and Postpartum Care: Up to Age 20 (PPC2-CH)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 7,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 7,
+              "bounding box": [
+                73.125,
+                394.32,
+                520.875,
+                432.18
+              ],
+              "row number": 7,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 16,
+                  "level": "1",
+                  "page number": 7,
+                  "bounding box": [
+                    94.02,
+                    412.983,
+                    392.556,
+                    427.684
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "• Live Births Weighing Less Than 2,500 Grams (LBW-CH)"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 17,
+                  "level": "2",
+                  "page number": 7,
+                  "bounding box": [
+                    130.02,
+                    398.283,
+                    314.388,
+                    412.984
+                  ],
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "• CMS calculates on behalf of states"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 8,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 7,
+              "bounding box": [
+                73.125,
+                356.52,
+                520.875,
+                394.32
+              ],
+              "row number": 8,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 19,
+                  "level": "1",
+                  "page number": 7,
+                  "bounding box": [
+                    94.02,
+                    360.483,
+                    315.576,
+                    389.824
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "• Low-Risk Cesarean Delivery (LRCD-CH) • CMS calculates on behalf of states"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 9,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 7,
+              "bounding box": [
+                73.125,
+                319.56,
+                520.875,
+                356.52
+              ],
+              "row number": 9,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 21,
+                  "level": "1",
+                  "page number": 7,
+                  "bounding box": [
+                    94.02,
+                    323.564,
+                    488.22,
+                    352.024
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "• Follow-up after Emergency Department Visit for Substance Use: Ages 6 to 17 (FUA-CH)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 10,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 7,
+              "bounding box": [
+                73.125,
+                282.6,
+                520.875,
+                319.56
+              ],
+              "row number": 10,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 23,
+                  "level": "1",
+                  "page number": 7,
+                  "bounding box": [
+                    94.02,
+                    286.604,
+                    509.555,
+                    315.064
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "• Asthma Medication Ratio (AMR-CH)32 or Weight Assessment and Counseling for Nutrition and Physical Activity for Children/Adolescents (WCC-CH)33"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 11,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 7,
+              "bounding box": [
+                73.125,
+                255.18,
+                520.875,
+                282.6
+              ],
+              "row number": 11,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 26,
+                  "level": "1",
+                  "page number": 7,
+                  "bounding box": [
+                    94.02,
+                    263.403,
+                    297.996,
+                    278.104
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "• Lead Screening in Children (LSC-CH)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 12,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 7,
+              "bounding box": [
+                73.125,
+                227.82,
+                520.875,
+                255.18
+              ],
+              "row number": 12,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 28,
+                  "level": "1",
+                  "page number": 7,
+                  "bounding box": [
+                    94.02,
+                    235.983,
+                    460.896,
+                    250.684
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "• Follow-up Care for Children Prescribed ADHD Medications (ADD-CH)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 13,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 7,
+              "bounding box": [
+                73.125,
+                190.8,
+                520.875,
+                227.82
+              ],
+              "row number": 13,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 30,
+                  "level": "1",
+                  "page number": 7,
+                  "bounding box": [
+                    94.02,
+                    194.804,
+                    488.58,
+                    223.324
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "• Avoidance of Antibiotic Treatment for Acute Bronchitis/Bronchiolitis: Ages 3 Months to 17 Years (AAB-CH)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "type": "paragraph",
+      "text": "core-based statistical area (CBSA) (https://www.census.gov/geographies/reference-maps/2020/geo/cbsa.html) with recommendation to move towards Rural-Urban Commuting Area Codes (https://www.ers.usda.gov/dataproducts/rural-urban-commuting-area-codes/).",
+      "page": 7,
+      "bbox": [
+        72.0,
+        133.793,
+        532.419,
+        167.869
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.02,
+      "text color": "[0.0, 0.0, 1.0]"
+    },
+    {
+      "id": 113,
+      "type": "list",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        72.0,
+        76.31,
+        535.061,
+        133.694
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 101,
+      "next list id": 122,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            110.813,
+            518.666,
+            133.694
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "32 2026 Core Set Reporting: Due to the retirement of this measure from the 2027 Core Set, states may choose to stratify WCC-CH in lieu of AMR-CH to meet mandatory 2026 Core Set reporting requirements.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            76.31,
+            535.061,
+            110.714
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "33 2027 Core Set Reporting: Due to the retirement of Asthma Medication Ratio: Ages 5 to 18 (AMR-CH), CMS has replaced it with WCC-CH for mandatory stratification in 2027. States may choose to stratify WCC-CH in lieu of AMR-CH to meet mandatory 2026 Core Set reporting requirements.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "type": "table",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        71.76,
+        535.38,
+        522.241,
+        727.981
+      ],
+      "pdfua_tag": "Table",
+      "level": "4",
+      "number of rows": 6,
+      "number of columns": 1,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 8,
+              "bounding box": [
+                73.125,
+                681.03,
+                520.875,
+                725.491
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "heading",
+                  "pdfua_tag": "H1",
+                  "id": 2,
+                  "level": "Doctitle",
+                  "page number": 8,
+                  "bounding box": [
+                    112.2,
+                    695.864,
+                    481.848,
+                    722.953
+                  ],
+                  "heading level": 1,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Adult Core Set Behavioral Health Measures Subject to Stratification for 2026 and 2027 Core Set Reporting"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 8,
+                  "bounding box": [
+                    272.1,
+                    683.305,
+                    321.851,
+                    695.464
+                  ],
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "5 measures"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 8,
+              "bounding box": [
+                73.125,
+                656.1,
+                520.875,
+                681.03
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 7,
+                  "level": "1",
+                  "page number": 8,
+                  "bounding box": [
+                    94.02,
+                    660.063,
+                    473.856,
+                    674.764
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "• Initiation and Engagement of Substance Use Disorder Treatment (IET-AD)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 8,
+              "bounding box": [
+                73.125,
+                619.14,
+                520.875,
+                656.1
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "level": "1",
+                  "page number": 8,
+                  "bounding box": [
+                    94.02,
+                    623.144,
+                    488.64,
+                    651.604
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "• Follow-Up After Emergency Department Visit for Substance Use: Age 18 and Older (FUA-AD)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 8,
+              "bounding box": [
+                73.125,
+                595.98,
+                520.875,
+                619.14
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 11,
+                  "level": "1",
+                  "page number": 8,
+                  "bounding box": [
+                    94.02,
+                    599.943,
+                    507.876,
+                    614.644
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "• Follow-Up After Hospitalization for Mental Illness: Ages 18 and older (FUH-AD)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 8,
+              "bounding box": [
+                73.125,
+                559.02,
+                520.875,
+                595.98
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 13,
+                  "level": "1",
+                  "page number": 8,
+                  "bounding box": [
+                    94.02,
+                    563.024,
+                    510.877,
+                    591.484
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "• Follow-up after Emergency Department Visit for Mental Illness: Age 18 and Older (FUM-AD)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 6,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 8,
+              "bounding box": [
+                73.125,
+                535.86,
+                520.875,
+                559.02
+              ],
+              "row number": 6,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 15,
+                  "level": "1",
+                  "page number": 8,
+                  "bounding box": [
+                    94.02,
+                    539.823,
+                    408.876,
+                    554.524
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "• Use of Pharmacotherapy for Opioid Use Disorder (OUD-AD)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "type": "paragraph",
+      "text": "Closing States and others are encouraged to visit the Performance Measurement page on Medicaid.gov for TA resources on Core Set reporting.34 States can also submit questions or request TA for reporting the Child and Adult Core Sets by sending an email to MACQualityTA@cms.hhs.gov. Please note that CMS is issuing this guidance on the 2027 Child and Adult Core Set mandatory reporting requirements early to give states’ sufficient time to prepare. However, if public health issues with applicable quality measures emerge in the interim or if there are significant changes to measure specifications, or the retirement of existing measures on the Core Sets, CMS may ask the workgroup to consider recommending additional changes to the 2027 Core Set. If you have questions about this SHO letter, please contact Deirdra Stockmann, Director, Division of Quality and Health Outcomes, at deirdra.stockmann@cms.hhs.gov.",
+      "page": 8,
+      "bbox": [
+        72.0,
+        342.884,
+        536.935,
+        522.853
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 120,
+      "type": "paragraph",
+      "text": "Sincerely, /s/ Dan Brillman Deputy Administrator, CMS Director, Center for Medicaid and CHIP Services (CMCS)",
+      "page": 8,
+      "bbox": [
+        324.0,
+        180.024,
+        488.184,
+        285.973
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 122,
+      "type": "list",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        72.0,
+        64.793,
+        513.558,
+        87.734
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 113,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            72.0,
+            64.793,
+            513.558,
+            87.734
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "34 https://www.medicaid.gov/medicaid/quality-of-care/performance-measurement/adult-and-child-health-carequality-measures/index.html",
+          "kids": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "id": "53966",
+  "elements": [
+    {
+      "id": 2,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        493.26,
+        695.4,
+        546.78,
+        746.04
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD051999_images/imageFile1.png"
+    },
+    {
+      "id": 3,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services",
+      "page": 1,
+      "bbox": [
+        36.0,
+        692.256,
+        320.966,
+        722.052
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 4,
+      "type": "paragraph",
+      "text": "Center for Medicaid and State Operations",
+      "page": 1,
+      "bbox": [
+        359.64,
+        676.956,
+        575.981,
+        692.952
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 6,
+      "type": "paragraph",
+      "text": "7500 Security Boulevard Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        437.7,
+        649.356,
+        576.012,
+        679.152
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 7,
+      "type": "paragraph",
+      "text": "May 19, 1999",
+      "page": 1,
+      "bbox": [
+        36.0,
+        635.676,
+        103.007,
+        651.444
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 8,
+      "type": "paragraph",
+      "text": "Dear State Medicaid Director:",
+      "page": 1,
+      "bbox": [
+        36.0,
+        602.856,
+        181.014,
+        618.624
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 9,
+      "type": "paragraph",
+      "text": "I am writing to you about an urgent matter that goes to the heart of ensuring that Medicaid claims can be properly processed and paid into the millennium.",
+      "page": 1,
+      "bbox": [
+        36.0,
+        556.296,
+        537.9,
+        585.864
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 10,
+      "type": "paragraph",
+      "text": "One of the first steps the Medicare program took to achieve millennium readiness was to renovate our claims processing contractors' systems to accept and process claims in a Year 2000-compliant format which allows for 8-digit date fields. We then notified all Medicare-participating providers and their billing agents that they must submit 8-digit date Y2K-compliant claims by no later than April 5, 1999, or their claims would be returned as unprocessable. Many private insurers have placed the same requirement on providers. To ease the transition to the new format, Medicare's fiscal intermediaries and carriers made compliant billing software available to all providers and submitters for free or at minimal cost.",
+      "page": 1,
+      "bbox": [
+        36.0,
+        440.676,
+        571.096,
+        539.244
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 11,
+      "type": "paragraph",
+      "text": "This necessary first step to ensure proper claims processing has been successful. Our latest statistics show that all but one Part B claims submitter and over 97 percent of Part A claims submitters that submit claims electronically are using the 8-digit date fields.",
+      "page": 1,
+      "bbox": [
+        36.0,
+        380.316,
+        546.828,
+        423.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "While we did not mandate an 8-digit date format for State Medicaid agencies, we understand from our Y2K site visits that States are either using a similar format, or in the cases were they continue to use a 6digit format, many are using \"bridging software\" to accommodate provider claims with 8-digit dates. While this may not, ultimately, be the optimal solution, it does provide a short-term solution during the transition to 8-digit formats.",
+      "page": 1,
+      "bbox": [
+        36.0,
+        306.096,
+        573.505,
+        363.264
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "To the extent such bridging software is not in place within your MMIS, you may be placing an unreasonable administrative burden on providers. We strongly urge you to use bridging software if you are not altering your MMIS system to process 8-digit date claims. If your State has chosen not to use bridging software, please have your MMIS Director contact our Regional Office Medicaid systems staff immediately to discuss the potential problem and what steps we can take together to reduce the burden on the provider community. Thank you.",
+      "page": 1,
+      "bbox": [
+        36.0,
+        218.136,
+        568.464,
+        289.044
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "Sincerely, /s/ Sally K. Richardson Director",
+      "page": 1,
+      "bbox": [
+        216.0,
+        145.716,
+        356.038,
+        201.084
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "cc: All HCFA Regional Administrators All HCFA Associate Regional Administrators for Medicaid and State Operations Lee Partridge, Director, Health Policy Unit, American Public Human Services Association Joy Wilson, Director, Health Committee, National Conference of State Legislatures Matt Salo, Senior Health Policy Analyst, National Governors' Association",
+      "page": 1,
+      "bbox": [
+        36.0,
+        71.496,
+        574.175,
+        128.664
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "FASG2:CN:990517-0032",
+      "page": 1,
+      "bbox": [
+        36.0,
+        38.736,
+        160.008,
+        54.504
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    }
+  ]
+}

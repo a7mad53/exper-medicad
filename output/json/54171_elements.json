@@ -1,0 +1,543 @@
+{
+  "id": "54171",
+  "elements": [
+    {
+      "id": 2,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        710.079,
+        284.191,
+        755.67
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 1,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        345.6,
+        692.76,
+        547.2,
+        773.4
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SHO083006_images/imageFile1.png"
+    },
+    {
+      "id": 4,
+      "type": "paragraph",
+      "text": "SHO #06-004",
+      "page": 1,
+      "bbox": [
+        432.0,
+        662.493,
+        499.508,
+        676.96
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 5,
+      "type": "paragraph",
+      "text": "Dear State Health Official: CMS developed the Payment Error Rate Measurement (PERM) program to comply with the Improper Payments Information Act of 2002, under which the Office of Management and Budget requires us to estimate improper payments in Medicaid and the State Children’s Health Insurance Program (SCHIP).1 We began implementation of the PERM program last year to measure a component of the Medicaid program in seventeen States. This year, CMS will use PERM to measure improper payments in SCHIP and has selected the States for review in Fiscal Year (FY) 2007 and beyond. As part of our national implementation strategy, we have selected States for the improper payment measurement in Medicaid by using a sampling methodology that ensures a State is selected for measurement once and only once every three years. In selecting the States for the improper payment measurement in SCHIP, we determined that we can measure the same States that are measured for Medicaid each year and produce a SCHIP error rate that will meet IPIA requirements. As with Medicaid, we will measure each State’s SCHIP program once and only once every three years. We believe that reviewing a State’s Medicaid and SCHIP programs in the same year will reduce administrative complexities, costs and burdens since some States may be able to combine staff and resources for both reviews. The SCHIP State selection for fiscal years (FY) 2007-2009 (which will rotate thereafter) is as follows:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        371.796,
+        533.165,
+        649.704
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 6,
+      "type": "heading",
+      "text": "States Selected for SCHIP Improper Payment Measurements",
+      "page": 1,
+      "bbox": [
+        149.34,
+        344.076,
+        462.701,
+        360.072
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 7,
+      "type": "table",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        66.36,
+        231.12,
+        535.74,
+        341.1
+      ],
+      "pdfua_tag": "Table",
+      "level": "1",
+      "number of rows": 3,
+      "number of columns": 2,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 1,
+              "bounding box": [
+                66.6,
+                301.86,
+                117.0,
+                340.62
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 1,
+                  "bounding box": [
+                    72.0,
+                    327.552,
+                    109.837,
+                    341.44
+                  ],
+                  "font": "Arial-BoldMT",
+                  "font size": 10.02,
+                  "text color": "[0.0]",
+                  "content": "FY 2007"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 1,
+              "bounding box": [
+                117.0,
+                301.86,
+                535.26,
+                340.62
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 1,
+                  "bounding box": [
+                    122.4,
+                    303.097,
+                    528.11,
+                    339.48
+                  ],
+                  "font": "ArialMT",
+                  "font size": 10.02,
+                  "text color": "[0.0]",
+                  "content": "North Carolina, Georgia, California, Massachusetts, New Jersey, Tennessee, West Virginia, Kentucky, Maryland, Alabama, South Carolina, Colorado, Utah, Vermont, Nebraska, New Hampshire, Rhode Island"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 1,
+              "bounding box": [
+                66.6,
+                270.36,
+                117.0,
+                301.86
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 3,
+                  "page number": 1,
+                  "bounding box": [
+                    72.0,
+                    288.553,
+                    109.837,
+                    302.44
+                  ],
+                  "font": "Arial-BoldMT",
+                  "font size": 10.02,
+                  "text color": "[0.0]",
+                  "content": "FY 2008"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 1,
+              "bounding box": [
+                117.0,
+                270.36,
+                535.26,
+                301.86
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 1,
+                  "bounding box": [
+                    122.4,
+                    275.621,
+                    515.848,
+                    300.48
+                  ],
+                  "font": "ArialMT",
+                  "font size": 10.02,
+                  "text color": "[0.0]",
+                  "content": "New York, Florida, Texas, Louisiana, Indiana, Mississippi, Iowa, Maine, Oregon, Arizona, Washington, District of Columbia, Alaska, Hawaii, Montana, South Dakota, Nevada"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 1,
+              "bounding box": [
+                66.6,
+                231.36,
+                117.0,
+                270.36
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 1,
+                  "bounding box": [
+                    72.0,
+                    257.053,
+                    109.837,
+                    270.94
+                  ],
+                  "font": "Arial-BoldMT",
+                  "font size": 10.02,
+                  "text color": "[0.0]",
+                  "content": "FY 2009"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 1,
+              "bounding box": [
+                117.0,
+                231.36,
+                535.26,
+                270.36
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 1,
+                  "bounding box": [
+                    122.4,
+                    232.658,
+                    500.228,
+                    268.98
+                  ],
+                  "font": "ArialMT",
+                  "font size": 10.02,
+                  "text color": "[0.0]",
+                  "content": "Pennsylvania, Ohio, Illinois, Michigan, Missouri, Minnesota, Arkansas, New Mexico, Connecticut, Virginia, Wisconsin, Oklahoma, North Dakota, Wyoming, Kansas, Idaho, Delaware"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "caption",
+      "text": "The PERM measurement for both Medicaid and SCHIP beginning in FY 2007 will review the fee-for-service (FFS), managed care, and eligibility components of the program. CMS has engaged Federal contractors to measure improper payments in the FFS and managed care components of Medicaid and SCHIP. In the year a State is reviewed under PERM, the State itself will conduct the measurement for the eligibility components of Medicaid and SCHIP. The",
+      "page": 1,
+      "bbox": [
+        72.0,
+        147.396,
+        534.988,
+        218.364
+      ],
+      "linked content id": 7,
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 10,
+      "type": "paragraph",
+      "text": "1 To obtain more information on the PERM program, we invite you to visit our website at http://www.cms.hhs.gov/MedicaidPERM.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        89.196,
+        502.303,
+        120.236
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 11,
+      "type": "paragraph",
+      "text": "Page 2 – State Health Official States selected for review in FY 2007 will receive more detailed information regarding State responsibilities under PERM, including instructions for conducting the eligibility reviews and an invitation to participate in a “kick-off” teleconference.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        686.076,
+        536.634,
+        757.044
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "We appreciate the cooperation States have afforded us in measuring improper payments in FY 2006 and we look forward to our continued partnership in the forthcoming years as we work to ensure the integrity of the Medicaid and SCHIP programs.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        630.876,
+        528.58,
+        674.244
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "Sincerely, /s/",
+      "page": 2,
+      "bbox": [
+        324.0,
+        548.076,
+        372.356,
+        591.444
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "Timothy B. Hill Dennis G. Smith Director Director Office of Financial Management Center for Medicaid and State Operations",
+      "page": 2,
+      "bbox": [
+        72.0,
+        492.876,
+        524.352,
+        536.244
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "cc: CMS Regional Administrators CMS Associate Regional Administrators",
+      "page": 2,
+      "bbox": [
+        72.0,
+        410.076,
+        268.3,
+        481.044
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "for Medicaid and State Operations",
+      "page": 2,
+      "bbox": [
+        84.0,
+        396.276,
+        249.3,
+        412.044
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "Martha Roherty Director, Health Policy Unit American Public Human Services Association",
+      "page": 2,
+      "bbox": [
+        72.0,
+        341.136,
+        294.695,
+        384.504
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "Joy Wilson Director, Health Committee National Conference of State Legislatures",
+      "page": 2,
+      "bbox": [
+        72.0,
+        285.936,
+        273.384,
+        329.304
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "Matt Salo Director of Health Legislation National Governors Association",
+      "page": 2,
+      "bbox": [
+        72.0,
+        230.736,
+        226.709,
+        274.104
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "Jacalyn Bryan Carden Director of Policy and Programs Association of State and Territorial Health Officials",
+      "page": 2,
+      "bbox": [
+        72.0,
+        175.536,
+        321.254,
+        218.904
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "Christie Raniszewski Herrera Director, Health and Human Services Task Force American Legislative Exchange Council",
+      "page": 2,
+      "bbox": [
+        72.0,
+        120.336,
+        308.845,
+        163.704
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "Lynne Flynn Director for Health Policy Council of State Governments",
+      "page": 2,
+      "bbox": [
+        72.0,
+        65.136,
+        217.63,
+        108.504
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    }
+  ]
+}

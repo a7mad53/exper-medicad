@@ -1,0 +1,792 @@
+{
+  "id": "168536",
+  "elements": [
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        71.991,
+        702.706,
+        283.955,
+        748.35
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 25,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        398.65,
+        694.55,
+        539.85,
+        748.8
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib08212024_images/imageFile1.png"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "CMCS Informational Bulletin DATE: August 21, 2024 FROM: Daniel Tsai, Deputy Administrator and Director",
+      "page": 1,
+      "bbox": [
+        72.0,
+        601.604,
+        374.436,
+        670.093
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "Center for Medicaid & CHIP Services (CMCS)",
+      "page": 1,
+      "bbox": [
+        144.0,
+        587.804,
+        371.915,
+        601.093
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "SUBJECT: Basic Health Program; Federal Funding Methodology for",
+      "page": 1,
+      "bbox": [
+        72.0,
+        560.204,
+        420.036,
+        573.493
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "Program Year 2025",
+      "page": 1,
+      "bbox": [
+        144.0,
+        546.404,
+        238.561,
+        559.693
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "The Centers for Medicare & Medicaid Services (CMS) is responsible for developing the formula to calculate the amount of Federal funding available for a state’s Basic Health Program (BHP). CMS published the Basic Health Program; Federal Funding Methodology for Program Year 2023 in the online version of the Federal Register on December 20, 2022 (87 FR 77722) (hereinafter referred to as 2023 BHP Final Rule). Previously, Federal BHP regulations required CMS to publish the BHP methodology annually. Under 42 CFR 600.610, as revised in the 2023 BHP Final Rule, CMS only publishes a revised BHP payment methodology as needed.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        437.804,
+        536.808,
+        533.893
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 23,
+      "type": "paragraph",
+      "text": "We have determined that we do not need to update the methodology for 2025 and will continue to use the methodology published in the 2023 BHP Final Rule. That methodology will continue to be in effect until CMS publishes a different methodology. Per 42 CFR 600.610(b), CMS will publish any changes to the BHP methodology in the Federal Register.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        370.604,
+        531.048,
+        425.293
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "This Informational Bulletin specifies the final values for the factors needed to calculate the Federal BHP payment rates for 2025, using the methodology published in the 2023 BHP Final Rule. In addition, this guidance reminds states operating a BHP for 2025 of the need to make two decisions: (1) whether or not to develop a retrospective population health factor (PHF) adjustment methodology; and (2) whether to use the 2024 or 2025 qualified health plan (QHP) premiums as the basis for calculating the 2025 BHP Federal payments.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        275.804,
+        539.4,
+        358.093
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 26,
+      "type": "heading",
+      "text": "Updated Values for Variables Used in Payment Equations",
+      "page": 1,
+      "bbox": [
+        72.0,
+        250.004,
+        369.229,
+        263.293
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "This section briefly describes the 2025 values for the income reconciliation factor, premium trend factor, and the section 1332 waiver factor. All other factors remain the same as previously published in the 2023 BHP Final Rule.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        196.604,
+        532.319,
+        237.493
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 28,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.0,
+        170.804,
+        262.235,
+        184.093
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 34,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            170.804,
+            262.235,
+            184.093
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "1. Income Reconciliation Factor (IRF)",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "As described in section III.D.6 of the 2023 BHP Final Rule, the income reconciliation factor (IRF) is used to estimate the reconciliation that otherwise would happen for individuals receiving advanced payments of the premium tax credit (APTC) for enrollment in a QHP through an Exchange. Because enrollment in a QHP is a requirement for individuals to receive APTC, individuals determined or assessed as eligible for a BHP are not eligible to",
+      "page": 1,
+      "bbox": [
+        90.0,
+        89.924,
+        533.556,
+        158.413
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "receive APTC for coverage in the Exchange. Because they do not receive APTC, BHP enrollees are not subject to the same APTC reconciliation as Exchange enrollees.",
+      "page": 2,
+      "bbox": [
+        90.0,
+        693.644,
+        505.632,
+        720.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "The IRF accounts for (a) the difference between calculating estimated PTC (which is based on income at initial application for enrollment) and (b) actual income, as reflected on individual Federal income tax returns following the end of the plan year. States may not have access to BHP enrollees’ actual income relative to the Federal poverty level (FPL) during the plan year.",
+      "page": 2,
+      "bbox": [
+        90.0,
+        612.644,
+        537.768,
+        681.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 33,
+      "type": "paragraph",
+      "text": "For 2025, the Office of Tax Analysis (OTA) in the Department of the Treasury has estimated that the IRF for states that have implemented the Medicaid expansion to cover adults up to 133 percent of the FPL will be 95.20 percent, and for states that have not implemented the Medicaid expansion and do not cover adults up to 133 percent of the FPL will be 96.24 percent.1The value of the IRF for 2025 is 95.20 percent, as both states currently operating a BHP are Medicaid expansion states.",
+      "page": 2,
+      "bbox": [
+        90.0,
+        517.844,
+        537.24,
+        600.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 34,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.0,
+        304.244,
+        253.956,
+        505.333
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 28,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            492.044,
+            230.916,
+            505.333
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "2. Premium Trend Factor (PTF)",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 12,
+              "page number": 2,
+              "bounding box": [
+                90.0,
+                397.244,
+                539.508,
+                479.533
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "As described in section III.E of the 2023 BHP Final Rule, states have the option to have their final 2025 Federal BHP payment rates (based on actual enrollment data) calculated using (1) the projected 2025 adjusted reference premium (ARP) (that is, using 2024 premium data multiplied by the premium trend factor defined below)2, or (2) the 2025 QHP premiums. This approach and the determination of the premium trend factor (PTF) is consistent with the current methodology."
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 13,
+              "page number": 2,
+              "bounding box": [
+                90.0,
+                330.044,
+                537.48,
+                384.733
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "For the PTF, we use the annual growth rate in private health insurance expenditures per enrollee from the 2023-2032 National Health Expenditure projections, developed by the Office of the Actuary in CMS (NHE projection tables, Table 17). Based on these projections, the PTF will be 5.0 percent for BHP program year 2025."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            304.244,
+            253.956,
+            317.533
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "3. Section 1332 Waiver Factor (WF)",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "type": "paragraph",
+      "text": "As described in section III.D.7 of the 2023 BHP Final Rule, for a state that operates a BHP and an approved section 1332 waiver, the BHP can impact the section 1332 waiver passthrough funding for that state. For example, the existence of a BHP impacts aggregate PTC amounts in the state because the BHP moves some individuals, who would otherwise be eligible for PTC, out of Exchange coverage. Similarly, as the section 1332 waiver may impact the benchmark QHP premiums and the PTCs in a state, the waiver may also have an effect on the calculation of Federal BHP payments in a state operating a BHP.",
+      "page": 2,
+      "bbox": [
+        90.0,
+        195.644,
+        530.04,
+        291.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 36,
+      "type": "paragraph",
+      "text": "As described in the 2023 BHP Final Rule, we determined it is appropriate to account for the impact of an approved section 1332 waiver when calculating Federal BHP payments by including the section 1332 WF in the 2023 BHP payment methodology.",
+      "page": 2,
+      "bbox": [
+        90.0,
+        142.244,
+        531.528,
+        183.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 38,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.0,
+        72.006,
+        517.764,
+        94.934
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            83.526,
+            517.764,
+            94.934
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "1 States may cover adults under age 65 with income at or below 133 percent of the FPL under 42 CFR 435.119.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            72.006,
+            266.849,
+            83.414
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "2 See Equation (2b) of the 2023 BHP Final Rule.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "type": "paragraph",
+      "text": "The section 1332 WF is equal to the ratio of (1) the second lowest cost silver plan premium that would have been in place without the waiver for the plan year to (2) the second lowest cost silver plan premium in place with the waiver for the plan year, as determined for the purposes of calculating the section 1332 waiver pass-through payment.3 This factor will be calculated specific to each state and geographic area, to the extent that the factor may vary across geographic areas. The second lowest cost silver plan premiums with and without the waiver, as provided by the state as part of the section 1332 waiver requirements, will be used to calculate the factor.",
+      "page": 3,
+      "bbox": [
+        90.0,
+        610.844,
+        536.52,
+        720.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "Pursuant to the 2023 BHP Final Rule, in the event the 2025 premium information is not available prior to the calculation of the Federal BHP payments in the fall prior to the start of the 2025 BHP program year, we will temporarily use values from the 2024 waiver reporting, and then retroactively update the payment rates and payments once the values for the 2025 plan year are known.",
+      "page": 3,
+      "bbox": [
+        90.0,
+        529.844,
+        535.2,
+        598.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "In the event that a state adopts a new section 1332 waiver or waiver amendment that could delay the timeline by which the state would receive BHP funding, we will initially calculate the rates without adjustment for the section 1332 WF, and then retroactively adjust payment rates and payments using the updated waiver data once it becomes available.",
+      "page": 3,
+      "bbox": [
+        90.0,
+        462.644,
+        531.816,
+        517.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 43,
+      "type": "heading",
+      "text": "State Options Regarding 2025 BHP Funding Methodology",
+      "page": 3,
+      "bbox": [
+        72.0,
+        436.844,
+        370.08,
+        450.133
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 44,
+      "type": "paragraph",
+      "text": "This section briefly describes the state options to 1) use 2024 or 2025 QHP premiums for BHP payments and 2) include a retrospective state-specific health risk adjustment in the certified methodology. Specific deadlines for electing each state option are outlined below.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        383.444,
+        526.632,
+        424.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 45,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        71.998,
+        533.52,
+        370.933
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "next list id": 59,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            357.644,
+            488.988,
+            370.933
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "1. State Option to Use 2024 or 2025 QHP Premiums for 2025 BHP Federal Payments",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 7,
+              "page number": 3,
+              "bounding box": [
+                90.0,
+                290.444,
+                530.996,
+                345.133
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "As described above, states have the option to have their final 2025 Federal BHP payment rates (based on actual enrollment data) calculated using (1) the projected 2025 ARP (that is, using 2024 premium data multiplied by the premium trend factor, which is 5.0 percent as described above), or (2) the 2025 QHP premiums."
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 8,
+              "page number": 3,
+              "bounding box": [
+                90.0,
+                223.244,
+                537.36,
+                277.933
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "Deadline to elect option: States operating a BHP have 30 days from the release of this document to notify CMS if they elect to use the projected 2025 ARP as the basis for the 2025 BHP Federal payments. If the state does not notify CMS of its intent by September 20, 2024, the 2025 QHP premiums will be used."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            183.644,
+            533.52,
+            210.733
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "2. State Option to Include Retrospective State-specific Health Risk Adjustment in the Certified Methodology",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 10,
+              "page number": 3,
+              "bounding box": [
+                90.0,
+                130.244,
+                530.267,
+                171.133
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "To account for the potential differences in the average health status between BHP enrollees and people enrolled through the Exchanges, CMS included the population health factor (PHF) in the 2023 BHP Final Rule payment methodology. To the extent that BHP enrollees"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            71.998,
+            523.634,
+            106.454
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "3 Office of Tax Analysis, Department of Treasury, “Method for Calculation of Section 1332 Reinsurance Waiver 2023 Premium Tax Credit Pass-through Amounts,” March 2023. https://www.cms.gov/files/document/1332-ota-methodology-2023-reinsurance-pass-through-march-2023.pdf",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "type": "paragraph",
+      "text": "would have been enrolled through an Exchange in the absence of a BHP in a state, the exclusion of those BHP enrollees in the Exchange may affect the average health status of the overall population and the expected QHP premiums.",
+      "page": 4,
+      "bbox": [
+        90.0,
+        679.844,
+        535.608,
+        720.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 49,
+      "type": "paragraph",
+      "text": "We currently do not believe that there is evidence that the BHP population would have better or poorer health status than the Exchange population. At this time, there continues to be a lack of data on the experience in the Exchanges that limits the ability to analyze the potential health differences between these groups of enrollees. More specifically, Exchanges have been in operation since 2014, and two States have operated BHPs since 20154, but data is not available to perform the analysis necessary to determine if there are differences in the average health status between BHP and Exchange enrollees. In addition, differences in population health may vary across States.",
+      "page": 4,
+      "bbox": [
+        90.0,
+        557.444,
+        537.336,
+        667.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "Given these analytic challenges and the limited data about Exchange coverage and the characteristics of BHP-eligible consumers, the PHF will remain 1.00 for program year 2025, unless the state elects to use the retrospective health risk adjustment as described below.",
+      "page": 4,
+      "bbox": [
+        90.0,
+        504.044,
+        534.12,
+        544.933
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 51,
+      "type": "paragraph",
+      "text": "Section III.F of the 2023 BHP Final Rule permits states operating a BHP to include, as part of the certified methodology, a retrospective adjustment to the Federal BHP payments to reflect the actual value that would be assigned to the PHF based on data accumulated during program year 2025 for each rate cell.",
+      "page": 4,
+      "bbox": [
+        90.0,
+        436.844,
+        532.92,
+        491.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 52,
+      "type": "paragraph",
+      "text": "A state electing the option to implement a retrospective population health risk adjustment must submit a proposed protocol to CMS as part of the BHP payment methodology, subject to CMS approval and certification by the Chief Actuary of CMS in consultation with the Office of Tax Analysis.",
+      "page": 4,
+      "bbox": [
+        90.0,
+        369.644,
+        530.256,
+        424.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 53,
+      "type": "paragraph",
+      "text": "Deadline to submit PHF adjustment protocol: The state must submit a proposed protocol to adjust the Federal BHP payment based on a PHF for the 2025 program year within 60 days of the release of this document. If a state does not submit a PHF methodology by October 20, 2024, no adjustment will be made. For a state to implement the retrospective health risk adjustment, CMS must approve the state’s protocol within 60 days of receipt.",
+      "page": 4,
+      "bbox": [
+        90.0,
+        288.644,
+        531.528,
+        357.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 55,
+      "type": "paragraph",
+      "text": "For more information on the Basic Health Program or for questions related to the BHP funding methodology please contact Chris Truffer at Christopher.Truffer@cms.hhs.gov or Cassie Lagorio at Cassie.Lagorio@cms.hhs.gov.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        235.244,
+        528.48,
+        276.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 59,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        72.0,
+        72.006,
+        457.29,
+        83.414
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 45,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            72.006,
+            457.29,
+            83.414
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "4 While New York implemented its BHP in July 2015, it suspended operations on April 1, 2024.",
+          "kids": []
+        }
+      ]
+    }
+  ]
+}

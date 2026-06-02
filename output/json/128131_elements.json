@@ -1,0 +1,2848 @@
+{
+  "id": "128131",
+  "elements": [
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        724.3,
+        283.958,
+        769.944
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 33,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        421.75,
+        715.6,
+        562.95,
+        769.85
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib112321_images/imageFile1.png"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "CMCS Informational Bulletin DATE: November 23, 2021 FROM: Daniel Tsai, Deputy Administrator and Director",
+      "page": 1,
+      "bbox": [
+        72.0,
+        628.124,
+        374.436,
+        697.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "Center for Medicaid and CHIP Services (CMCS)",
+      "page": 1,
+      "bbox": [
+        144.0,
+        614.324,
+        379.956,
+        627.613
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 35,
+      "type": "heading",
+      "text": "SUBJECT: Updates to Intake Process for State Submissions to CMS",
+      "page": 1,
+      "bbox": [
+        72.0,
+        586.724,
+        433.271,
+        600.013
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 36,
+      "type": "paragraph",
+      "text": "This CMCS Informational Bulletin provides direction to state Medicaid and Children’s Health Insurance Program (CHIP) agencies on a new process for certain key state submissions to the Centers for Medicare & Medicaid Services (CMS). These actions include certain Medicaid state plan amendments (SPAs), CHIP SPAs, 1915(b) waiver actions, and Appendix K 1915(c) waiver amendments that are not already submitted through an electronic platform. Effective February 1, 2022, state officials are asked to adjust their processes for submitting these actions in accordance with this Bulletin to ensure that they are received and processed timely by CMCS.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        462.644,
+        535.8,
+        558.613
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 37,
+      "type": "heading",
+      "text": "Background",
+      "page": 1,
+      "bbox": [
+        72.0,
+        435.044,
+        135.432,
+        448.333
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "Over the last several years, CMS undertook several steps to review and improve the SPA and 1915 waiver review process, including decreasing processing times. To inform the process improvement efforts, CMS analyzed various SPA and waiver processing metrics, conducted an intensive review of the current SPA standard operating procedures, and consulted with key stakeholders including the National Association of Medicaid Directors (NAMD), state Medicaid agency staff, and several National Associations involved in the administration of 1915 waivers. Based on these steps, CMCS implemented a series of operational improvements that have led to increased efficiency and a significant reduction in processing times. The changes included:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        310.844,
+        534.959,
+        420.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 39,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        90.0,
+        113.564,
+        527.04,
+        297.064
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 5,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            268.604,
+            509.16,
+            297.064
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Early SPA and waiver review, including a call with the state within 15 days of each submission to review the intent of the submission and any critical timelines;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            226.364,
+            527.04,
+            268.624
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• SPA and 1915 waiver toolkits posted on Medicaid.gov that include a package of tools available to states to help develop complete SPA and section 1915 waiver submissions, including preprints, templates, checklists and other guidance;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            197.924,
+            525.288,
+            226.384
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• A strategy to partner with states to reduce the backlog of SPAs pending a response to a Request for Additional Information (RAI);",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            142.004,
+            527.027,
+            197.944
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Updates to the CMS SPA and 1915 waiver processing Standard Operating Procedures (SOPs) to create three potential paths that a SPA or waiver can follow (expedited, escalation, and standard review) to ensure that each action is processed as efficiently as possible; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            113.564,
+            524.551,
+            142.024
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Three specific updates to the 1915(c) waiver processing SOPs to increase efficiency of their review.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "type": "paragraph",
+      "text": "The collective changes are described in two CMCS Informational Bulletins released in November of 2017 and August of 2018.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        72.164,
+        488.279,
+        99.253
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "The contents of this document do not have the force and effect of law and are not meant to bind the public in any way, unless specifically incorporated into a contract. This document is intended only to provide clarity to the public regarding existing requirements under the law.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        14.37,
+        521.579,
+        45.1
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "Since CMS began this initiative, the processing times for Medicaid SPAs and 1915 waiver actions have steadily improved each calendar year, reflecting a continuing decline in median total processing times, and a corresponding increase in the percentage of actions approved on the first 90-day clock (review period) for both SPA and waiver business lines. For example:",
+      "page": 2,
+      "bbox": [
+        72.0,
+        651.044,
+        537.648,
+        705.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 44,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.0,
+        566.684,
+        501.708,
+        637.384
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            608.924,
+            494.388,
+            637.384
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• As compared to 2016, median total processing times in 2019 for Medicaid SPAs decreased by 18% from 82 days to 67 days.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            566.684,
+            501.708,
+            608.944
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• During the same timeframe, median total processing times for 1915(c) waiver amendments decreased by 18% from 78 to 49 days. 1915(c) waiver renewal times decreased by 41% and 1915(b) waiver action times decreased by 14%.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "However, CMCS continues to explore additional improvements to our business processes to increase the efficiency, effectiveness, and quality of SPA and 1915 waiver reviews.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        525.284,
+        514.56,
+        552.373
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "To that end, CMS is announcing an update in the submission process for certain Medicaid SPAs, 1915(b) and 1915(c) waiver actions, certain CHIP SPAs, and all managed care-related actions. With this letter, CMS is announcing that, effective February 1, 2022, we will be ending the use of regionally based mailboxes for submission of these actions, and instead, states will be required to submit all Medicaid and CHIP SPA and 1915(b) and 1915(c) waiver actions that are not submitted through one of CMS’ electronic systems, to a single web-based portal. In addition, states will submit Medicaid and CHIP managed care contract actions to a dedicated mailbox, and follow separate mailbox instructions for rate certifications and state directed payment preprints. These changes will enable CMS to more quickly process these state submissions, and is part of CMS’ continuing commitment to streamline the SPA, 1915(b) and 1915(c) waiver, and managed care contract and preprint submission and adjudication processes.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        359.684,
+        539.881,
+        510.973
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 47,
+      "type": "heading",
+      "text": "Updated Submission Process for Certain Medicaid SPAs, 1915 (b) and (c) Waiver Actions, and certain CHIP SPAs",
+      "page": 2,
+      "bbox": [
+        72.0,
+        318.284,
+        533.472,
+        345.373
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 48,
+      "type": "paragraph",
+      "text": "State Medicaid agencies are currently required to submit certain paper-based Medicaid SPAs, 1915(b) waiver actions, Appendix K 1915(c) waiver amendments, state responses to request for additional information (RAIs) for these corresponding actions, and state requests for temporary extensions to their 1915(b) and (c) waivers, to one of ten regional office SPA mailboxes. Starting on February 1, 2022, CMS is modifying the state transmittal process for these submissions. In order to be processed, States will need to submit these state actions (described in more detail below and in Appendix A) to the new centralized portal at http://onemac.cms.gov/. The ten regional office SPA mailboxes will no longer accept state action items.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        194.084,
+        537.756,
+        303.973
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 49,
+      "type": "paragraph",
+      "text": "States are currently required to submit paper-based CHIP SPAs to a CHIP SPA mailbox. Starting on February 1, 2022, CMS is modifying the state transmittal process for these submissions. States will be required to submit these state actions (described in more detail below and in Appendix A) to the new centralized portal at http://onemac.cms.gov/. The CHIP SPA mailbox will no longer accept state action items.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        111.284,
+        540.288,
+        179.773
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 51,
+      "type": "paragraph",
+      "text": "The OneMAC Portal was developed by CMS in close consultation with a team of states who provided integral feedback during the design and testing process. It is available at http://onemac.cms.gov/is a web-based platform that allows states to submit certain official SPA and Waiver actions to CMS. The actions will not be created in the OneMAC portal; rather, the submission documents will be created in advance (as states do today) and states will upload those documents into the portal and input basic information about the submission. The new portal will replace the current 10 submission email boxes:",
+      "page": 3,
+      "bbox": [
+        72.0,
+        623.444,
+        540.24,
+        719.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 53,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        90.0,
+        538.083,
+        510.952,
+        609.664
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            581.204,
+            510.952,
+            609.664
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Creating one submission process for all states to use for the designated submission types described below, eliminating state confusions about the submission procedures;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            552.764,
+            501.724,
+            581.224
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Allowing all related attachments to be submitted in one submission through the portal, eliminating multiple emails, and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            538.083,
+            404.88,
+            552.784
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Eliminating failed submissions based on e-mail attachment sizes.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "type": "paragraph",
+      "text": "CMS anticipates that this will reduce burden on states and CMS, thereby leading to more efficient and timely processing of all submissions. Appendix B provides additional information on the fields states will need to complete for each submission, as well as, instructions on how to enter and upload information to the portal.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        469.124,
+        537.721,
+        523.813
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 55,
+      "type": "paragraph",
+      "text": "This change does not apply to electronic Medicaid SPAs, CHIP SPAs and waiver submissions processed in the following systems: Medicaid and CHIP Program Portal (MACPro), Medicaid Model Data Lab (MMDL), and the Waiver Management System (WMS). States will continue to submit these actions electronically through the appropriate system.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        400.124,
+        536.016,
+        454.813
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 56,
+      "type": "paragraph",
+      "text": "Effective February 1, 2022, states should submit the following paper-based actions to the new centralized OneMAC portal at http://onemac.cms.gov/:",
+      "page": 3,
+      "bbox": [
+        72.0,
+        358.724,
+        499.944,
+        385.813
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 57,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        90.0,
+        186.243,
+        530.737,
+        344.944
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 8,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            330.243,
+            513.456,
+            344.944
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Amendments to your Medicaid state plans (not submitted through MACPro or MMDL);",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            301.724,
+            530.737,
+            330.304
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Official state responses to formal RAIs for Medicaid SPAs submitted through the new portal (not submitted through MACPro),",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            273.284,
+            521.641,
+            301.744
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Section 1915(b) waiver submissions and all associated attachments (not submitted through WMS),",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            258.603,
+            507.336,
+            273.304
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Section 1915(c) Appendix K amendments (which cannot be submitted through WMS);",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            230.204,
+            517.56,
+            258.664
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Official state responses to formal RAIs for Section 1915(b) waiver actions (in addition to submitting waiver changes in WMS, if applicable);",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            215.523,
+            476.856,
+            230.224
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• State requests for temporary extensions for section 1915(b) and 1915(c) waivers;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            200.883,
+            456.96,
+            215.584
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Amendments to your CHIP state plans (not submitted through MMDL); and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            186.243,
+            516.6,
+            200.944
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Official state responses to formal RAIs for CHIP SPAs submitted through the new portal.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "type": "paragraph",
+      "text": "CMS reminds states that the regulations at 42 C.F.R. § 430.12 describe the requirements for submitting Medicaid SPAs. As part of the submission through the portal, states need to include a completed Transmittal and Notice of Approval of State Plan Material (CMS 179) form and a cover letter to the CMCS. The regulations at 42 C.F.R. §§ 430.25, 431.55 and 441.301 describe the requirements for submitting section 1915(b) and 1915(c) waivers. The regulations at 42 C.F.R. §§ 457.60 and 457.65 describe the requirements for submitting CHIP SPAs. As part of the CHIP submission through the portal, states should include a copy of the current state plan, a redline version",
+      "page": 3,
+      "bbox": [
+        72.0,
+        75.764,
+        532.081,
+        171.853
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 60,
+      "type": "paragraph",
+      "text": "and a clean version of the proposed changes to the existing state plan pages being amended, and a cover letter to CMCS. The state can include budget documents, public notice or tribal consultation, if applicable, and any other documents that will assist in the review of the CHIP SPA.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        678.644,
+        535.478,
+        719.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 61,
+      "type": "paragraph",
+      "text": "When submitting a SPA or section 1915 waiver action to http://onemac.cms.gov/, a state’s submittal will be considered an official state submission. As a result, the state will receive an electronic confirmation that the formal action was received along with information about the 90th day. As of February 1, 2022, the formal actions listed above will only be considered received by CMS if they have been submitted via http://onemac.cms.gov/ and the state has received an electronic receipt. If a state has not received such a notification for a SPA or waiver submissions, the state should contact its state lead or project officer or the CMS lead for home and community-based services or managed care.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        554.444,
+        538.681,
+        664.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 64,
+      "type": "paragraph",
+      "text": "Please see Appendix B, with additional information regarding the new CMS portal for state submissions including access, instructions and Help Desk support.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        513.044,
+        489.294,
+        540.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 65,
+      "type": "heading",
+      "text": "Updated Submission Process for Managed Care Actions:",
+      "page": 4,
+      "bbox": [
+        72.0,
+        485.444,
+        350.076,
+        498.733
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 66,
+      "type": "paragraph",
+      "text": "Similar to the SPA and waiver submission process, states currently submit all actions related to Medicaid and CHIP managed care as well as PACE programs to their respective regional office managed care resource mailbox. To enhance our ability to more quickly process these actions CMCS is also updating the submission process for these actions. These changes are described below.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        416.444,
+        536.593,
+        471.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 67,
+      "type": "paragraph",
+      "text": "Managed Care Contracts & Rates and PACE Rates Starting February 1, 2022, states are expected to submit the following types of managed care and PACE submissions to one centralized mailbox at MCOGDMCOActions@cms.hhs.gov:",
+      "page": 4,
+      "bbox": [
+        72.0,
+        347.444,
+        513.72,
+        402.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 70,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        90.0,
+        246.603,
+        517.56,
+        333.664
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 5,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            318.963,
+            418.656,
+            333.664
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• All state contract actions with external quality review organizations;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            304.323,
+            336.216,
+            319.024
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• All state contract actions with enrollment brokers;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            289.683,
+            475.777,
+            304.384
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• All submissions for proposed Medicaid capitation rates for PACE organizations;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            261.284,
+            517.56,
+            289.744
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• All state contract actions with Medicaid managed care plans, including contract actions incorporating Medicaid risk-based capitation rates (and associated rate certifications); and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            246.603,
+            377.16,
+            261.304
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• All state contract actions with CHIP managed care entities.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "type": "paragraph",
+      "text": "Additionally, states should continue to submit all state contract actions with Medicaid managed care plans, including associated rate certifications, to the MMCratesetting@cms.hhs.gov mailbox to ensure timely review of Medicaid managed care rate development.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        191.324,
+        538.368,
+        232.213
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 73,
+      "type": "paragraph",
+      "text": "Preprints for State Directed Payments The managed care regulations at 42 C.F.R. § 438.6(c) provide states the ability, under certain conditions, to implement payment arrangements that direct the plan’s expenditures under Medicaid managed care contracts. These state directed payment initiatives require CMS approval of an associated preprint. Similar to the above processes, under our previous organizational structure, there were ten regional office mailboxes for state submission of these state directed payment preprints.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        81.044,
+        532.128,
+        177.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 76,
+      "type": "paragraph",
+      "text": "Starting February 1, 2022, states should submit the following materials associated with state direct payments to one centralized mailbox at statedirectedpayment@cms.hhs.gov.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        678.644,
+        520.18,
+        705.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 78,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        90.0,
+        623.444,
+        521.762,
+        664.739
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.0,
+            651.044,
+            400.777,
+            664.739
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• All preprints for Medicaid state directed payment arrangements;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.005,
+            637.244,
+            521.762,
+            650.939
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• All state responses to CMS questions associated with state directed payment preprints; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            90.0,
+            623.444,
+            421.08,
+            637.139
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• All state requests for technical assistance on state directed payments.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "type": "paragraph",
+      "text": "For your reference, we have included a chart in the attachment to this letter that will help your staff clearly identify the correct method or mailbox to use for state submissions, effective February 1, 2022.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        582.044,
+        538.68,
+        609.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 80,
+      "type": "paragraph",
+      "text": "These updated transmittal procedures are intended to increase the effectiveness and efficiency of the Medicaid and CHIP programs, and to simplify and centralize the submission process. If you have any questions about these changes, please contact the appropriate CMCS MCOG state lead.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        526.844,
+        538.321,
+        567.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 81,
+      "type": "heading",
+      "text": "Closing",
+      "page": 5,
+      "bbox": [
+        72.0,
+        499.244,
+        109.32,
+        512.533
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 83,
+      "type": "paragraph",
+      "text": "CMS is committed to continuing to improve the efficiency and timeliness of Medicaid SPAs, 1915 Waivers, CHIP SPAs, managed care contracts and rates, and state directed payment submission and review processes. To do so, the agency is updating the submission process for certain Medicaid SPAs, 1915(b) and 1915(c) waivers, CHIP SPAs, and all managed care-related actions. CMS looks forward to working with States to implement the new procedures.",
+      "page": 5,
+      "bbox": [
+        71.988,
+        417.644,
+        531.474,
+        484.986
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 11.52,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 84,
+      "type": "paragraph",
+      "text": "If you have any questions or need additional information, please contact Adrienne Delozier, Senior Technical Advisor, Disabled and Elderly Health Programs Group, Adrienne.Delozier@cms.hhs.gov and Kaitlin Devine, Director, Division of Information Systems, Kaitlin.Devine@cms.hhs.gov.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        364.828,
+        531.934,
+        403.987
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 11.52,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 88,
+      "type": "heading",
+      "text": "Appendix A: Submission of State SPA, 1915(c) Waiver and Managed Care-related Actions Please use the procedures described below for the following state submissions:",
+      "page": 6,
+      "bbox": [
+        72.0,
+        503.204,
+        516.588,
+        539.533
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 90,
+      "type": "table",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        47.16,
+        100.08,
+        744.96,
+        503.161
+      ],
+      "pdfua_tag": "Table",
+      "level": "2",
+      "number of rows": 6,
+      "number of columns": 3,
+      "next table id": 92,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                47.7,
+                487.08,
+                465.72,
+                502.321
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 6,
+                  "bounding box": [
+                    214.56,
+                    488.204,
+                    298.849,
+                    501.493
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Submission Type"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                465.72,
+                487.08,
+                564.72,
+                502.321
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 3,
+                  "page number": 6,
+                  "bounding box": [
+                    475.56,
+                    488.204,
+                    554.76,
+                    501.493
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "System of Entry"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                564.72,
+                487.08,
+                744.42,
+                502.321
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 6,
+                  "bounding box": [
+                    621.84,
+                    488.204,
+                    667.152,
+                    501.493
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Location"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                47.7,
+                412.56,
+                465.72,
+                487.08
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 6,
+                  "bounding box": [
+                    48.12,
+                    472.604,
+                    303.096,
+                    485.893
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Medicaid SPAs and State Responses to RAIs related to:"
+                },
+                {
+                  "type": "list",
+                  "pdfua_tag": "L",
+                  "id": 7,
+                  "level": "1",
+                  "page number": 6,
+                  "bounding box": [
+                    84.12,
+                    413.883,
+                    171.6,
+                    472.624
+                  ],
+                  "numbering style": "unordered",
+                  "number of list items": 4,
+                  "list items": [
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 6,
+                      "bounding box": [
+                        84.12,
+                        457.923,
+                        148.561,
+                        472.624
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "• Eligibility",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 6,
+                      "bounding box": [
+                        84.12,
+                        443.163,
+                        153.936,
+                        457.864
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "• Enrollment",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 6,
+                      "bounding box": [
+                        84.12,
+                        428.523,
+                        171.6,
+                        443.224
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "• Administration",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 6,
+                      "bounding box": [
+                        84.12,
+                        413.883,
+                        168.348,
+                        428.584
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "• Health Homes",
+                      "kids": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                465.72,
+                412.56,
+                564.72,
+                487.08
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 6,
+                  "bounding box": [
+                    466.32,
+                    443.204,
+                    512.28,
+                    456.493
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "MACPro"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                564.72,
+                412.56,
+                744.42,
+                487.08
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 6,
+                  "bounding box": [
+                    565.32,
+                    443.204,
+                    681.216,
+                    456.493
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.02, 0.388, 0.757]",
+                  "content": "https://macpro.cms.gov/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                47.7,
+                352.921,
+                465.72,
+                412.56
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 11,
+                  "page number": 6,
+                  "bounding box": [
+                    48.12,
+                    398.204,
+                    122.496,
+                    411.493
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "SPAs related to:"
+                },
+                {
+                  "type": "list",
+                  "pdfua_tag": "L",
+                  "id": 12,
+                  "level": "1",
+                  "page number": 6,
+                  "bounding box": [
+                    84.12,
+                    354.243,
+                    300.877,
+                    398.224
+                  ],
+                  "numbering style": "unordered",
+                  "number of list items": 3,
+                  "list items": [
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 6,
+                      "bounding box": [
+                        84.12,
+                        383.523,
+                        300.877,
+                        398.224
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "• Medicaid Alternative Benefits Plans (ABP)",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 6,
+                      "bounding box": [
+                        84.12,
+                        368.883,
+                        276.601,
+                        383.584
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "• Medicaid Premiums and Cost Sharing",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 6,
+                      "bounding box": [
+                        84.12,
+                        354.243,
+                        177.601,
+                        368.944
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "• CHIP Eligibility",
+                      "kids": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                465.72,
+                352.921,
+                564.72,
+                412.56
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 13,
+                  "page number": 6,
+                  "bounding box": [
+                    466.32,
+                    376.244,
+                    504.804,
+                    389.533
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "MMDL"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                564.72,
+                352.921,
+                744.42,
+                412.56
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 14,
+                  "page number": 6,
+                  "bounding box": [
+                    565.32,
+                    362.444,
+                    742.896,
+                    403.333
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.02, 0.388, 0.757]",
+                  "content": "https://wmsmmdl.cms.gov/MMDL/faces/portal.j sp"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                47.7,
+                265.56,
+                465.72,
+                352.921
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 18,
+                  "page number": 6,
+                  "bounding box": [
+                    48.12,
+                    338.564,
+                    219.757,
+                    351.853
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Waiver Actions (new, renew, amend)"
+                },
+                {
+                  "type": "list",
+                  "pdfua_tag": "L",
+                  "id": 19,
+                  "level": "1",
+                  "page number": 6,
+                  "bounding box": [
+                    82.68,
+                    266.924,
+                    463.68,
+                    338.584
+                  ],
+                  "numbering style": "unordered",
+                  "number of list items": 3,
+                  "list items": [
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 6,
+                      "bounding box": [
+                        82.68,
+                        323.883,
+                        331.596,
+                        338.584
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "• 1915(c) actions (except Appendix K Submissions)",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 6,
+                      "bounding box": [
+                        84.12,
+                        295.364,
+                        454.24,
+                        323.944
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "• State Responses to RAIs for 1915(c) waiver actions (resubmit revised waiver application)",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 6,
+                      "bounding box": [
+                        84.12,
+                        266.924,
+                        463.68,
+                        295.384
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "• 1915(b) actions and all associated attachments – WMS is optional. Paper based 1915(b) waiver action should go to the Web Portal.",
+                      "kids": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                465.72,
+                265.56,
+                564.72,
+                352.921
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 20,
+                  "page number": 6,
+                  "bounding box": [
+                    466.32,
+                    302.684,
+                    495.792,
+                    315.973
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "WMS"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                564.72,
+                265.56,
+                744.42,
+                352.921
+              ],
+              "row number": 4,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 21,
+                  "page number": 6,
+                  "bounding box": [
+                    565.32,
+                    288.884,
+                    738.948,
+                    329.773
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.02, 0.388, 0.757]",
+                  "content": "https://wmsmmdl.cms.gov/WMS/faces/portal.js p"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                47.7,
+                133.44,
+                465.72,
+                265.56
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 26,
+                  "page number": 6,
+                  "bounding box": [
+                    48.12,
+                    251.204,
+                    417.696,
+                    264.493
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "All other paper-based Medicaid SPA and 1915 Waiver Related Submissions:"
+                },
+                {
+                  "type": "list",
+                  "pdfua_tag": "L",
+                  "id": 27,
+                  "level": "1",
+                  "page number": 6,
+                  "bounding box": [
+                    84.12,
+                    134.763,
+                    460.189,
+                    251.224
+                  ],
+                  "numbering style": "unordered",
+                  "number of list items": 5,
+                  "list items": [
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 6,
+                      "bounding box": [
+                        84.12,
+                        236.523,
+                        404.892,
+                        251.224
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "• All Medicaid SPAs not submitted through MACPro or MMDL",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 6,
+                      "bounding box": [
+                        84.12,
+                        221.883,
+                        236.736,
+                        236.584
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "• State responses to RAIs for:",
+                      "kids": [
+                        {
+                          "type": "list",
+                          "pdfua_tag": "L",
+                          "id": 25,
+                          "level": "1",
+                          "page number": 6,
+                          "bounding box": [
+                            120.12,
+                            178.844,
+                            458.988,
+                            221.944
+                          ],
+                          "numbering style": "unordered",
+                          "number of list items": 2,
+                          "list items": [
+                            {
+                              "type": "list item",
+                              "pdfua_tag": "LI",
+                              "page number": 6,
+                              "bounding box": [
+                                120.12,
+                                207.243,
+                                377.076,
+                                221.944
+                              ],
+                              "font": "SymbolMT",
+                              "font size": 12.0,
+                              "text color": "[0.0]",
+                              "content": "• Medicaid SPAs (not submitted through MACPro)",
+                              "kids": []
+                            },
+                            {
+                              "type": "list item",
+                              "pdfua_tag": "LI",
+                              "page number": 6,
+                              "bounding box": [
+                                120.12,
+                                178.844,
+                                458.988,
+                                207.304
+                              ],
+                              "font": "SymbolMT",
+                              "font size": 12.0,
+                              "text color": "[0.0]",
+                              "content": "• 1915 (b) waivers actions (in addition to submitting waiver changes in WMS, if applicable)",
+                              "kids": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 6,
+                      "bounding box": [
+                        84.12,
+                        164.163,
+                        460.189,
+                        178.864
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "• Non-WMS submitted 1915(b) waiver actions and all associated attachments",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 6,
+                      "bounding box": [
+                        84.12,
+                        149.523,
+                        322.188,
+                        164.224
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "• 1915(c) Appendix K amendment submissions",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 6,
+                      "bounding box": [
+                        84.12,
+                        134.763,
+                        446.388,
+                        149.464
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "• State requests for temporary extensions of 1915(b) and 1915(c) waivers",
+                      "kids": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                465.72,
+                133.44,
+                564.72,
+                265.56
+              ],
+              "row number": 5,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 28,
+                  "page number": 6,
+                  "bounding box": [
+                    466.32,
+                    193.004,
+                    558.996,
+                    206.293
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Web Portal (New)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                564.72,
+                133.44,
+                744.42,
+                265.56
+              ],
+              "row number": 5,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 29,
+                  "page number": 6,
+                  "bounding box": [
+                    565.32,
+                    193.004,
+                    682.536,
+                    206.293
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.02, 0.388, 0.757]",
+                  "content": "https://onemac.cms.gov/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 6,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                47.7,
+                100.56,
+                465.72,
+                133.44
+              ],
+              "row number": 6,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 31,
+                  "page number": 6,
+                  "bounding box": [
+                    48.12,
+                    119.084,
+                    257.017,
+                    132.373
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "SPAs and State Responses to RAIs related to:"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 32,
+                  "level": "1",
+                  "page number": 6,
+                  "bounding box": [
+                    84.12,
+                    104.403,
+                    177.36,
+                    119.104
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "• CHIP State Plan"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                465.72,
+                100.56,
+                564.72,
+                133.44
+              ],
+              "row number": 6,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 33,
+                  "page number": 6,
+                  "bounding box": [
+                    466.32,
+                    110.204,
+                    558.996,
+                    123.493
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Web Portal (New)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 6,
+              "bounding box": [
+                564.72,
+                100.56,
+                744.42,
+                133.44
+              ],
+              "row number": 6,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 34,
+                  "page number": 6,
+                  "bounding box": [
+                    565.32,
+                    110.204,
+                    682.536,
+                    123.493
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.02, 0.388, 0.757]",
+                  "content": "https://onemac.cms.gov/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "type": "table",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        47.16,
+        369.72,
+        744.96,
+        540.0
+      ],
+      "pdfua_tag": "Table",
+      "level": "2",
+      "number of rows": 3,
+      "number of columns": 3,
+      "previous table id": 90,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 7,
+              "bounding box": [
+                47.7,
+                523.8,
+                465.72,
+                539.161
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 7,
+                  "bounding box": [
+                    214.56,
+                    525.044,
+                    298.849,
+                    538.333
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Submission Type"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 7,
+              "bounding box": [
+                465.72,
+                523.8,
+                564.72,
+                539.161
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 7,
+                  "bounding box": [
+                    475.56,
+                    525.044,
+                    554.76,
+                    538.333
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "System of Entry"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 7,
+              "bounding box": [
+                564.72,
+                523.8,
+                744.42,
+                539.161
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 7,
+                  "bounding box": [
+                    621.84,
+                    525.044,
+                    667.152,
+                    538.333
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Location"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 7,
+              "bounding box": [
+                47.7,
+                412.92,
+                465.72,
+                523.8
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 7,
+                  "page number": 7,
+                  "bounding box": [
+                    48.12,
+                    509.324,
+                    302.376,
+                    522.613
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Managed Care and PACE Contract and Rate actions:"
+                },
+                {
+                  "type": "list",
+                  "pdfua_tag": "L",
+                  "id": 8,
+                  "page number": 7,
+                  "bounding box": [
+                    84.12,
+                    450.723,
+                    379.668,
+                    509.344
+                  ],
+                  "numbering style": "unordered",
+                  "number of list items": 4,
+                  "list items": [
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 7,
+                      "bounding box": [
+                        84.12,
+                        494.643,
+                        296.867,
+                        509.344
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "• Medicaid and CHIP Contracts and Rates",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 7,
+                      "bounding box": [
+                        84.12,
+                        480.003,
+                        162.468,
+                        494.704
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "• PACE Rates",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 7,
+                      "bounding box": [
+                        84.12,
+                        465.363,
+                        379.668,
+                        480.064
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "• External Quality Review Organization (EQRO) Contracts",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 7,
+                      "bounding box": [
+                        84.12,
+                        450.723,
+                        241.308,
+                        465.424
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "• Enrollment Broker Contracts",
+                      "kids": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 7,
+              "bounding box": [
+                465.72,
+                412.92,
+                564.72,
+                523.8
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 7,
+                  "bounding box": [
+                    466.32,
+                    454.964,
+                    542.676,
+                    482.053
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Managed Care Mailbox (New)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 7,
+              "bounding box": [
+                564.72,
+                412.92,
+                744.42,
+                523.8
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "page number": 7,
+                  "bounding box": [
+                    565.32,
+                    466.364,
+                    739.56,
+                    507.253
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.02, 0.388, 0.757]",
+                  "content": "All: MCOGDMCOActions@cms.hhs.go v"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 13,
+                  "page number": 7,
+                  "bounding box": [
+                    565.32,
+                    429.644,
+                    743.64,
+                    456.733
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Medicaid Contracts/Rates: Also send to MMCratesetting@cms.hhs.gov"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 7,
+              "bounding box": [
+                47.7,
+                370.2,
+                465.72,
+                412.92
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 15,
+                  "page number": 7,
+                  "bounding box": [
+                    48.12,
+                    398.564,
+                    328.308,
+                    411.853
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Managed Care 438.6(c) State Directed Payment Pre-prints"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 7,
+              "bounding box": [
+                465.72,
+                370.2,
+                564.72,
+                412.92
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 16,
+                  "page number": 7,
+                  "bounding box": [
+                    466.32,
+                    370.964,
+                    557.28,
+                    411.853
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "State Directed Payment Mailbox (New)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 7,
+              "bounding box": [
+                564.72,
+                370.2,
+                744.42,
+                412.92
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 17,
+                  "page number": 7,
+                  "bounding box": [
+                    565.32,
+                    384.764,
+                    738.24,
+                    398.053
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.02, 0.388, 0.757]",
+                  "content": "statedirectedpayment@cms.hhs.gov"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "type": "heading",
+      "text": "Appendix B",
+      "page": 8,
+      "bbox": [
+        72.0,
+        526.244,
+        133.164,
+        539.533
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 95,
+      "type": "paragraph",
+      "text": "The SPA and Waiver Submission Portal (http://onemac.cms.gov/) replaces email submissions to the regional email mailboxes with a single, intuitive web portal.",
+      "page": 8,
+      "bbox": [
+        72.0,
+        484.844,
+        709.247,
+        511.933
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 97,
+      "type": "paragraph",
+      "text": "How to access and submit in the portal: (screenshots below)",
+      "page": 8,
+      "bbox": [
+        72.0,
+        443.444,
+        274.356,
+        470.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 98,
+      "type": "list",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        90.0,
+        388.244,
+        333.24,
+        442.933
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            90.0,
+            429.644,
+            333.24,
+            442.933
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "1. Sign in using your OneMAC (IDM) account**",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            90.0,
+            415.844,
+            242.928,
+            429.133
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "2. Select your submission type",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            90.0,
+            402.044,
+            276.948,
+            415.333
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "3. Attach your submission documents",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            90.0,
+            388.244,
+            169.776,
+            401.533
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "4. Click submit",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "type": "paragraph",
+      "text": "Once you submit, you will receive an email confirming your submission was successful.",
+      "page": 8,
+      "bbox": [
+        72.0,
+        360.644,
+        496.56,
+        373.933
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 100,
+      "type": "paragraph",
+      "text": "**If you do not have a OneMAC (IDM) account, please email OneMAC_HelpDesk@cms.hhs.gov and we will assist you in creating a new account to use the portal.",
+      "page": 8,
+      "bbox": [
+        72.0,
+        319.244,
+        717.408,
+        346.333
+      ],
+      "pdfua_tag": "P",
+      "level": "4",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 102,
+      "type": "paragraph",
+      "text": "We want to build the best possible product that fosters the most efficient collaboration between your state and CMS. The MACPro Help Desk will be available to support you through this process and can be reached via email: OneMAC_HelpDesk@cms.hhs.gov or via telephone: (833) 228-2540. Additionally, we will have informational sessions to provide a demo of a portal submission, and to answer any questions you may have. You may also see answers to frequently asked questions on the FAQ page: https://onemac.cms.gov/FAQ .",
+      "page": 8,
+      "bbox": [
+        72.0,
+        236.444,
+        710.916,
+        304.933
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 106,
+      "type": "image",
+      "text": "",
+      "page": 9,
+      "bbox": [
+        36.0,
+        107.324,
+        756.0,
+        555.624
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib112321_images/imageFile2.png"
+    },
+    {
+      "id": 108,
+      "type": "image",
+      "text": "",
+      "page": 10,
+      "bbox": [
+        36.0,
+        15.624,
+        715.0,
+        555.624
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib112321_images/imageFile3.png"
+    },
+    {
+      "id": 110,
+      "type": "image",
+      "text": "",
+      "page": 11,
+      "bbox": [
+        36.0,
+        15.624,
+        715.0,
+        555.624
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib112321_images/imageFile4.png"
+    },
+    {
+      "id": 112,
+      "type": "image",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        36.0,
+        96.074,
+        756.0,
+        555.624
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib112321_images/imageFile5.png"
+    },
+    {
+      "id": 114,
+      "type": "image",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        36.0,
+        82.374,
+        756.0,
+        555.624
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib112321_images/imageFile6.png"
+    },
+    {
+      "id": 116,
+      "type": "image",
+      "text": "",
+      "page": 14,
+      "bbox": [
+        36.0,
+        82.374,
+        756.0,
+        555.624
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib112321_images/imageFile7.png"
+    },
+    {
+      "id": 118,
+      "type": "image",
+      "text": "",
+      "page": 15,
+      "bbox": [
+        39.125,
+        41.024,
+        729.091,
+        555.624
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib112321_images/imageFile8.png"
+    }
+  ]
+}

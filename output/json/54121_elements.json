@@ -1,0 +1,477 @@
+{
+  "id": "54121",
+  "elements": [
+    {
+      "id": 2,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        345.6,
+        693.0,
+        547.2,
+        773.4
+      ],
+      "pdfua_tag": "Figure",
+      "source": "smd081602_images/imageFile1.png"
+    },
+    {
+      "id": 3,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        706.062,
+        283.782,
+        755.4
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 4,
+      "type": "paragraph",
+      "text": "Center for Medicaid and State Operations",
+      "page": 1,
+      "bbox": [
+        72.0,
+        679.02,
+        301.776,
+        694.2
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 5,
+      "type": "paragraph",
+      "text": "SMDL #02-013 August 16, 2002",
+      "page": 1,
+      "bbox": [
+        324.0,
+        650.016,
+        510.6,
+        679.8
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 6,
+      "type": "paragraph",
+      "text": "Dear State Medicaid Director: I am writing to you to clarify policy regarding the Medicaid disproportionate share hospital (DSH) program. Section 1902(a)(13) of the Social Security Act (the Act) provides that Medicaid inpatient hospital payment rates take into account the situation of hospitals that serve a disproportionate number of low-income patients with special needs. Section 1923 of the Act requires that state DSH programs recognize those hospitals that serve a disproportionate number of Medicaid and low-income patients by providing additional Medicaid payments to those hospitals that qualify. This letter clarifies questions states and providers have regarding the Medicaid DSH program, supplemental upper payment limit (UPL) payments, and payment for prisoner inmate care.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        498.408,
+        539.579,
+        651.0
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 7,
+      "type": "paragraph",
+      "text": "Medicaid Supplemental UPL Payments and the Calculation of the OBRA 93 Uncompensated Care Cost Limits",
+      "page": 1,
+      "bbox": [
+        72.0,
+        455.808,
+        534.781,
+        484.8
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 8,
+      "type": "paragraph",
+      "text": "The Omnibus Budget Reconciliation Act of 1993 (OBRA 93) added section 1923(g) of the Act to require that states pay no more in DSH payments than 100 percent of each hospital’s uncompensated care costs. The Benefits Improvement and Protection Act (BIPA) of 2000 increased the DSH limit to 175 percent of a hospital’s uncompensated care for a period of two years for state fiscal years beginning after September 30, 2002, for all qualifying public hospitals.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        373.008,
+        535.248,
+        442.8
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 9,
+      "type": "paragraph",
+      "text": "When a state calculates the uninsured costs and the Medicaid shortfall for the OBRA 93 uncompensated care cost limits, it must reflect a hospital’s costs of providing services to Medicaid patients and the uninsured, net of Medicaid payments (except DSH) made under the state plan and net of third party payments. States should be aware that Medicaid payments include any supplemental or enhanced upper payment limit payments paid to hospitals under the state plan. Not recognizing these Medicaid payments would overstate a hospital’s amount of uninsured costs and Medicaid shortfall, thus inflating the OBRA 93 uncompensated care cost limits for that particular hospital.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        248.808,
+        537.73,
+        360.0
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 11,
+      "type": "heading",
+      "text": "Prisoner Inmate Care and the Calculation of the OBRA 93 Uncompensated Care Cost Limits",
+      "page": 1,
+      "bbox": [
+        72.0,
+        219.408,
+        538.356,
+        234.0
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "Section 1923(g) of the Social Security Act establishes a hospital-specific DSH limit. It limits Medicaid payments to the costs incurred during the year of furnishing hospital services by the hospital to individuals who are either eligible for medical assistance under the State plan or have no health insurance or source of third party coverage for services provided during the year. Inmates of correctional facilities are wards of the State. As such, the State is obligated to cover their basic economic needs (food, housing, and medical care) because failure to do so would be in violation of the eighth amendment of the Constitution. Therefore, because these individuals",
+      "page": 1,
+      "bbox": [
+        72.0,
+        108.408,
+        537.115,
+        205.8
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 13,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.0,
+        80.208,
+        231.012,
+        94.8
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 23,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            80.208,
+            231.012,
+            94.8
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Page 2 – State Medicaid Director",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "have a source of third party coverage, they are not uninsured, and the State cannot make DSH payments to cover the costs of their care.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        698.808,
+        510.732,
+        727.2
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "Further, this conclusion is consistent with Section 1905(a) of the Social Security Act and the regulations at 42 CFR 435.1008 and 435.1009, which prohibit (FFP) for services, provided to inmates of public institutions. To read section 1923(g) of the Social Security Act to permit additional DSH payments for the costs of prisoner care would directly conflict with this statutory prohibition, and effectively render the statutory prohibition meaningless.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        616.008,
+        530.521,
+        685.8
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 16,
+      "type": "heading",
+      "text": "Calculation of the Medicaid Inpatient and Low-Income Utilization Formula",
+      "page": 2,
+      "bbox": [
+        72.0,
+        587.208,
+        446.023,
+        601.8
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "Section 1923(b) of the Act spells out two formulas states must use to determine which hospitals, at a minimum, receive payments under the DSH program. The first formula, the Medicaid inpatient utilization rate formula, accounts for inpatient hospital days attributable to patients who for such days were eligible for medical assistance under a state plan approved under title XIX of the Act. The second formula, the low-income utilization rate formula, accounts for inpatient payments paid for patient services under a Medicaid state plan and charges for charity care.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        490.608,
+        537.773,
+        574.2
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "Section 701(b) of BIPA amended the low-income utilization rate formula and the Medicaid inpatient utilization rate formula. Effective with DSH payments made on or after January 1, 2001, states must count Medicaid days of patients enrolled in managed care in the calculation of the Medicaid inpatient utilization rate, and count Medicaid payments paid by a managed care entity on behalf of the state in the calculation of the low-income utilization rate. Please ensure that all DSH eligibility determinations made after January 1, 2001 comply with this requirement.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        380.208,
+        533.482,
+        477.6
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "If you have any questions regarding the clarification provided, please contact the National Institutional Reimbursement Team (NIRT) at (410) 786-3284 or submit your questions to the NIRT directly via e-mail (NIRT@cms.hhs.gov).",
+      "page": 2,
+      "bbox": [
+        72.0,
+        325.008,
+        512.558,
+        367.2
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "Sincerely, /s/ Dennis G. Smith Director",
+      "page": 2,
+      "bbox": [
+        324.0,
+        228.408,
+        401.633,
+        312.0
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "cc: CMS Regional Administrators",
+      "page": 2,
+      "bbox": [
+        72.0,
+        185.808,
+        216.113,
+        214.2
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "CMS Associate Regional Administrators for Medicaid and State Operations",
+      "page": 2,
+      "bbox": [
+        72.0,
+        144.408,
+        265.877,
+        172.8
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 23,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        742.008,
+        231.012,
+        756.6
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 13,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            742.008,
+            231.012,
+            756.6
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Page 3 – State Medicaid Director",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "Lee Partridge Director, Health Policy Unit American Public Human Services Association",
+      "page": 3,
+      "bbox": [
+        72.0,
+        686.808,
+        292.283,
+        729.0
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "Joy Wilson Director, Health Committee National Conference of State Legislatures",
+      "page": 3,
+      "bbox": [
+        72.0,
+        631.608,
+        269.486,
+        673.8
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "Matt Salo Director of Health Legislation National Governors Association",
+      "page": 3,
+      "bbox": [
+        72.0,
+        576.408,
+        226.223,
+        618.6
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "Brent Ewig Senior Director, Access Policy Association of State and Territorial Health Officials",
+      "page": 3,
+      "bbox": [
+        72.0,
+        520.608,
+        319.853,
+        562.8
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "Jim Frogue Acting Director, Health and Human Services Task Force American Legislative Exchange Council",
+      "page": 3,
+      "bbox": [
+        72.0,
+        464.808,
+        340.301,
+        507.0
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "Trudi Matthews Senior Health Policy Analyst Council of State Governments",
+      "page": 3,
+      "bbox": [
+        72.0,
+        408.408,
+        213.192,
+        450.6
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

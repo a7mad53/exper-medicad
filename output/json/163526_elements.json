@@ -1,0 +1,461 @@
+{
+  "id": "163526",
+  "elements": [
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        675.109,
+        283.831,
+        719.325
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 8.8,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 27,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        410.5,
+        665.05,
+        551.57,
+        719.25
+      ],
+      "pdfua_tag": "Figure",
+      "source": "guidance-04252024_images/imageFile1.png"
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "DATE: April 25, 2024 FROM: Daniel Tsai",
+      "page": 1,
+      "bbox": [
+        72.0,
+        552.62,
+        217.988,
+        593.905
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "Deputy Administrator and Director Center for Medicaid and CHIP Services",
+      "page": 1,
+      "bbox": [
+        144.0,
+        525.428,
+        341.528,
+        552.313
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "SUBJECT: Identifying Deceased Medicaid Enrollees Introduction",
+      "page": 1,
+      "bbox": [
+        72.0,
+        470.24,
+        351.958,
+        510.721
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "CMS is committed to partnering with states to ensure fiscal integrity for Medicaid and the Children’s Health Insurance Program (CHIP). CMS is providing information to help states understand the available sources to identify individuals enrolled in Medicaid and CHIP who may be deceased. Early identification reduces the risk of making any unallowable Medicaid payment for Fee-for-Service or capitation payments to Managed Care Organizations (MCOs), Prepaid Inpatient Health Plans (PIHPs) or Prepaid Ambulatory Health Plans (PAHPs) for deceased enrollees.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        359.824,
+        540.148,
+        455.493
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "Recent internal and external audits have shown states have made payments on behalf of deceased enrollees. In 2023, CMS audited six states to identify overpayments for capitation payments made to MCOs on behalf of deceased Medicaid enrollees. These audits were conducted by CMS’s Unified Program Integrity Contractors (UPICs) and are continuing with more states in",
+      "page": 1,
+      "bbox": [
+        71.988,
+        291.016,
+        539.567,
+        345.093
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "2024. The Department of Health and Human Services Office of Inspector General (OIG) also examined this issue, issuing a report, Multiple States Made Medicaid Capitation Payments to Managed Care Organizations After Enrollees’ Deaths (A-04-21-09005) November 24, 2023.1 To reduce further risk of overpayments, CMS is reminding states of the following data sources to better match enrollment and payment data against data on deceased individuals on a monthly basis.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        207.812,
+        540.0,
+        289.893
+      ],
+      "pdfua_tag": "P",
+      "level": "1",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 23,
+      "type": "paragraph",
+      "text": "In cases where a state elects to use a process to periodically check data sources to identify Medicaid and CHIP enrollees who may be deceased, the state must treat information returned from the data source indicating the enrollee may be deceased as a potential change in circumstance and must redetermine eligibility as outlined in 42 CFR §§ 435.919(b) and 457.343. This process includes verifying the individual is deceased. When acting on information obtained from a data source, consistent with 42 CFR §§ 435.952(d) and 457.380, a state must not",
+      "page": 1,
+      "bbox": [
+        71.988,
+        111.02,
+        540.288,
+        193.897
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "1 OIG report,Multiple States Made Medicaid Capitation Payments to Managed Care Organizations After Enrollees’ Deaths (A-04-21-09005) https://oig.hhs.gov/oas/reports/region4/42109005.asp",
+      "page": 1,
+      "bbox": [
+        72.0,
+        72.149,
+        540.295,
+        96.103
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 10.4,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "terminate eligibility unless the state has first sought additional information from the household or authorized representative to confirm the enrollee is deceased. If the state can verify the enrollee is deceased, the state should provide adequate written notice of termination and fair hearing",
+      "page": 2,
+      "bbox": [
+        72.0,
+        679.012,
+        540.107,
+        719.493
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "rights as required under 42 CFR §§ 431.206-210 & 431.213(a) and 457.340(e)(1). If the state seeks additional information from the household or authorized representative to confirm the enrollee is deceased and no response is returned, the state must terminate eligibility and provide at least 10 days advanced written notice of termination and fair hearing rights as required in regulations at 42 CFR §§ 431. 206-210 & 431.211 and 457.340(e)(1).",
+      "page": 2,
+      "bbox": [
+        72.012,
+        595.828,
+        539.7,
+        677.901
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "Note also should a state terminate Medicaid enrollment based on the scenarios described above, the state may also need to address any potential changes in circumstances for other household members (i.e., change in household size potentially affecting income eligibility) as a result of this change.",
+      "page": 2,
+      "bbox": [
+        72.036,
+        527.044,
+        539.837,
+        581.925
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "This guidance is also intended to remind states of the following data sources to better match enrollment and payment data against data on deceased individuals monthly.",
+      "page": 2,
+      "bbox": [
+        71.988,
+        485.408,
+        529.973,
+        512.293
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 35,
+      "type": "heading",
+      "text": "Available Data Sources",
+      "page": 2,
+      "bbox": [
+        72.0,
+        458.208,
+        194.268,
+        471.497
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 36,
+      "type": "paragraph",
+      "text": "Current regulations, 42 CFR §§ 435.948 and 435.945(j)-(k) and 457.380, provide states with flexibility to decide the usefulness of electronic data sources to verify information needed to determine eligibility. There are multiple sources available, as listed below, states may review to",
+      "page": 2,
+      "bbox": [
+        72.0,
+        403.02,
+        539.628,
+        443.501
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "timely identify potentially deceased beneficiaries:",
+      "page": 2,
+      "bbox": [
+        72.024,
+        388.62,
+        320.964,
+        401.909
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 38,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.4,
+        82.208,
+        540.413,
+        375.264
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 4,
+      "next list id": 43,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.4,
+            291.004,
+            539.815,
+            375.264
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Social Security Administration’s (SSA) Death Master File (DMF): The Social Security Administration (SSA) collects death information to administer its programs. This information includes the deceased individual's Social Security number (SSN), first name, middle name, surname, date of birth, and date of death. While the DMF may not capture all deaths, it is the most comprehensive, accurate, and up-to-date data source. [https://www.ssa.gov/dataexchange/request_dmf.html]",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.4,
+            221.404,
+            540.413,
+            291.264
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• SSA’s State Verification and Exchange System (SVES): This is a batch query system allowing states to verify the eligibility of individuals for Social Security benefits. SVES also allows states to exchange information with the SSA about individuals who are applying for or receiving benefits. [https://www.ssa.gov/dataexchange/documents/sves_solq_manual.pdf]",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.4,
+            123.804,
+            539.825,
+            221.664
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• State Online Query (SOLQ): This is an online version of the state Verification and Exchange System (SVES). SOLQ allows states real-time access to SSA's SSN verification service and retrieval of Title II Federal Old-Age, Survivors, and Disability Insurance Benefits or Title XVI Supplemental Security Income (SSI) for the Aged, Blind, and Disabled data. This enables state social services and other state benefit program personnel to rapidly obtain information they need to qualify individuals for programs. [https://www.ssa.gov/dataexchange/documents/SOLQ-SOLQI%20record.pdf]",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.4,
+            82.208,
+            535.068,
+            124.064
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Beneficiary and Earnings Data Exchange (BENDEX): This is a centralized computer process available to states under written agreements with the SSA. BENDEX provides states with access to a variety of beneficiary and earnings data.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        90.4,
+        524.612,
+        539.941,
+        719.493
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 4,
+      "previous list id": 38,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "id": 41,
+          "page number": 3,
+          "bounding box": [
+            108.0,
+            706.204,
+            462.396,
+            719.493
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "[https://www.ssa.gov/dataexchange/documents/Bendex%20record.pdf]",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.4,
+            636.604,
+            539.941,
+            706.464
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• State Data Exchange (SDX): This is a batch data exchange providing Title XVI data to states that administer federally funded income and/or health maintenance programs. SDX data includes information about individuals who are applying for or receiving Supplemental Security Income (SSI) benefits. [https://www.ssa.gov/dataexchange/documents/SDX%20record.pdf]",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.4,
+            580.604,
+            538.132,
+            636.064
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• National Death Index (NDI): This is a national database of death records from participating states and territories. The NDI is maintained by the Department of Health and Human Services’ Centers for Disease Control and Prevention. [https://www.cdc.gov/nchs/ndi/index.htm]",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.4,
+            524.612,
+            539.791,
+            580.064
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• State Health Departments, and State Vital Statistics Offices: These offices collect and maintain records of births, deaths, marriages, and divorces occurring in their state. The mortality data collected includes information such as the deceased’s name, date of birth, date of death, cause of death, and place of death.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "CMS appreciates states’ commitment to instituting the necessary best practices and adhering to eligibility requirements that protects the integrity of the Medicaid and CHIP program. Should states have questions about this information or need technical assistance regarding this topic, please contact Brent Weaver, brent.weaver@cms.hhs.gov.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        450.996,
+        539.668,
+        509.093
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    }
+  ]
+}

@@ -1,0 +1,1368 @@
+{
+  "id": "183101",
+  "elements": [
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "Department of Health & Human Services Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        77.4,
+        642.33,
+        243.423,
+        684.58
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 32,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        390.3,
+        635.503,
+        531.5,
+        689.753
+      ],
+      "pdfua_tag": "Figure",
+      "source": "sho25003_images/imageFile1.png"
+    },
+    {
+      "id": 23,
+      "type": "paragraph",
+      "text": "SHO #25-003",
+      "page": 1,
+      "bbox": [
+        360.0,
+        601.724,
+        428.388,
+        615.013
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "August 6, 2025",
+      "page": 1,
+      "bbox": [
+        72.0,
+        470.924,
+        145.68,
+        484.213
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "RE: Streamlining Medicaid Enterprise Systems (MES) Templates to Improve Monitoring and Oversight to Ensure Fiscal Integrity",
+      "page": 1,
+      "bbox": [
+        360.0,
+        508.724,
+        534.955,
+        577.213
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "Dear State Health Official:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        433.124,
+        200.976,
+        446.413
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 28,
+      "type": "heading",
+      "text": "Introduction",
+      "page": 1,
+      "bbox": [
+        72.0,
+        395.324,
+        134.712,
+        408.613
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "The Centers for Medicare & Medicaid Services (CMS) is releasing this State Health Official (SHO) letter to provide updated guidance specific to state compliance with regulatory requirements for Medicaid Enterprise System (MES) modules and solutions. This letter documents CMS’ ongoing efforts to reduce state burden and streamline and standardize state project reporting and oversight in the following areas:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        320.324,
+        517.968,
+        388.813
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 30,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        108.0,
+        173.924,
+        518.16,
+        313.813
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 6,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            108.0,
+            286.724,
+            516.935,
+            313.813
+          ],
+          "font": "CourierNewPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "o MES Advance Planning Documents (APDs) and MES Medicaid Detailed Budget Tables (MDBT) templates",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            108.0,
+            265.916,
+            303.228,
+            280.213
+          ],
+          "font": "CourierNewPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "o Operational Reporting Requirements",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            108.0,
+            246.116,
+            276.876,
+            260.413
+          ],
+          "font": "CourierNewPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "o Analysis of Alternatives (AoA)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            108.0,
+            226.316,
+            304.668,
+            240.613
+          ],
+          "font": "CourierNewPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "o Submission of Project Status Reports",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            108.0,
+            206.516,
+            311.988,
+            220.813
+          ],
+          "font": "CourierNewPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "o Request for Proposal (RFP) Checklists",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            108.0,
+            173.924,
+            518.16,
+            201.013
+          ],
+          "font": "CourierNewPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "o Sunsetting the Electronic Visit Verification (EVV) Outcomes-Based Certification (OBC) to align with Streamlined Modular Certification (SMC)",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "This SHO letter focuses on process and template simplification to facilitate and improve states’ ability to follow CMS guidelines regarding APD and operational reporting submission, while increasing the efficiency and effectiveness of CMS’s MES project oversight and APD reviews to improve monitoring and oversight to ensure fiscal integrity. This SHO letter clarifies previous",
+      "page": 1,
+      "bbox": [
+        72.0,
+        112.724,
+        537.444,
+        167.413
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "4 on MES projects and will support CMS certification of EVV systems through the SMC framework as CMS sunsets the existing EVV OBC process. States should fully transition to the new templates across the MES lifecycle. We expect states to transition to the new templates within 6 months of the Paperwork Reduction Act (PRA) approval.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        646.844,
+        523.464,
+        716.365
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 35,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        116.4,
+        707.461,
+        129.686,
+        716.365
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            116.4,
+            707.461,
+            122.486,
+            716.365
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 8.04,
+          "text color": "[0.0]",
+          "content": "1,",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 19,
+              "page number": 2,
+              "bounding box": [
+                122.52,
+                704.427,
+                123.516,
+                705.552
+              ],
+              "font": "Cambria",
+              "font size": 0.96,
+              "text color": "[0.0]",
+              "content": "1F"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            123.6,
+            707.461,
+            129.686,
+            716.365
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 8.04,
+          "text color": "[0.0]",
+          "content": "2,",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "3 for state reporting3F",
+      "page": 2,
+      "bbox": [
+        130.8,
+        702.044,
+        224.796,
+        716.365
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "guidance0F",
+      "page": 2,
+      "bbox": [
+        72.0,
+        702.044,
+        116.316,
+        715.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 36,
+      "type": "paragraph",
+      "text": "2F",
+      "page": 2,
+      "bbox": [
+        129.72,
+        704.427,
+        130.716,
+        705.552
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 0.96,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "Effective administration of Medicaid and Children’s Health Insurance Program (CHIP) programs increasingly relies on robust information technology systems. To ensure the success of information technology (IT) initiatives, it is essential that state program leadership and staff work in close partnership with their Medicaid and CHIP Chief Information Officers (CIOs), or State CIOs where appropriate. Early and ongoing collaboration between program and IT teams helps break down organizational silos, improves project oversight, and supports the shared goals of both operational and technological stakeholders.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        544.244,
+        539.88,
+        640.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 40,
+      "type": "paragraph",
+      "text": "Background In April 2022, State Medicaid Director Letter (SMDL) 22-0014F",
+      "page": 2,
+      "bbox": [
+        72.0,
+        492.644,
+        372.636,
+        531.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "5 announced the transition to the SMC framework, which emphasizes metric data and operational reporting rather than checklists. As part of continuous process improvement, CMS continued to seek feedback on our processes after releasing this SMDL. Feedback from focus groups, OBC pilots, and state technical assistance highlighted the need for more support resources for this transition. To address these needs, CMS began developing new standardized templates.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        423.644,
+        535.44,
+        506.965
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "These templates are expected to expedite the review process for funding, encourage states to consider alternatives and reuse, standardize operational and status reporting to ensure the project is progressing according to the milestones in the APD, and facilitate a unified certification process applicable to all MES modules. The thoughtful development of standardized project materials for states improves CMS’ oversight capability to ensure CMS spends appropriately on systems that are in alignment with 42 C.F.R. § 433.112(b)(1)—that is, systems that are likely to provide more efficient, economical, and effective administration of the state Medicaid program, and meet the other Medicaid Conditions for Enhanced Funding (CEF) pursuant to 42 CFR 433.112(b).",
+      "page": 2,
+      "bbox": [
+        72.0,
+        293.444,
+        535.416,
+        417.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "MES Advance Planning Documents, including Medicaid Detailed Budget Table (MDBT) Templates",
+      "page": 2,
+      "bbox": [
+        72.0,
+        253.844,
+        512.556,
+        280.933
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 44,
+      "type": "paragraph",
+      "text": "In 2022, CMS began collaborating with states to improve the APD submission process and APD templates to better reduce the states’ burden in creating these documents. CMS gathered feedback from these discussions to explore ways to improve the templates and ensure states remain in compliance with 45 CFR 95.610.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        192.644,
+        535.464,
+        247.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "CMS is introducing three APD templates to improve standardization of submissions: the MES APD template, the MES Operational APD (OAPD) Template, and the MES MDBT+CHIP template. Following Office of Management and Budget (OMB) PRA approval, states should use",
+      "page": 2,
+      "bbox": [
+        72.0,
+        145.244,
+        535.248,
+        186.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 47,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.0,
+        72.006,
+        388.507,
+        129.374
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 5,
+      "next list id": 57,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            117.966,
+            388.507,
+            129.374
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "1 https://www.medicaid.gov/federal-policy-guidance/downloads/smd16009.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            106.446,
+            388.507,
+            117.854
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "2 https://www.medicaid.gov/federal-policy-guidance/downloads/smd16010.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            95.046,
+            388.507,
+            106.454
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "3 https://www.medicaid.gov/federal-policy-guidance/downloads/smd18005.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            83.526,
+            298.884,
+            94.934
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "4 Under OMB control number 0938-1268 (CMS-10536).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            72.006,
+            388.507,
+            83.414
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "5 https://www.medicaid.gov/federal-policy-guidance/downloads/smd22001.pdf",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "type": "paragraph",
+      "text": "the MES APD template for all APD submission types (Planning, Implementation, Update, and As-Needed) except Operational. The MES APD template is tailorable to a state’s needs and may be used to request individual Medicaid Management Information System (MMIS) or Eligibility and Enrollment (E&E) project funding. The MES APD template can also be used to request funding for combined MMIS and E&E projects. These APD templates will replace the current OMB-approved template for E&E APDs. 5F",
+      "page": 3,
+      "bbox": [
+        72.0,
+        633.044,
+        535.438,
+        715.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "6 Similarly, states should complete and submit the new OAPD template to obtain CMS approval for APDs requesting funding for maintenance and operations (M&O) or Operational Advance Planning Document (OAPD) Update submissions, whether for MMIS, E&E, or both.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        591.644,
+        533.52,
+        647.365
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 51,
+      "type": "paragraph",
+      "text": "The MES MDBT+CHIP template employs a standardized structure and format for the detailed budget table data associated with MMIS and E&E submissions. States can now combine MMIS and E&E submissions, which reduces the number of different files involved in the APD submission process and shortens CMS’ time to review and approve submissions. This new template structure also groups project tabs into New/Update, No Change, and Closed categories and includes new tabs for Total, MMIS Total, and E&E Total for cumulative reporting budgets.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        502.844,
+        531.912,
+        585.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 52,
+      "type": "heading",
+      "text": "Operational Reporting Requirements",
+      "page": 3,
+      "bbox": [
+        72.0,
+        477.044,
+        255.348,
+        490.333
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 53,
+      "type": "paragraph",
+      "text": "Over the past two years, states, vendors, and CMS MES State Officers have provided valuable feedback on the MES Data Submissions and Intake Procedures Manual, which explains the data review and submission requirements throughout the APD approval process and the Operational Report Workbook pilot. Stakeholders reported that inconsistent submission formats delayed state data processing and caused frustration at both state and federal levels. Additionally, as states improved their systems, they needed flexibility in developing metrics, often redefining or retiring obsolete ones. The updated Operational Report Workbook addresses these concerns by standardizing data submission formats and allowing states to update the viability and value of their metrics.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        346.844,
+        539.16,
+        470.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 54,
+      "type": "paragraph",
+      "text": "States’ MES solutions must produce data, reports, and performance information that would contribute to program evaluation and continuous improvement in business operations as a condition of enhanced Medicaid federal matching for MES expenditures (42 CFR 433.112(b)(15) and 433.116(b), (c), and (i)). Each state seeking enhanced Medicaid federal financial participation (FFP) should include operational system data with its OAPD submissions.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        271.844,
+        537.36,
+        340.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 55,
+      "type": "paragraph",
+      "text": "CMS views the metrics included in operational reports as indicators measuring whether associated systems and modules meet CMS-required and/or state-specific outcomes; whether these systems and modules facilitate more efficient, economical, and effective administration of the Medicaid State Plan pursuant to 42 CFR 433.112(b)(1); and whether CHIP systems are efficient, economical, and effective, consistent with 45 CFR 95.615. CMS can request that states update metric definitions and resubmit the modified metrics via an APD. States that do not submit operational reporting will be considered non-compliant with the applicable regulations and could lose enhanced Medicaid FFP or CHIP federal funding.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        155.444,
+        535.788,
+        265.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 57,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        72.006,
+        298.884,
+        83.414
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 47,
+      "next list id": 66,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            72.006,
+            298.884,
+            83.414
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "6 Under OMB control number 0938-1268 (CMS-10536).",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "type": "paragraph",
+      "text": "7 using the Operational Report Workbook and upload the file to the appropriate metrics file location in the CMS designated repository. Additionally, every OAPD submission should include an attestation specifying the CMS repository folder location of the submitted Operational Report Workbooks. This process helps to ensure compliance with reporting requirements for enhanced Medicaid FFP. Reports should cover data from the system’s go-live date or the last OAPD submission through the most recent month of available data. This data can be submitted in one or multiple Operational Report Workbooks; CMS recommends one module per Operational Report Workbook. For assistance, please contact your CMS MES State Officer.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        591.644,
+        536.16,
+        716.365
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 59,
+      "type": "paragraph",
+      "text": "States will submit monthly operational reports6F",
+      "page": 4,
+      "bbox": [
+        72.0,
+        702.044,
+        295.236,
+        715.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 61,
+      "type": "paragraph",
+      "text": "The updates to the MES Data Submissions and Intake Procedures Manual and corresponding state completion and submission of the Operational Report Workbook are designed to improve data quality and reporting consistency, which in turn strengthens CMS’s ability to oversee each state’s individual projects. The enhanced insight into state system performance and related business operations facilitated by improved state operational reporting should better allow states to demonstrate their ongoing compliance with applicable federal regulations, and help mitigate fraud, waste, and abuse of federal Medicaid and CHIP funds supporting state MES modules and components.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        469.244,
+        534.108,
+        579.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 62,
+      "type": "heading",
+      "text": "Analysis of Alternatives (AoA)",
+      "page": 4,
+      "bbox": [
+        72.0,
+        443.444,
+        222.396,
+        456.733
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 63,
+      "type": "paragraph",
+      "text": "In support of an APD submission requesting enhanced Medicaid FFP or CHIP federal funding for an MES development project, states must conduct and document an AoA per 45 CFR 95.610(b)(3), and are expected to include an associated enterprise reuse plan to help ensure compliance with 42 CFR 433.112(b)(13). The AoA is a systematic and comprehensive process to help the state reduce costs, accelerate development and implementation, and improve the overall quality and maturity of its Medicaid and CHIP programs. AoAs help stakeholders assess the strengths, weaknesses, risks, and benefits of different options and outcomes, allowing for more informed and strategic choices before making the most efficient, economic, and effective decisions. AoAs may uncover better solutions that are new to the market or offer reuse of an existing solution. The market research portion of the AoA requests that the state collaborate with other states on systems available for reuse.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        285.644,
+        539.52,
+        436.933
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 64,
+      "type": "paragraph",
+      "text": "CMS created an AoA template to standardize compliance with and enforcement of these federal requirements while simultaneously reducing the administrative burden of reporting on AoA and reuse. States will be expected to use the template to complete Section 5 of the new MES APD and/or Appendix A of the new MES OAPD. The guidance and checklists provided in the AoA template will help states navigate developing a comprehensive analysis of alternatives and an enterprise reuse plan, if necessary, and ensure proper documentation. It is vital that business and technical stakeholders, inclusive of agency CIOs, participate in the AoA and that states schedule sufficient time to conduct the AoA between the submission of their Planning APD (PAPD) and their Implementation APD (IAPD).",
+      "page": 4,
+      "bbox": [
+        72.0,
+        155.444,
+        534.883,
+        279.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 66,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        71.993,
+        71.994,
+        536.163,
+        117.854
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 57,
+      "next list id": 79,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            71.993,
+            71.994,
+            536.163,
+            117.854
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "7 In accordance with 45 CFR § 95.615, the state must allow the Department of Health and Human Services (DHHS) access to the system in all of its aspects, including operational records, at such intervals as are deemed necessary by the Department to determine whether the conditions for approval are being met and to determine the efficiency, economy and effectiveness of the system.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "type": "paragraph",
+      "text": "Reuse and AoA are intrinsically linked because opportunities for reuse are often identified in the Market Research phase of an AoA process and evaluated against other solutions (and the status quo) in the assessment phase. If states are unfamiliar with how to conduct an AoA, they can refer to the Government Accountability Office (GAO), Report to Congressional Committees, Amphibious Combat Vehicle: Some Acquisition Activities Demonstrate Best Practices; Attainment of Amphibious Capability to be Determined (Oct. 2015); Appendix 1, Best Practices for the Analysis of Alternatives Process, Table 1, “Best Practices for the Analysis of Alternatives (AOA) Process.”8 States can also request technical assistance directly from their CMS MES",
+      "page": 5,
+      "bbox": [
+        72.0,
+        605.444,
+        538.791,
+        715.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 69,
+      "type": "paragraph",
+      "text": "7F",
+      "page": 5,
+      "bbox": [
+        153.96,
+        602.69,
+        154.955,
+        603.815
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 0.96,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 70,
+      "type": "paragraph",
+      "text": "State Officer. Submission of Project Status Reports",
+      "page": 5,
+      "bbox": [
+        72.0,
+        560.707,
+        255.463,
+        599.796
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 71,
+      "type": "paragraph",
+      "text": "States submit monthly project status reports in support of MES projects receiving enhanced Medicaid FFP, as noted in the Streamlined Modular Certification (SMC) for MES Guidance (Certification Guidance) document released with SMDL #22-001. States will use the new Project Status Report template to provide consistent, structured data for reporting and enable timely decision-making and adjustments to project plans. This template provides the state with a vehicle for submitting timely updates on the project’s status to the CMS MES State Officer, including progress since the last report, funding status, risks, issues, and achievement of major milestones. States pursuing certification will submit a project status report monthly. States will submit the project status report using the project status template and upload the file to its appropriate file location in the CMS designated repository. For assistance, please contact your CMS MES State Officer.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        402.907,
+        538.73,
+        554.196
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 72,
+      "type": "heading",
+      "text": "Request for Proposal Checklist",
+      "page": 5,
+      "bbox": [
+        72.0,
+        377.107,
+        224.972,
+        390.396
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 73,
+      "type": "paragraph",
+      "text": "Following OMB PRA approval, states should include a completed RFP checklist with all RFPs submitted to CMS for prior approval, consistent with 45 CFR 95.611.9 The new checklist",
+      "page": 5,
+      "bbox": [
+        72.0,
+        343.507,
+        528.671,
+        370.596
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 74,
+      "type": "paragraph",
+      "text": "8F",
+      "page": 5,
+      "bbox": [
+        406.44,
+        340.753,
+        407.435,
+        341.878
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 0.96,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 75,
+      "type": "paragraph",
+      "text": "template will help states demonstrate the completeness of the submitted RFP and the state’s acquisition strategy to support the system implementation described in the previously approved APD. This new RFP Checklist template provides the CMS MES State Officer with a clear and concise view of the state’s acquisition strategy.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        283.17,
+        529.378,
+        337.859
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 76,
+      "type": "heading",
+      "text": "Sunsetting EVV OBC to Align with SMC",
+      "page": 5,
+      "bbox": [
+        72.0,
+        257.37,
+        275.48,
+        270.659
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 77,
+      "type": "paragraph",
+      "text": "Since the release of SMDL #22-001, at least 43 states have completed certification for one or more EVV Modules under the Medicaid program (EVV requirements do not apply to a separate CHIP). Various challenges have arisen in these certification reviews because of differences and inconsistencies between the process for certification of EVV modules through OBC and certification of MMIS and E&E modules through SMC. Aligning EVV OBC and SMC will create efficiencies in the process for states and CMS. This letter provides guidance to states on the integration of the EVV OBC process into the SMC process, with updates also reflected in the SMC Guidance.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        134.97,
+        537.671,
+        244.859
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 79,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        72.0,
+        72.002,
+        498.642,
+        106.454
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 66,
+      "next list id": 85,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            95.046,
+            255.795,
+            106.454
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "8 https://www.gao.gov/assets/gao-16-22.pdf.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            72.002,
+            498.642,
+            94.934
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "9 State Medicaid Manual: State Organization and General Administration, Section 2083.5 https://www.cms.gov/regulations-and-guidance/guidance/manuals/paper-based-manuals-items/cms021927",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "type": "paragraph",
+      "text": "Following OMB PRA approval, CMS will sunset the existing EVV OBC process and transition the EVV module to the SMC process for current and future EVV projects. To minimize impact, for any future EVV certification reviews, states should collaborate with their CMS MES State Officer to determine the optimal transition strategy. Any EVV certifications currently scheduled or underway may follow the OBC process. In support of this alignment, the following certification changes apply:",
+      "page": 6,
+      "bbox": [
+        72.0,
+        633.044,
+        534.6,
+        715.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 83,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        90.0,
+        155.324,
+        539.88,
+        627.064
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            90.0,
+            571.004,
+            537.048,
+            627.064
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• SMC Intake Form: The unification of the EVV OBC and SMC processes eliminates the current EVV Intake Form and replaces it with the SMC Intake Form. All modules, including MMIS, E&E, and EVV, will be input into the SMC Intake Form. A prepopulated Intake Form will be available for EVV modules on the MES Certification",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 13,
+              "page number": 6,
+              "bounding box": [
+                108.0,
+                557.204,
+                164.676,
+                570.493
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "Repository.9F"
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 14,
+              "page number": 6,
+              "bounding box": [
+                108.0,
+                502.004,
+                532.069,
+                571.525
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "10 States should provide evidence for both outcomes and the Medicaid Conditions for Enhanced Funding (CEF) for all modules, including EVV. States should annotate which CEFs are not applicable to their EVV module with attested justifications within the SMC Intake Form. To complete their review, states should provide the preidentified EVV outcome evidence."
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 15,
+              "page number": 6,
+              "bounding box": [
+                108.0,
+                433.004,
+                538.08,
+                487.693
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "Along with the adoption of the SMC Intake Form, EVV modules will now be adjudicated with the measures of “Evidence Satisfactory” and “Evidence Not Satisfactory.” States will continue to receive observations and recommendations from CMS following the completion of an Operational Readiness Review and Certification Review."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            90.0,
+            404.523,
+            471.516,
+            419.224
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• SMC Artifacts identified in the MES Certification Guidance document10F",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 16,
+              "page number": 6,
+              "bounding box": [
+                108.0,
+                294.164,
+                537.096,
+                418.885
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "11: States will provide all relevant evidence aligning to EVV outcomes in addition to the SMC artifacts detailed in the MES Certification Guidance document when conducting a review for EVV. States will submit to CMS all germane SMC artifacts and evidence, including privacy and security documentation. Throughout this process, CMS expects states to comply with all applicable federal and state privacy and security laws and other applicable laws relevant to the handling of electronic personally identifiable information (PII)/protected health information (PHI). Failure to provide the pertinent SMC artifacts and evidence may cause delay or disapproval of certification."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            90.0,
+            155.324,
+            539.88,
+            280.384
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Metrics and Operational Reporting for Certification: To request a certification review, a state’s system should have been in production for at least six months and have data from the certification request date to the most recent month-end. States should continue to follow the reporting cadence for EVV modules when scheduling reviews to ensure they can provide the necessary data. The cadence of reporting addresses the timing of report submission to CMS, which will remain quarterly for EVV modules, while the frequency refers to the capture of the metric data within the Operational Report Workbook, which will remain monthly. For all other modules, states should adhere to operational reporting guidance specified in this SHO.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        72.0,
+        72.006,
+        470.7,
+        94.934
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 79,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            83.526,
+            312.958,
+            94.934
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "10 https://cmsgov.github.io/CMCS-DSG-DSS-Certification/",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            72.006,
+            470.7,
+            83.414
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "11 https://www.medicaid.gov/medicaid/data-and-systems/downloads/smc-certification-guidance.pdf",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "type": "paragraph",
+      "text": "In closing, CMS strongly encourages state Medicaid and CHIP program officials to involve their Medicaid and CHIP CIOs, or, where applicable, their State CIOs, as stakeholders in all Medicaid and CHIP IT projects. State Medicaid and CHIP Program Executive Leadership and staff should engage with their IT counterparts to enhance oversight and eliminate challenges posed by silos. CMS expects the Medicaid and CHIP programs and IT officials to collaborate closely for mutual benefit.",
+      "page": 7,
+      "bbox": [
+        72.0,
+        633.044,
+        537.72,
+        715.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 88,
+      "type": "paragraph",
+      "text": "If states have questions about this SHO letter or need technical assistance regarding APD submissions, MES reporting related to system operational expenditure Medicaid federal matching, or MES Certifications, please contact Edward L. Dolly, Deputy Director, Data and Systems Group, at Edward.Dolly@cms.hhs.gov.",
+      "page": 7,
+      "bbox": [
+        72.0,
+        571.844,
+        519.36,
+        626.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 90,
+      "type": "paragraph",
+      "text": "Sincerely, /s/ Caprice Knapp Acting Deputy Administrator and Director",
+      "page": 7,
+      "bbox": [
+        252.0,
+        463.244,
+        456.516,
+        545.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 91,
+      "type": "paragraph",
+      "text": "cc: National Association of Medicaid Directors National Academy for State Health Policy National Governors Association American Public Human Services Association Association of State Territorial Health Officials Council of State Governments",
+      "page": 7,
+      "bbox": [
+        72.0,
+        275.444,
+        299.629,
+        377.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    }
+  ]
+}

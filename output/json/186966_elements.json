@@ -1,0 +1,1734 @@
+{
+  "id": "186966",
+  "elements": [
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        699.75,
+        261.595,
+        748.792
+      ],
+      "pdfua_tag": "P",
+      "font": "SegoeUIHistoric",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 21,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        398.8,
+        694.55,
+        540.0,
+        748.8
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib12102025_images/imageFile1.png"
+    },
+    {
+      "id": 23,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin DATE: December 10, 2025 FROM: Dan Brillman",
+      "page": 1,
+      "bbox": [
+        72.0,
+        596.444,
+        238.2,
+        664.933
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "Deputy Administrator, CMS Director, Center for Medicaid & CHIP Services (CMCS)",
+      "page": 1,
+      "bbox": [
+        144.0,
+        568.844,
+        418.115,
+        595.933
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "SUBJECT: Basic Health Program; Federal Funding Methodology for",
+      "page": 1,
+      "bbox": [
+        72.0,
+        541.244,
+        420.036,
+        554.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "Program Year 2026",
+      "page": 1,
+      "bbox": [
+        144.0,
+        527.444,
+        238.561,
+        540.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "The Centers for Medicare & Medicaid Services (CMS) is responsible for developing the formula to calculate the amount of federal funding available for a state’s Basic Health Program (BHP). CMS published the Basic Health Program; Federal Funding Methodology for Program Year 2023 in the Federal Register on December 20, 2022 (87 FR 77722) (hereinafter referred to as 2023 BHP Final Rule). Previously, federal BHP regulations required CMS to publish the BHP methodology annually. The 2023 BHP Final Rule revised this requirement at 42 C.F.R. § 600.610(b) so that CMS only publishes a revised BHP payment methodology as needed.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        418.844,
+        536.808,
+        514.933
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "On January 15, 2025, CMS published the Notice of Benefit and Payment Parameters for 2026; and Basic Health Program final rule in the Federal Register (90 FR 4424) (hereinafter referred to as the 2026 Payment Notice). In the 2026 Payment Notice, we revised the premium adjustment factor (PAF), which is used to calculate the adjusted reference premium (ARP) for BHP payment. The 2026 Payment Notice also included a technical clarification for BHP payment rates in cases where there are multiple second lowest cost silver plan (SLCSP) premiums in an area. These changes are outlined in the next section.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        310.244,
+        536.761,
+        406.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "CMS has determined that we do not need to update the overall payment methodology for 2026 and will continue to use the methodology published in the 2023 BHP Final Rule, as modified by the 2026 Payment Notice. This methodology will continue to be in effect until CMS publishes a different methodology.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        243.044,
+        534.24,
+        297.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "In addition, this Informational Bulletin specifies the final values for the factors needed to calculate the federal BHP payment rates for 2026, using the methodology published in the 2023 BHP Final Rule, as modified by the 2026 Payment Notice. This guidance also reminds states operating a BHP for 2026 of the need to make two decisions: (1) whether to develop a retrospective population health factor (PHF) adjustment methodology; and (2) whether to use the 2025 or 2026 qualified health plan (QHP) premiums as the basis for calculating the 2026 BHP federal payments.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        134.564,
+        537.888,
+        230.653
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 33,
+      "type": "paragraph",
+      "text": "Payment Methodology Revisions in the 2026 Payment Notice",
+      "page": 1,
+      "bbox": [
+        72.0,
+        108.764,
+        382.248,
+        122.053
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 34,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        90.0,
+        74.204,
+        337.957,
+        87.493
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            74.204,
+            337.957,
+            87.493
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "1. Updated Premium Adjustment Factor (PAF)",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.0,
+        395.444,
+        537.119,
+        720.733
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            624.644,
+            535.836,
+            720.733
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "As described in section III.A.1 of the 2026 Payment Notice, the PAF is used to calculate the adjusted reference premium (ARP) that is used to calculate the BHP payment. The ARP is used to calculate the estimated premium tax credit (PTC) that would be allowed if BHPeligible individuals enrolled in QHPs through an Exchange and is based on the premiums for the applicable SLCSP during the applicable plan year. The PAF considers the premium increases in other states that took effect after the discontinuation of payments to issuers for cost sharing reductions (CSRs) provided to enrollees in QHPs offered through Exchanges.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 16,
+              "page number": 2,
+              "bounding box": [
+                90.0,
+                502.244,
+                538.56,
+                612.133
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "For states that have fully implemented BHP and are using SLCSP premiums from a year in which BHP was fully implemented, the PAF value continues to be 1.188. For states in their first year of implementing BHP that choose to use the prior year’s SLCSP premiums to determine BHP payment, the PAF value will be set to 1.00. If a state uses SLCSP premiums from a year in which BHP was not fully implemented, the PAF is calculated by identifying the CSR adjustment that QHP issuers included in the SLCSP premiums for each region, reporting those adjustments to CMS, and then having CMS calculate the PAF as 1.20 divided by (1 plus the CSR adjustment), subject to a minimum of 1.00 and a maximum of 1.188."
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 17,
+              "level": "3",
+              "page number": 2,
+              "bounding box": [
+                90.0,
+                462.644,
+                498.013,
+                489.733
+              ],
+              "font": "TimesNewRomanPS-BoldMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "2. Technical Clarification for BHP Payment Rates in Cases of Multiple SLCSP Premiums in an Area"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            395.444,
+            537.119,
+            450.133
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "As described in section III.A.2 of the 2026 Payment Notice, BHP payment rates are based on the SLCSP premium among individual market QHPs available on the Exchanges in each rating area (or county) in a state. This is the basis for the reference premium (RP) in the BHP payment methodology.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "In general, we expect that each county would have a unique SLCSP premium, which is used to calculate the payment rates for residents of that county for the BHP payment. However, in some cases, we have found that states may have more than one SLCSP within a county (e.g., when QHPs operate in only a portion of the county rather than county-wide).",
+      "page": 2,
+      "bbox": [
+        90.0,
+        328.244,
+        535.56,
+        382.933
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "For the 2026 payment methodology and all subsequent years, in cases where there are more than one SLCSP in a county, the BHP payment is based on the premium of the SLCSP applicable to the largest portion of the county as measured by total population.",
+      "page": 2,
+      "bbox": [
+        90.0,
+        274.844,
+        530.208,
+        315.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 40,
+      "type": "heading",
+      "text": "Impact of the Working Families Tax Cut Legislation (Public Law 119-21) on BHP in 2026",
+      "page": 2,
+      "bbox": [
+        72.0,
+        249.044,
+        531.0,
+        262.333
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "On July 4, 2025, the Working Families Tax Cut (WFTC) legislation (Public Law 119-21), was enacted. Section 71302 of the WFTC legislation amends section 36B of the Internal Revenue Code to eliminate the special rule allowing individuals who are ineligible for Medicaid due to their immigration status and have annual household income below 100 percent of the federal poverty level (FPL) to claim a PTC, notwithstanding that taxpayers must generally have household income at or above 100 percent of the FPL to claim a PTC. This change is effective on January 1, 2026. Under Section 1331(d)(3)(A)(i) of the Patient Protection and Affordable Care Act (ACA; Public Law 111-148, as amended) and implementing regulations at 42 C.F.R. § 600.605(a), federal BHP payments are equal to 95 percent of the PTC under section 36B of the Internal Revenue Code and CSRs under Section 1402 of the ACA that would have been provided for the fiscal year to eligible individuals enrolled in standard health plans in the state if such eligible individuals were allowed to enroll in QHPs through an Exchange.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        71.444,
+        539.52,
+        236.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "Because of the amendments made by Section 71302 of the WFTC legislation to section 36B of the Internal Revenue Code, as of January 1, 2026, individuals who are lawfully present but are ineligible for Medicaid due to immigration status and have annual household income below 100 percent of the FPL are treated the same as other taxpayers and will generally not be allowed to claim a PTC.1 Beginning on January 1, 2026, we will assign a value of zero to the PTC portion of the BHP payment rate calculation for enrollees with estimated household income below 100 percent of the FPL. However, Section 71302 of the WFTC legislation does not amend Section 1331(e) of the ACA, which governs eligibility for the BHP. As a result, this population remains statutorily eligible for BHP coverage, but states will not receive corresponding federal BHP funding for their coverage for program year 2026.2",
+      "page": 3,
+      "bbox": [
+        72.0,
+        583.244,
+        532.8,
+        720.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 44,
+      "type": "paragraph",
+      "text": "Recognizing the discrepancy between statutory provisions governing BHP eligibility and federal BHP funding for this cohort, CMS will exercise enforcement discretion for a period of three years and will not take compliance action against any state that does not provide BHP coverage to this population between January 1, 2026, through December 31, 2028. CMS is available to provide technical assistance to states regarding this provision.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        502.244,
+        535.776,
+        570.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 45,
+      "type": "heading",
+      "text": "Updated Values for Factors Used in Payment Equations",
+      "page": 3,
+      "bbox": [
+        72.0,
+        476.444,
+        358.548,
+        489.733
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "This section briefly describes the 2026 values for the income reconciliation factor, the premium tax credit formula, and the premium trend factor used in the BHP payment equations. With the exception of the PAF as described above, all other factors remain the same as previously published in the 2023 BHP Final Rule.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        409.244,
+        531.216,
+        463.933
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 47,
+      "type": "heading",
+      "text": "1. Income Reconciliation Factor (IRF)",
+      "page": 3,
+      "bbox": [
+        90.0,
+        383.444,
+        290.915,
+        396.733
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 49,
+      "type": "paragraph",
+      "text": "As described in section III.D.6 of the 2023 BHP Final Rule, the IRF is used to estimate the reconciliation that otherwise would happen for individuals receiving advanced payments of the premium tax credit (APTC) for enrollment in a QHP through an Exchange. Because enrollment in a QHP is a requirement for individuals to receive APTC, individuals determined or assessed as eligible for a BHP are not eligible to receive APTC for coverage in the Exchange. Because they do not receive APTC, BHP enrollees are not subject to the same APTC reconciliation as Exchange enrollees.",
+      "page": 3,
+      "bbox": [
+        90.0,
+        268.004,
+        538.318,
+        364.093
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "The IRF accounts for (a) the difference between calculating estimated PTC (which is based on estimated income at initial application for enrollment) and (b) actual income, as reflected on individual federal income tax returns following the end of the plan year. States may not have access to BHP enrollees’ actual income relative to the FPL during the plan year.",
+      "page": 3,
+      "bbox": [
+        90.0,
+        200.804,
+        532.439,
+        255.493
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 51,
+      "type": "paragraph",
+      "text": "Section 71305 of the WFTC legislation eliminates the limitation on recapture of APTC by striking section 36B(f)(2)(B) of the Internal Revenue Code. Households that receive APTC",
+      "page": 3,
+      "bbox": [
+        90.0,
+        161.204,
+        527.844,
+        188.293
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 53,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        43.194,
+        538.615,
+        146.654
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "next list id": 64,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            89.151,
+            536.464,
+            146.654
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "1 Under 26 C.F.R. § 1.36B-2(b)(6), taxpayers with household income below 100 percent of the FPL may still be allowed a PTC if their projected household income at the time of enrollment is at least 100 percent of the FPL and APTC is paid for one or more months of the coverage year. Individuals who are lawfully present but ineligible for Medicaid due to their immigration status and have household income below 100 percent of the FPL may be allowed a PTC under this provision.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            43.194,
+            538.615,
+            89.054
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "2 Enrollees with estimated household incomes below 100 percent of the FPL similarly will be ineligible for CSRs starting January 1, 2026, pursuant to Section 71302 of the WFTC legislation. However, we currently assign a value of zero to the CSR portion of the BHP payment rate calculation because there is presently no available appropriation from which to make the CSR portion of any BHP payment. See, e.g., 2023 BHP Final Rule, 87 FR at 77726.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "type": "paragraph",
+      "text": "must reconcile APTC payments with the PTC for which they were eligible based on actual annual income when filing their federal income tax returns. Prior to this amendment, if the APTC exceeded the allowable PTC, taxpayers were required to repay the excess amount, but only up to capped amounts for households with incomes below 400 percent of the FPL. Section 71305 eliminates those caps and requires repayment of the full amount of any excess APTC, regardless of income level. This amendment applies to taxable years beginning after December 31, 2025. While this statutory change does not directly affect federal BHP payments, it does impact the estimation of the IRF, which is derived from reconciliation outcomes among Exchange enrollees receiving APTC. We have incorporated this policy into our calculation of the IRF for 2026.",
+      "page": 4,
+      "bbox": [
+        90.0,
+        583.244,
+        536.64,
+        720.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 56,
+      "type": "paragraph",
+      "text": "For 2026, the Office of Tax Analysis (OTA) in the Department of the Treasury has estimated that the IRF for states that have implemented the Medicaid expansion to cover adults up to 133 percent of the FPL will be 94.54 percent, and for states that have not implemented the Medicaid expansion and do not cover adults up to 133 percent of the FPL will be 95.26 percent.3 The value of the IRF for 2026 is 94.54 percent, as all states currently operating a BHP are Medicaid expansion states.",
+      "page": 4,
+      "bbox": [
+        90.0,
+        488.444,
+        537.24,
+        570.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 57,
+      "type": "heading",
+      "text": "2. Premium Tax Credit Formula (PTCF)",
+      "page": 4,
+      "bbox": [
+        90.0,
+        462.644,
+        305.315,
+        475.933
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 59,
+      "type": "paragraph",
+      "text": "As described in section III.D.5 of the 2023 BHP Final Rule, we will use the formula described in 26 U.S.C. § 36B(b) to calculate the estimated PTC that would be paid on behalf of a person enrolled in a QHP on an Exchange as part of the BHP payment methodology. To calculate the PTC amount, this formula first determines the contribution amount (the amount that a household theoretically would be responsible for paying if they enrolled in the applicable SCLSP on an Exchange), which is based on (A) the household income; (B) the household income as a percentage of FPL for the family size; and (C) the schedule specified in 26 U.S.C. § 36B(b)(3)(A). The PTC amount is then calculated as the difference between that contribution amount and the SLCSP premium.",
+      "page": 4,
+      "bbox": [
+        90.0,
+        319.604,
+        535.536,
+        443.293
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 60,
+      "type": "paragraph",
+      "text": "The applicable percentage is defined in 26 U.S.C. § 36B(b)(3)(A) and 26 C.F.R. § 1.36B3(g) as the percentage that applies to a taxpayer’s household income that is within an income tier, increasing on a sliding scale in a linear manner from an initial premium percentage to a final premium percentage, as specified in Table 1.",
+      "page": 4,
+      "bbox": [
+        90.0,
+        250.604,
+        536.208,
+        305.293
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 61,
+      "type": "heading",
+      "text": "TABLE 1: Applicable Percentage Table for CY 20264",
+      "page": 4,
+      "bbox": [
+        178.08,
+        223.004,
+        451.86,
+        236.725
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 62,
+      "type": "table",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        71.88,
+        94.56,
+        540.241,
+        209.16
+      ],
+      "pdfua_tag": "Table",
+      "level": "5",
+      "number of rows": 3,
+      "number of columns": 3,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                72.36,
+                145.2,
+                228.12,
+                208.68
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 4,
+                  "bounding box": [
+                    95.52,
+                    145.452,
+                    208.102,
+                    208.318
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "In the case of household income (expressed as a percent of poverty line) within the following income tier:"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                228.12,
+                145.2,
+                384.0,
+                208.68
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 4,
+                  "bounding box": [
+                    251.4,
+                    183.372,
+                    346.144,
+                    208.318
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "The initial premium percentage is–"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                384.0,
+                145.2,
+                539.761,
+                208.68
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 3,
+                  "page number": 4,
+                  "bounding box": [
+                    407.4,
+                    183.252,
+                    496.024,
+                    208.318
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "The final premium percentage is–"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                72.36,
+                120.0,
+                228.12,
+                145.2
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 4,
+                  "bounding box": [
+                    95.52,
+                    120.252,
+                    148.756,
+                    132.478
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "Up to 133%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                228.12,
+                120.0,
+                384.0,
+                145.2
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 4,
+                  "bounding box": [
+                    251.4,
+                    132.252,
+                    279.916,
+                    144.478
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "2.10%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                384.0,
+                120.0,
+                539.761,
+                145.2
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 4,
+                  "bounding box": [
+                    407.4,
+                    132.132,
+                    435.916,
+                    144.358
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "2.10%"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                72.36,
+                95.04,
+                228.12,
+                120.0
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 7,
+                  "page number": 4,
+                  "bounding box": [
+                    95.52,
+                    95.172,
+                    207.436,
+                    107.398
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "133% but less than 150%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                228.12,
+                95.04,
+                384.0,
+                120.0
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 4,
+                  "bounding box": [
+                    251.4,
+                    107.172,
+                    279.916,
+                    119.398
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "3.14%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                384.0,
+                95.04,
+                539.761,
+                120.0
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 4,
+                  "bounding box": [
+                    407.4,
+                    107.052,
+                    435.916,
+                    119.278
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "4.19%"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        72.0,
+        43.206,
+        532.773,
+        66.134
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 53,
+      "next list id": 85,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            54.726,
+            532.773,
+            66.134
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "3 States may cover adults under age 65 with income at or below 133 percent of the FPL under 42 C.F.R. § 435.119.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            43.206,
+            495.302,
+            54.614
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "4 For complete table, see IRS Revenue Procedure 2025-25. https://www.irs.gov/pub/irs-drop/rp-25-25.pdf",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "type": "table",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        71.88,
+        606.6,
+        540.241,
+        721.2
+      ],
+      "pdfua_tag": "Table",
+      "level": "5",
+      "number of rows": 3,
+      "number of columns": 3,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                72.36,
+                657.24,
+                228.12,
+                720.72
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 5,
+                  "bounding box": [
+                    95.52,
+                    657.492,
+                    208.102,
+                    720.358
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "In the case of household income (expressed as a percent of poverty line) within the following income tier:"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                228.12,
+                657.24,
+                384.0,
+                720.72
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 5,
+                  "bounding box": [
+                    251.4,
+                    695.412,
+                    346.144,
+                    720.358
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "The initial premium percentage is–"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                384.0,
+                657.24,
+                539.761,
+                720.72
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 3,
+                  "page number": 5,
+                  "bounding box": [
+                    407.4,
+                    695.292,
+                    496.024,
+                    720.358
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "The final premium percentage is–"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                72.36,
+                632.04,
+                228.12,
+                657.24
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 5,
+                  "bounding box": [
+                    95.52,
+                    632.412,
+                    207.436,
+                    644.638
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "150% but less than 200%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                228.12,
+                632.04,
+                384.0,
+                657.24
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 5,
+                  "bounding box": [
+                    251.4,
+                    644.412,
+                    279.916,
+                    656.638
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "4.19%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                384.0,
+                632.04,
+                539.761,
+                657.24
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 5,
+                  "bounding box": [
+                    407.4,
+                    644.292,
+                    435.916,
+                    656.518
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "6.60%"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                72.36,
+                607.08,
+                228.12,
+                632.04
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 7,
+                  "page number": 5,
+                  "bounding box": [
+                    95.52,
+                    607.212,
+                    207.436,
+                    619.438
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "200% but less than 250%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                228.12,
+                607.08,
+                384.0,
+                632.04
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 5,
+                  "bounding box": [
+                    251.4,
+                    619.212,
+                    279.916,
+                    631.438
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "6.60%"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                384.0,
+                607.08,
+                539.761,
+                632.04
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 5,
+                  "bounding box": [
+                    407.4,
+                    619.092,
+                    435.916,
+                    631.318
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "8.44%"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "type": "heading",
+      "text": "3. Premium Trend Factor (PTF)",
+      "page": 5,
+      "bbox": [
+        90.0,
+        572.204,
+        261.635,
+        585.493
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 69,
+      "type": "paragraph",
+      "text": "As described in section III.E of the 2023 BHP Final Rule, states have the option to have their final 2026 federal BHP payment rates (based on actual enrollment data) calculated using (1) the projected 2026 ARP (that is, using 2025 premium data multiplied by the PTF defined below)5, or (2) the 2026 QHP premiums. This approach and the determination of the PTF is consistent with the current methodology.",
+      "page": 5,
+      "bbox": [
+        90.0,
+        484.364,
+        536.916,
+        552.853
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 70,
+      "type": "paragraph",
+      "text": "For the PTF, we use the annual growth rate in private health insurance expenditures per enrollee from the 2024-2033 National Health Expenditure projections, developed by the Office of the Actuary in CMS (NHE projection tables, Table 17). Based on these projections, the PTF will be 5.6 percent for BHP program year 2026.",
+      "page": 5,
+      "bbox": [
+        90.0,
+        417.164,
+        537.48,
+        471.853
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 72,
+      "type": "heading",
+      "text": "State Options Regarding 2026 BHP Funding Methodology",
+      "page": 5,
+      "bbox": [
+        72.0,
+        391.364,
+        370.08,
+        404.653
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 73,
+      "type": "paragraph",
+      "text": "This section briefly describes the state options to (1) use 2025 or 2026 QHP premiums for BHP payments, and (2) include a retrospective state-specific health risk adjustment in the certified methodology. Specific deadlines for electing each state option are outlined below.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        337.964,
+        530.593,
+        378.853
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 74,
+      "type": "heading",
+      "text": "1. State Option to Use 2025 or 2026 QHP Premiums for 2026 BHP Federal Payments",
+      "page": 5,
+      "bbox": [
+        90.0,
+        312.164,
+        529.068,
+        325.453
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 76,
+      "type": "paragraph",
+      "text": "As described above, states have the option to have their final 2026 federal BHP payment rates (based on actual enrollment data) calculated using (1) the projected 2026 ARP (that is, using 2025 premium data multiplied by the PTF, which is 5.6 percent as described above), or",
+      "page": 5,
+      "bbox": [
+        90.0,
+        251.804,
+        537.276,
+        292.693
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 77,
+      "type": "paragraph",
+      "text": "(2) the 2026 QHP premiums. Deadline to elect option: States operating a BHP have 30 days from the release of this",
+      "page": 5,
+      "bbox": [
+        90.0,
+        212.204,
+        510.108,
+        251.293
+      ],
+      "pdfua_tag": "P",
+      "level": "6",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 79,
+      "type": "paragraph",
+      "text": "document to notify CMS if they elect to use the projected 2026 ARP as the basis for the 2026 BHP federal payments. If the state does not notify CMS of its intent by January 9, 2026, the 2026 QHP premiums will be used.",
+      "page": 5,
+      "bbox": [
+        90.0,
+        170.804,
+        516.12,
+        211.693
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 80,
+      "type": "heading",
+      "text": "2. State Option to Include Retrospective State-specific Health Risk Adjustment in the Certified Methodology",
+      "page": 5,
+      "bbox": [
+        90.0,
+        131.204,
+        531.409,
+        158.293
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 83,
+      "type": "paragraph",
+      "text": "To account for the potential differences in the average health status between BHP enrollees and Exchange enrollees, CMS included the population health factor (PHF) in the 2023 BHP Final Rule payment methodology. To the extent that BHP enrollees would have been",
+      "page": 5,
+      "bbox": [
+        90.0,
+        77.804,
+        531.432,
+        118.693
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 85,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        72.0,
+        43.206,
+        266.849,
+        54.614
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 64,
+      "next list id": 98,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            43.206,
+            266.849,
+            54.614
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "5 See Equation (2b) of the 2023 BHP Final Rule.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "type": "paragraph",
+      "text": "enrolled through an Exchange in the absence of a BHP in a state, the exclusion of those BHP enrollees in the Exchange may affect the average health status of the overall population and the expected QHP premiums.",
+      "page": 6,
+      "bbox": [
+        90.0,
+        679.844,
+        535.992,
+        720.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 88,
+      "type": "paragraph",
+      "text": "We currently do not believe that there is evidence that the BHP population would have better or poorer health status than the Exchange population. At this time, there continues to be a lack of data on the experience in the Exchanges that limits the ability to analyze the potential health differences between these groups of enrollees. More specifically, Exchanges have been in operation since 2014, and two states have operated BHPs since 2015,6 but data are not available to perform the analysis necessary to determine if there are differences in the average health status between BHP and Exchange enrollees. In addition, differences in population health may vary across states.",
+      "page": 6,
+      "bbox": [
+        90.0,
+        557.444,
+        536.796,
+        667.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 89,
+      "type": "paragraph",
+      "text": "Given these analytic challenges and the limited data about Exchange coverage and the characteristics of BHP-eligible consumers, the PHF will remain 1.00 for program year 2026, unless the state elects to use the retrospective health risk adjustment as described below.",
+      "page": 6,
+      "bbox": [
+        90.0,
+        504.044,
+        534.12,
+        544.933
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 90,
+      "type": "paragraph",
+      "text": "Section III.F of the 2023 BHP Final Rule permits states operating a BHP to include, as part of the certified methodology, a retrospective adjustment to the federal BHP payments to reflect the actual value that would be assigned to the PHF based on data accumulated during program year 2026 for each rate cell.",
+      "page": 6,
+      "bbox": [
+        90.0,
+        436.844,
+        532.92,
+        491.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 91,
+      "type": "paragraph",
+      "text": "A state electing the option to implement a retrospective population health risk adjustment must submit a proposed protocol to CMS as part of the BHP payment methodology, subject to CMS approval and certification by the Chief Actuary of CMS in consultation with the Office of Tax Analysis.",
+      "page": 6,
+      "bbox": [
+        90.0,
+        369.644,
+        530.256,
+        424.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 92,
+      "type": "paragraph",
+      "text": "Deadline to submit PHF adjustment protocol: The state must submit a proposed protocol to adjust the federal BHP payment based on a PHF for the 2026 program year within 60 days of the release of this document. If a state does not submit a PHF methodology by February 9, 2026, no adjustment will be made. For a state to implement the retrospective health risk adjustment, CMS must approve the state’s protocol within 60 days of receipt.",
+      "page": 6,
+      "bbox": [
+        90.0,
+        288.644,
+        538.2,
+        357.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 94,
+      "type": "paragraph",
+      "text": "For more information on the Basic Health Program or for questions related to the BHP funding methodology please contact Chris Truffer at Christopher.Truffer@cms.hhs.gov or Cassie Lagorio at Cassandra.Lagorio@cms.hhs.gov.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        235.244,
+        528.48,
+        276.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 98,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        71.991,
+        43.205,
+        520.628,
+        66.595
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 85,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            71.991,
+            43.205,
+            520.628,
+            66.595
+          ],
+          "font": "CourierNewPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "6 While New York implemented its BHP in July 2015, it suspended operations on April 1, 2024. The District of Columbia will begin implementing a BHP on January 1, 2026.",
+          "kids": []
+        }
+      ]
+    }
+  ]
+}

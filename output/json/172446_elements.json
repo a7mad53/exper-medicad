@@ -1,0 +1,1027 @@
+{
+  "id": "172446",
+  "elements": [
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        708.273,
+        261.511,
+        757.315
+      ],
+      "pdfua_tag": "P",
+      "font": "SegoeUIHistoric",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 31,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        421.75,
+        702.529,
+        562.95,
+        756.779
+      ],
+      "pdfua_tag": "Figure",
+      "source": "systems-readiness-art-refresher_images/imageFile1.png"
+    },
+    {
+      "id": 23,
+      "type": "paragraph",
+      "text": "January 6, 2023 System Readiness Artifacts: A Refresher on Medicaid Enterprise Systems Artifacts for Unwinding",
+      "page": 1,
+      "bbox": [
+        82.56,
+        610.244,
+        529.424,
+        664.933
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "Most states made changes to their eligibility and enrollment (E&E) systems in response to the COVID-19 Public Health Emergency (PHE) and the continuous enrollment condition of the Families First Coronavirus Response Act (FFCRA). Though the type and degree of system changes vary by state, almost all states will need to make changes to their Medicaid Enterprise Systems (MES) in order to resume full renewal processes when redeterminations are to take place. These changes may include functionality related to terminating eligibility and coverage of ineligible individuals, re-starting electronic verifications, or making updates to notices. Given that states have also continued work on new or ongoing Medicaid Enterprise System (MES) projects, states will need to identify all necessary changes and test their renewal processes to ensure system readiness prior to returning to normal operations.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        458.444,
+        535.475,
+        595.933
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 25,
+      "type": "caption",
+      "text": "Before the initiation of renewals as a result of the continuous enrollment condition expiration, states will be required to submit certain routine documents to CMS to demonstrate system readiness. The chart below highlights how unwinding should be reflected in the testing artifacts states develop and maintain as part of their ongoing systems projects.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        389.444,
+        530.568,
+        444.133
+      ],
+      "linked content id": 26,
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 26,
+      "type": "table",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.0,
+        116.82,
+        549.241,
+        375.66
+      ],
+      "pdfua_tag": "Table",
+      "level": "1",
+      "number of rows": 4,
+      "number of columns": 2,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 1,
+              "bounding box": [
+                72.48,
+                355.2,
+                548.76,
+                375.18
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 2,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 1,
+                  "bounding box": [
+                    245.4,
+                    359.005,
+                    375.81,
+                    371.656
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "System Readiness Artifacts1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 1,
+              "bounding box": [
+                72.48,
+                292.2,
+                139.981,
+                355.2
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "caption",
+                  "id": 3,
+                  "page number": 1,
+                  "bounding box": [
+                    77.64,
+                    324.011,
+                    134.618,
+                    346.275
+                  ],
+                  "linked content id": 4,
+                  "font": "Calibri-Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.125, 0.376]",
+                  "content": "Configuration Plan"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 4,
+                  "page number": 1,
+                  "bounding box": [
+                    93.775,
+                    299.119,
+                    118.475,
+                    323.819
+                  ],
+                  "source": "systems-readiness-art-refresher_images/imageFile2.png"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 1,
+              "bounding box": [
+                139.981,
+                292.2,
+                548.76,
+                355.2
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "list",
+                  "pdfua_tag": "L",
+                  "id": 5,
+                  "level": "1",
+                  "page number": 1,
+                  "bounding box": [
+                    148.441,
+                    293.059,
+                    543.636,
+                    354.956
+                  ],
+                  "numbering style": "unordered",
+                  "number of list items": 2,
+                  "list items": [
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 1,
+                      "bounding box": [
+                        148.441,
+                        342.377,
+                        424.669,
+                        354.956
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 10.02,
+                      "text color": "[0.0]",
+                      "content": "• States may also refer to this document as an Implementation Plan.",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 1,
+                      "bounding box": [
+                        148.441,
+                        293.059,
+                        543.636,
+                        342.241
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 10.02,
+                      "text color": "[0.0]",
+                      "content": "• The Configuration plan identifies how the state will test the changes made to the system to return to resume normal operations and resume a full renewal process. The state should also include changes related to any PHE-related flexibilities the state intends to end or extend when returning to normal operations.",
+                      "kids": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 1,
+              "bounding box": [
+                72.48,
+                204.66,
+                139.981,
+                292.2
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "caption",
+                  "id": 6,
+                  "page number": 1,
+                  "bounding box": [
+                    87.18,
+                    254.595,
+                    125.025,
+                    264.615
+                  ],
+                  "linked content id": 7,
+                  "font": "Calibri-Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.125, 0.376]",
+                  "content": "Test Plan"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 7,
+                  "page number": 1,
+                  "bounding box": [
+                    94.025,
+                    230.2,
+                    118.225,
+                    254.4
+                  ],
+                  "source": "systems-readiness-art-refresher_images/imageFile3.png"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 1,
+              "bounding box": [
+                139.981,
+                204.66,
+                548.76,
+                292.2
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "list",
+                  "pdfua_tag": "L",
+                  "id": 8,
+                  "level": "1",
+                  "page number": 1,
+                  "bounding box": [
+                    148.262,
+                    205.096,
+                    543.638,
+                    291.953
+                  ],
+                  "numbering style": "unordered",
+                  "number of list items": 3,
+                  "list items": [
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 1,
+                      "bounding box": [
+                        148.262,
+                        267.19,
+                        543.576,
+                        291.953
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 10.02,
+                      "text color": "[0.0]",
+                      "content": "• The test plan documents how the state will implement testing of each component/module of the system to ensure that the state will be able to return to normal operations",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 1,
+                      "bounding box": [
+                        148.262,
+                        217.802,
+                        543.638,
+                        267.054
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 10.02,
+                      "text color": "[0.0]",
+                      "content": "• The test plan should include at a minimum the testing stakeholders, names the types of testing (End to end, UAT, etc.), entry and exit criteria, test data requirements, describes the testing environment, testing schedule, and defect management process including tracking, analyzing and resolution.",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 1,
+                      "bounding box": [
+                        148.262,
+                        205.096,
+                        465.437,
+                        217.675
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 10.02,
+                      "text color": "[0.0]",
+                      "content": "• Limitations, risks, and related mitigations are typically identified in the plan.",
+                      "kids": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 1,
+              "bounding box": [
+                72.48,
+                117.3,
+                139.981,
+                204.66
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "caption",
+                  "id": 9,
+                  "page number": 1,
+                  "bounding box": [
+                    81.3,
+                    167.055,
+                    130.964,
+                    177.075
+                  ],
+                  "linked content id": 10,
+                  "font": "Calibri-Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.125, 0.376]",
+                  "content": "Test Results"
+                },
+                {
+                  "type": "image",
+                  "pdfua_tag": "Figure",
+                  "id": 10,
+                  "page number": 1,
+                  "bounding box": [
+                    94.025,
+                    142.654,
+                    118.225,
+                    166.854
+                  ],
+                  "source": "systems-readiness-art-refresher_images/imageFile4.png"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 1,
+              "bounding box": [
+                139.981,
+                117.3,
+                548.76,
+                204.66
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "list",
+                  "pdfua_tag": "L",
+                  "id": 11,
+                  "level": "1",
+                  "page number": 1,
+                  "bounding box": [
+                    148.264,
+                    117.546,
+                    543.603,
+                    204.413
+                  ],
+                  "numbering style": "unordered",
+                  "number of list items": 3,
+                  "list items": [
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 1,
+                      "bounding box": [
+                        148.264,
+                        167.466,
+                        543.603,
+                        204.413
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 10.02,
+                      "text color": "[0.0]",
+                      "content": "• Test results document the results of what is executed in the test plan. The results provided should clearly connect to and flow from the test plan framework and at a minimum, test results should be mapped to a requirement and the impact to eligibility functionality should be clear.",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 1,
+                      "bounding box": [
+                        148.264,
+                        142.506,
+                        543.57,
+                        167.269
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 10.02,
+                      "text color": "[0.0]",
+                      "content": "• State should also provide an acceptance testing report for each user story/use case with summary metrics indicating a percent pass and percent fail rate.",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 1,
+                      "bounding box": [
+                        148.264,
+                        117.546,
+                        543.566,
+                        142.309
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 10.02,
+                      "text color": "[0.0]",
+                      "content": "• Found defects should be named and align with the schedule for resolution in the testing plan. Limitations and risks should be specifically named.",
+                      "kids": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "1 System Readiness Artifacts must align with CMS guidance on Streamlined Modular Certification, as outlined in the State Medicaid Directors Letter and Guidance from April 2022. The full suite of guidance is located at https://www.medicaid.gov/medicaid/data-systems/certification/streamlined-modular-certification/index.html",
+      "page": 1,
+      "bbox": [
+        72.0,
+        57.586,
+        526.717,
+        92.269
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "Submission of Artifacts As a reminder, testing artifacts must be submitted to CMS no later than February 1, 2023, for states that intend to begin renewals in February, or February 15th, 2023, for all other states.2 Systems Readiness artifacts and any Unwinding-related questions on this topic should be submitted to CMSUnwindingSupport@cms.hhs.gov.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        650.984,
+        519.696,
+        719.473
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "CMS understands that each state has its own internal process to identify, document, and test system changes and processes. Therefore, and to reduce the administrative burden on states, CMS will not publish a template for states to use, but does expect that the state- or vendordeveloped artifacts will align with our MES Testing Guidance.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        581.984,
+        516.6,
+        636.673
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 36,
+      "type": "paragraph",
+      "text": "States can visit the Certification Repository on GitHub to access examples of test plans and other systems artifacts, including information about the regulatory conditions for enhanced funding, outcomes, metrics, and related supporting evidence/examples to help inform how states approach their IT investment planning, development, operations, and certification. Users will need to register to access the site, located at https://cmsgov.github.io/CMCS-DSG-DSS-Certification/.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        499.184,
+        534.184,
+        567.673
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "State System Readiness Artifacts Frequently Asked Questions",
+      "page": 3,
+      "bbox": [
+        72.0,
+        706.184,
+        385.727,
+        719.473
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 42,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        678.584,
+        317.702,
+        691.873
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            678.584,
+            317.702,
+            691.873
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Q1: When should testing artifacts be submitted?",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 21,
+              "level": "3",
+              "page number": 3,
+              "bounding box": [
+                72.0,
+                333.644,
+                537.84,
+                678.073
+              ],
+              "numbering style": "arabic numbers",
+              "number of list items": 5,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    623.384,
+                    529.142,
+                    678.073
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "A1: System Readiness artifacts (system configuration plan, system testing plan and test results) are due no later than February 1, 2023, for states that intend to begin renewals in February, or February 15th, 2023, for all other states3. However, a state may submit their test artifacts earlier, and CMS encourages states to do so.",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 14,
+                      "page number": 3,
+                      "bounding box": [
+                        72.0,
+                        595.784,
+                        330.844,
+                        609.073
+                      ],
+                      "font": "TimesNewRomanPS-BoldMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "Q2: How should a state submit its testing artifacts?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    554.384,
+                    517.562,
+                    595.273
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "A2: States should email System Readiness artifacts to CMSUnwindingSupport@cms.hhs.gov with the subject line: [NAME OF STATE]: Testing and Configuration Plans. States are also encouraged to cc: their Medicaid Enterprise Systems (MES) State Officer.",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 18,
+                      "page number": 3,
+                      "bounding box": [
+                        72.0,
+                        526.784,
+                        414.841,
+                        540.073
+                      ],
+                      "font": "TimesNewRomanPS-BoldMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "Q3: What is the process after the state submits the testing artifacts?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    485.384,
+                    526.72,
+                    526.273
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "A3: CMS will conduct a review of the testing artifacts to assess system readiness. CMS will provide acknowledgement of receipt and will respond to states with any questions, or to request additional information as needed to help validate our understanding of state systems readiness.",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 19,
+                      "page number": 3,
+                      "bounding box": [
+                        72.0,
+                        457.784,
+                        384.06,
+                        471.073
+                      ],
+                      "font": "TimesNewRomanPS-BoldMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "Q4: Can the state submit a report prepared by an IT vendor?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    416.384,
+                    531.899,
+                    457.273
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "A4: Yes, but the state is responsible for ensuring the reports meet artifact expectations. All artifacts should be able to be read by an audience outside the state’s technical team; for example, the state should include an acronym list or other notes to support CMS review.",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 20,
+                      "page number": 3,
+                      "bounding box": [
+                        72.0,
+                        388.784,
+                        484.684,
+                        402.073
+                      ],
+                      "font": "TimesNewRomanPS-BoldMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "Q5: Will CMS provide states with a template for testing and configuration plans?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    333.644,
+                    537.84,
+                    388.273
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "A5: No. CMS understands that each state has its own internal process to identify, document, and test system changes and processes. Therefore, and to reduce the administrative burden on states, CMS will not publish a template states to use, but do expect that the state- or vendor-developed artifacts will align with our MES Testing Guidance.",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        306.044,
+        510.844,
+        319.333
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            306.044,
+            510.844,
+            319.333
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Q7: Are there particular types of testing that CMS is looking to see in the testing plan?",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 12,
+              "level": "3",
+              "page number": 3,
+              "bounding box": [
+                72.0,
+                126.644,
+                530.94,
+                305.533
+              ],
+              "numbering style": "arabic numbers",
+              "number of list items": 2,
+              "next list id": 50,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    237.044,
+                    528.76,
+                    305.533
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "A7: States should employ a range of test types that best test the functionality in question. For example, load testing for batch processes including redeterminations or Account Transfers, endto-end testing to ensure system readiness, and user testing where the system has a user touch or non-system process component. For additional support in considering approaches to unwinding testing please refer to Resources to Support System and Logic Testing for Unwinding.",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 6,
+                      "page number": 3,
+                      "bounding box": [
+                        72.0,
+                        195.644,
+                        535.79,
+                        222.733
+                      ],
+                      "font": "TimesNewRomanPS-BoldMT",
+                      "font size": 12.0,
+                      "text color": "[0.0]",
+                      "content": "Q8: What if my state did not make system changes as a result of the PHE and does not have changes to test for unwinding?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    126.644,
+                    530.94,
+                    195.133
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "A8: There are rare instances where states only made manual processing adjustments rather than system adjustments and therefore may not be planning to test their systems to prepare for Medicaid unwinding. A state in this unique situation may submit an email explaining the limited scope or lack of testing. For any questions, please send an email to CMSUnwindingSupport@cms.hhs.gov.",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "type": "heading",
+      "text": "Q9: To whom can a state reach out to with any questions about their testing plan or their testing artifacts?",
+      "page": 4,
+      "bbox": [
+        72.0,
+        692.384,
+        522.653,
+        719.473
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 50,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        72.0,
+        485.384,
+        536.642,
+        691.873
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "previous list id": 12,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            664.784,
+            531.66,
+            691.873
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "A9: Please contact the CMS Unwinding mailbox at CMSUnwindingSupport@cms.hhs.gov with questions.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 8,
+              "page number": 4,
+              "bounding box": [
+                72.0,
+                637.184,
+                428.098,
+                650.473
+              ],
+              "font": "TimesNewRomanPS-BoldMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "Q10: Where can a state find samples of the system readiness artifacts?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            554.384,
+            532.739,
+            636.673
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "A10: States can visit the Certification Repository on GitHub to access examples of test plans and other systems information including information about the regulatory conditions for enhanced funding, outcomes, metrics, and related supporting evidence/examples to help inform how states approach their IT investment planning, development, operations, and certification. Please access the CMS Certification Repository on GitHub at https://cmsgov.github.io/CMCS-DSG-DSSCertification/",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 11,
+              "page number": 4,
+              "bounding box": [
+                72.0,
+                526.784,
+                365.399,
+                540.073
+              ],
+              "font": "TimesNewRomanPS-BoldMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "Q11: Are additional testing resources available for states?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            485.384,
+            536.642,
+            526.273
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "A11: The guide, Resources to Support System and Logic Testing for Unwinding is available to provide states with an in-depth review of technical approaches and promising practices for testing during unwinding.",
+          "kids": []
+        }
+      ]
+    }
+  ]
+}

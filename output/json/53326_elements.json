@@ -1,0 +1,497 @@
+{
+  "id": "53326",
+  "elements": [
+    {
+      "id": 2,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        695.626,
+        283.959,
+        741.27
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 1,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        421.914,
+        686.637,
+        563.114,
+        740.887
+      ],
+      "pdfua_tag": "Figure",
+      "source": "CIB-11-19-12_images/imageFile1.png"
+    },
+    {
+      "id": 3,
+      "type": "paragraph",
+      "text": "Center for Medicaid and CHIP Services",
+      "page": 1,
+      "bbox": [
+        72.0,
+        668.676,
+        276.948,
+        684.672
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 4,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        72.0,
+        624.01,
+        246.503,
+        642.809
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 14.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 5,
+      "type": "paragraph",
+      "text": "DATE: November 19, 2012 FROM: Cindy Mann",
+      "page": 1,
+      "bbox": [
+        72.0,
+        569.436,
+        235.68,
+        613.032
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 6,
+      "type": "paragraph",
+      "text": "Director",
+      "page": 1,
+      "bbox": [
+        144.0,
+        555.636,
+        182.196,
+        571.404
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 7,
+      "type": "paragraph",
+      "text": "SUBJECT: Medicaid Managed Care Quality Oversight Support for State Quality Strategy and",
+      "page": 1,
+      "bbox": [
+        72.0,
+        528.036,
+        520.08,
+        544.032
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 8,
+      "type": "paragraph",
+      "text": "External Review Processes",
+      "page": 1,
+      "bbox": [
+        144.0,
+        514.236,
+        267.948,
+        530.004
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 9,
+      "type": "paragraph",
+      "text": "The Centers for Medicare and Medicaid Services (CMS) is pleased to announce the availability of new resources for Medicaid managed care oversight. As of 2012, 39 states, the District of Columbia, and Puerto Rico contract with either a Medicaid managed care organization (MCO) or a prepaid inpatient health plan (PIHP) to provide medical or behavioral health care to at least half of the approximately 60 million Medicaid beneficiaries. These updated resources (described below) are intended to support states and their partners in providing better care, improving the health outcomes, and reducing the cost of care to Medicaid beneficiaries enrolled in MCOs or PIHPs:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        390.036,
+        539.796,
+        502.404
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 10,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        95.88,
+        332.196,
+        502.8,
+        377.244
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            95.88,
+            361.476,
+            280.8,
+            377.244
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Quality Strategy Toolkit for states,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            95.88,
+            346.836,
+            502.8,
+            362.604
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• EQR Toolkit for states and External Quality Review Organizations (EQRO), and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            95.88,
+            332.196,
+            406.44,
+            347.964
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Revised CMS Protocols for External Quality Review (EQR).",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "type": "heading",
+      "text": "Quality Strategy Toolkit for States",
+      "page": 1,
+      "bbox": [
+        72.0,
+        304.476,
+        249.228,
+        320.472
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "All states contracting with a MCO or PIHP must have a written and CMS-approved strategy for assessing and improving the quality of managed care services offered by the state. To assist in this effort, CMS has updated the State Quality Strategy Toolkit to guide states through the development, writing, and implementation of the quality strategy. This document is available at: http://www.medicaid.gov/Medicaid-CHIP-Program-Information/By-Topics/Quality-ofCare/Quality-of-Care-External-Quality-Review.html",
+      "page": 1,
+      "bbox": [
+        72.0,
+        208.116,
+        537.096,
+        292.884
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 15,
+      "type": "heading",
+      "text": "External Quality Review Toolkit for States",
+      "page": 1,
+      "bbox": [
+        72.0,
+        180.276,
+        290.988,
+        196.272
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "All states contracting with a MCO or PIHP must conduct an annual EQR of each managed care entity. An EQR includes the analysis and evaluation of aggregated information on quality, timeliness, and access to the health care services that a MCO, PIHP, or their contractors, furnish to Medicaid beneficiaries. CMS has created a new EQR Toolkit to assist states and EQROs in completing the annual EQR technical report. This toolkit is available at:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        97.716,
+        533.4,
+        168.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "Page 2 – CMCS Informational Bulletin",
+      "page": 2,
+      "bbox": [
+        72.0,
+        727.116,
+        260.28,
+        742.884
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "http://www.medicaid.gov/Medicaid-CHIP-Program-Information/ByCare/Quality-of-Care-External-Quality-Review.html.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        671.916,
+        402.516,
+        701.484
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 1.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "Topics/Quality-of-",
+      "page": 2,
+      "bbox": [
+        402.6,
+        685.716,
+        492.636,
+        701.484
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 1.0]"
+    },
+    {
+      "id": 20,
+      "type": "heading",
+      "text": "External Quality Review Protocols",
+      "page": 2,
+      "bbox": [
+        72.0,
+        644.076,
+        249.468,
+        660.072
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "CMS has revised its series of protocols for use in conducting Medicaid external quality review activities. Each protocol describes why the activity is important to EQR, what the activity accomplishes, and how to conduct the activity. The updated EQR Protocols are available at: http://www.medicaid.gov/Medicaid-CHIP-Program-Information/By-Topics/Quality-ofCare/Quality-of-Care-External-Quality-Review.html",
+      "page": 2,
+      "bbox": [
+        72.0,
+        561.516,
+        525.864,
+        632.484
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "States may perform EQR tasks directly, or may contract with independent entities called EQROs to conduct the external quality review. We request that states have final EQR technical reports available to CMS and the public by April of each year, to align with the collection and annual reporting on managed care data by the Secretary of Health and Human Services each Fall.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        492.516,
+        536.508,
+        549.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 23,
+      "type": "heading",
+      "text": "Additional Online Web Resources",
+      "page": 2,
+      "bbox": [
+        72.0,
+        464.676,
+        246.228,
+        480.672
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 24,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.0,
+        268.356,
+        533.196,
+        452.124
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            422.676,
+            533.196,
+            452.124
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• CMS Medicaid Quality of Care, available at: http://www.medicaid.gov/Medicaid-CHIPProgram-Information/By-Topics/Quality-of-Care/Quality-of-Care.html",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            366.636,
+            528.636,
+            409.884
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• CMS Core Set of Child and Adult Performance Measures, available at: http://www.medicaid.gov/Medicaid-CHIP-Program-Information/By-Topics/Quality-ofCare/Quality-of-Care-–-Performance-Measurement.html",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            310.596,
+            528.636,
+            353.844
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Annual Report on the Quality of Care for Children in Medicaid and CHIP, available at: http://www.medicaid.gov/Medicaid-CHIP-Program-Information/By-Topics/Quality-ofCare/Quality-of-Care.html",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            268.356,
+            456.816,
+            297.804
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• National Strategy for Quality Improvement in Health Care, available at: http://www.healthcare.gov/law/resources/reports/quality03212011a.html",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "We hope you will find this information helpful. Questions regarding these materials may be directed to Kristin Younger at Kristin.Younger@cms.hhs.gov or Melanie Johnson at Melanie.Johnson@cms.hhs.gov.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        213.156,
+        515.448,
+        256.524
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

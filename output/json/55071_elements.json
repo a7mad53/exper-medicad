@@ -1,0 +1,425 @@
+{
+  "id": "55071",
+  "elements": [
+    {
+      "id": 3,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        25.26,
+        722.64,
+        78.78,
+        773.28
+      ],
+      "pdfua_tag": "Figure",
+      "source": "smd021298_images/imageFile1.png"
+    },
+    {
+      "id": 4,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Health Care Financing Administration",
+      "page": 1,
+      "bbox": [
+        91.08,
+        713.556,
+        376.046,
+        743.352
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 5,
+      "type": "paragraph",
+      "text": "Center for Medicaid and State Operations",
+      "page": 1,
+      "bbox": [
+        359.64,
+        698.256,
+        575.981,
+        714.252
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 7,
+      "type": "paragraph",
+      "text": "7500 Security Boulevard Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        437.7,
+        670.656,
+        576.012,
+        700.452
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 8,
+      "type": "paragraph",
+      "text": "February 12, 1998 Dear State Medicaid Director: The purpose of this letter is to notify you about a recent congressionally enacted revision to the \"Hyde Amendment\" which affects the Medicaid program and to tell you how this revision in the law is to be implemented. Effective November 13, 1997, as part of the Department of Labor, Health and Human Services, and Education and Related Agencies Appropriations Act, 1998, Public Law Number 105-78 (1997), Congress passed a revision of the Hyde Amendment pertaining to Federal funding of abortions under the Medicaid program. As enacted in section 509, the provision states:",
+      "page": 1,
+      "bbox": [
+        36.0,
+        528.576,
+        566.628,
+        672.744
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 9,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        36.0,
+        441.576,
+        566.796,
+        524.544
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "english letters",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            39.36,
+            508.776,
+            448.954,
+            524.544
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(a) None of the funds appropriated under this Act shall be expended for any abortion.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            36.0,
+            475.176,
+            566.796,
+            504.744
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(b) None of the funds appropriated under this Act shall be expended for health benefits coverage that includes coverage of abortion.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            36.0,
+            441.576,
+            559.501,
+            471.144
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(c) The term health benefits coverage' means the package of services covered by a managed care provider or organization pursuant to a contract or other arrangement.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "type": "paragraph",
+      "text": "Section 510 continues as follows:",
+      "page": 1,
+      "bbox": [
+        36.0,
+        401.976,
+        197.39,
+        417.744
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 11,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        36.0,
+        220.236,
+        565.877,
+        397.944
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "english letters",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            39.36,
+            382.176,
+            453.612,
+            397.944
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(a) The limitations established in the preceding section shall not apply to an abortion--",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 1,
+              "level": "2",
+              "page number": 1,
+              "bounding box": [
+                36.0,
+                315.036,
+                572.172,
+                378.144
+              ],
+              "numbering style": "arabic numbers",
+              "number of list items": 2,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 1,
+                  "bounding box": [
+                    39.36,
+                    362.376,
+                    333.946,
+                    378.144
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "(1) if the pregnancy is the result of an act of rape or incest; or",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 1,
+                  "bounding box": [
+                    36.0,
+                    315.036,
+                    572.172,
+                    358.344
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "(2) In the case where a woman suffers from a physical disorder, physical injury, or physical illness, including a life-endangering physical condition caused by or arising from the pregnancy itself that would, as certified by a physician place the woman in danger of death unless an abortion is performed.",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            36.0,
+            267.636,
+            544.577,
+            311.004
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(b) Nothing in the preceding section shall be construed as prohibiting the expenditure by a State, locality, entity, or private person of State, local, or private funds (other than a State's or locality's contribution of Medicaid matching funds).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            36.0,
+            220.236,
+            565.877,
+            263.604
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(c) Nothing in the preceding section shall be construed as restricting the ability of any managed care provider from offering abortion coverage or the ability of a State or locality to contract separately with such a provider for such coverage with State funds (other than a State's or locality's contribution of Medicaid matching funds).",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "Current regulations at 42 CFR 441.203 and 441.206 require that before Federal financial participation (FFP) can be made available, the State must obtain a signed physician's certification that, based on the professional judgment of the physician, the abortion was necessary to save the life of the mother. Because the language of the current Hyde Amendment differs from its predecessors (by requiring that the abortion be necessary due to a physical disorder, injury, or illness, including a life-endangering physical condition caused by or arising from the pregnancy itself, that would place the woman in danger of death unless an abortion is performed) the State must change the wording of the physician's certification to comport with the current statutory language.",
+      "page": 1,
+      "bbox": [
+        36.0,
+        97.836,
+        575.604,
+        196.404
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "As with the language in effect since October 1, 1993, the revised Hyde Amendment provides for funding for abortions if the pregnancy is the result of an act of rape or incest. As discussed in my December 28, 1993 letter, all abortions covered by the Hyde Amendment, including those abortions related to rape or incest, are medically necessary services and are required to be provided by states participating in the Medicaid program. States may",
+      "page": 1,
+      "bbox": [
+        36.0,
+        36.636,
+        574.514,
+        93.804
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "continue to impose reasonable reporting or documentation requirements on recipients or providers as may be necessary to assure them that an abortion was for the purpose of terminating a pregnancy caused by an act of rape or incest. However, those reporting or documentation requirements may not serve to deny or impede coverage for abortions. To insure that reporting requirements do not prevent or impede coverage for these covered abortions, any such reporting requirements must be waived and the procedure considered being reimbursable if the treating physician certifies that in his or her professional opinion, the patient was unable, for physical or psychological reasons, to comply with the requirements.",
+      "page": 2,
+      "bbox": [
+        36.0,
+        658.476,
+        572.827,
+        757.044
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "The new Hyde Amendment language precludes payment for any \"health benefits coverage\" that includes abortions other than those specifically permitted by the terms of the Hyde Amendment. Therefore, a managed care provider or organization that provides abortions in addition to those reimbursed under the Hyde Amendment pursuant to a contract or other arrangement with the Medicaid agency are not eligible for any Federal funding for any of the services covered by that contract or arrangement. If a state wishes to reimburse managed care providers or organizations to provide additional abortions, it must do so under a separate contract or arrangement using monies unrelated to Federal, state or local Medicaid matching dollars. However, this should not be construed as restricting the ability of any managed care provider to offer abortion coverage or the ability of a State or locality to contract separately with such a provider for such coverage with State funds (other than a state's or locality's contribution of Medicaid matching funds).",
+      "page": 2,
+      "bbox": [
+        36.0,
+        514.476,
+        574.84,
+        654.444
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "As you know, it is necessary for States to adhere to all conditions for Federal Medicaid funding. As part of its ongoing State assessment and audit programs, HCFA may include reviews of abortion claims, if necessary, to assure compliance with these conditions.",
+      "page": 2,
+      "bbox": [
+        36.0,
+        467.076,
+        563.234,
+        510.444
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "Please call my office if you have any questions about this matter.",
+      "page": 2,
+      "bbox": [
+        36.0,
+        447.276,
+        348.622,
+        463.044
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "Sincerely yours,",
+      "page": 2,
+      "bbox": [
+        288.0,
+        407.676,
+        366.005,
+        423.444
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "/s/ Sally K. Richardson, Director Center for Medicaid and State Operations",
+      "page": 2,
+      "bbox": [
+        288.0,
+        348.276,
+        488.413,
+        403.644
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "cc: All Regional Administrators All HCFA Associate Regional Administrators Division of Medicaid and State Operations Lee Partridge - American Public Welfare Association Joy Wilson - National Council of State Legislature Jennifer Baxendell - National Governor's Association",
+      "page": 2,
+      "bbox": [
+        36.0,
+        209.736,
+        466.008,
+        324.504
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    }
+  ]
+}

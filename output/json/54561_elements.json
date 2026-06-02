@@ -1,0 +1,1207 @@
+{
+  "id": "54561",
+  "elements": [
+    {
+      "id": 26,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        345.48,
+        685.68,
+        546.96,
+        766.32
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SHO10007_images/imageFile1.png"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        691.596,
+        342.192,
+        749.964
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 28,
+      "type": "heading",
+      "text": "Center for Medicaid, CHIP and Survey & Certification",
+      "page": 1,
+      "bbox": [
+        72.0,
+        663.516,
+        342.672,
+        679.512
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "SHO # 10-007 CHIPRA # 18",
+      "page": 1,
+      "bbox": [
+        432.0,
+        622.356,
+        501.96,
+        651.924
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "July 1, 2010",
+      "page": 1,
+      "bbox": [
+        72.0,
+        594.756,
+        130.92,
+        610.524
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "Dear State Medicaid Director: Dear State Health Official:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        511.956,
+        216.816,
+        541.524
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "Re: Increased Federal Matching Funds for Translation and Interpretation Services under Medicaid and CHIP",
+      "page": 1,
+      "bbox": [
+        252.0,
+        553.116,
+        534.072,
+        582.912
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 33,
+      "type": "paragraph",
+      "text": "This letter is part of a series of guidance to States regarding implementation of the Children’s Health Insurance Program Reauthorization Act of 2009 (CHIPRA), Pub. L. No. 111-3, which was enacted on February 4, 2009. CHIPRA contains provisions that affect both the Children’s Health Insurance Program (CHIP) and Medicaid. The purpose of this letter is to provide detailed guidance on the implementation of section 201(b) of CHIPRA, which provides increased administrative funding for translation or interpretation services provided under CHIP and Medicaid in connection with the enrollment, retention, and use of services by children of families for whom English is not their primary language.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        387.756,
+        539.868,
+        500.124
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "This provision of CHIPRA will facilitate States’ ability to enroll and provide services to eligible individuals and to meet some of their responsibilities to individuals who are protected from discrimination under Title VI of the Civil Rights Act of 1964 and Section 504 of the Rehabilitation Act of 1973. In addition to the guidance provided in this letter, we have enclosed a series of questions and answers to address implementation of the CHIPRA section 201(b) provision in more detail.",
+      "page": 1,
+      "bbox": [
+        71.996,
+        292.258,
+        533.808,
+        375.924
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 36,
+      "type": "heading",
+      "text": "Background",
+      "page": 1,
+      "bbox": [
+        72.0,
+        264.516,
+        135.432,
+        280.512
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "Prior to CHIPRA, States could claim Federal matching funds for translation or interpretation costs as either an administration expense or as a medical assistance-related expense. If the translation or interpretation service was provided by a Medicaid agency employee, a contractor of the Medicaid agency, or by the provider of the medical service using a separate unit or separate employees performing solely translation or interpretation functions, then such costs may be claimed at the standard administrative rate of 50 percent. If, however, the State builds the cost of translation or interpretation services into the rate paid for the covered benefit, then the expenditure is matched at the State’s applicable Federal medical assistance percentage (regular FMAP) rate. Under CHIP, these expenditures may be claimed as administrative expenditures at the enhanced CHIP Federal medical assistance percentage (enhanced FMAP) but are subject to the statutory 10 percent cap on administrative expenditures under section 2105(a)(1)(D)(iv) of the Social Security Act (the Act). The expenditures may also be claimed in CHIP as child health assistance either through provider rates or under the enabling services benefit, at the enhanced FMAP under CHIP (and then not subject to the 10 percent cap on administrative expenditures).",
+      "page": 1,
+      "bbox": [
+        72.0,
+        57.756,
+        538.68,
+        252.924
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 40,
+      "type": "paragraph",
+      "text": "States may continue to claim for these costs as either administrative or benefit-related, in either Medicaid or CHIP. However, as explained below, section 201(b) of CHIPRA provides for Federal matching at an increased rate (the increased translation/interpretation match) under either Medicaid or CHIP when States claim translation or interpretation services as administrative costs.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        631.116,
+        539.436,
+        702.084
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 41,
+      "type": "heading",
+      "text": "Discussion",
+      "page": 2,
+      "bbox": [
+        72.0,
+        603.276,
+        126.072,
+        619.272
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "Section 201(b) of CHIPRA added subparagraph (E) to section 1903(a)(2) of the Act and amended section 2105(a)(1) of the Act to provide increased Federal funding for translation or interpretation services provided to eligible individuals for whom English is not their primary language. Specifically, CHIPRA provides for the increased translation/interpretation match for administrative expenditures for translation or interpretation services in connection with the “enrollment of, retention of, and use of services” under CHIP and Medicaid. The increased match is available for expenditures for translation or interpretation services for any individual whose primary spoken or written language is not English. This includes individuals whose primary spoken or written language is American Sign Language or Braille, since these languages are considered distinct and separate languages from English.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        451.716,
+        537.708,
+        591.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 44,
+      "type": "paragraph",
+      "text": "The increased Federal match for translation or interpretation services differs for Medicaid and CHIP. For Medicaid, the increased match is 75 percent of allowable expenditures. For CHIP, the increased match is 75 percent, or the State’s enhanced FMAP plus 5 percent, whichever is higher. However, the increased translation/interpretation match is only available for eligible expenditures claimed as administration of the Medicaid or CHIP plan, not expenditures claimed for benefits. Therefore, under CHIP, the expenditures that qualify for the increased match are subject to the 10 percent cap on administrative expenditures. Historically, the vast majority of States have not reached their CHIP administrative cap; therefore, CMS does not believe this will be an issue for States.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        313.716,
+        535.536,
+        439.884
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "In order to obtain the increased translation/interpretation match, States and providers may:",
+      "page": 2,
+      "bbox": [
+        72.0,
+        286.116,
+        505.776,
+        301.884
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 46,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.0,
+        201.636,
+        530.796,
+        273.324
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            243.876,
+            508.56,
+            273.324
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Enter into a contract or employ staff that provide solely translation or interpretation functions and claim related costs as administration; and/or",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            201.636,
+            530.796,
+            244.884
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Pay for translation or interpretation activities to assist the medical provider of record for the service separately as administrative expenditure, in addition to the rate paid for the medical service itself (subject to managed care payment requirements discussed below).",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "type": "paragraph",
+      "text": "CMS intends to amend existing Medicaid and CHIP regulations to reflect the CHIPRA increased matching rates for administrative expenditures for translation or interpretation services set forth in CHIPRA section 201(b) and explained in this guidance.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        146.436,
+        537.48,
+        189.804
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 49,
+      "type": "heading",
+      "text": "Managed Care",
+      "page": 3,
+      "bbox": [
+        72.0,
+        699.876,
+        145.728,
+        715.944
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "Under Medicaid or CHIP, if translation or interpretation services are provided by a contracted managed care entity (MCE) and funded through a capitated payment from the State, related costs in that rate are not eligible for the increased translation/interpretation match rate because the capitated payment is a benefit expenditure, not an administrative expenditure. This is consistent with Medicaid managed care regulations at 42 CFR 438.812(a), which specify that payments made under a managed care contract are considered “medical assistance services” and are matchable only at the FMAP rate. States have the option, however, to carve out translation or interpretation services from the capitated rate and contract separately for such services as an administrative activity.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        562.116,
+        538.068,
+        688.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 51,
+      "type": "heading",
+      "text": "Claiming the Increased Translation/Interpretation Match",
+      "page": 3,
+      "bbox": [
+        72.0,
+        534.276,
+        356.832,
+        550.344
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 52,
+      "type": "paragraph",
+      "text": "Activities for which the increased translation/interpretation match is available include translating forms, web sites, and enrollment and outreach materials into languages other than English, and making translation/interpretation services available in order for beneficiaries to enroll in the program, maintain eligibility, and access covered services. However, this list is not intended to be all-inclusive.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        451.716,
+        537.24,
+        522.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 53,
+      "type": "paragraph",
+      "text": "Any expenditures claimed by the State as Medicaid/CHIP administration, including translation or interpretation services, must be deemed by the Secretary of the Department of Health and Human Services (HHS) to be “proper and efficient” for the administration of the State plan as specified in section 1903(a)(7) of the Act. CMS Regional and Central Office staff are available to help States determine if proposed translation or interpretation activities would be reimbursable at the increased translation/interpretation administrative match.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        355.116,
+        539.916,
+        439.884
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 54,
+      "type": "paragraph",
+      "text": "In order to assist States in obtaining the additional translation/interpretation matching funds authorized by CHIPRA, CMS has added new line items to the CMS-64.10 and CMS-21 expenditure reporting forms (MBES-CBES) to capture allowable expenditures. States may use these forms to claim the increased translation/interpretation administrative match for allowable expenditures dating back to the February 4, 2009, effective date of the law.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        272.316,
+        529.248,
+        343.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 55,
+      "type": "paragraph",
+      "text": "Administrative costs that serve multiple programs or objectives must be allocated based on Office of Management and Budget (OMB) Circular A-87 cost allocation principles. Administrative costs are not codified in the State plan; rather, they are normally charged to Federal grant awards pursuant to the State’s public assistance Cost Allocation Plan (CAP). Federal regulations require that the single State agency have an approved CAP on file with the Division of Cost Allocation in HHS that meets certain regulatory requirements, which are specified at Subpart E of 45 CFR Part 95 and referenced in OMB Circular A-87, Attachment D.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        161.916,
+        531.72,
+        260.484
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 57,
+      "type": "heading",
+      "text": "Conclusion",
+      "page": 4,
+      "bbox": [
+        72.0,
+        699.876,
+        129.432,
+        715.872
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 59,
+      "type": "paragraph",
+      "text": "Eliminating language barriers is one key component of a broader strategy for promoting better access to coverage and care. This increased translation/interpretation matching rate is an important new source of Federal support to help States eliminate these barriers. More information is provided in the enclosed set of questions and answers. If you have any additional questions, please contact Ms. Dianne Heffron, Director, Financial Management Group, who may be reached at 410-786-3247.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        603.516,
+        537.24,
+        688.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 60,
+      "type": "paragraph",
+      "text": "Sincerely, /s/ Cindy Mann Director",
+      "page": 4,
+      "bbox": [
+        288.0,
+        506.916,
+        348.24,
+        591.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 61,
+      "type": "paragraph",
+      "text": "Enclosure cc:",
+      "page": 4,
+      "bbox": [
+        72.0,
+        465.516,
+        119.928,
+        495.084
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 62,
+      "type": "paragraph",
+      "text": "CMS Regional Administrators CMS Associate Regional Administrators Division of Medicaid and Children’s Health Ann C. Kohler NASMD Executive Director American Public Human Services Association Joy Wilson Director, Health Committee National Conference of State Legislatures Matt Salo Director of Health Legislation National Governors Association Debra Miller Director for Health Policy Council of State Governments Christine Evans, M.P.H. Director, Government Relations Association of State and Territorial Health Officials Alan R. Weil, J.D., M.P.P. Executive Director National Academy for State Health Policy",
+      "page": 4,
+      "bbox": [
+        72.0,
+        65.316,
+        321.348,
+        453.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 64,
+      "type": "paragraph",
+      "text": "Enclosure QUESTIONS & ANSWERS Increased Administrative Match for Translation or Interpretation Services",
+      "page": 5,
+      "bbox": [
+        208.08,
+        658.476,
+        519.408,
+        715.872
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 65,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        72.0,
+        155.676,
+        494.088,
+        633.072
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            603.276,
+            467.952,
+            633.072
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Question 1. Would all of the following listed below qualify for the increased administrative match on translation or interpretation services?",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 15,
+              "level": "1",
+              "page number": 5,
+              "bounding box": [
+                90.0,
+                335.316,
+                537.936,
+                590.724
+              ],
+              "numbering style": "unordered",
+              "number of list items": 7,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 5,
+                  "bounding box": [
+                    90.0,
+                    561.276,
+                    489.648,
+                    590.724
+                  ],
+                  "font": "SymbolMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "• Translation and printing costs for applications and all forms associated with the application and renewal process.",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 5,
+                  "bounding box": [
+                    90.0,
+                    532.716,
+                    380.88,
+                    548.484
+                  ],
+                  "font": "SymbolMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "• Translation of brochures and other promotional material.",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 5,
+                  "bounding box": [
+                    90.0,
+                    504.276,
+                    421.56,
+                    520.044
+                  ],
+                  "font": "SymbolMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "• Translation of commercial, radio, and newspaper advertisements.",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 5,
+                  "bounding box": [
+                    90.0,
+                    462.036,
+                    537.936,
+                    491.604
+                  ],
+                  "font": "SymbolMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "• Costs associated with translation services offered by the Medicaid and CHIP hotlines that provide assistance to consumers applying for coverage.",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 5,
+                  "bounding box": [
+                    90.0,
+                    419.796,
+                    525.516,
+                    449.364
+                  ],
+                  "font": "SymbolMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "• Salary costs associated with staff that provide application assistance in languages other than English.",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 5,
+                  "bounding box": [
+                    90.0,
+                    377.556,
+                    490.536,
+                    407.004
+                  ],
+                  "font": "SymbolMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "• Costs associated with setting up a language line for local Departments of Social Services so they can assist consumers who speak languages other than English.",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 5,
+                  "bounding box": [
+                    90.0,
+                    335.316,
+                    532.56,
+                    364.764
+                  ],
+                  "font": "SymbolMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "• Costs of interpretation services to assist providers in delivering care to their non-English speaking patients, and where appropriate, their families.",
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 16,
+              "page number": 5,
+              "bounding box": [
+                72.0,
+                266.316,
+                537.408,
+                323.712
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Answer: Yes. All of the provided examples potentially qualify for reimbursement at the increased translation/interpretation administrative match if they are “proper and efficient” for the administration of the State plan (section 1903(a)(7) of the Social Security Act) and if related costs are allocated based on OMB Circular A-87 cost allocation principles."
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 17,
+              "page number": 5,
+              "bounding box": [
+                72.0,
+                197.316,
+                528.72,
+                254.484
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "For example, costs associated with “setting up a language line for local Departments of Social Services,” as listed above, would be matchable at the increased translation/interpretation match rate if those costs were allocated amongst all programs in accordance with the relative benefits received."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            155.676,
+            494.088,
+            185.472
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Question 2. Are there other services in addition to those listed above for which the increased translation/interpretation administrative match rate may be claimed?",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "type": "paragraph",
+      "text": "Answer: Yes. Because this list of activities is not exhaustive, CMS Regional and Central Office staff is available to help States determine, on a case-by-case basis, if proposed translation or interpretation activities are properly allocated in either Medicaid or CHIP and therefore are reimbursable at the increased translation/interpretation administrative match rate.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        86.916,
+        539.928,
+        144.312
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 68,
+      "type": "heading",
+      "text": "Question 3. States have a variety of ways they fund translation/interpretation services. Are there any restrictions on the sources of funds States can use for the non-Federal share?",
+      "page": 6,
+      "bbox": [
+        72.0,
+        686.076,
+        537.648,
+        715.872
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 69,
+      "type": "paragraph",
+      "text": "Answer: States may fund the non-Federal share of increased translation or interpretation administrative payments in a variety of ways consistent with existing statutory requirements and Federal regulations at 42 CFR 433.50 through 433.74 regarding funding of the non-Federal share. These regulations apply to both Medicaid and CHIP. Consistent with current practice, CMS will review non-Federal share funding sources on an individual basis using information provided by the State and gathered by CMS Staff. We are available to provide technical assistance as States consider particular arrangements.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        575.916,
+        534.48,
+        674.712
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 70,
+      "type": "heading",
+      "text": "Question 4. What documentation do States need to have to support the costs of the translation or interpretation services?",
+      "page": 6,
+      "bbox": [
+        72.0,
+        534.276,
+        495.408,
+        564.072
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 71,
+      "type": "paragraph",
+      "text": "Answer: As always, documentation for administrative activities must clearly demonstrate that the activities directly relate to covered services and support the administration of the Medicaid/CHIP programs. In accordance with statute (Title XIX and XXI of the Act), regulations and the State plan, the State is required to maintain and retain adequate source documentation to support payments.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        451.716,
+        530.736,
+        522.912
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 72,
+      "type": "paragraph",
+      "text": "For example, if a State conducts time studies to capture and allocate the cost of allowable translation activities, the time study forms would need to be retained to document the claimed amounts.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        396.516,
+        522.12,
+        439.884
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 73,
+      "type": "heading",
+      "text": "Question 5. Is there a supplemental form that States should complete and submit with the Statement of Expenditures?",
+      "page": 6,
+      "bbox": [
+        72.0,
+        354.876,
+        535.728,
+        384.672
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 74,
+      "type": "paragraph",
+      "text": "Answer: No. CMS has added a new line item to the CMS-64.10 and CMS-21.10 expenditure reporting forms (MBES-CBES) to capture allowable Medicaid and CHIP expenditures claimed at the increased translation/interpretation administrative matching rate.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        299.916,
+        529.2,
+        343.512
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 75,
+      "type": "heading",
+      "text": "Question 6. Are the costs for translation or interpretation services included in the CHIP 10 percent administrative cap?",
+      "page": 6,
+      "bbox": [
+        72.0,
+        258.276,
+        523.812,
+        288.072
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 76,
+      "type": "paragraph",
+      "text": "Answer: Yes. The increased translation/interpretation administrative match is only available for CHIP expenditures claimed as administration, which are subject to the statutory 10 percent administrative cap (section 2105(a)(1)(D)(iv) of the Act). However, most States remain well below this cap throughout the year. Furthermore, to the extent there are joint Medicaid/CHIP expenditures (e.g., costs that are shared amongst both programs), the expenditures attributable to Medicaid would not fall under the cap and would therefore not count against the 10 percent limit. We do not anticipate this will be an issue for most States.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        148.116,
+        535.8,
+        246.912
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 78,
+      "type": "heading",
+      "text": "Question 7. If the single State agency has an employee on staff devoted to translation or interpretation, can that person's salary now be matched at 75 percent instead of 50 percent Federal financial participation?",
+      "page": 7,
+      "bbox": [
+        72.0,
+        672.276,
+        537.036,
+        715.872
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 79,
+      "type": "paragraph",
+      "text": "Answer: Yes, as long as the personnel costs are properly allocated between: (1) staff time spent on translation activities matchable at the increased translation/interpretation administrative match rate; and (2) staff time spent on all other administrative activities that are only matchable at the regular, 50 percent Medicaid administrative matching rate.",
+      "page": 7,
+      "bbox": [
+        72.0,
+        603.516,
+        539.52,
+        660.912
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 80,
+      "type": "heading",
+      "text": "Question 8. Can the costs of a media buy associated with a translation or interpretation effort be claimed at the increased administrative match rate?",
+      "page": 7,
+      "bbox": [
+        72.0,
+        561.876,
+        520.632,
+        591.672
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 81,
+      "type": "paragraph",
+      "text": "Answer: No. Only costs directly related to translation or interpretation services provided in connection with the \"enrollment of, retention of, and use of services\" under CHIP and Medicaid are eligible for the increased translation/interpretation matching rate. Therefore, the translation of outreach materials, including Public Service Announcements, can be claimed at the increased match rate. However, associated costs, such as media placements or media buys, would only be eligible for reimbursement at the regular 50 percent administrative matching rate under Medicaid, and at the enhanced CHIP FMAP, but subject to the 10 percent cap.",
+      "page": 7,
+      "bbox": [
+        72.0,
+        451.716,
+        533.64,
+        550.512
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 82,
+      "type": "heading",
+      "text": "Question 9. Is the increased administrative match available for the portion of a managed care organization’s (MCO) monthly capitated payment that represents costs incurred by the MCO for:",
+      "page": 7,
+      "bbox": [
+        72.0,
+        396.276,
+        527.472,
+        439.872
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 83,
+      "type": "list",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        90.0,
+        323.916,
+        531.12,
+        397.512
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            90.0,
+            381.516,
+            531.12,
+            397.512
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Printing notices and materials, such as subscriber contracts in multiple languages?",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            90.0,
+            366.876,
+            323.52,
+            382.872
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Salary expenses for a full-time translator?",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            90.0,
+            352.236,
+            387.24,
+            368.232
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Making oral interpreters available to provider offices?",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            90.0,
+            323.916,
+            526.488,
+            353.592
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Making a translation service (e.g., language line) available for customer service or provider office staff?",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "type": "paragraph",
+      "text": "Answer: MCO capitation payments are considered expenditures for benefits that are matched in their entirety at the rate for medical or child health assistance (in Medicaid or CHIP, respectively), and therefore cannot be reallocated to be an expenditure for administration of the State plan for purposes of claiming the increased translation/interpretation matching rate. This would not preclude States from carving out the responsibility for translation or interpretation from the scope of a managed care contract and instead contracting for such services separately as an administrative activity.",
+      "page": 7,
+      "bbox": [
+        72.0,
+        213.756,
+        538.188,
+        312.552
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 85,
+      "type": "heading",
+      "text": "Question 10. Does Section 201(b) of CHIPRA impact any of the policies outlined in CMS’ August 31, 2000, State Medicaid Director letter on Limited English Proficiency?",
+      "page": 7,
+      "bbox": [
+        72.0,
+        172.116,
+        530.676,
+        201.912
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 86,
+      "type": "paragraph",
+      "text": "Answer: Not directly, but the new matching rate will help States and other entities meet some of their obligations, which were a focus of that letter. CMS issued a State Medicaid Director letter on August 31, 2000, that informed States of the policy guidance that the Office for Civil Rights (OCR) had issued on the prohibition against national origin discrimination as it affects persons with Limited English Proficiency (LEP) pursuant to Title VI of the Civil Rights Act of 1964 (Title VI). That guidance and subsequently updated guidance from OCR reminded health and human services agencies and providers who receive Federal financial assistance from the U.S.",
+      "page": 7,
+      "bbox": [
+        72.0,
+        61.716,
+        540.036,
+        160.512
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 88,
+      "type": "paragraph",
+      "text": "Department of Health and Human Services (HHS) of their responsibilities under Title VI and its implementing regulation to provide meaningful access to their programs by LEP persons. All entities that receive Federal Medicaid and or CHIP funds are covered by Title VI, and the guidance is still relevant under CHIPRA.",
+      "page": 8,
+      "bbox": [
+        72.0,
+        658.716,
+        533.748,
+        715.884
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 89,
+      "type": "paragraph",
+      "text": "Recipients of Federal funds also have an obligation to communicate effectively with individuals with impaired hearing, vision, or speech under Section 504 of the Rehabilitation Act of 1973. The new increased matching rate for translation or interpretation services will provide additional Federal support to States and other entities in meeting these responsibilities.",
+      "page": 8,
+      "bbox": [
+        72.0,
+        589.476,
+        535.896,
+        646.644
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 90,
+      "type": "paragraph",
+      "text": "Question 11: Is the increased match available for translation or interpretation services for individuals with LEP and for sign language and Braille services?",
+      "page": 8,
+      "bbox": [
+        72.0,
+        547.836,
+        535.008,
+        577.632
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 91,
+      "type": "paragraph",
+      "text": "Answer: Yes. Section 201(b) of CHIPRA provides for increased Federal funding for translation or interpretation services for persons for whom English is not their primary language. CMS has determined that this increased funding level includes, but is not limited to, translation or interpretation services for LEP individuals and also for individuals whose primary spoken or written language is American Sign Language or Braille, since these languages are considered distinct and separate languages from English. States will not be required to differentiate translation and interpretation services provided to individuals with LEP from those provided to individuals for whom English is not their primary language.",
+      "page": 8,
+      "bbox": [
+        72.0,
+        423.996,
+        539.64,
+        536.472
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

@@ -1,0 +1,505 @@
+{
+  "id": "57081",
+  "elements": [
+    {
+      "id": 10,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        713.994,
+        291.879,
+        756.96
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 9,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        404.2,
+        705.5,
+        535.0,
+        757.7
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib060717_images/imageFile1.png"
+    },
+    {
+      "id": 11,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        74.5,
+        689.65,
+        537.5,
+        697.7
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib060717_images/imageFile2.png"
+    },
+    {
+      "id": 12,
+      "type": "caption",
+      "text": "CMCS Informational bulletin DATE: FROM:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        599.184,
+        219.432,
+        674.544
+      ],
+      "linked content id": 11,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "June 7, 2017",
+      "page": 1,
+      "bbox": [
+        144.0,
+        630.996,
+        204.948,
+        647.16
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "Brian Neale, Director Center for Medicaid and CHIP Services",
+      "page": 1,
+      "bbox": [
+        144.0,
+        585.636,
+        335.495,
+        615.6
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "Tim Engelhardt, Director Medicare-Medicaid Coordination Office",
+      "page": 1,
+      "bbox": [
+        144.0,
+        544.236,
+        338.552,
+        574.2
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "SUBJECT: Strategies to Streamline Transitions for Medicaid-eligible Beneficiaries Who Newly Qualify for Medicare",
+      "page": 1,
+      "bbox": [
+        72.0,
+        502.344,
+        534.96,
+        532.752
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "Individuals age 65 and over, as well as those under age 65 who are eligible for Medicare, are not eligible for coverage under the adult group codified at 42 CFR 435.119. An increasing number of Medicaid beneficiaries in the adult group are being affected by this limitation. This includes those beneficiaries turning age 65 and beneficiaries receiving Social Security Disability Insurance benefits who are coming to the end of the 24-month qualifying period for Medicare.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        416.196,
+        535.656,
+        487.44
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "While Medicare eligibility disqualifies individuals from being eligible under the Medicaid expansion group, many will be able to retain eligibility for Medicaid under another eligibility group and/or be eligible for the Medicare Savings Programs (MSPs), which provide assistance with at least Medicare premiums, and in many cases, Medicare Part A and Part B cost-sharing. We are issuing this Informational Bulletin to promote smooth transitions for individuals in the adult group who become Medicare eligible. Specifically, we are: 1) clarifying required processes for completing redeterminations of eligibility when Medicaid adult group beneficiaries turn 65 or attain Medicare eligibility; and 2) highlighting opportunities for states to promote smooth transitions for these beneficiaries while reducing administrative burden on them and states.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        263.916,
+        537.828,
+        404.16
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "Redetermining Medicaid Eligibility for Adult Group Enrollees Who Newly Qualify for Medicare",
+      "page": 1,
+      "bbox": [
+        90.0,
+        222.024,
+        532.728,
+        252.432
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "Identifying Adult Group Beneficiaries who Gain Medicare Eligibility Under our regulations and longstanding Medicaid policy, states must promptly redetermine eligibility whenever they anticipate or receive information about a change in a beneficiary’s circumstances that may affect eligibility.1 For the adult group, this includes when the beneficiary turns 65 or becomes eligible to enroll in Medicare. Before terminating a beneficiary from Medicaid altogether, states also are required to determine whether the individual may be eligible under a different eligibility group, including, in the case of beneficiaries eligible for Medicare, eligibility for MSPs. This determination is done using information available to the",
+      "page": 1,
+      "bbox": [
+        72.0,
+        98.076,
+        534.359,
+        210.636
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 22,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.0,
+        59.222,
+        165.193,
+        72.638
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 31,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            59.222,
+            165.193,
+            72.638
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1 42 CFR § 435.916(d)",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "state in the beneficiary’s record or from other sources, or through a request for additional information needed to determine eligibility for other groups.2",
+      "page": 2,
+      "bbox": [
+        72.0,
+        686.316,
+        499.416,
+        716.28
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "Implementing processes to identify these individuals early will help the state to complete a redetermination of eligibility under other eligibility groups in advance of the start of Medicare eligibility. When determining how far in advance to redetermine eligibility, it is helpful to plan to build in sufficient time to request and process any additional information needed to complete a redetermination. Ways to promote early identification include setting a flag in the state’s eligibility system to begin the redetermination process several months before the beneficiary is expected to become Medicare eligible; leveraging available data matching processes;3 or using information provided by the beneficiary or third-party sources.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        561.996,
+        538.848,
+        674.64
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "Completing a Redetermination Standard notice and fair hearing rights apply to individuals losing coverage under the Medicaid expansion group. When an individual qualifies for another Medicaid group, this means providing adequate and timely notice of change in eligibility from the Medicaid expansion group to the new basis of eligibility, effective date of eligibility, basic information on the level of benefits and services available under the new basis, as well as the rights and responsibilities associated with eligibility under the group. If the change in eligibility groups results in a reduction in benefits (as would be the case for individuals shifting from the Medicaid expansion group to the MSP) or a reduction in Medicaid eligibility, fair hearing rights must also be provided. In circumstances where individuals are determined not eligible for Medicaid on another basis, advance notice of termination and the opportunity to request a fair hearing is required.4",
+      "page": 2,
+      "bbox": [
+        72.0,
+        382.236,
+        537.48,
+        550.116
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "Options for States to Streamline the Redetermination Process for the Adult Group Beneficiaries Who Newly Qualify for Medicare",
+      "page": 2,
+      "bbox": [
+        72.0,
+        340.344,
+        493.632,
+        370.752
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "There are several strategies available to states to help streamline operations, ease beneficiary transitions, and ensure continuity of coverage.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        298.944,
+        485.928,
+        329.352
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "Notices and Beneficiary Communications Early outreach: State may reach out to the beneficiary well in advance of his or her expected loss of eligibility under the Medicaid expansion group to explain what steps (if any) the beneficiary will need to take to be determined eligible for the MSP or other non-MAGI Medicaid categories. This type of early outreach allows states to redetermine eligibility for beneficiaries before they no longer meet the eligibility requirements of the adult group.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        189.036,
+        538.92,
+        287.952
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 31,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.0,
+        59.222,
+        535.877,
+        153.158
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "previous list id": 22,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            139.742,
+            226.527,
+            153.158
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2 42 CFR 435.916(e)–(f) and 435.930.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            70.742,
+            535.877,
+            141.635
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "3 States may obtain advance notice via the CMS response to their monthly Medicare Modernization Act State File (i.e., by submitting records on via “prospective” dual enrollment process; for detailed submission and processing of the ‘PRO’ records, see sections 2.2-2.6 in the 2014 MMA Data Dictionary, version 2.7, modified April 4, 2014), or on an ad hoc basis by submitting a “Territory Batch Query” (TBQ) file to CMS (for more information see: https://www.cms.gov/Medicare-Medicaid-Coordination/Medicare-and-Medicaid-Coordination/Medicare-MedicaidCoordination-Office/Downloads/TBQData.pdf )",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            59.222,
+            280.376,
+            72.638
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "4 42 CFR part 431, subpart E and 42 CFR §435.917",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "type": "paragraph",
+      "text": "Medicare-eligible individuals who remain eligible for Medicaid under the MSP or other nonMAGI category will be automatically eligible for the Medicare Part D low income subsidy (LIS) to provide additional assistance with the cost of prescription drugs covered by Medicare. Medicare-eligible individuals who do not remain eligible for Medicaid may also qualify for the LIS, but a separate determination is needed. State Medicaid agencies can make this determination, and early outreach to individuals losing eligibility under the Medicaid expansion group also enables states to determine eligibility for the LIS prior to the individual becoming Medicare eligible and losing eligibility for Medicaid.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        603.516,
+        536.436,
+        716.28
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "Simplifying the collection of information from beneficiaries: States already provide beneficiaries multiple ways to provide information, including online, by mail, in person, and by phone, as appropriate. However, these avenues are not always utilized to their full potential. States may take additional steps to promote the availability of these options, e.g., by encouraging beneficiaries to upload required documents and forms online or provide necessary information by phone rather than in person.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        506.916,
+        538.068,
+        592.08
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 35,
+      "type": "paragraph",
+      "text": "Providing adequate assistance: Ensuring that sufficient assistance is available is also important to help beneficiaries complete the redetermination process and minimize coverage gaps. We encourage states to work with providers, application assisters, managed care organizations, consumer groups and others within the state to provide assistance to beneficiaries to understand the redetermination process and provide any necessary information required.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        424.116,
+        533.136,
+        495.48
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 36,
+      "type": "paragraph",
+      "text": "State Options to Align Eligibility Rules5 Income and asset rules: Multiple states have used the authority under section 1902(r)(2) of the Social Security Act (the Act), which permits states to apply less restrictive income and asset methodologies than those of the Supplemental Security Income (SSI) program, in determining eligibility for MSP or other eligibility groups. By exercising this authority, states can facilitate alignment of the eligibility rules between MSP and Medicaid expansion group, which can ease the transition of beneficiaries from the expansion group to MSP when they become Medicareeligible. A number of states also have used section 1902(r)(2) of the Act to provide MSP to a greater portion of Medicare-eligible individuals losing coverage under the Medicaid expansion group by disregarding certain amounts or types of income and assets of a beneficiary, his or her spouse or other family members in determining eligibility for coverage under MSP or other nonMAGI eligibility groups. CMS is available to provide technical assistance to any state interested in pursuing either of these uses of section 1902(r)(2) authority. Further Information",
+      "page": 3,
+      "bbox": [
+        72.0,
+        188.784,
+        537.479,
+        412.752
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "Flexibility in existing law provides states with options to improve retention and streamline operations to better serve individuals in the adult group who are approaching Medicare eligibility. For information about obtaining advance notice of upcoming Medicare eligibility, please contact MMCODataSharing@cms.hhs.gov. Other changes to a state’s Medicaid eligibility rules may need to be effectuated through state plan amendments. For questions and",
+      "page": 3,
+      "bbox": [
+        72.0,
+        106.476,
+        524.04,
+        177.84
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 40,
+      "type": "paragraph",
+      "text": "5For additional options, see January 23, 2015 CIB, https://www.medicaid.gov/Federal-PolicyGuidance/Downloads/CIB-01-23-2015.pdf",
+      "page": 3,
+      "bbox": [
+        72.0,
+        59.222,
+        449.354,
+        84.158
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.96,
+      "text color": "[0.0, 0.0, 1.0]"
+    },
+    {
+      "id": 44,
+      "type": "heading",
+      "text": "more information about the options discussed in this Bulletin, please contact Stephanie Kaminsky at (410)786-4653 or Stephanie.kaminsky@cms.hhs.gov.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        686.316,
+        489.288,
+        716.28
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

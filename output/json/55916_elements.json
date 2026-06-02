@@ -1,0 +1,667 @@
+{
+  "id": "55916",
+  "elements": [
+    {
+      "id": 8,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        343.66,
+        698.79,
+        547.21,
+        779.19
+      ],
+      "pdfua_tag": "Figure",
+      "source": "Info-Bulletin-6-17-11_images/imageFile1.png"
+    },
+    {
+      "id": 9,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        71.991,
+        703.668,
+        283.743,
+        746.58
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 10,
+      "type": "paragraph",
+      "text": "Center for Medicaid, CHIP and Survey & Certification",
+      "page": 1,
+      "bbox": [
+        72.0,
+        679.743,
+        342.513,
+        695.1
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 11.52,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 12,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        72.0,
+        627.499,
+        277.182,
+        648.773
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 15.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "DATE: June 17, 2011 FROM: Cindy Mann, JD",
+      "page": 1,
+      "bbox": [
+        72.0,
+        573.036,
+        222.624,
+        616.632
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "Director Center for Medicaid, CHIP and Survey & Certification (CMCS)",
+      "page": 1,
+      "bbox": [
+        142.92,
+        545.436,
+        450.876,
+        575.004
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "SUBJECT: Updates on Medicaid/CHIP and the Pre-Existing Condition Insurance Plan This Informational Bulletin covers five important topics of interest to States:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        490.236,
+        519.262,
+        533.592
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 16,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        107.988,
+        419.932,
+        502.975,
+        491.241
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 5,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            108.0,
+            476.103,
+            279.429,
+            491.241
+          ],
+          "font": "SymbolMT",
+          "font size": 11.52,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Provider Preventable Conditions;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            107.988,
+            462.06,
+            478.011,
+            477.198
+          ],
+          "font": "SymbolMT",
+          "font size": 11.52,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Coverage and Service Design Opportunities for Individuals living with HIV;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            107.988,
+            448.018,
+            502.975,
+            463.155
+          ],
+          "font": "SymbolMT",
+          "font size": 11.52,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Same Sex Partners and Medicaid Liens, Transfers of Assets, and Estate Recovery;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            107.988,
+            433.975,
+            346.913,
+            449.112
+          ],
+          "font": "SymbolMT",
+          "font size": 11.52,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The Pre-Existing Condition Insurance Plan; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            108.0,
+            419.932,
+            433.797,
+            435.069
+          ],
+          "font": "SymbolMT",
+          "font size": 11.52,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• CMS Medicaid EHR Incentive Program, tribal clinics and FQHCs.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "Provider Preventable Conditions – Final Rule",
+      "page": 1,
+      "bbox": [
+        71.988,
+        379.969,
+        295.972,
+        395.325
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 11.52,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "A new provision of the Affordable Care Act ensures that Medicaid payment policies are linked to quality and safety, consistent with actions many States have already taken. Section 2702 of the Affordable Care Act prohibits Federal payments under section 1903 of the Social Security Act for any amounts expended for providing medical assistance for health care-acquired conditions. The statute requires that the Medicare Hospital Acquired Conditions (HACs) be used as a baseline, and also that CMS identify existing State practices and incorporate them as appropriate.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        283.476,
+        538.56,
+        368.244
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "The final rule:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        255.756,
+        140.496,
+        271.524
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 20,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        90.0,
+        143.436,
+        529.776,
+        242.724
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            171.876,
+            529.776,
+            242.724
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Identifies Health care-acquired conditions (HCACs) (defined as Medicare Hospital Acquired Conditions (with one exception for DVT/PE following total knee replacement and hip replacement, as related to children and pregnant women) and three National Coverage Determinations (wrong site, wrong surgery, wrong patient) as a baseline for those policies; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            143.436,
+            526.8,
+            172.884
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Authorizes States to identify other provider-preventable conditions (OPPCs) for which, with CMS approval, Medicaid payment will be prohibited.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "The final rule is effective on July 1, 2011, although compliance action will not be taken until July 1, 2012 to allow States additional time to develop and adopt their policies. For more information on the final rule, please visit: http://www.gpo.gov/fdsys/pkg/FR-2011-06-06/pdf/2011-13819.pdf.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        74.196,
+        516.576,
+        131.364
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "Coverage and Service Design Opportunities for Individuals with HIV On June 6, 2011, CMCS released a State Medicaid Director’s letter, in support of President Obama’s National HIV/AIDS Strategy (the Strategy), informing States of the opportunities available to provide Medicaid coverage to individuals living with HIV. This guidance informs States of coverage and service design opportunities that may assist States in increasing access to care for individuals living with HIV and provides alternatives that could alleviate the current burden to AIDS Drug Assistance Programs (ADAP).",
+      "page": 2,
+      "bbox": [
+        72.0,
+        618.516,
+        533.52,
+        729.54
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "In addition, this letter provides guidance and a template to States that wish to submit applications for section 1115 demonstrations to cover individuals living with HIV who are not otherwise eligible for Medicaid.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        563.316,
+        538.428,
+        606.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "For more information on how these Medicaid programs can help States to extend coverage to individuals living with HIV, please visit https://www.cms.gov/smdl/downloads/11-005.pdf.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        523.503,
+        501.062,
+        551.961
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 11.52,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 29,
+      "type": "heading",
+      "text": "Same Sex Partners and Medicaid Liens, Transfers of Assets, and Estate Recovery",
+      "page": 2,
+      "bbox": [
+        71.997,
+        483.656,
+        469.264,
+        499.012
+      ],
+      "pdfua_tag": "H3",
+      "level": "Subtitle",
+      "heading level": 3,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 11.52,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "On June 10, 2011, CMCS released a State Medicaid Director’s letter providing guidance to Medicaid agencies informing them of the existing options and flexibilities regarding the application of Medicaid liens, transfer of assets, and estate recovery. This guidance clarifies that States can extend the protections available under the law in these areas to the same-sex spouse or domestic partner of a Medicaid enrollee.",
+      "page": 2,
+      "bbox": [
+        71.997,
+        402.876,
+        536.829,
+        472.516
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 11.52,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "For more information, please visit: http://www.cms.gov/smdl/downloads/SMD11-006.pdf",
+      "page": 2,
+      "bbox": [
+        72.0,
+        375.276,
+        502.956,
+        391.044
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 1.0]"
+    },
+    {
+      "id": 33,
+      "type": "paragraph",
+      "text": "Pre-Existing Condition Insurance Plan",
+      "page": 2,
+      "bbox": [
+        72.0,
+        335.338,
+        262.691,
+        350.694
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 11.52,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "New rules for the Pre-Existing Condition Insurance Plan (PCIP) were announced on May 31, 2011. The PCIP was created under the Affordable Care Act to ensure more Americans with pre-existing conditions have access to affordable health insurance, and serves as a bridge to 2014 when insurers will no longer be allowed to deny coverage to people with any pre-existing condition, like cancer, diabetes, and asthma. In 23 States and the District of Columbia, the PCIP program is Federally-administered. The remaining States operate their own PCIP programs using Federal funds provided by the Affordable Care Act.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        225.756,
+        535.512,
+        324.324
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 35,
+      "type": "paragraph",
+      "text": "Premiums for PCIP will drop as much as 40 percent in 18 States, and eligibility standards will be eased in 23 States and the District of Columbia to ensure more Americans with pre-existing conditions have access to affordable health insurance. In addition, starting July 1, 2011, people applying for coverage can simply provide a letter from a doctor, physician assistant, or nurse practitioner dated within the past 12 months stating that they have or, at any time in the past, had a medical condition, disability, or illness. Applicants will no longer have to wait for an insurance company to send them a denial letter. This option became available to children under age 19 in February, and this pathway is being extended to all applicants regardless of age. Applicants will still need to meet other eligibility criteria, including that they are U.S. citizens or residing in the U.S. legally and that they have been without health coverage for six months.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        73.956,
+        538.728,
+        213.924
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "Beginning this fall, the Department of Health and Human Services (HHS) will begin paying agents and brokers for successfully connecting eligible people with the PCIP program. This step will help reach those who are eligible but un-enrolled. Several States have experimented with such payments with good success. This is a part of continuing HHS outreach efforts with States, insurers, providers, and agents and brokers to reach more eligible people and let them know that coverage is available. HHS is also working with insurers to notify people about the PCIP option in their State when their application for health insurance is denied.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        631.116,
+        536.16,
+        729.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "To find a chart showing changes to PCIP premiums in the States with Federally-administered PCIP programs, visit www.HealthCare.gov/news/factsheets/pcip05312011a.html.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        589.716,
+        518.64,
+        619.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "Consumers can find information on eligibility, plan benefits and rates and how to apply by visiting www.pcip.gov and click on “Find Your State.” Then select your State from a map of the United States or from the drop-down menu. The PCIP Call Center is open from 8 a.m. to 11 p.m. Eastern Time at 1-866-717-5826 (TTY 1-866-561-1604).",
+      "page": 3,
+      "bbox": [
+        72.0,
+        520.716,
+        539.28,
+        577.884
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "CMS Medicaid EHR Incentive Program, tribal clinics and FQHCs",
+      "page": 3,
+      "bbox": [
+        72.0,
+        479.583,
+        397.924,
+        494.94
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 11.52,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 44,
+      "type": "paragraph",
+      "text": "After consideration of stakeholder feedback, CMS modified and updated the Frequently Asked Question (FAQ) that originally required tribal clinics to be paid as Federally Qualified Health Centers (FQHCs) in order to be treated as FQHCs for the Medicaid Electronic Health Record (EHR) Incentive Program. We will now allow all tribal clinics to be treated as FQHCs with respect to the Medicaid EHR Incentives. Please note that tribal clinics are not eligible for the Medicare and Medicaid EHR Incentive Program, but the eligible professionals at these locations may be eligible when they meet all other program requirements. This updated FAQ means that eligible professionals in tribal clinics may be subject to the “needy individual patient volume threshold,” rather than the “Medicaid patient volume threshold,” which will help these eligible professionals to qualify for the incentives.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        328.116,
+        534.828,
+        468.084
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "For more information on the EHR incentives, including information about program eligibility and payments, please visit the CMS EHR Incentive Program website: http://www.cms.gov/EHRIncentivePrograms/. The new FAQ can be found here and is also copied below. If you have any follow-up questions, please contact Michelle.Mills@cms.hhs.gov and Samuel.Schaffzin@cms.hhs.gov.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        245.316,
+        536.88,
+        316.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "Updated FAQ #10417: http://questions.cms.hhs.gov/app/answers/detail/a_id/10417/kw/tribal/session/L3NpZC8x bVN1S0F3aw%3D%3D",
+      "page": 3,
+      "bbox": [
+        107.4,
+        190.116,
+        537.6,
+        233.484
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 1.0]"
+    },
+    {
+      "id": 54,
+      "type": "paragraph",
+      "text": "Can tribal clinics be treated as Federally Qualified Health Centers (FQHCs) for the Medicaid Electronic Health Record (EHR) Incentive Program?",
+      "page": 3,
+      "bbox": [
+        142.92,
+        146.196,
+        523.716,
+        176.964
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 58,
+      "type": "paragraph",
+      "text": "CMS previously issued guidance stating that health care facilities owned and operated by American Indian and Alaska Native tribes and tribal organizations (\"tribal clinics\") with funding authorized by the Indian Self-Determination and Education Assistance Act (Public Law 93-638, as amended) must be reimbursed as FQHCs in order to be considered FQHCs in the Medicaid EHR Incentive Program. CMS revised this policy and will allow any such tribal clinics to be",
+      "page": 3,
+      "bbox": [
+        142.92,
+        49.716,
+        530.76,
+        134.484
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 67,
+      "type": "paragraph",
+      "text": "considered as FQHCs for the Medicaid EHR Incentive Program, regardless of their reimbursement arrangements. For more information on how FQHCs are defined, please see FAQ #10127.",
+      "page": 4,
+      "bbox": [
+        142.92,
+        686.316,
+        517.236,
+        729.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 73,
+      "type": "paragraph",
+      "text": "For more information about the Medicare and Medicaid EHR Incentive Program, please visit http://www.cms.gov/EHRIncentivePrograms.",
+      "page": 4,
+      "bbox": [
+        142.92,
+        644.916,
+        533.04,
+        674.484
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 75,
+      "type": "paragraph",
+      "text": "I hope you will find this information helpful.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        617.316,
+        287.28,
+        633.084
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

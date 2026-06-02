@@ -1,0 +1,811 @@
+{
+  "id": "57611",
+  "elements": [
+    {
+      "id": 15,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.72,
+        684.72,
+        544.32,
+        761.76
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib102419_images/imageFile1.png"
+    },
+    {
+      "id": 13,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        372.2,
+        695.75,
+        543.95,
+        761.75
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib102419_images/imageFile2.png"
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.66,
+        712.593,
+        287.955,
+        754.06
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 14,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.7,
+        684.7,
+        544.55,
+        692.55
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib102419_images/imageFile3.png"
+    },
+    {
+      "id": 2,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        67.68,
+        662.136,
+        241.892,
+        677.618
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 13.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 3,
+      "type": "paragraph",
+      "text": "DATE: October 24, 2019 FROM: Calder Lynch, Acting Director",
+      "page": 1,
+      "bbox": [
+        67.68,
+        606.824,
+        295.956,
+        648.313
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 4,
+      "type": "paragraph",
+      "text": "Center for Medicaid and CHIP Services",
+      "page": 1,
+      "bbox": [
+        148.68,
+        593.024,
+        340.306,
+        606.313
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 5,
+      "type": "heading",
+      "text": "SUBJECT: Outcomes-based Certification for Electronic Visit Verification (EVV) Systems",
+      "page": 1,
+      "bbox": [
+        67.68,
+        565.184,
+        547.668,
+        578.473
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 6,
+      "type": "paragraph",
+      "text": "This informational bulletin describes the Centers for Medicare & Medicaid Services’ (CMS) plan for a streamlined, outcomes-based approach to certify Electronic Visit Verification (EVV) systems used for all Medicaid personal care services and home health services requiring an in-home visit by a provider. Per section 1903(l) of the Social Security Act (the Act), as added by the 21st Century Cures Act (“Cures Act,” Pub. L. No. 114-255), states are eligible to receive enhanced, 90% Federal Financial Participation (FFP) to design, develop, and implement EVV systems, which then must be certified to continue to receive enhanced funding.1 In addition to system requirements outlined under section 1903(l) of the Act, for purposes of receiving the enhanced FFP for development, EVV systems fall under the definition of a “mechanized claims processing and information retrieval system at 42 CFR 433.111(b), and are subject to the following provisions at42 CFR Part 433 Subpart C—Mechanized Claims and Processing Information Retrieval Systems:",
+      "page": 1,
+      "bbox": [
+        67.68,
+        399.584,
+        548.496,
+        550.873
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 7,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        85.68,
+        288.104,
+        520.547,
+        387.964
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            85.68,
+            344.024,
+            515.34,
+            387.964
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• 433.112(b)(14) – [the system must] support accurate and timely processing and adjudications/eligibility determinations and effective communications with providers, beneficiaries, and the public, and,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            85.68,
+            288.104,
+            520.547,
+            332.044
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• 433.112(b)(15) – [the system must] produce transaction data, reports, and performance information that would contribute to program evaluation, continuous improvement in business operations, and transparency and accountability.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "paragraph",
+      "text": "Outcomes-based certification will be tested and implemented incrementally across the Medicaid Enterprise Systems; EVV systems are the first to be certified based upon outcomes and reporting. Focusing on outcomes helps to ensure state information technology investments produce the desired business outcomes for the Medicaid program. CMS defines outcomes through collaboration with states to define target outcomes, evaluation criteria, and Key Performance Indicators (KPIs). Outcomes-based certification is being designed to:",
+      "page": 1,
+      "bbox": [
+        67.68,
+        192.884,
+        546.18,
+        275.173
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 9,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        85.677,
+        99.944,
+        548.688,
+        180.779
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            85.68,
+            153.344,
+            504.272,
+            180.779
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Improve CMS’ and states’ ability to monitor and measure the business outcomes of investments in technology,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            85.677,
+            119.744,
+            548.688,
+            147.182
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Provide data to support CMS funding decisions (for FFP and for Federal Medical Assistance Percentage [FMAP] - see Background section), and,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            85.683,
+            99.944,
+            371.55,
+            113.582
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Reduce burden on states and CMS during certification.2",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "type": "paragraph",
+      "text": "This bulletin provides an overview of the EVV certification process for states requesting enhanced",
+      "page": 1,
+      "bbox": [
+        67.68,
+        74.144,
+        541.315,
+        87.433
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 12,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        67.68,
+        17.99,
+        539.147,
+        52.394
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "next list id": 30,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            67.68,
+            40.973,
+            498.774,
+            52.394
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "1 Section 1903(1)(6)(A) of the Act authorizes 75% FFP for the operation and maintenance of EVV systems.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            67.68,
+            17.99,
+            539.147,
+            40.934
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "2 Based on evidence gathered during a pilot test of the EVV outcomes-based certification process, CMS anticipates as much as a 75% burden reduction in terms of staff time for states that are subject to EVV certification.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "FFP for their EVV solutions. This bulletin does not address the self-attestation process CMS uses to inform its FMAP decisions.",
+      "page": 2,
+      "bbox": [
+        67.68,
+        734.144,
+        547.678,
+        761.233
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 18,
+      "type": "heading",
+      "text": "Background",
+      "page": 2,
+      "bbox": [
+        67.68,
+        708.344,
+        131.052,
+        721.633
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "Section 1903(l) of the Act, as added by section 12006 of the Cures Act (Pub. L. No. 114-255) and further amended by Public Law No. 115-222, stipulates states will be subject to a reduction in FMAP if they do not implement EVV for personal care services by January 1, 2020, and for home health care services by January 1, 2023, absent a one-year extension based on CMS approval of a state’s Good Faith Effort application.3",
+      "page": 2,
+      "bbox": [
+        67.68,
+        627.344,
+        539.208,
+        695.833
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "Streamlined and Outcomes-based EVV Certification Outcomes-based certification for EVV systems is structured around the following elements:",
+      "page": 2,
+      "bbox": [
+        67.68,
+        575.744,
+        508.895,
+        614.833
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 21,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        85.68,
+        439.604,
+        539.939,
+        563.764
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            85.68,
+            521.504,
+            534.6,
+            563.764
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Outcome statements. These describe the desired results once the system is implemented. CMS-provided outcomes are based on the six elements listed in section 1903(l)(5) of the Act.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            85.68,
+            473.204,
+            539.939,
+            515.524
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Evaluation criteria and required evidence. These correspond to outcome statements and are used by a state and CMS to evaluate the system’s functionality and its compliance with laws, regulations, and industry good practices.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            85.68,
+            439.604,
+            487.608,
+            467.039
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• KPIs. These metrics support the outcome statements. They are used to track the performance of the system over time.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "For EVV certifications, states will use the established outcomes, along with their corresponding evaluation criteria and KPIs. States will not be required to use the current certification process found in the Medicaid Enterprise Certification Toolkit (MECT), nor to complete a Project Partnership Understanding for EVV. Except for the certification request letter, states will not submit the artifacts listed in MECT Appendix B.",
+      "page": 2,
+      "bbox": [
+        67.68,
+        354.284,
+        527.459,
+        427.093
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 23,
+      "type": "paragraph",
+      "text": "While formal Project Initiation Milestone Reviews will no longer be conducted for EVV, CMS will continue to provide technical assistance to states in the planning phases of their systems development life cycles. The streamlined, outcomes-based certification process for EVV is found at Medicaid.gov EVV page.",
+      "page": 2,
+      "bbox": [
+        67.68,
+        286.724,
+        546.935,
+        344.653
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 25,
+      "type": "heading",
+      "text": "EVV Qualification for Enhanced FFP",
+      "page": 2,
+      "bbox": [
+        67.68,
+        263.804,
+        261.013,
+        277.093
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "To qualify for enhanced FFP under the outcomes-based certification process, a state’s EVV solution (whether solely a data aggregation function or a state-procured, beneficiary-facing software suite):",
+      "page": 2,
+      "bbox": [
+        67.68,
+        213.344,
+        507.204,
+        254.233
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 27,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        85.68,
+        138.404,
+        548.268,
+        201.364
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            85.68,
+            172.844,
+            548.268,
+            201.364
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Must comply with the appropriate security and privacy requirements of the Health Insurance Portability and Accountability Act",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            85.68,
+            138.404,
+            544.188,
+            166.864
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Must accurately capture the required six data elements listed in the section 1903(l)(5) of the Act and use the data to edit claims and review encounter data4",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "In addition, beneficiary-facing state-operated EVV solutions:",
+      "page": 2,
+      "bbox": [
+        67.68,
+        112.604,
+        361.596,
+        125.893
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 30,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        67.67,
+        17.99,
+        546.015,
+        86.894
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 12,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            67.674,
+            52.487,
+            546.015,
+            86.894
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "3 Section 1903(l)(4) of the Act allows states to delay implementation of EVV for up to one year if they can demonstrate that they have made a good faith effort to comply and have encountered unavoidable delays. The CMS notice on this issue is available at EVV Guidance Update: Requests from States for Good Faith Effort Exemptions.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            67.67,
+            17.99,
+            541.485,
+            52.394
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "4 Per pp. 7-8 of the Frequently Asked Questions (FAQs) issued in 2018, CMS requires states to demonstrate the use of EVV systems relative to provider claims and tracking of services in the Medicaid Management Information System (MMIS) as a condition for reimbursement of expenditures for personal care and home healthcare services.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        85.68,
+        664.364,
+        545.94,
+        761.764
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            85.68,
+            747.063,
+            491.556,
+            761.764
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Must include training and stakeholder outreach, per section 1903(l)(2) of the Act",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            85.68,
+            698.804,
+            545.94,
+            741.064
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• For beneficiary-facing functions, must be accessible to persons with disabilities, per the Americans with Disabilities Act of 1990, the Rehabilitation Act of 1973, 36 CFR Part 1194, 42 CFR 431.206, and 45 CFR Part 80",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            85.68,
+            664.364,
+            543.18,
+            692.824
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Must provide support for non-native English speakers, per the Civil Rights Act of 1964 and the Affordable Care Act of 2010",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "type": "paragraph",
+      "text": "These and other requirements for certification are embodied in the EVV certification evaluation criteria, which can be found on Medicaid.gov EVV page.",
+      "page": 3,
+      "bbox": [
+        67.68,
+        629.684,
+        527.52,
+        657.853
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 35,
+      "type": "heading",
+      "text": "EVV Reporting",
+      "page": 3,
+      "bbox": [
+        67.68,
+        606.764,
+        148.02,
+        620.053
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 36,
+      "type": "paragraph",
+      "text": "Per 42 CFR §433.112(b)(15), enhanced funding is contingent on the system being able to “produce transaction data, reports, and performance information that would contribute to program evaluation, continuous improvement in business operations, and transparency and accountability.” In accordance with this condition, states will report on EVV KPIs as part of outcomes-based certification. The purpose of this reporting is to ensure solutions are meeting regulatory requirements, as well as the state’s program goals.",
+      "page": 3,
+      "bbox": [
+        67.68,
+        514.904,
+        546.72,
+        597.193
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 37,
+      "type": "heading",
+      "text": "For More Information",
+      "page": 3,
+      "bbox": [
+        67.68,
+        487.304,
+        183.012,
+        500.593
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "States are encouraged to discuss EVV plans with their CMS Medicaid Enterprise System state officers, who can provide state-specific advice for transitioning to the outcomes-based certification process.",
+      "page": 3,
+      "bbox": [
+        67.68,
+        434.624,
+        542.819,
+        477.673
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    }
+  ]
+}

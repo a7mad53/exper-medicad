@@ -1,0 +1,2111 @@
+{
+  "id": "56881",
+  "elements": [
+    {
+      "id": 58,
+      "type": "caption",
+      "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        50.4,
+        728.391,
+        265.629,
+        771.6
+      ],
+      "linked content id": 59,
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 60,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        382.6,
+        719.9,
+        513.4,
+        772.1
+      ],
+      "pdfua_tag": "Figure",
+      "source": "FAQ070616_images/imageFile1.png"
+    },
+    {
+      "id": 59,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        52.9,
+        704.05,
+        559.1,
+        711.85
+      ],
+      "pdfua_tag": "Figure",
+      "source": "FAQ070616_images/imageFile2.png"
+    },
+    {
+      "id": 61,
+      "type": "heading",
+      "text": "Covered Outpatient Drug Final Rule with Comment (CMS-2345-FC) Frequently Asked Questions",
+      "page": 1,
+      "bbox": [
+        141.0,
+        670.92,
+        471.144,
+        699.0
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Calibri-Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 64,
+      "type": "heading",
+      "text": "July 6, 2016",
+      "page": 1,
+      "bbox": [
+        277.44,
+        648.24,
+        334.643,
+        660.24
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "Calibri",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 65,
+      "type": "paragraph",
+      "text": "The following Frequently Asked Questions (FAQs) respond to questions raised by various stakeholders regarding the Covered Outpatient Drug Final Rule with Comment (final rule) (CMS-2345-FC) that was published in the Federal Register on February 1, 2016 (81 FR 5170) as well as the State Medicaid Director Letter (#16-001) that was issued on February 11, 2016. These answers are intended to provide guidance regarding the Social Security Act (the Act) and Federal regulations, and we may issue additional FAQs in the future.",
+      "page": 1,
+      "bbox": [
+        50.378,
+        546.251,
+        560.61,
+        615.24
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 66,
+      "type": "paragraph",
+      "text": "Pharmacy Reimbursement: Actual Acquisition Cost, Professional Dispensing Fee, National Average Drug Acquisition Cost (NADAC), State Plan Amendments",
+      "page": 1,
+      "bbox": [
+        50.4,
+        486.72,
+        523.317,
+        512.28
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Bold",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 69,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        50.4,
+        420.727,
+        561.403,
+        475.32
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 72,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            50.4,
+            420.727,
+            561.403,
+            475.32
+          ],
+          "font": "Calibri-Bold",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Q1: If a state is already using actual acquisition cost (AAC) as their reimbursement methodology, does the state need to file a State Plan Amendment (SPA) or provide assurances that the current formula meets requirements established in the final rule? Is there a requirement for such states to file a SPA to provide assurance that the state’s current dispensing fee amount meets the requirements of the final rule?",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 51,
+              "level": "2",
+              "page number": 1,
+              "bounding box": [
+                50.367,
+                45.996,
+                549.704,
+                409.323
+              ],
+              "numbering style": "arabic numbers",
+              "number of list items": 3,
+              "next list id": 52,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 1,
+                  "bounding box": [
+                    50.4,
+                    340.334,
+                    549.704,
+                    409.323
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A1: If a state is already making payment for prescription drugs under its state plan based on AAC, it may continue to use that methodology. However, if a state decides to change its AAC model of reimbursement, (e.g., the state decides to use the National Average Drug Acquisition Cost (NADAC) instead of a state survey to implement a payment methodology based on AAC), the state must submit a new SPA through the formal SPA process for review.",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 1,
+                      "page number": 1,
+                      "bounding box": [
+                        86.39,
+                        274.337,
+                        560.856,
+                        328.93
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "Additionally, the state should review its currently approved professional dispensing fee (PDF) to determine if, in light of the regulation (42 CFR 447.518), the PDF needs to be revised and a SPA needs to be submitted. The state does not have to submit a new SPA to provide assurance that its dispensing fee is reasonable."
+                    },
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 2,
+                      "page number": 1,
+                      "bounding box": [
+                        86.379,
+                        208.461,
+                        556.854,
+                        262.932
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "Furthermore, we expect that all states, even those currently operating under an AAC reimbursement methodology, will evaluate their current state plans to determine if a SPA will be required to comply with the reimbursement requirements (including, but not limited to, AAC, PDF, 340B and the federal upper limits (FULs))."
+                    },
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 3,
+                      "page number": 1,
+                      "bounding box": [
+                        50.378,
+                        185.906,
+                        462.421,
+                        196.946
+                      ],
+                      "font": "Calibri-Bold",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "Q2: Will there be an annual review of PDFs that are required as part of SPA approvals?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 1,
+                  "bounding box": [
+                    50.378,
+                    120.031,
+                    546.533,
+                    174.502
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A2: No, CMS will not perform an annual review of PDFs; however, states must consider both the ingredient cost reimbursement and the PDF reimbursement when proposing changes to ensure that total reimbursement to the pharmacy provider is calculated in accordance with requirements of section 1902(a)(30)(A) of the Act.",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 4,
+                      "page number": 1,
+                      "bounding box": [
+                        50.367,
+                        82.958,
+                        554.082,
+                        108.516
+                      ],
+                      "font": "Calibri-Bold",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "Q3: Will CMS be providing guidance to states to ensure that states include reasonable components in their cost of dispensing survey?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 1,
+                  "bounding box": [
+                    50.367,
+                    45.996,
+                    547.413,
+                    71.554
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A3: To the extent that a state is conducting a cost of dispensing survey, it should be a transparent, comprehensive, and well-designed tool that addresses a pharmacy provider’s cost to dispense the drug",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "type": "paragraph",
+      "text": "product to a Medicaid beneficiary. States have the flexibility to set PDFs, including using national or regional data from another state and we do not require that a state use a specific standard or methodology such as a survey to do so.",
+      "page": 2,
+      "bbox": [
+        86.412,
+        713.889,
+        532.494,
+        753.964
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 71,
+      "type": "paragraph",
+      "text": "Further, states are not required to use a specific formula or methodology such as a cost study or use an inflation update where cost studies are not conducted; however, the burden is on each state to ensure that pharmacy providers are reimbursed in accordance with the requirements in section 1902(a)(30)(A) of the Act. CMS will review each SPA submission against these standards (see 81 FR 5311).",
+      "page": 2,
+      "bbox": [
+        86.412,
+        648.013,
+        559.92,
+        702.484
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 72,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        50.301,
+        50.76,
+        553.393,
+        636.498
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 69,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            50.389,
+            596.544,
+            553.393,
+            636.498
+          ],
+          "font": "Calibri-Bold",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Q4: After a state evaluates changing reimbursement to actual acquisition cost plus an increased PDF and the state determines that the total cost of their pharmacy reimbursement will be increased compared to current costs, will CMS allow an adjustment in the PDF that would result in a cost neutral outcome?",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 52,
+              "level": "2",
+              "page number": 2,
+              "bounding box": [
+                50.301,
+                102.24,
+                557.383,
+                585.03
+              ],
+              "numbering style": "arabic numbers",
+              "number of list items": 4,
+              "previous list id": 51,
+              "next list id": 73,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 2,
+                  "bounding box": [
+                    50.378,
+                    516.041,
+                    557.383,
+                    585.03
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A4: The intent of the new reimbursement methodology requirements is not necessarily to result in a cost neutral outcome. The requirements are to more accurately reflect the pharmacy providers’ actual prices paid to acquire drugs and the professional services required to fill a prescription. Each state’s AAC reimbursement methodology and proposed professional dispensing fee will be reviewed through the SPA process to ensure they are meeting the requirements of this final rule.",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 5,
+                      "page number": 2,
+                      "bounding box": [
+                        50.367,
+                        466.725,
+                        557.007,
+                        504.636
+                      ],
+                      "font": "Calibri-Bold",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "Q5: If a state can prove that they are under the aggregate limits of AAC and PDF and have strong participation by pharmacies, are they required to adopt the AAC and PDF reimbursement methodology at the individual claim level?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 2,
+                  "bounding box": [
+                    50.367,
+                    332.479,
+                    555.59,
+                    450.894
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A5: All states are required to adopt the AAC and professional dispensing fee methodology; however, it is not required to be adopted at the individual claim level, but in the aggregate. In accordance with the regulatory requirements at 42 CFR 447.512(b), the state is responsible for establishing a payment methodology, that must not exceed, in the aggregate, payment levels that the agency has determined by applying the lower of the AAC plus a professional dispensing fee or the providers’ usual and customary charges to the general public. In conjunction with this the state is also responsible to ensure that pharmacy reimbursement is consistent with the requirements of section 1902(a)(30)(A) of the Act, which specify that provider reimbursement rates should be consistent with efficiency, economy, and quality of care while assuring sufficient beneficiary access.",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 6,
+                      "page number": 2,
+                      "bounding box": [
+                        50.312,
+                        292.282,
+                        536.794,
+                        316.647
+                      ],
+                      "font": "Calibri-Bold",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "Q6: If NADAC is updated monthly, and a drug has a price change before the next monthly NADAC file is published, can states backdate NADAC in order to reimburse pharmacy providers correctly?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 2,
+                  "bounding box": [
+                    50.312,
+                    221.858,
+                    555.289,
+                    276.451
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A6: The NADAC files have weekly updates posted on Medicaid.gov that reflect any price changes that have occurred since the last posted monthly file. States using the NADAC for their AAC reimbursement methodology will have access to the weekly updates of the NADAC to ensure pharmacies are reimbursed with the most updated NADAC pricing.",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 7,
+                      "page number": 2,
+                      "bounding box": [
+                        50.312,
+                        172.542,
+                        556.668,
+                        210.454
+                      ],
+                      "font": "Calibri-Bold",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "Q7: Please confirm whether the final rule's AAC-based reimbursement policy applies to how states pay for drugs administered by providers in hospital clinic areas as part of hospital outpatient services, whether they are paid as part of the service or separately."
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 2,
+                  "bounding box": [
+                    50.301,
+                    102.24,
+                    542.824,
+                    156.711
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A7: AAC reimbursement requirements for covered outpatient drugs extend to retail community pharmacy providers where drugs are covered by Medicaid under the state’s covered outpatient drug pharmacy benefit and are not reimbursed as part of a service. Physician-administered drugs are not required to meet AAC reimbursement requirements.",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            50.301,
+            50.76,
+            542.358,
+            90.835
+          ],
+          "font": "Calibri-Bold",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Q8: Are state Medicaid programs required to implement NADAC or are other pricing methodologies acceptable so long as the state reimburses below the FUL in the aggregate? If states are required to implement NADAC, what is the date by which states are required to implement NADAC?",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        50.378,
+        59.475,
+        560.745,
+        753.964
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 5,
+      "previous list id": 52,
+      "next list id": 78,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            50.411,
+            597.991,
+            558.631,
+            753.964
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A8: The FULs represent an aggregate upper limit, which gives states flexibility to determine payment rates for individual drugs in accordance with the approved state plan. For drugs that have a FUL calculated, a state can use the calculated FUL price for reimbursement, or they can use another metric, such as an AAC, for reimbursement, as long as that metric will allow the state to remain within the FUL aggregate. Generally, we can say with certainty that if a state uses the NADAC to reimburse for those drugs that have a FUL calculated, the state will not exceed the FUL aggregate. However, if a state wants to use another AAC metric for reimbursement (other than NADAC) for drugs that have a FUL calculated, the state must demonstrate that its AAC metric will allow them to remain within the FUL aggregate. CMS will allow the states four quarters from the effective date of the final rule with comment, which is April 1, 2016, to revise their state plan, if necessary, and submit a SPA with an effective date no later than April 1, 2017, to comply with requirements of 42 CFR 447.512(b).",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 8,
+              "page number": 3,
+              "bounding box": [
+                50.4,
+                540.72,
+                551.935,
+                573.124
+              ],
+              "font": "Calibri-Bold",
+              "font size": 11.04,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Federal Upper Limit (FUL) Q9: Please clarify when the FULs become effective and by what date States are required to implement the"
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 10,
+              "page number": 3,
+              "bounding box": [
+                86.401,
+                526.202,
+                187.266,
+                537.242
+              ],
+              "font": "Calibri-Bold",
+              "font size": 11.04,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "FULs in the aggregate."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            50.4,
+            431.303,
+            552.735,
+            514.688
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A9: As noted in the final rule with comment, we recognize that states may need to revise their state plans to accommodate the reimbursement provisions of the final rule and are allowing states four quarters from the effective date of the final rule to submit a SPA to comply with these provisions. However, states are required to implement pharmacy reimbursement limits, in the aggregate, in accordance with 42 CFR 447.512 and 447.514 as of the effective date of this final rule (81 FR 5310). CMS issued the first set of Affordable Care Act (ACA) FULs on March 29, 2016, and those FULs were effective on April 1, 2016.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 11,
+              "page number": 3,
+              "bounding box": [
+                50.389,
+                394.23,
+                517.594,
+                419.788
+              ],
+              "font": "Calibri-Bold",
+              "font size": 11.04,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Q10: If a state is using a reimbursement methodology based on AAC, does it still have to conduct an aggregate FUL analysis? Or, can it be assumed that they are below the aggregate?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            50.378,
+            313.837,
+            546.482,
+            382.826
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A10: Not necessarily. In the case where a state is using the NADAC to meet the AAC reimbursement benchmark, for drugs that have a FUL calculated, states would generally not exceed the FUL aggregate. However, if a state uses another reimbursement benchmark to establish their AAC model of reimbursement, such as a state survey of retail prices, the state cannot assume that the FUL aggregate will not be exceeded.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 12,
+              "page number": 3,
+              "bounding box": [
+                50.378,
+                291.393,
+                312.761,
+                302.433
+              ],
+              "font": "Calibri-Bold",
+              "font size": 11.04,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Q11: Is the use of the FUL file mandatory for all states?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            50.378,
+            146.46,
+            560.182,
+            273.397
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A11: States are required to implement the limits set by the ACA FULs in their reimbursement methodologies as of the effective date of the final rule with comment, that is, April 1, 2016. The FULs are to be applied as an aggregate upper limit, so the states have flexibility to determine payment rates for individual drugs in accordance with the approved State plan, such that the total reimbursement for all drugs to which the FUL applies does not exceed the FUL in the aggregate. Many states have FULs as part of their “lower of” logic in their state plans already. While we recognize that many states will be using NADAC or their own AAC methodology, and many of these values will be below the FULs, we still ask that states include in their state plans, either as a part of their lower of methodology or in a separate entry or description in the state plan, how they intend to meet the FULs in the aggregate.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 13,
+              "page number": 3,
+              "bounding box": [
+                50.378,
+                117.424,
+                396.529,
+                128.464
+              ],
+              "font": "Calibri-Bold",
+              "font size": 11.04,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Q12: Is there a possibility for a product to have an FUL and not a NADAC?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            50.378,
+            59.475,
+            560.745,
+            99.551
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A12: CMS will not publish a FUL price for a FUL product group where the agency does not have a corresponding NADAC to compare to the 175 percent of the weighted average of AMPs for the FUL product group. For further information please see the Methodology and Data Elements Guide on the Medicaid.gov website",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "type": "paragraph",
+      "text": "at on the Medicaid.gov website at https://www.medicaid.gov/Medicaid-CHIP-Program-Information/ByTopics/Benefits/Prescription-Drugs/Federal-Upper-Limits.html.",
+      "page": 4,
+      "bbox": [
+        86.4,
+        728.4,
+        548.897,
+        753.964
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 11.04,
+      "text color": "[0.020004577934741974, 0.38800641894340515, 0.7570000886917114]"
+    },
+    {
+      "id": 77,
+      "type": "heading",
+      "text": "Q13: If a state is using the current FUL as part of their fee-for-service (FFS) lower-of reimbursement algorithm, can the state begin using the new AMP-based FULs on April 1, 2016 without filing a SPA?",
+      "page": 4,
+      "bbox": [
+        50.4,
+        691.442,
+        540.179,
+        717.0
+      ],
+      "pdfua_tag": "H3",
+      "level": "Subtitle",
+      "heading level": 3,
+      "font": "Calibri-Bold",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 78,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        50.367,
+        91.335,
+        560.797,
+        680.038
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 4,
+      "previous list id": 73,
+      "next list id": 81,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            50.378,
+            654.48,
+            552.185,
+            680.038
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A13: States are required to apply the ACA FULs, in the aggregate, as of the effective date of the final rule with comment, that is, April 1, 2016. A SPA is not required to begin applying the ACA FULs in the aggregate.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 14,
+              "page number": 4,
+              "bounding box": [
+                50.389,
+                573.977,
+                561.437,
+                642.966
+              ],
+              "font": "Calibri-Bold",
+              "font size": 11.04,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Q14: Since the FULs are effective April 1, 2016, but States have 4 quarters to revise and submit a SPA it seems to imply that ingredient cost reimbursement changes and PDF changes do not need to occur simultaneously. Is this correct, or do they need to occur at the same time as part of the SPA? For example, could a State start utilizing new AMP-based FULs on April 1, 2016, but not change their PDF until April 1, 2017?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            50.378,
+            464.548,
+            560.797,
+            562.572
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A14: Pharmacy provider reimbursement rates should be consistent with efficiency, economy, and quality of care while assuring sufficient beneficiary access, in accordance with section 1902(a)(30)(A) of the Act. As states revise their reimbursement for the ingredient cost of a drug to stay within the FUL, they should also consider whether their current dispensing fee continues to provide adequate reimbursement for the cost of dispensing a prescription to a Medicaid beneficiary, as well as the need to submit a SPA. If a state determines that any change to reimbursement rates are needed, they are responsible for submitting a SPA demonstrating compliance with applicable requirements in the final rule with comment.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 15,
+              "page number": 4,
+              "bounding box": [
+                50.367,
+                413.19,
+                549.518,
+                438.626
+              ],
+              "font": "Calibri-Bold",
+              "font size": 11.04,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Q15: Can CMS provide further clarification regarding what is meant by “nationwide availability,” especially with respect to drugs that are experiencing shortages?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            50.367,
+            355.241,
+            553.849,
+            395.195
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A15: A FUL will only be calculated when pharmaceutically and therapeutically equivalent multiple source drug products are available for purchase by retail community pharmacies on a nationwide basis (see 81 FR 5300, 5302-5304).",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 16,
+              "page number": 4,
+              "bounding box": [
+                86.357,
+                216.789,
+                559.49,
+                343.727
+              ],
+              "font": "Calibri",
+              "font size": 11.04,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "CMS plans to regularly monitor the availability of drugs by reviewing the FDA drug shortage list for drugs that have a FUL calculated, but are not likely to have enough supply in the market to meet current demand. Further, CMS plans to monitor weekly pricing changes available to us in the most current national survey of pricing to consider changes to the multiplier used to calculate the FULs, based on average retail community pharmacies’ acquisition costs. It is also important to note that CMS currently publishes a monthly and weekly file of NADAC pricing values, which states can use to monitor those changes in average retail community pharmacies’ acquisition costs as they apply the FUL aggregate reimbursement. CMS will not calculate a FUL for a given drug if the agency determines that there is a lack of availability of that drug to retail community pharmacies on a nationwide basis."
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 17,
+              "page number": 4,
+              "bounding box": [
+                50.4,
+                157.2,
+                495.85,
+                190.8
+              ],
+              "font": "Calibri-Bold",
+              "font size": 11.04,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Reimbursement to 340B Covered Entities and Indian Health Services (IHS) Q16: Are 340B ceiling prices available to states? If not, how are states supposed to ensure that"
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 19,
+              "page number": 4,
+              "bounding box": [
+                86.401,
+                142.804,
+                399.325,
+                153.844
+              ],
+              "font": "Calibri-Bold",
+              "font size": 11.04,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "reimbursement is not greater than the 340B ceiling price plus a PDF?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            50.4,
+            91.335,
+            538.788,
+            131.289
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A16: The 340B ceiling prices can be calculated by the states using the formula in section 340B of the Public Health Service Act, which is based on the average manufacturer price (AMP) minus the unit rebate amount (URA).",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "type": "heading",
+      "text": "Q17: In the SMD letter (#16-001) published on February 11, 2016, CMS indicated that states that pay IHS and Tribal providers through encounter rates can continue to pay that rate and that it will satisfy the requirements of 42 CFR 447.518(a)(2), which specify that the state’s payment must be in accordance",
+      "page": 4,
+      "bbox": [
+        50.4,
+        39.867,
+        557.362,
+        79.821
+      ],
+      "pdfua_tag": "H3",
+      "level": "Subtitle",
+      "heading level": 3,
+      "font": "Calibri-Bold",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 80,
+      "type": "paragraph",
+      "text": "with the definition of AAC. Can CMS please clarify that reimbursement at the encounter rate is available to all states, not just those that already reimburse using the encounter rate.",
+      "page": 5,
+      "bbox": [
+        86.412,
+        728.406,
+        520.77,
+        753.964
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Bold",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 81,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        50.389,
+        47.895,
+        560.807,
+        717.002
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 5,
+      "previous list id": 78,
+      "next list id": 54,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            50.411,
+            676.927,
+            555.173,
+            717.002
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A17: Reimbursement to IHS and Tribal providers through the encounter rate is an option available to all states as a means to satisfying the requirement to reimburse such providers in accordance with the requirements at 42 CFR 447.518(a)(2).",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 20,
+              "page number": 5,
+              "bounding box": [
+                50.4,
+                639.965,
+                527.526,
+                665.522
+              ],
+              "font": "Calibri-Bold",
+              "font size": 11.04,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Q18: Are drugs reimbursed through the encounter rate eligible for rebates through the Medicaid Drug Rebate Program?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            50.4,
+            501.623,
+            559.684,
+            628.56
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A18: As stated in the above response, reimbursement to IHS and Tribal providers through the encounter rate is an option available to all states as a means to satisfying the requirement to reimburse such providers in accordance with the requirements at 42 CFR 447.518(a)(2). However, states that choose to utilize the encounter rate for reimbursement should be aware that since it is an “all-inclusive rate” (or bundled payment), any drug included in that rate is not eligible for rebates through the Medicaid Drug Rebate Program, as it does not meet the definition of a “covered outpatient drug” at section 1927(k)(2) and (3) of the Act. In order to meet the definition of “covered outpatient drug” and therefore be eligible for rebates, amongst other requirements, there must be a direct reimbursement for the drug and it cannot be reimbursed as part of a bundled payment.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 21,
+              "page number": 5,
+              "bounding box": [
+                50.411,
+                438.871,
+                553.273,
+                490.108
+              ],
+              "font": "Calibri-Bold",
+              "font size": 11.04,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Q19: Please clarify that state flexibility to reimburse in the aggregate extends to reimbursement rates for I/T/U pharmacies and FSS drugs, and that states can establish rates that are based on a variety of data sources, which may include FSS prices, national and State price surveys, AMP data, and other price benchmarks."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            50.4,
+            368.649,
+            560.807,
+            423.12
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A19: The new AAC requirements were designed to more accurately reflect the pharmacy providers’ actual prices paid to acquire drugs and the professional services required to fill a prescription. We agree that each state is able to establish rates that satisfy (or are consistent with) AAC and may be based on a variety of data sources, which may include FSS prices, and other pricing benchmarks.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 22,
+              "page number": 5,
+              "bounding box": [
+                50.4,
+                305.28,
+                560.259,
+                337.8
+              ],
+              "font": "Calibri-Bold",
+              "font size": 11.04,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Reimbursement and Managed Care Organizations (MCOs) Q20: Please verify that the AAC methodology for determining Medicaid reimbursement will only apply to FFS"
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 24,
+              "page number": 5,
+              "bounding box": [
+                86.401,
+                265.083,
+                558.172,
+                302.884
+              ],
+              "font": "Calibri-Bold",
+              "font size": 11.04,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "and that Medicaid MCOs that are paid a capitated fee by the state for benefits that include provision of Covered Outpatient Drugs are permitted to establish payment terms with prescription drug providers that do not take AAC into account."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            50.4,
+            229.082,
+            513.66,
+            254.64
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A20: The provisions of this final rule related to pharmacy payments do not apply to MCO payment or reimbursement methodologies, including MCO providers participating in the 340B program.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 25,
+              "page number": 5,
+              "bounding box": [
+                50.4,
+                171.72,
+                543.114,
+                204.24
+              ],
+              "font": "Calibri-Bold",
+              "font size": 11.04,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Average Manufacturer Price (AMP) Q21: Is there a threshold for determining the amount of prescriptions that are delivered through the mail"
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 27,
+              "page number": 5,
+              "bounding box": [
+                86.39,
+                128.289,
+                552.077,
+                168.364
+              ],
+              "font": "Calibri-Bold",
+              "font size": 11.04,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "that will exempt a specialty pharmacy from the Retail Community Pharmacy definition? The rule uses the term “primarily” – is this to be interpreted as greater than 50 percent of prescriptions? Is it based on number of prescriptions or sales volume?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            50.389,
+            47.895,
+            554.41,
+            116.884
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A21: As noted in the comment and response in the preamble to the final rule (81 FR 5216), CMS declined to set a threshold in order to allow flexibility to recognize changes that take place in the pharmaceutical marketplace with regard to mail order business. CMS further noted that manufacturers may make reasonable assumptions that a pharmacy is a retail community pharmacy when the majority of the drugs are not dispensed through the mail. A “majority” is generally determined as greater than 50 percent,",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "type": "paragraph",
+      "text": "which could be interpreted as greater than 50 percent. In addition, in cases where a single entity owns both a retail community pharmacy and a mail order pharmacy, manufacturers may exclude the sales to the mail order side of business and include sales to the retail community pharmacy side when calculating AMP, and include the mail order sales when they are calculating AMP for a 5i drug not generally dispensed through retail community pharmacies. Since the definition of retail community pharmacy at 1927(k)(11) of the Act excludes a pharmacy that “dispenses prescription medications primarily through the mail”, CMS believes the number of prescriptions dispensed would be a reasonable basis to determine whether the pharmacy dispenses “primarily through the mail.”",
+      "page": 6,
+      "bbox": [
+        86.379,
+        641.544,
+        559.733,
+        753.964
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 83,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        50.378,
+        590.075,
+        554.267,
+        630.029
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            50.378,
+            590.075,
+            554.267,
+            630.029
+          ],
+          "font": "Calibri-Bold",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Q22: How are AMPs determined for drugs not available from retail community pharmacies that are also not considered 5i drugs, such as oral oncology or topical products only available from mail order specialty pharmacies?",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 54,
+              "level": "2",
+              "page number": 6,
+              "bounding box": [
+                50.356,
+                144.741,
+                559.362,
+                578.56
+              ],
+              "numbering style": "arabic numbers",
+              "number of list items": 3,
+              "previous list id": 81,
+              "next list id": 86,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 6,
+                  "bounding box": [
+                    50.378,
+                    509.571,
+                    545.959,
+                    578.56
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A22: As discussed in the final rule (81 FR 5250), if a specialty pharmacy meets the definition of a retail community pharmacy at section 1927(k)(10) of the Act, sales for such drugs would be included in AMP. This is true even in the event there are a low number of AMP eligible sales. Because CMS is permitting manufacturers to use a presumed inclusion approach when calculating AMP, and to make reasonable assumptions, an AMP will likely be generated for such drugs.",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 28,
+                      "page number": 6,
+                      "bounding box": [
+                        50.378,
+                        443.696,
+                        554.54,
+                        498.167
+                      ],
+                      "font": "Calibri-Bold",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "Q23: Can CMS clarify its expectation when it comes to a situation where a labeler may have two different NDC-9s (that is not an authorized generic situation) that are the exact same drug (for example if an old labeler code is being terminated and replaced with a new labeler code)? Should the manufacturer calculate the two NDC-9s separately or merge the data together for one price across both NDC-9s?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 6,
+                  "bounding box": [
+                    50.356,
+                    290.725,
+                    559.362,
+                    432.181
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A23: CMS does not require that two separate NDC-9s be blended, however, the agency believes that in certain circumstances, a manufacturer may blend the AMPs of two NDC-9. For example, if a manufacturer acquires a product from a different labeler and has made necessary arrangements with the prior manufacturer, it may have product with the old labeler code (ex. 12345) as well as product from its own labeler code (ex. 67890) in the market at the same time while the supply of the drug under the old labeler code is depleted. Since the two NDC-9s are essentially the same product/strength combination, it may be reasonable to blend the AMPs and report the same AMP for both NDCs. As always, it is recommended that manufacturers retain written documentation of any reasonable assumptions made in the calculation of AMP. Manufacturers may contact CMS for further guidance and discussion as the facts and circumstances of each case should be evaluated independently.",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 29,
+                      "page number": 6,
+                      "bounding box": [
+                        50.4,
+                        233.16,
+                        528.269,
+                        266.76
+                      ],
+                      "font": "Calibri-Bold",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "Best Price Q24: By lowest price available for Best Price, do you mean the lowest price offered or the lowest price"
+                    },
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 31,
+                      "page number": 6,
+                      "bounding box": [
+                        86.401,
+                        218.764,
+                        132.442,
+                        229.804
+                      ],
+                      "font": "Calibri-Bold",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "achieved?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 6,
+                  "bounding box": [
+                    50.4,
+                    144.741,
+                    557.578,
+                    207.249
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A24: The lowest price available means it is the lowest price available to the best price eligible entity. The best price must include applicable discounts, rebates, or other transactions that adjust prices either directly or indirectly to the best price eligible entities. See 42 CFR 447.505(b) and section 1927(c) of the Act. We have provided the following example:",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "type": "paragraph",
+      "text": "If a manufacturer sells a drug to a hospital but also provides a rebate to a PBM (which is excluded from best price); however, the PBM rebate is designed to subsequently adjust the drug price available from the manufacturer to the hospital (the best price eligible entity), the rebate or discount is included in the best price (see 42 CFR 447.505(c)(17)).",
+      "page": 6,
+      "bbox": [
+        86.379,
+        78.865,
+        559.255,
+        133.336
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 85,
+      "type": "heading",
+      "text": "Q25: Can CMS please confirm that inpatient prices provided to 340B eligible children's hospitals, critical access hospitals, rural referral centers, sole community hospitals, and freestanding cancer hospitals may be excluded from AMP and Best Price?",
+      "page": 7,
+      "bbox": [
+        50.411,
+        713.889,
+        540.136,
+        753.964
+      ],
+      "pdfua_tag": "H3",
+      "level": "Subtitle",
+      "heading level": 3,
+      "font": "Calibri-Bold",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 86,
+      "type": "list",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        50.4,
+        522.598,
+        558.491,
+        702.484
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 54,
+      "next list id": 98,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            50.411,
+            633.495,
+            558.491,
+            702.484
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A25: As discussed in the final rule, any prices provided by manufacturers to 340B covered entities are excluded from AMP and best price. This would include inpatient manufacturer prices provided to children's hospitals, critical access hospitals, rural referral centers, sole community hospitals, and freestanding cancer hospitals, where those entities qualify as 340B entities as described in regulation (see 81 FR 5253, 5257-5258).",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 32,
+              "page number": 7,
+              "bounding box": [
+                86.401,
+                582.0,
+                554.041,
+                622.091
+              ],
+              "font": "Calibri",
+              "font size": 11.04,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "For specific questions regarding whether a covered entity meets the definition of covered entity as described in section 340B(a)(4) of the Public Health Service Act, please contact the Health Resources and Services Administration (HRSA) at 340Bpricing@hrsa.gov."
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 34,
+              "page number": 7,
+              "bounding box": [
+                50.4,
+                545.042,
+                558.834,
+                570.6
+              ],
+              "font": "Calibri-Bold",
+              "font size": 11.04,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Q26: Are nominal price sales to non-profit family planning clinics that do not qualify as 340B covered entities exempt from a manufacturers’ Best Price?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            50.4,
+            522.598,
+            555.997,
+            533.638
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A26: Yes, to the extent they meet the requirements defined in the final regulation at 42 CFR 447.508(a)(4) and",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "type": "paragraph",
+      "text": "(5). This section of the regulation provides that nominal price sales to entities would be excluded from best price when purchased by an entity that is:",
+      "page": 7,
+      "bbox": [
+        86.401,
+        493.563,
+        545.14,
+        519.12
+      ],
+      "pdfua_tag": "P",
+      "level": "2",
+      "font": "Calibri",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 89,
+      "type": "list",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        86.401,
+        403.94,
+        558.815,
+        482.159
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            86.401,
+            457.683,
+            558.815,
+            482.159
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "- Described in section 501(c)(3) of the Internal Revenue Code (IRC) of 1986 and exempt from tax under section 501(a) of that Act or is State-owned or Operated; and,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            86.401,
+            403.94,
+            555.535,
+            441.852
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "- Providing the same services to the same type of population as a covered entity described in 340B(a)(4) of the Public Health Service Act, but does not receive Federal funding under a provision of law referred in such section.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "type": "paragraph",
+      "text": "To determine whether an entity is “non-profit or charitable organization” under 501(c)(3) of the Internal Revenue Code (IRC), the IRS has an on-line tool and manufacturers can access that tool at https://www.irs.gov/Charities-&-Non-Profits/Charitable-Organizations/Exemption-Requirements-Section501(c)(3)-Organizations. As specified in the final rule, using this readily available information, manufacturers may make certain reasonable assumptions, in the absence of specific guidance, in their determinations of whether an entity is a non-profit or charitable organization, provided those reasonable assumptions are consistent with the requirements and intent of section 1927 of the Act and federal regulations(81 FR 5226).",
+      "page": 7,
+      "bbox": [
+        86.389,
+        275.649,
+        559.32,
+        388.109
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 93,
+      "type": "paragraph",
+      "text": "The second prong of the regulation provides that the entity must provide services similar to 340B entities listed at 340B(a)(4) but do not receive Federal funding under this section of the law. The entities listed at http://www.hrsa.gov/opa/eligibilityandregistration/ include Title X Family planning clinics and sexually",
+      "page": 7,
+      "bbox": [
+        86.4,
+        224.16,
+        556.967,
+        264.24
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 95,
+      "type": "paragraph",
+      "text": "transmitted disease clinics. Therefore, to the extent non-profit family planning clinics provide the same types of services as Title X Family Planning clinics and/or sexually transmitted disease clinics, the nominal price sales to these entities would be exempt.",
+      "page": 7,
+      "bbox": [
+        86.4,
+        180.726,
+        555.534,
+        220.68
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 96,
+      "type": "heading",
+      "text": "Authorized Generic (AG) Drugs",
+      "page": 7,
+      "bbox": [
+        50.4,
+        145.68,
+        190.642,
+        156.72
+      ],
+      "pdfua_tag": "H3",
+      "level": "Subtitle",
+      "heading level": 3,
+      "font": "Calibri-Bold",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 87,
+      "type": "heading",
+      "text": "Q27: If a manufacturer markets both the branded drug and the AG version (in essence the same drug but marketed under two different NDCs) should the manufacturer blend sales and discounts of the branded drug and AG drug to result in a single AMP that would be reported for both the branded drug and AG drug? Further, can you please confirm that such a manufacturer should calculate Best Price as the lowest price between the branded drug and AG drug, and that lowest price for either would apply to both the branded and AG NDCs?",
+      "page": 7,
+      "bbox": [
+        50.4,
+        50.773,
+        559.907,
+        134.28
+      ],
+      "pdfua_tag": "H3",
+      "level": "Subtitle",
+      "heading level": 3,
+      "font": "Calibri-Bold",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 98,
+      "type": "list",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        50.4,
+        101.543,
+        560.121,
+        753.964
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 4,
+      "previous list id": 86,
+      "next list id": 56,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            50.411,
+            612.508,
+            557.376,
+            753.964
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A27: Section 1927(k)(1)(C) of the Act requires that in the case of a manufacturer that approves, allows, or otherwise permits any drug of the manufacturer to be sold under a new drug application (NDA) approved under section 505(c) of Federal Food, Drug and Cosmetic Act (FFDCA), AMP shall be inclusive of the average price paid for such drug by wholesalers for drugs distributed to retail community pharmacies. Therefore, as stated in a comment and response in the final rule, when a manufacturer is selling two versions of a product (both the AG and the brand) under the same NDA, in such cases the price of the drug would be blended for AMP, even if the manufacturer distinguishes the two products using different NDCs (81 FR 5260). Furthermore, as discussed in the final rule (81 FR 5260), CMS does not believe the manufacturer should determine a separate best price for each NDC simply because the two manufacturers of the same company identify the same drug using different NDCs.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 35,
+              "page number": 8,
+              "bounding box": [
+                50.4,
+                590.064,
+                492.551,
+                601.104
+              ],
+              "font": "Calibri-Bold",
+              "font size": 11.04,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Q28: In the case when two manufacturers sell the same product under different NDCs, but the"
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 36,
+              "page number": 8,
+              "bounding box": [
+                86.401,
+                546.633,
+                559.193,
+                586.586
+              ],
+              "font": "Calibri-Bold",
+              "font size": 11.04,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "manufacturers are part of the same parent company, CMS indicated that the same Best Price should be reported for both NDCs. Under these circumstances, would the transfer sales be included in the AMP or would the transfer sales to the AG not be included in the AMP calculation?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            50.411,
+            466.129,
+            560.121,
+            535.118
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A28: Regulations at 42 CFR 447.506(c) indicate that a primary manufacturer holding the NDA must include the best price of an authorized generic drug in its computation of best price for a single source or an innovator multiple source drug during a rebate period to any manufacturer, wholesaler, retailer, provider, HMO, non-profit entity, or governmental entity in the United States, only when such drugs are being sold by the manufacturer holding the NDA.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 37,
+              "page number": 8,
+              "bounding box": [
+                86.424,
+                429.167,
+                549.08,
+                454.725
+              ],
+              "font": "Calibri",
+              "font size": 11.04,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Transfer sales that take place between two manufacturers would be included in AMP only to the extent the secondary manufacturer is acting as a wholesaler in accordance with section 1927(k)(11) of the Act."
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 38,
+              "page number": 8,
+              "bounding box": [
+                50.4,
+                365.76,
+                541.028,
+                398.28
+              ],
+              "font": "Calibri-Bold",
+              "font size": 11.04,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Bona Fide Service Fees (BFSF) Q29: Must distribution service fees, inventory management fees and the other services referenced in the"
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 40,
+              "page number": 8,
+              "bounding box": [
+                86.401,
+                338.889,
+                553.881,
+                363.364
+              ],
+              "font": "Calibri-Bold",
+              "font size": 11.04,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "BFSF provision of the AMP definition be subjected to the regulatory BFSF test? The preamble could be read to suggest that these fees are always BFSFs without analysis under the regulatory test."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            50.411,
+            277.219,
+            557.825,
+            328.566
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A29: Even though there were specific examples of bona find service fees provided in statute, the four-part test remains the definitive test to qualify a payment as a bona fide service fee. Therefore, manufacturers are responsible for meeting all four parts of the definition of bona fide service fee before a fee can qualify as a bona fide service fee (see 81 FR 5177-5178).",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 41,
+              "page number": 8,
+              "bounding box": [
+                50.4,
+                210.96,
+                528.351,
+                243.36
+              ],
+              "font": "Calibri-Bold",
+              "font size": 11.04,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Line Extension Drugs Q30: Could you please confirm that manufacturers must use the alternative methodology in their Unit"
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 43,
+              "page number": 8,
+              "bounding box": [
+                86.401,
+                153.011,
+                558.881,
+                207.482
+              ],
+              "font": "Calibri-Bold",
+              "font size": 11.04,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Rebate Amount (URA) calculations for quarters beginning January 1, 2010 for line extension drugs that were on the market as of that date, regardless of the approval date? For manufacturers of such drugs that have been waiting for the final rule before adjusting their rebates back to 1Q 2010, will CMS set up any special process for these retroactive rebate adjustments?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            50.4,
+            101.543,
+            550.217,
+            141.496
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A30: The statutory line extension provisions went into effect on January 1, 2010. It is the manufacturers’ responsibility to identify their line extension drugs, calculate rebates, and pay the states consistent with the statute as of this effective date, regardless of the approval date of the drugs.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "type": "paragraph",
+      "text": "The line extension provisions that are finalized in the final rule with comment are effective prospectively as of April 1, 2016. CMS will not be setting up any special process for retroactive rebate calculations for",
+      "page": 8,
+      "bbox": [
+        86.401,
+        64.47,
+        552.83,
+        90.028
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 100,
+      "type": "paragraph",
+      "text": "line extension drugs; therefore, manufacturers of line extension drugs should ensure that all rebates for line extension drugs are calculated and paid appropriately to states as of January 1, 2010.",
+      "page": 9,
+      "bbox": [
+        86.412,
+        728.406,
+        550.287,
+        753.964
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 101,
+      "type": "list",
+      "text": "",
+      "page": 9,
+      "bbox": [
+        50.411,
+        676.927,
+        557.327,
+        717.002
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            50.411,
+            676.927,
+            557.327,
+            717.002
+          ],
+          "font": "Calibri-Bold",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Q31: When calculating the alternative rebate for a line extension drug, must the labeler consider the highest additional rebate ratio ever incurred for an initial drug, or is the highest additional rebate ratio determined by the ratio for the current quarter only?",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 56,
+              "level": "2",
+              "page number": 9,
+              "bounding box": [
+                50.4,
+                119.64,
+                560.18,
+                665.522
+              ],
+              "numbering style": "arabic numbers",
+              "number of list items": 5,
+              "previous list id": 98,
+              "next list id": 107,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 9,
+                  "bounding box": [
+                    50.411,
+                    596.533,
+                    553.971,
+                    665.522
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A31: Effective April 1, 2016, each quarter, the labeler of the line extension drug should determine the initial brand name listed drug for its line extension drug taking into consideration which active initial drug has the highest additional rebate ratio for that quarter. Additionally, the labeler of the line extension drug needs to ensure that the NDC of the initial drug with the highest additional rebate ratio is updated in the Drug Data Reporting for Medicaid (DDR) system, as appropriate, each quarter.",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 44,
+                      "page number": 9,
+                      "bounding box": [
+                        50.422,
+                        530.547,
+                        523.4,
+                        585.019
+                      ],
+                      "font": "Calibri-Bold",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "Q32: Can you confirm that manufacturers of extended release formulations will have to calculate the alternative line extension AMP starting April 1, 2016, since extended release formulations are specifically mentioned in the statutory language that established the alternative line extension formula?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 9,
+                  "bounding box": [
+                    50.422,
+                    493.585,
+                    550.551,
+                    519.143
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A32: The requirements of the line extension provision of the final rule are effective as of the effective date of the final rule (April 1, 2016).",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 45,
+                      "page number": 9,
+                      "bounding box": [
+                        50.4,
+                        428.16,
+                        543.549,
+                        460.68
+                      ],
+                      "font": "Calibri-Bold",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "Reporting Requirements Q33: For the Affordable Care Act (ACA) Base Date AMP, does the recalculation only go back to 2Q 2016 or"
+                    },
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 47,
+                      "page number": 9,
+                      "bounding box": [
+                        86.401,
+                        414.835,
+                        528.102,
+                        425.875
+                      ],
+                      "font": "Calibri-Bold",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "would it go back further due to the length of time it has taken for the Final Rule to be published?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 9,
+                  "bounding box": [
+                    50.4,
+                    379.915,
+                    553.132,
+                    404.391
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A33: A manufacturer’s recalculation of its ACA Base Date AMP value can be reported any time during the four quarters allowable period per the final rule with comment beginning 2Q 2016.",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 48,
+                      "page number": 9,
+                      "bounding box": [
+                        50.4,
+                        345.117,
+                        556.14,
+                        369.593
+                      ],
+                      "font": "Calibri-Bold",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "Q34: When computing monthly AMP, should manufacturers be calculating all the calculation components at the NDC-9 or just the smoothing components?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 9,
+                  "bounding box": [
+                    50.4,
+                    256.565,
+                    556.747,
+                    334.673
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A34: In accordance with regulations at 42 CFR 447.510(d)(2), monthly AMP is calculated based on a weighted average of prices for all the manufacturer’s package sizes (NDC 11) of each covered outpatient drug sold by the manufacturer during a month. It is calculated as the net sales divided by the number of units sold, excluding goods or any other items specifically excluded in statute or regulation. In accordance with the requirements of 42 CFR 447.510(d)(2)(iii) the smoothing of lagged price concessions occurs at the NDC-9 level as part of the monthly AMP calculation.",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 49,
+                      "page number": 9,
+                      "bounding box": [
+                        50.389,
+                        221.646,
+                        553.018,
+                        246.121
+                      ],
+                      "font": "Calibri-Bold",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "Q35: If a manufacturer has a negative monthly AMP, should they use the most recent valid monthly AMP in the quarterly calculation?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 9,
+                  "bounding box": [
+                    50.4,
+                    119.64,
+                    560.18,
+                    211.323
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A35: CMS has previously provided guidance regarding the reporting of zero or negative AMP in Manufacturer Release #80 (January 5, 2010) in which we specify that if a calculated monthly AMP is zero or negative, we recommend that manufacturers report the most recent prior month’s positive AMP. However, the actual calculated monthly AMP should be used to calculate the quarterly AMP. If the quarterly AMP is zero or negative, we recommend that manufacturers report the most recent positive AMP value. Please see Manufacturer Release #80: https://www.medicaid.gov/Medicaid-CHIP-Program-Information/ByTopics/Benefits/Prescription-Drugs/Downloads/Rx-Releases/MFR-Releases/mfr-rel-080.pdf",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "type": "paragraph",
+      "text": "Sales to Territories",
+      "page": 9,
+      "bbox": [
+        50.4,
+        76.8,
+        136.158,
+        87.84
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Bold",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 106,
+      "type": "heading",
+      "text": "Q36: If a manufacturer is currently not selling to entities or providers located in Puerto Rico and the U.S. Territories, will they be required to sell covered outpatient drugs to the U.S. Territories going forward (April 2017)?",
+      "page": 10,
+      "bbox": [
+        50.411,
+        716.052,
+        550.388,
+        753.964
+      ],
+      "pdfua_tag": "H3",
+      "level": "Subtitle",
+      "heading level": 3,
+      "font": "Calibri-Bold",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 107,
+      "type": "list",
+      "text": "",
+      "page": 10,
+      "bbox": [
+        50.411,
+        583.459,
+        559.641,
+        705.48
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 56,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            50.411,
+            693.48,
+            495.624,
+            705.48
+          ],
+          "font": "Calibri",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A36: The final rule does not require that a drug manufacturer sell its drugs to certain purchasers.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 50,
+              "page number": 10,
+              "bounding box": [
+                50.4,
+                631.693,
+                550.952,
+                683.04
+              ],
+              "font": "Calibri-Bold",
+              "font size": 11.04,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Q37: For smoothing of lagged price concessions and inclusion of sales from the U.S. Territories, should a manufacturer include the sales from the U.S. Territories in the 12 months of data for smoothing as of April 1, 2017 (going back to May 2016), or should they only include it in the smoothing only as of April 1, 2017 and prospectively?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            50.411,
+            583.459,
+            559.641,
+            621.371
+          ],
+          "font": "Calibri",
+          "font size": 11.04,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A37: Given the one year delay in the effective date of the definitions of states and United States, manufacturers should begin using sales data in their smoothing process beginning with sales that occur as of April 1, 2017.",
+          "kids": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,691 @@
+{
+  "id": "55056",
+  "elements": [
+    {
+      "id": 38,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        37.26,
+        712.44,
+        90.78,
+        763.08
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD121097b_images/imageFile1.png"
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Health Care Financing Administration",
+      "page": 1,
+      "bbox": [
+        103.08,
+        704.51,
+        364.269,
+        731.746
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 10.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 40,
+      "type": "paragraph",
+      "text": "Center for Medicaid and State Operations",
+      "page": 1,
+      "bbox": [
+        377.696,
+        690.35,
+        575.947,
+        704.986
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 10.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "7500 Security Boulevard Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        449.161,
+        665.029,
+        576.078,
+        692.325
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 10.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "December 10, 1997 Dear State Medicaid Director: This letter is one of a series that provides guidance on the implementation of the Balanced Budget Act of 1997 (BBA). Specifically, this letter outlines HCFA’s policy regarding the disproportionate share hospital (DSH) allotments and how they apply to institutions for mental disease (IMD) or other mental health facilities under section 4721 of the Balanced Budget Act of 1997. For the purposes of this document, all references to fiscal years are Federal fiscal years.",
+      "page": 1,
+      "bbox": [
+        36.001,
+        577.189,
+        563.53,
+        666.857
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 44,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        36.0,
+        68.03,
+        572.005,
+        572.956
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "english letters",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            36.001,
+            464.029,
+            572.005,
+            572.956
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.98,
+          "text color": "[0.0]",
+          "content": "Section 4721(a) of the BBA replaces the current DSH allotment methodology with statutorily defined Federal DSH allotments. For Federal fiscal years 1998 through 2002, we use the Federal DSH allotments listed in the statute. For Federal fiscal years 2003 and thereafter, a State’s Federal DSH allotment will be equal to the State’s prior year Federal DSH allotment, if the amount is greater than 12 percent of medical assistance expenditures for the current Federal fiscal year. If the prior year’s Federal DSH allotment is less than 12 percent of current year medical assistance expenditures, the prior year allotment shall be increased by the Consumer Price Index for all Urban Consumers, capped at 12 percent of current year medical assistance expenditures. The following example explains how the Federal DSH allotments will be calculated for three States in FY 2003:",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 29,
+              "page number": 1,
+              "bounding box": [
+                315.0,
+                444.824,
+                517.407,
+                458.18
+              ],
+              "font": "TimesNewRomanPS-BoldMT",
+              "font size": 10.02,
+              "text color": "[0.0]",
+              "content": "State A State B State C"
+            },
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 30,
+              "level": "2",
+              "page number": 1,
+              "bounding box": [
+                54.899,
+                294.824,
+                524.238,
+                433.341
+              ],
+              "numbering style": "arabic numbers",
+              "number of list items": 7,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 1,
+                  "bounding box": [
+                    54.899,
+                    419.984,
+                    524.2,
+                    433.341
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 10.02,
+                  "text color": "[0.0]",
+                  "content": "1. Prior Year’s Federal DSH Allotment 242,000,000 60,000,000 62,000,000",
+                  "kids": [
+                    {
+                      "type": "image",
+                      "pdfua_tag": "Figure",
+                      "id": 2,
+                      "page number": 1,
+                      "bounding box": [
+                        287.76,
+                        438.72,
+                        288.24,
+                        438.78
+                      ],
+                      "source": "SMD121097b_images/imageFile2.png"
+                    },
+                    {
+                      "type": "image",
+                      "pdfua_tag": "Figure",
+                      "id": 4,
+                      "page number": 1,
+                      "bounding box": [
+                        373.26,
+                        438.72,
+                        373.74,
+                        438.78
+                      ],
+                      "source": "SMD121097b_images/imageFile3.png"
+                    },
+                    {
+                      "type": "image",
+                      "pdfua_tag": "Figure",
+                      "id": 6,
+                      "page number": 1,
+                      "bounding box": [
+                        454.26,
+                        438.72,
+                        454.74,
+                        438.78
+                      ],
+                      "source": "SMD121097b_images/imageFile4.png"
+                    },
+                    {
+                      "type": "image",
+                      "pdfua_tag": "Figure",
+                      "id": 8,
+                      "page number": 1,
+                      "bounding box": [
+                        286.8,
+                        413.58,
+                        455.7,
+                        439.68
+                      ],
+                      "source": "SMD121097b_images/imageFile5.png"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 1,
+                  "bounding box": [
+                    54.9,
+                    401.384,
+                    512.165,
+                    414.741
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 10.02,
+                  "text color": "[0.0]",
+                  "content": "2. Prior Year’s CPI-U 6.0% 6.0% 6.0%",
+                  "kids": [
+                    {
+                      "type": "image",
+                      "pdfua_tag": "Figure",
+                      "id": 10,
+                      "page number": 1,
+                      "bounding box": [
+                        287.12,
+                        401.3,
+                        455.38,
+                        414.7
+                      ],
+                      "source": "SMD121097b_images/imageFile6.png"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 1,
+                  "bounding box": [
+                    54.9,
+                    382.724,
+                    524.238,
+                    396.081
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 10.02,
+                  "text color": "[0.0]",
+                  "content": "3. Calculated 2003 Federal DSH Allotment 256,520,000 63,600,000 65,720,000",
+                  "kids": [
+                    {
+                      "type": "image",
+                      "pdfua_tag": "Figure",
+                      "id": 16,
+                      "page number": 1,
+                      "bounding box": [
+                        286.8,
+                        376.14,
+                        455.7,
+                        402.42
+                      ],
+                      "source": "SMD121097b_images/imageFile7.png"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 1,
+                  "bounding box": [
+                    54.9,
+                    362.924,
+                    264.508,
+                    376.281
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 10.02,
+                  "text color": "[0.0]",
+                  "content": "4. Projected Current Year Total Federal Medical",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 17,
+                      "page number": 1,
+                      "bounding box": [
+                        54.9,
+                        351.461,
+                        258.235,
+                        364.818
+                      ],
+                      "font": "TimesNewRomanPS-BoldMT",
+                      "font size": 10.02,
+                      "text color": "[0.0]",
+                      "content": "Assistance Expenditures as Adjusted by HCFA."
+                    },
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 18,
+                      "page number": 1,
+                      "bounding box": [
+                        301.98,
+                        357.284,
+                        526.663,
+                        370.45
+                      ],
+                      "font": "TimesNewRomanPSMT",
+                      "font size": 10.02,
+                      "text color": "[0.0]",
+                      "content": "1,500,000,000 1,200,000,000 525,000,000"
+                    },
+                    {
+                      "type": "image",
+                      "pdfua_tag": "Figure",
+                      "id": 20,
+                      "page number": 1,
+                      "bounding box": [
+                        287.1,
+                        350.34,
+                        455.4,
+                        377.28
+                      ],
+                      "source": "SMD121097b_images/imageFile8.png"
+                    },
+                    {
+                      "type": "image",
+                      "pdfua_tag": "Figure",
+                      "id": 21,
+                      "page number": 1,
+                      "bounding box": [
+                        454.26,
+                        351.0,
+                        454.74,
+                        351.66
+                      ],
+                      "source": "SMD121097b_images/imageFile9.png"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 1,
+                  "bounding box": [
+                    54.9,
+                    337.844,
+                    514.659,
+                    351.201
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 10.02,
+                  "text color": "[0.0]",
+                  "content": "5. Maximum Percentage 12.00% 12.0% 12.0%",
+                  "kids": [
+                    {
+                      "type": "image",
+                      "pdfua_tag": "Figure",
+                      "id": 23,
+                      "page number": 1,
+                      "bounding box": [
+                        287.12,
+                        337.76,
+                        455.38,
+                        351.16
+                      ],
+                      "source": "SMD121097b_images/imageFile10.png"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 1,
+                  "bounding box": [
+                    54.9,
+                    325.124,
+                    256.192,
+                    338.481
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 10.02,
+                  "text color": "[0.0]",
+                  "content": "6. 12% of Adjusted Federal Medical Assistance",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 24,
+                      "page number": 1,
+                      "bounding box": [
+                        54.9,
+                        313.601,
+                        143.47,
+                        326.958
+                      ],
+                      "font": "TimesNewRomanPS-BoldMT",
+                      "font size": 10.02,
+                      "text color": "[0.0]",
+                      "content": "Expenditures (4 X 5)"
+                    },
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 25,
+                      "page number": 1,
+                      "bounding box": [
+                        305.7,
+                        319.484,
+                        524.184,
+                        332.65
+                      ],
+                      "font": "TimesNewRomanPSMT",
+                      "font size": 10.02,
+                      "text color": "[0.0]",
+                      "content": "180,000,000 144,000,000 63,000,000"
+                    },
+                    {
+                      "type": "image",
+                      "pdfua_tag": "Figure",
+                      "id": 27,
+                      "page number": 1,
+                      "bounding box": [
+                        286.92,
+                        313.2,
+                        455.58,
+                        338.76
+                      ],
+                      "source": "SMD121097b_images/imageFile11.png"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 1,
+                  "bounding box": [
+                    54.9,
+                    294.824,
+                    524.238,
+                    308.181
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 10.02,
+                  "text color": "[0.0]",
+                  "content": "7. Actual 2003 Federal DSH Allotment 242,000,000 63,600,000 63,000,000",
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "pdfua_tag": "Figure",
+              "id": 35,
+              "page number": 1,
+              "bounding box": [
+                286.8,
+                288.3,
+                455.7,
+                314.52
+              ],
+              "source": "SMD121097b_images/imageFile12.png"
+            },
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 36,
+              "level": "3",
+              "page number": 1,
+              "bounding box": [
+                36.0,
+                99.356,
+                574.356,
+                277.726
+              ],
+              "numbering style": "english letters",
+              "number of list items": 3,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 1,
+                  "bounding box": [
+                    36.0,
+                    225.175,
+                    568.987,
+                    277.726
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "State A’s prior year Federal DSH allotment of $242 million represents approximately 16% of the State’s total Federal medical assistance expenditures as estimated for 2003 on the HCFA 37 ($1.5 billion). Since State A’s prior year Federal DSH allotment exceeds 12 percent of total Federal medical assistance expenditure estimates for 2003, the State’s Federal DSH allotment for 2003 cannot be increased by the CPI and will remain $242 million.",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 1,
+                  "bounding box": [
+                    36.0,
+                    168.595,
+                    548.786,
+                    221.146
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "State B’s prior year Federal DSH allotment of $60 million represents approximately 5% of the State’s total Federal medical assistance expenditures as estimated on the HCFA 37 ($1.2 billion). Since State B’s prior year Federal DSH allotment doesnot exceed 12 percent of total Federal medical assistance expenditure estimates for 2003, the State’s Federal DSH allotment for 2003 will be $63.6 million, or $60 million increased by the CPI.",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 1,
+                  "bounding box": [
+                    36.0,
+                    99.356,
+                    574.356,
+                    164.566
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "State C’s prior year Federal DSH allotment of $62 million represents 11.8% of the State’s total Federal medical assistance expenditures as estimated for 2003 on the HCFA 37 ($525 million). Because $62 million is less than 12 percent of total Federal medical assistance expenditure estimates for 2003,the State’s Federal DSH allotment for 2003 can be increased by the CPI, but capped at 12 percent of total Federal medical assistance expenditures. State C’s Federal DSH allotment for FY 2003 is $63 million.",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            36.0,
+            68.03,
+            567.14,
+            95.117
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.98,
+          "text color": "[0.0]",
+          "content": "Section 4721(b) of the BBA provides for a limit on the amount of Federal financial participation available for IMD DSH payments. Federal financial participation is not available for IMD DSH payments that exceed the lesser of:",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        54.0,
+        36.709,
+        544.588,
+        63.797
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 46,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            54.0,
+            36.709,
+            544.588,
+            63.797
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.98,
+          "text color": "[0.0]",
+          "content": "1. A State’s 1995 total computable Mental Health DSH expenditures applicable to the 1995 DSH allotment as reported to the Secretary on the HCFA 64 as of January 1, 1997; or,",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        54.0,
+        729.829,
+        572.625,
+        756.917
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 45,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            54.0,
+            729.829,
+            572.625,
+            756.917
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.98,
+          "text color": "[0.0]",
+          "content": "2. The amount equal to the product of the State’s current year total computable DSH allotment (as calculated above) and the \"applicable percentage.\"",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "type": "paragraph",
+      "text": "For FYs 1998-2000, the \"applicable percentage \" is defined as the ratio of 1995 total computable share mental health DSH payments (applicable to the 1995 DSH allotment) to the 1995 total computable share total DSH expenditures (applicable to the 1995 DSH allotment). For FYs 2001 and beyond, the applicable percentage is defined as the lesser of the applicable percentage as computed above, or 50% for fiscal year 2001; 40% for fiscal year 2002; and, 33% for each succeeding year. HCFA will publish annually a State-specific chart in the Federal Register which will contain each State’s IMD DSH limitation.",
+      "page": 2,
+      "bbox": [
+        35.988,
+        647.936,
+        574.908,
+        725.806
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 48,
+      "type": "paragraph",
+      "text": "HCFA understands that other DSH issues exist and will be sending a second letter addressing these issues in the near future. Comments or questions regarding this summary may be directed to Christine Hinds at (410) 786-4578 or Larry Reed at (410) 786-3325.",
+      "page": 2,
+      "bbox": [
+        35.999,
+        604.016,
+        556.568,
+        643.698
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 49,
+      "type": "paragraph",
+      "text": "Sincerely, /s/ Sally K. Richardson Director Center for Medicaid and State Operations",
+      "page": 2,
+      "bbox": [
+        359.999,
+        510.768,
+        543.655,
+        599.778
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "cc: Jennifer Baxendell National Governors Association Joy Wilson National Conference of State Legislatures Lee Partridge American Public Welfare Association All HCFA Regional Administrators All HCFA Associate Regional Administrators for Medicaid and State Operations",
+      "page": 2,
+      "bbox": [
+        35.999,
+        398.866,
+        393.225,
+        487.875
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.98,
+      "text color": "[0.0]"
+    }
+  ]
+}

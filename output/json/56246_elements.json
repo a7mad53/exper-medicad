@@ -1,0 +1,988 @@
+{
+  "id": "56246",
+  "elements": [
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        684.399,
+        284.219,
+        729.99
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 24,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        421.2,
+        675.18,
+        563.22,
+        730.02
+      ],
+      "pdfua_tag": "Figure",
+      "source": "Transitions-in-Childrens-Coverage-Under-Section-2101f-of-the-Affordable-Care-Act_images/imageFile1.png"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "April 25, 2013",
+      "page": 1,
+      "bbox": [
+        72.0,
+        598.596,
+        144.356,
+        614.592
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "Medicaid/CHIP Affordable Care Act Implementation",
+      "page": 1,
+      "bbox": [
+        179.46,
+        570.996,
+        454.162,
+        586.992
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "Children’s Health Insurance Program (CHIP) coverage for children who lose Medicaid eligibility due to the elimination of income disregards as a result of the conversion to MAGI.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        529.596,
+        555.622,
+        559.464
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "Section 2101(f) of the Affordable Care Act Answers to Frequently Asked Questions General",
+      "page": 1,
+      "bbox": [
+        72.001,
+        444.696,
+        425.109,
+        515.892
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 30,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        90.001,
+        182.556,
+        532.561,
+        433.092
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.001,
+            417.096,
+            452.216,
+            433.092
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "1) What is the objective of section 2101(f) of the Affordable Care Act?",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 22,
+              "page number": 1,
+              "bounding box": [
+                108.001,
+                306.876,
+                561.6,
+                405.384
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "A: Section 2101(f) of the Affordable Care Act (implemented through regulations for the CHIP program at 42 CFR §457.310) provides that states maintain coverage under a separate CHIP for children who lose Medicaid eligibility (including eligibility under a Medicaid expansion or M-CHIP program) due to the elimination of disregards under the new “modified adjusted gross income” (MAGI) based methodologies, which will be effective on January 1, 2014. This provision was intended to create a mechanism to ensure a smooth transition and continuity of coverage for children as the new income counting rules take effect."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.001,
+            279.156,
+            493.16,
+            295.152
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "2) What are the disregards that are referenced by section 2101(f) of the ACA?",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 23,
+              "page number": 1,
+              "bounding box": [
+                108.001,
+                224.076,
+                539.89,
+                267.444
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "A: Income and expense disregards, including block disregards, that were used to calculate children’s income eligibility under the state’s Medicaid program prior to January 1, 2014 must be considered in implementing this provision."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.002,
+            182.556,
+            532.561,
+            212.352
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "3) Do states that currently do not have a separate CHIP or whose separate CHIP only serves a limited population need to create a separate CHIP for this population?",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "A: Yes, children protected by section 2101(f) must be enrolled in a separate CHIP. A state could design its CHIP program to operate in the same manner with respect to this population as the state’s existing title XXI Medicaid expansion program (as a Medicaid look-alike program) so as to reduce administrative burden for states and confusion for families.",
+      "page": 1,
+      "bbox": [
+        108.003,
+        113.676,
+        552.86,
+        170.844
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "Eligibility",
+      "page": 2,
+      "bbox": [
+        72.0,
+        740.856,
+        122.772,
+        756.852
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 35,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.0,
+        172.536,
+        538.97,
+        729.252
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 5,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            713.256,
+            498.41,
+            729.252
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "4) Should this provision be applied to new applicants or just existing enrollees?",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 17,
+              "page number": 2,
+              "bounding box": [
+                108.0,
+                658.176,
+                559.643,
+                701.544
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "A: The provision should be applied only to children who were enrolled in Medicaid on December 31, 2013 and who lose Medicaid eligibility at their first Medicaid renewal in which MAGI-based methodologies are applied."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            616.656,
+            538.97,
+            646.452
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "5) Do these children automatically meet the definition of a “targeted low-income child” regardless of other CHIP eligibility factors?",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 18,
+              "page number": 2,
+              "bounding box": [
+                108.0,
+                506.376,
+                546.329,
+                604.944
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "A: Yes. These children are considered to be targeted low-income children and eligible to receive child health assistance in a separate child health program. Other eligibility factors such as the state’s separate CHIP upper income limit, current creditable health insurance coverage or other state defined criteria, should not be applied to this population or preclude them from receiving coverage under the separate CHIP. The only exceptions to CHIP eligibility that apply are those found in section 2110(b)(2) of the Social Security Act and implemented through §457.310(3)(c), which include:"
+            },
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 19,
+              "level": "2",
+              "page number": 2,
+              "bounding box": [
+                129.12,
+                434.796,
+                537.013,
+                507.444
+              ],
+              "numbering style": "unordered",
+              "number of list items": 3,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 2,
+                  "bounding box": [
+                    129.12,
+                    464.136,
+                    537.013,
+                    507.444
+                  ],
+                  "font": "SymbolMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": " Children who have access to coverage through a state health benefits plan on the basis of a family member’s employment with a public agency (“public employee restriction”);",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 2,
+                  "bounding box": [
+                    129.12,
+                    449.436,
+                    380.071,
+                    465.204
+                  ],
+                  "font": "SymbolMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": " Children who are inmates of a public institution;",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 2,
+                  "bounding box": [
+                    129.12,
+                    434.796,
+                    476.671,
+                    450.564
+                  ],
+                  "font": "SymbolMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": " Children who are patients in an institution for mental disease (IMD).",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            407.076,
+            535.238,
+            423.072
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "6) How long will such children remain eligible for coverage through a separate CHIP?",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 20,
+              "page number": 2,
+              "bounding box": [
+                108.0,
+                310.656,
+                559.958,
+                395.364
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "A: Once children protected by Section 2101(f) are enrolled in a separate CHIP, they remain enrolled until their next scheduled annual review (12 months), unless they reach age 19, move out of state, request removal from the program, or are deceased. At the point of renewal, these children will be considered for CHIP eligibility based on all the eligibility criteria applicable to children generally for coverage under the state’s separate CHIP, including the income standard."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            282.936,
+            348.166,
+            298.932
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "7) How many children will this provision impact?",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 21,
+              "page number": 2,
+              "bounding box": [
+                108.0,
+                200.256,
+                559.273,
+                271.224
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "A: We anticipate that this provision will impact a relatively small number of children, and mostly in states without a separate CHIP that already provides coverage for all children above the state’s Medicaid income limit. This provision only applies to children who are made ineligible for Medicaid as a result of the elimination of income disregards and are not otherwise eligible for an existing separate CHIP."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            172.536,
+            320.953,
+            188.532
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "8) How can states implement this provision?",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "type": "paragraph",
+      "text": "A: Below are several options states may consider in implementing section 2101(f). Under each, the state may not find such children ineligible for a separate CHIP based on current or recent insurance coverage or other state-specific restrictions on eligibility. The only restrictions on CHIP eligibility that may be applied to the protected children are those described above in response to Question 5.",
+      "page": 2,
+      "bbox": [
+        108.0,
+        89.856,
+        548.875,
+        160.824
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 38,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        108.0,
+        466.296,
+        162.988,
+        756.792
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            108.0,
+            740.796,
+            159.016,
+            756.792
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Option #1",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 14,
+              "page number": 3,
+              "bounding box": [
+                108.0,
+                699.036,
+                537.973,
+                730.932
+              ],
+              "font": "TimesNewRomanPS-BoldMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "Demonstrate that all Medicaid children qualifying for section 2101(f) protection will qualify for the state’s existing separate CHIP."
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 15,
+              "page number": 3,
+              "bounding box": [
+                108.0,
+                562.956,
+                561.571,
+                689.124
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "States with an existing separate CHIP may be able to demonstrate that the income standard for the state’s separate CHIP (after conversion for MAGI) is sufficiently above the state’s converted Medicaid standard for children that all, or virtually all, children losing Medicaid as a result of the loss of disregards under MAGI will be income-eligible for the state’s separate CHIP. The state would need to demonstrate that most if not all affected children would be eligible for the state’s separate CHIP without any modification of the program. Note that because state Medicaid programs may cover children in different age ranges (under 1, ages 15, and ages 6-18) up to different income standards, this analysis would need to be done separately for each age range."
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 16,
+              "page number": 3,
+              "bounding box": [
+                108.0,
+                494.016,
+                559.214,
+                551.124
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "Under this option, States would also need to develop procedures to ensure that children being transferred from Medicaid to CHIP after a loss of Medicaid eligibility at their 2014 redetermination are not denied CHIP based on eligibility criteria which may not be applied to these children in accordance with section 2101(f) (see Question 5)."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            108.0,
+            466.296,
+            162.988,
+            482.292
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Option #2:",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "Enroll all children in a separate CHIP who lose Medicaid due to income at their first renewal applying MAGI methods.",
+      "page": 3,
+      "bbox": [
+        108.0,
+        424.896,
+        540.238,
+        454.692
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 40,
+      "type": "paragraph",
+      "text": "States can elect to enroll all children into CHIP who lose Medicaid eligibility because of excess income after applying MAGI-based income methodologies and the converted MAGIbased income standard under Medicaid. This option will capture more children than strictly defined under this provision (i.e. children losing Medicaid because of families’ increased earned income will also be included) but may be the easiest option to implement administratively.",
+      "page": 3,
+      "bbox": [
+        108.0,
+        328.416,
+        553.03,
+        413.184
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "Option # 3 Determine an income standard above the converted MAGI Medicaid FPL that will capture all or almost all the children who would have benefited from application of the former disregards.",
+      "page": 3,
+      "bbox": [
+        108.0,
+        245.496,
+        551.311,
+        316.692
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "States may achieve compliance with section 2101(f) by determining an income band (based on a percentage of the FPL) to capture children with above-average disregards and then move those with income above the converted Medicaid income standard but less than or equal to the converted standard plus the additional income band, into a separate CHIP. As with option 1, states would not be required to ensure that every child losing Medicaid due to the loss of disregards will be identified under this option, but would need to demonstrate that all or virtually all – would be.",
+      "page": 3,
+      "bbox": [
+        108.0,
+        135.216,
+        560.741,
+        233.784
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 44,
+      "type": "paragraph",
+      "text": "Option #4: Identify protected children using 2013 data.",
+      "page": 4,
+      "bbox": [
+        108.0,
+        713.256,
+        332.05,
+        756.852
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "If, upon renewal, the state finds a child ineligible for Medicaid but that child’s family income has not increased since the child’s last determination of Medicaid eligibility in 2013 (i.e., prior to the application of MAGI-based methods in 2014), the state would automatically enroll the child in its separate CHIP. If the family income has increased since the last Medicaid determination in 2013, the state would identify children protected by section 2101(f) by subtracting the value of the allowed disregards the child received during the 2013 determination from the child’s household income based on MAGI in 2014. If the adjusted household income (i.e., 2014 MAGI-based household income minus the value of former disregards in 2013) is at or below the income standard in effect in 2013 for the Medicaid eligibility group under which the child was enrolled, the state would enroll the child in the separate CHIP.",
+      "page": 4,
+      "bbox": [
+        108.0,
+        547.776,
+        556.171,
+        701.544
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "CMS will work with states to ensure the selected option is implemented correctly as we recognize that there must be significant collaboration between Medicaid and CHIP agencies to implement 2101 (f). We are also open to considering alternative proposals from states for how to implement this provision. States are strongly encouraged to talk with CMS in advance of submitting their state plan amendments to implement this provision.",
+      "page": 4,
+      "bbox": [
+        108.0,
+        464.976,
+        560.653,
+        535.944
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 47,
+      "type": "paragraph",
+      "text": "Benefits/Cost-sharing",
+      "page": 4,
+      "bbox": [
+        72.0,
+        437.256,
+        182.717,
+        453.252
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 48,
+      "type": "paragraph",
+      "text": "9) Can states design a unique benefit package and cost-sharing structure for this population?",
+      "page": 4,
+      "bbox": [
+        90.0,
+        395.916,
+        505.705,
+        425.652
+      ],
+      "pdfua_tag": "P",
+      "level": "4",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 49,
+      "type": "paragraph",
+      "text": "A: Yes. However, the benefit package and cost-sharing structure must be in compliance with separate CHIP rules.",
+      "page": 4,
+      "bbox": [
+        108.0,
+        354.636,
+        553.73,
+        384.204
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "Implementation/Enrollment",
+      "page": 4,
+      "bbox": [
+        72.0,
+        326.916,
+        215.971,
+        342.912
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 51,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        90.0,
+        285.516,
+        543.64,
+        315.312
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            285.516,
+            543.64,
+            315.312
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "10) Are states required to submit a CHIP State Plan Amendment to provide coverage for children covered under this option?",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "type": "paragraph",
+      "text": "A: Yes, states will need to submit a CHIP SPA for approval to provide coverage to children under this group in accordance with §457.60. CMS will make available a simplified SPA template on which the state may report how these protected children will be identified and enrolled and information on benefits and cost-sharing.",
+      "page": 4,
+      "bbox": [
+        108.0,
+        216.636,
+        548.299,
+        273.804
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 53,
+      "type": "paragraph",
+      "text": "Because of the flexibility provided states in establishing eligibility for separate CHIP programs, states could establish a group within an existing separate CHIP or as a standalone separate CHIP with eligibility criteria specific to the chosen option. For example, a state could establish a CHIP group with eligibility limited to children losing Medicaid at their 2014 redetermination using MAGI methodology. Coverage provided under this group would sunset when the last child eligible for 2101(f) protection came up for their first annual renewal in CHIP.",
+      "page": 4,
+      "bbox": [
+        108.0,
+        106.236,
+        561.642,
+        204.804
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 55,
+      "type": "heading",
+      "text": "11) Are states required to do a renewal at the end of the coverage period?",
+      "page": 5,
+      "bbox": [
+        90.0,
+        740.856,
+        464.201,
+        756.852
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 56,
+      "type": "paragraph",
+      "text": "A: Yes. States will need to conduct a renewal at the end of the 12-month separate CHIP coverage period in accordance with §457.343 to determine if the child remains eligible for CHIP and, if not, to determine potential eligibility for other insurance affordability programs and transfer the child’s account, as appropriate, to the Medicaid agency or the Exchange.",
+      "page": 5,
+      "bbox": [
+        108.0,
+        671.976,
+        553.282,
+        729.144
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 57,
+      "type": "heading",
+      "text": "12) How long does this provision need to be applied?",
+      "page": 5,
+      "bbox": [
+        90.0,
+        644.256,
+        357.332,
+        660.252
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 58,
+      "type": "paragraph",
+      "text": "A: As noted above, the protection afforded under section 2101(f) extends until the child comes up for his or her first regular renewal for coverage under the separate CHIP program, which would be 12 months from the child’s transfer from Medicaid to the separate CHIP. When the last child eligible for protection under section 2101(f) comes up for renewal in the separate CHIP, the state may discontinue this part of its program.",
+      "page": 5,
+      "bbox": [
+        108.0,
+        561.576,
+        557.894,
+        632.544
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 59,
+      "type": "heading",
+      "text": "13) Will states need to maintain 2013 eligibility determination systems in order to implement Section 2101(f)?",
+      "page": 5,
+      "bbox": [
+        90.0,
+        520.056,
+        507.29,
+        549.852
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 60,
+      "type": "paragraph",
+      "text": "A: No. Systems programmed to determine eligibility based on 2013 rules would not properly determine eligibility based on MAGI methodologies and therefore could not be used to identify these children. Children protected by section 2101(f) are children who lose Medicaid eligibility after MAGI rules (including household composition and family income) are applied but would have remained eligible if the former disregards had also been applied.",
+      "page": 5,
+      "bbox": [
+        108.0,
+        437.376,
+        560.962,
+        508.344
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 61,
+      "type": "heading",
+      "text": "14) Does the protection under section 2101(f) apply to children currently enrolled in a separate CHIP that lose coverage as a result of the conversion to MAGI?",
+      "page": 5,
+      "bbox": [
+        90.0,
+        395.916,
+        526.661,
+        425.652
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 62,
+      "type": "paragraph",
+      "text": "A: No. Section 2101(f) does not apply to children made ineligible for a separate CHIP as a result of the elimination of income disregards. Children losing coverage under a separate CHIP must be screened for eligibility for other insurance affordability programs and their cases electronically transferred per §457.348.",
+      "page": 5,
+      "bbox": [
+        108.0,
+        327.036,
+        548.97,
+        384.204
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 63,
+      "type": "paragraph",
+      "text": "Funding 15 ) Will states receive the enhanced CHIP match for these children?",
+      "page": 5,
+      "bbox": [
+        72.0,
+        271.716,
+        442.224,
+        315.312
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 64,
+      "type": "paragraph",
+      "text": "A: Yes. States may claim the enhanced match available under title XXI for children enrolled in a separate CHIP in accordance with section 2101(f).",
+      "page": 5,
+      "bbox": [
+        108.0,
+        234.456,
+        555.251,
+        264.024
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    }
+  ]
+}

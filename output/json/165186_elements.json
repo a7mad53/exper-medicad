@@ -1,0 +1,561 @@
+{
+  "id": "165186",
+  "elements": [
+    {
+      "id": 1,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland21244-1850",
+      "page": 1,
+      "bbox": [
+        57.594,
+        684.586,
+        269.549,
+        730.113
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 2,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        378.1,
+        675.817,
+        519.3,
+        730.067
+      ],
+      "pdfua_tag": "Figure",
+      "source": "sho24001_images/imageFile1.png"
+    },
+    {
+      "id": 4,
+      "type": "paragraph",
+      "text": "SHO # 24-001 RE: 2025 Updates to the Child and Adult Core Health Care Quality Measurement Sets and Mandatory Reporting Guidance",
+      "page": 1,
+      "bbox": [
+        309.6,
+        578.564,
+        549.05,
+        646.693
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 5,
+      "type": "paragraph",
+      "text": "May 30, 2024 Dear State Health Official: The Centers for Medicare & Medicaid Services (CMS) is issuing this annual guidance to update the 2025 Core Set of Children’s Health Care Quality Measures for Medicaid and the Children’s Health Insurance Program (CHIP) (Child Core Set) and the Core Set of Adult Health Care Quality Measures for Medicaid (Adult Core Set). This State Health Official (SHO) letter also provides guidance and outlines our expectations for compliance with submission of states’ quality measure reporting for Federal Fiscal Year (FFY) 2025, due to CMS by December 31, 2025. It applies to all states, the District of Columbia, Puerto Rico, the U.S. Virgin Islands, and Guam. Throughout the SHO letter, the term “states” is used to refer collectively to these states and territories. American Samoa and the Mariana Islands may, but are not required to, report Child and Adult Core Set measures. Specifically, this letter addresses:",
+      "page": 1,
+      "bbox": [
+        57.6,
+        359.564,
+        559.572,
+        563.413
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 6,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        75.6,
+        272.403,
+        559.008,
+        359.584
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 5,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            75.6,
+            331.124,
+            559.008,
+            359.584
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Mandatory reporting of the Child Core Set and the behavioral health measures on the Adult Core Set,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            75.6,
+            316.443,
+            358.32,
+            331.144
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Annual updates to the 2025 Child and Adult Core Sets,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            75.6,
+            301.803,
+            308.52,
+            316.504
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Adherence to mandatory reporting guidance,",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            75.6,
+            287.043,
+            471.84,
+            301.744
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Populations that should be reported and the population exemption process, and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            75.6,
+            272.403,
+            509.759,
+            287.104
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Data stratification categories and measures for which stratified reporting is mandatory.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "paragraph",
+      "text": "To support states’ efforts to meet mandatory reporting requirements and to provide sufficient time for states to prepare, we are releasing these updates to the 2025 Core Sets a year prior to when they take effect. Materials covering additional components of the annual reporting guidance provided in the Mandatory Medicaid and CHIP Core Set Reporting final rule, including resource manuals and technical specifications, value sets, technical assistance (TA) briefs, and updates to the reporting system, will be shared with states in early 2025, ahead of the start date of the Quality Measure Reporting (QMR) system in the fall.",
+      "page": 1,
+      "bbox": [
+        57.6,
+        162.044,
+        560.255,
+        258.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 8,
+      "type": "paragraph",
+      "text": "Background Data reported on the Child and Adult Core Sets assist CMS and states in understanding the quality of health care provided in Medicaid and CHIP, monitoring access to health care for beneficiaries, and improving the understanding of the health disparities that beneficiaries experience. In addition, CMS and states use core set data to drive quality improvement, leading to improved access to health care services for Medicaid beneficiaries. The Child Core Set was established by Section 401 of the",
+      "page": 1,
+      "bbox": [
+        57.6,
+        65.444,
+        543.276,
+        147.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 9,
+      "type": "image",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "pdfua_tag": "Figure",
+      "source": "sho24001_images/imageFile2.png"
+    },
+    {
+      "id": 10,
+      "type": "image",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "pdfua_tag": "Figure",
+      "source": "sho24001_images/imageFile3.png"
+    },
+    {
+      "id": 11,
+      "type": "image",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "pdfua_tag": "Figure",
+      "source": "sho24001_images/imageFile4.png"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "2025 Core Set Mandatory Reporting Guidance SHO: Page 5 To support states in meeting the requirements of mandatory reporting and to reduce state burden, CMS has identified alternate data sources that CMS can use to calculate measures on behalf of states. Therefore, in FFY 2025, CMS will report the following measures on behalf of states:",
+      "page": 5,
+      "bbox": [
+        57.6,
+        686.684,
+        551.472,
+        755.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 13,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        75.6,
+        487.484,
+        559.488,
+        672.904
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 7,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            75.6,
+            644.444,
+            524.568,
+            672.904
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Live Births Weighing Less Than 2,500 Grams (LBW-CH) measure – calculated using the Centers for Disease Control and Prevention’s (CDC) data;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            75.6,
+            629.763,
+            483.816,
+            644.464
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Low-Risk Cesarean Delivery (LRCD-CH) measure – calculated using CDC data;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            75.6,
+            601.244,
+            534.636,
+            629.704
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Measures from the Consumer Assessment of Healthcare Providers and Systems (CAHPS®) Health Plan Survey 5.1H – Child Version Including Medicaid and Children with Chronic",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            75.6,
+            572.804,
+            535.128,
+            601.264
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Conditions Supplemental Items (CPC-CH) – calculated in part using Agency for Healthcare Research and Quality’s (AHRQ) CAHPS Database;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            75.6,
+            544.364,
+            546.096,
+            572.824
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Medical Assistance with Smoking and Tobacco Use Cessation (MSC-AD) – calculated in part using AHRQ’s CAHPS Database;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            75.6,
+            515.924,
+            559.488,
+            544.384
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• National Core Indicators Survey (NCIIDD-AD) measure – calculated using data submitted to the National Core Indicators (NCI) National Team; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            75.6,
+            487.484,
+            558.6,
+            515.944
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Measures from the CAHPS® Health Plan Survey 5.1H, Adult Version (Medicaid) (CPA-AD) –– calculated in part using AHRQ’s CAHPS Database.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "Populations and Population Exemption Process States are required to report the mandatory measures for all Medicaid and CHIP beneficiaries. As provided in the final rule, CMS will use annual guidance, including this SHO letter, to identify any populations for whom reporting is not required for a specific year because of the difficulties states face in reporting data on these populations. While not required, states may voluntarily report on these exempted populations.",
+      "page": 5,
+      "bbox": [
+        57.6,
+        390.884,
+        551.328,
+        473.173
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "The following populations, which were identified as exempt in the Initial Mandatory Core Set SHO Letter, will remain exempt from mandatory reporting for FFY 2025 due to states’ systematic challenges with data access:22",
+      "page": 5,
+      "bbox": [
+        57.6,
+        335.684,
+        555.824,
+        376.573
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 16,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        75.6,
+        278.684,
+        549.356,
+        335.704
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            75.6,
+            307.244,
+            549.356,
+            335.704
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Beneficiaries who have other insurance coverage as a primary payer before Medicaid or CHIP, including individuals dually eligible for Medicare and Medicaid; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            75.6,
+            278.684,
+            520.8,
+            307.264
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Individuals whose Medicaid or CHIP coverage is limited to payment of liable third-party coverage premiums and/or cost sharing.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "If unable to report on a specific population, other than the two mentioned above, for one or more measures, states may request a one-year exemption.23 If granted, the one-year exemption only applies to the specific population for the requested measure(s) for which the state receives an exemption; states must report on all other required populations on all other measures. States interested in requesting a population exemption from FFY 2025 reporting must submit a request letter from the State Medicaid Director to CMS (MACqualityTA@cms.hhs.gov) by September 1, 2025, per guidance included in the Initial Mandatory Core Set SHO Letter. CMS is available to assist states with completing the request. CMS is committed to responding to these requests in a timely manner before the close of the mandatory reporting period to ensure states have time to complete reporting by December 31, 2025. CMS will engage with states or territories upon receipt of their requests. If CMS denies a state’s request for exemption, the state will be expected to include the relevant population in that year’s annual Child and Adult Core Sets reporting.",
+      "page": 5,
+      "bbox": [
+        57.6,
+        99.404,
+        558.96,
+        264.373
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 20,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        57.6,
+        59.766,
+        240.786,
+        82.694
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            57.6,
+            71.286,
+            149.138,
+            82.694
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "22 42 CFR § 437.10(c).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            57.6,
+            59.766,
+            240.786,
+            71.174
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "23 42 CFR §§ 437.10(c); 437.15(a)(4) and (6).",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "type": "image",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "pdfua_tag": "Figure",
+      "source": "sho24001_images/imageFile5.png"
+    },
+    {
+      "id": 22,
+      "type": "image",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "pdfua_tag": "Figure",
+      "source": "sho24001_images/imageFile6.png"
+    }
+  ]
+}

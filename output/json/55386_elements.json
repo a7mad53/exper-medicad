@@ -1,0 +1,2815 @@
+{
+  "id": "55386",
+  "elements": [
+    {
+      "id": 3,
+      "type": "paragraph",
+      "text": "September 10, 1998",
+      "page": 1,
+      "bbox": [
+        90.0,
+        671.224,
+        194.368,
+        685.642
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 4,
+      "type": "paragraph",
+      "text": "Dear State Health Official:",
+      "page": 1,
+      "bbox": [
+        90.0,
+        637.924,
+        229.643,
+        652.342
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 5,
+      "type": "paragraph",
+      "text": "This letter is a follow-up to a letter issued by the Department of Health and Human Services on January 23, 1998 regarding opportunities for outreach to uninsured children. First, it highlights the flexibility States have to simplify the application and enrollment processes. Second, it provides clarification of two eligibility-related issues that have come to our attention as a result of the January letter: the provision of Social Security numbers (SSNs) for applicants and nonapplicant family members; and establishment of immigration status for noncitizens.",
+      "page": 1,
+      "bbox": [
+        90.0,
+        495.06,
+        511.382,
+        619.042
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 6,
+      "type": "heading",
+      "text": "I. Application and Enrollment Simplification",
+      "page": 1,
+      "bbox": [
+        90.0,
+        460.459,
+        338.951,
+        477.815
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 7,
+      "type": "paragraph",
+      "text": "As we indicated in our letter dated January 23, 1998, a major key to successfully enrolling children in CHIP and Medicaid is a simple application and enrollment process. While it is important to maintain program integrity, a burdensome application and enrollment process can be a significant barrier to successful enrollment.",
+      "page": 1,
+      "bbox": [
+        90.0,
+        365.878,
+        509.631,
+        442.879
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 8,
+      "type": "paragraph",
+      "text": "Many States have already begun to simplify their application and enrollment processes. Listed below are actions that States already have taken, as well as some other recommendations that States could adopt to change their current processes and to reduce the stigma and complexity of seeking assistance:",
+      "page": 1,
+      "bbox": [
+        90.0,
+        285.597,
+        488.647,
+        346.997
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 9,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        90.0,
+        73.624,
+        521.124,
+        267.382
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 10,
+      "next list id": 11,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            252.964,
+            428.62,
+            267.382
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● Shorten application forms and/or use mail-in applications;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            238.024,
+            342.346,
+            252.442
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● Create joint CHIP/Medicaid applications;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            223.084,
+            350.316,
+            237.502
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● Use joint Medicaid and CHIP applications;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            208.144,
+            235.06,
+            222.562
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● Eliminate assets test;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            178.263,
+            521.124,
+            207.622
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● Allow self-reporting of income by the family with follow-up verification by the State;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            148.323,
+            502.86,
+            177.742
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● Reduce verification/documentation requirements that go beyond Federal regulation;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            133.384,
+            352.786,
+            147.802
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● Allow redeterminations to be done by mail;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            118.444,
+            236.503,
+            132.862
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● Speed up processing;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            88.563,
+            501.287,
+            117.922
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● Develop a follow-up process for families not completing the application process;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            73.624,
+            509.772,
+            88.042
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● Establish an effective referral system between the State’s CHIP eligibility",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.0,
+        529.305,
+        518.191,
+        719.602
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 7,
+      "previous list id": 9,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "id": 10,
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            690.243,
+            510.234,
+            719.602
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "agency, the Medicaid and maternal and child health programs, schools as well as other Federal and State agencies that serve low-income families;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            660.363,
+            462.093,
+            689.722
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● Offer phone interviews, or have transportation vouchers to assist individuals in getting to face-to-face interviews;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            645.364,
+            312.375,
+            659.782
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● Expand outstationing opportunities;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            630.424,
+            333.251,
+            644.842
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● Increase staff with multi-lingual ability;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            600.543,
+            518.191,
+            629.902
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● Extend office hours so that applicants do not have to take off work to apply for benefits;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            570.663,
+            507.35,
+            600.022
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● Take advantage of new options like presumptive eligibility and 12 month continuous eligibility; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            529.305,
+            506.848,
+            570.193
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "● Try to reduce stigma of seeking public assistance by using techniques such as a different name for program (such as Arkansas’ ARKids, Michigan’s MIChild, and Connecticut’s HuskyCare).",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "The Federal requirements for the application and enrollment process for Medicaid and for separate State CHIP programs provide a great deal of flexibility to States to design an application and enrollment process that is streamlined and simple, and avoids burdensome requirements for families that apply for benefits. For example, under Medicaid with the exception of obtaining documentation of immigration status for qualified alien applicants and the applicant’s Social Security numbers, States have flexibility to determine documentation requirements, including self-declaration of income and assets. In addition, States with separate CHIP programs can streamline and coordinate their application and enrollment processes for CHIP and Medicaid in a number of ways to make it easier for families to apply, including use of a joint application.",
+      "page": 2,
+      "bbox": [
+        90.0,
+        342.178,
+        514.56,
+        513.082
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "The current application and enrollment requirements for Medicaid and separate State CHIP programs are listed in an attachment to this letter. They do not call for families to provide extensive amounts of documentation and information in order to file for benefits. For the most part, they deal in a very broad way with the basic elements of the application and enrollment process, and provide a great deal of flexibility to States to design a process that best suits their needs.",
+      "page": 2,
+      "bbox": [
+        90.001,
+        230.636,
+        516.047,
+        323.297
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "Enrolling America’s uninsured children in Medicaid and CHIP is a national priority that requires an aggressive, sustained effort. There are many ways that States can, and are, modifying their processes to make them more user friendly. It is our hope that you will make, or continue to make, a firm commitment to simplify your application and enrollment processes in an effort to reduce barriers to enrolling uninsured children.",
+      "page": 2,
+      "bbox": [
+        90.001,
+        119.093,
+        515.311,
+        211.754
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 15,
+      "type": "heading",
+      "text": "II. Clarification of Eligibility Requirements",
+      "page": 2,
+      "bbox": [
+        90.001,
+        84.492,
+        330.928,
+        101.848
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 16,
+      "type": "heading",
+      "text": "Provision of Social Security Numbers (SSNs)",
+      "page": 3,
+      "bbox": [
+        90.0,
+        689.423,
+        338.078,
+        706.779
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "Attached to the January 23, 1998 outreach letter was a model joint CHIP/Medicaid application States could use in order to simplify the eligibility process for this new program. One of the pieces of information requested on the model application was a SSN for all family members, including those who were not applying for benefits. We wish to clarify that, under Section 1137 of the Act, a SSN must be supplied only by applicants for and recipients of Medicaid benefits. In all other cases, including non-applicant parents of children applying for Medicaid and children applying for a separate State CHIP program (nonMedicaid), States are prohibited from making the provision of a SSN by another family member a condition of the child’s eligibility. This also applies to other members of the household whose income might be used in making the child’s eligibility determination.",
+      "page": 3,
+      "bbox": [
+        90.0,
+        485.278,
+        509.883,
+        671.842
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "A revised joint application form for CHIP/Medicaid children is enclosed. As you will see, the form now requires a SSN only for children applying for Medicaid benefits. For children applying for a separate State CHIP program (non-Medicaid) and members of the household not applying for benefits, the SSN is indicated as being optional.",
+      "page": 3,
+      "bbox": [
+        90.002,
+        389.396,
+        517.842,
+        466.396
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "Some States use parents’ SSN as a means of verifying family income in the process of making an eligibility determination. While the statute does not require disclosure of the SSN for non-applicants, voluntary disclosure by the parent may facilitate the verification of income and contribute to a speedier and more accurate determination of the child's eligibility. States may advise parents and other household members of this as long as they do so in a manner that does not coerce provision of the SSN or deter application for benefits. Once more, we wish to clarify that States have no legal basis for denying an application based upon the failure to supply the SSN for verification purposes.",
+      "page": 3,
+      "bbox": [
+        90.003,
+        230.872,
+        518.723,
+        370.514
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 20,
+      "type": "heading",
+      "text": "III. Establishing Citizenship and Immigration Status of Non-Citizens",
+      "page": 3,
+      "bbox": [
+        90.0,
+        178.463,
+        472.001,
+        195.819
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "Children who are citizens and who are applying for either Medicaid or a separate State CHIP program may establish their citizenship on the basis of selfdeclaration; States are permitted to require further verification as a condition of eligibility. Children applying for either program who are qualified aliens must present documentation of their immigration status, which States must verify",
+      "page": 3,
+      "bbox": [
+        90.0,
+        83.882,
+        511.28,
+        160.882
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "using systems established for that purpose. The citizenship or immigration status of non-applicant parents (or other household members), however, is irrelevant to their children’s eligibility. States may not require that parents disclose this information.",
+      "page": 4,
+      "bbox": [
+        90.0,
+        657.602,
+        509.92,
+        718.942
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 23,
+      "type": "paragraph",
+      "text": "There are both statutory and programmatic bases for our policy. Under the statute (Section 1137 of the Act), there is no authority for requiring individuals other than those applying for benefits to provide their SSNs or to document their immigration status. Furthermore, the Privacy Act makes it unlawful for a State to deny benefits to an individual based upon that individual’s failure to disclose the SSN, unless the disclosure is required by Federal law or was part of a Federal, State, or local system of records in operation before January 1, 1975. States may only seek the SSN of these individuals on a strictly voluntary basis. The CHIP law does not require applicants to provide SSNs and the Medicaid law only requires it for applicants and recipients of Medicaid benefits.",
+      "page": 4,
+      "bbox": [
+        90.0,
+        483.418,
+        521.851,
+        638.721
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "From a programmatic point of view, asking non-applicants for their SSNs or evidence of immigration status may discourage immigrant parents, who may not wish to disclose information about themselves, from applying for benefits on behalf of their children who are U.S. citizens. When this occurs, the children are, in effect, denied access to medical care that they both need and are eligible for under the law.",
+      "page": 4,
+      "bbox": [
+        90.0,
+        371.875,
+        511.008,
+        464.536
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "We encourage States to actively provide information to adults applying for benefits on behalf of their children to inform them that their children’s eligibility for Medicaid or CHIP is not contingent on disclosure of a parent’s SSN (or lack thereof), or on information about non-applicant parents’ immigration status.",
+      "page": 4,
+      "bbox": [
+        90.0,
+        291.593,
+        510.379,
+        352.993
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "If you have questions or suggestions on any of these eligibility-related issues and the use or adaptation of the model form and guidance attached, please contact your HCFA regional office staff.",
+      "page": 4,
+      "bbox": [
+        90.0,
+        227.032,
+        489.773,
+        272.712
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "Sincerely,",
+      "page": 4,
+      "bbox": [
+        90.0,
+        193.732,
+        142.385,
+        208.151
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "Sally K. Richardson Director",
+      "page": 4,
+      "bbox": [
+        90.0,
+        160.432,
+        241.613,
+        174.851
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "Attachments",
+      "page": 4,
+      "bbox": [
+        90.0,
+        127.132,
+        155.699,
+        141.551
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "cc: All HCFA Regional Offices",
+      "page": 4,
+      "bbox": [
+        90.0,
+        81.885,
+        225.038,
+        108.973
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "All PHS Regional Offices",
+      "page": 5,
+      "bbox": [
+        90.0,
+        706.304,
+        215.066,
+        719.593
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "HHS Regional Directors",
+      "page": 5,
+      "bbox": [
+        90.0,
+        674.864,
+        208.03,
+        688.153
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 33,
+      "type": "paragraph",
+      "text": "Lee Partridge American Public Human Services Association",
+      "page": 5,
+      "bbox": [
+        90.0,
+        642.304,
+        404.912,
+        656.722
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "Nolan Jones National Governors Association",
+      "page": 5,
+      "bbox": [
+        90.0,
+        609.664,
+        324.687,
+        624.083
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 35,
+      "type": "paragraph",
+      "text": "Joy Wilson National Conference of State Legislators",
+      "page": 5,
+      "bbox": [
+        90.0,
+        577.084,
+        364.306,
+        591.503
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 36,
+      "type": "paragraph",
+      "text": "Cheryl Beversdorf Association of State and Territorial Health Officials",
+      "page": 5,
+      "bbox": [
+        90.0,
+        544.504,
+        459.769,
+        558.923
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "Mary Beth Senkewicz National Association of Insurance Commissioners",
+      "page": 5,
+      "bbox": [
+        90.0,
+        511.864,
+        470.246,
+        526.283
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 38,
+      "type": "image",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        90.0,
+        465.48,
+        612.667,
+        467.7
+      ],
+      "pdfua_tag": "Figure",
+      "source": "sho091098_images/imageFile1.png"
+    },
+    {
+      "id": 39,
+      "type": "heading",
+      "text": "MODEL JOINT APPLICATION FOR CHIP/MEDICAID FOR CHILDREN [Revised 8/31/98]",
+      "page": 5,
+      "bbox": [
+        91.44,
+        417.844,
+        520.587,
+        448.839
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 40,
+      "type": "paragraph",
+      "text": "Purpose: The attached model joint application can be used for both the Children’s Health Insurance Program (CHIP) and children’s Medicaid eligibility (under the children’s poverty level related groups). States could allow individuals to use this form to apply for both programs and the information on this form would be sufficient for determining which program a child is eligible for. It includes only the information that is required in all circumstances, and it is provided as a base form that a State can adapt to meet its own needs. As presented, the form is suitable for completion by an intake worker. Modifications would be required to make the form suitable for direct completion by the applicant.",
+      "page": 5,
+      "bbox": [
+        90.0,
+        259.38,
+        515.284,
+        399.023
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 41,
+      "type": "heading",
+      "text": "Screening:",
+      "page": 5,
+      "bbox": [
+        90.0,
+        210.983,
+        149.236,
+        228.339
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "This application will meet the statutory requirement in Title XXI that States identify children who are eligible for Medicaid.",
+      "page": 5,
+      "bbox": [
+        90.0,
+        163.323,
+        484.664,
+        193.402
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "NOTE: Non-State employees cannot determine Medicaid eligibility. Therefore, in a State that has contracted out the process of CHIP eligibility determination (i.e., determinations are performed by non-State employees), this model application would have to be modified for use as a pure screening form (or a combination of",
+      "page": 5,
+      "bbox": [
+        90.0,
+        83.101,
+        516.758,
+        144.442
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 44,
+      "type": "heading",
+      "text": "an application for CHIP and a screening form) by removing all references to it as a Medicaid application. The statement about the use of the Social Security Number still would be required. The inclusion of the section on rights and responsibilities (but omitting any reference to Medicaid), however, would be at State option.",
+      "page": 6,
+      "bbox": [
+        90.0,
+        641.942,
+        511.689,
+        718.942
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "If the form were so modified, in order to permit the information on the form to be submitted for use in making a Medicaid determination, the eligibility workers could provide a separate page to be completed by those whom the screen indicates are Medicaid-eligible. On that page, the individual should consent to submission of the information as part of a Medicaid application, and accept the rights and responsibilities outlined in this model (including a statement under penalty of perjury that the information provided on the \"attached screening form\" or \"attached CHIP application\" is correct). Once this page is completed, the form could be forwarded to the State for a Medicaid eligibility determination.",
+      "page": 6,
+      "bbox": [
+        90.0,
+        483.345,
+        516.531,
+        621.913
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 46,
+      "type": "heading",
+      "text": "Mandatory Information About Medicaid:",
+      "page": 6,
+      "bbox": [
+        90.0,
+        421.943,
+        321.557,
+        439.299
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 47,
+      "type": "paragraph",
+      "text": "If a State uses a joint CHIP/Medicaid application and denies the Medicaid application, then the State must thoroughly inform the individual about the availability of Medicaid and his or her right to apply for Medicaid on a basis other than as a poverty-level child. This includes an explanation of the Medicaid program and the various eligibility groups, the advantages of Medicaid over CHIP and information about how and where to apply for Medicaid.",
+      "page": 6,
+      "bbox": [
+        90.0,
+        311.701,
+        508.479,
+        404.422
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 48,
+      "type": "heading",
+      "text": "Federal Verification Requirements:",
+      "page": 6,
+      "bbox": [
+        90.0,
+        263.303,
+        287.858,
+        280.659
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 49,
+      "type": "paragraph",
+      "text": "Under Federal law, there are no verification requirements pertaining to eligibility for the children under Medicaid other than those related to alien status of noncitizens, the post-eligibility requirements of §1137 pertaining to use of the individual’s Social Security Number and an income and eligibility verification system. Eligibility of a citizen child may be established on the basis of selfdeclaration under penalty of perjury. States are permitted, however, to require further verification as a condition of eligibility.",
+      "page": 6,
+      "bbox": [
+        90.0,
+        137.401,
+        512.068,
+        245.722
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "Section 1137's requirement for furnishing a Social Security number applies only to the applicants for and recipients of Medicaid. It does not apply to the parents of Medicaid applicants, nor does it apply to a State-run Children’s Health Insurance",
+      "page": 6,
+      "bbox": [
+        90.0,
+        72.839,
+        521.083,
+        118.519
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 51,
+      "type": "paragraph",
+      "text": "Program that is separate from the State’s Medicaid program. The Privacy Act, § 7 of Public Law No. 93-579, 88 Stat. 1896, makes it unlawful for a State to deny benefits to an individual based upon that individual’s failure to disclose the Social Security number unless the disclosure is required by federal law or was part of a federal, State, or local system of records in operation before January 1, 1975. Since the new CHIP program does not require that Social Security Numbers be supplied and the Medicaid program requires it only for applicants and recipients, States may seek these account numbers from applicants for a non-Medicaid CHIP program only on a strictly voluntary basis.",
+      "page": 7,
+      "bbox": [
+        90.0,
+        579.3,
+        516.793,
+        718.942
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 52,
+      "type": "heading",
+      "text": "Additional Simplification of Medicaid Eligibility Determination:",
+      "page": 7,
+      "bbox": [
+        90.0,
+        530.903,
+        446.403,
+        548.259
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 53,
+      "type": "paragraph",
+      "text": "If the total gross income of the family is at or below the applicable Medicaid income standard, the questions in the shaded areas need not be answered. The individual is obviously income eligible for Medicaid without further information.",
+      "page": 7,
+      "bbox": [
+        90.0,
+        467.642,
+        513.292,
+        513.322
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 54,
+      "type": "heading",
+      "text": "Explanation of Certain Fields:",
+      "page": 7,
+      "bbox": [
+        90.0,
+        419.243,
+        258.717,
+        436.599
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 55,
+      "type": "paragraph",
+      "text": "There are some questions on the application that may not elicit all the information needed to make a determination. Under certain circumstances, additional information will be required. For example:",
+      "page": 7,
+      "bbox": [
+        90.0,
+        355.923,
+        447.872,
+        401.662
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 56,
+      "type": "list",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        90.0,
+        233.583,
+        521.576,
+        337.702
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "next list id": 59,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            90.0,
+            308.343,
+            512.337,
+            337.702
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● If the answer to the question about citizenship [18] is no, actual status will need to be determined, official documents submitted, etc.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            90.0,
+            278.463,
+            511.282,
+            307.822
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● If the child has insurance [22] and is Medicaid-eligible, information about the insurance company and policy number will be needed; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            90.0,
+            233.583,
+            521.576,
+            277.882
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● If the child had medical bills in the last 3 months [32] and is Medicaideligible, eligibility information for the last three months will be needed to establish retroactive eligibility, in addition to information about the bills.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "type": "paragraph",
+      "text": "In addition, the question concerning employment by a public agency in the State is only needed for CHIP eligibility and is not needed for Medicaid. This field does not ask directly about the availability and nature of health insurance, on the assumption that the eligibility worker would have access to a list of public agencies that offer State health insurance of the type that would preclude CHIP eligibility. If this is not the case in your State, this field would need to be expanded.",
+      "page": 7,
+      "bbox": [
+        89.999,
+        109.139,
+        508.824,
+        217.46
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 58,
+      "type": "heading",
+      "text": "Examples of State Modifications:",
+      "page": 8,
+      "bbox": [
+        90.0,
+        703.223,
+        273.765,
+        720.578
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 59,
+      "type": "list",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        90.0,
+        597.123,
+        513.479,
+        686.302
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "previous list id": 56,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            90.0,
+            671.884,
+            383.115,
+            686.302
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● A State may wish to include voter registration; or",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            90.0,
+            627.063,
+            511.323,
+            671.362
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● A State may want to use this as an application for Medicaid for the adults, which would require additional information about the adults and stock affidavits concerning assignment of rights and pursuit of support.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            90.0,
+            597.123,
+            513.479,
+            626.482
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● A State will need to add a question concerning each individual’s resources (assets) if:",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "type": "list",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        126.001,
+        537.361,
+        508.713,
+        596.601
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            126.001,
+            582.183,
+            465.761,
+            596.601
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "-the State applies a resource test for the poverty level children; or",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            126.001,
+            537.361,
+            508.713,
+            581.661
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "-the State has not chosen to cover children born before 10/1/83 under the poverty level group AND the State applies a resource test for the optional group of categorically needy children (\"Ribicoff children\").",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "type": "image",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        90.0,
+        507.36,
+        612.667,
+        509.64
+      ],
+      "pdfua_tag": "Figure",
+      "source": "sho091098_images/imageFile2.png"
+    },
+    {
+      "id": 62,
+      "type": "paragraph",
+      "text": "-- SAMPLE -CHILDREN’S HEALTH INSURANCE PROGRAM / MEDICAID JOINT APPLICATION FORM [Revised 8/31/98]",
+      "page": 8,
+      "bbox": [
+        134.52,
+        460.896,
+        477.397,
+        504.492
+      ],
+      "pdfua_tag": "P",
+      "level": "3",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 63,
+      "type": "list",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        74.22,
+        407.976,
+        253.943,
+        437.832
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "roman numbers",
+      "number of list items": 1,
+      "next list id": 71,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            74.22,
+            407.976,
+            253.943,
+            437.832
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "I. Person Applying for the Child or Children",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "type": "paragraph",
+      "text": "Name",
+      "page": 8,
+      "bbox": [
+        132.18,
+        370.056,
+        162.186,
+        386.052
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 65,
+      "type": "paragraph",
+      "text": "[ 1] FIRST MIDDLE LAST",
+      "page": 8,
+      "bbox": [
+        74.22,
+        352.484,
+        209.49,
+        365.773
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 66,
+      "type": "paragraph",
+      "text": "Home Phone [2] Work Phone [3]",
+      "page": 8,
+      "bbox": [
+        142.26,
+        259.724,
+        309.116,
+        286.873
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 67,
+      "type": "paragraph",
+      "text": "Home Address [4]Street",
+      "page": 8,
+      "bbox": [
+        90.0,
+        164.624,
+        165.708,
+        198.192
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 68,
+      "type": "paragraph",
+      "text": "Apt. # [5] City [6] State [7] Zip [8] County [9]",
+      "page": 8,
+      "bbox": [
+        241.86,
+        169.604,
+        521.169,
+        196.693
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 69,
+      "type": "paragraph",
+      "text": "Mailing Address ( if different from above) [10] Street",
+      "page": 8,
+      "bbox": [
+        90.0,
+        76.424,
+        210.673,
+        133.812
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 70,
+      "type": "paragraph",
+      "text": "Apt. # [11] City [12] State [13] Zip [14] County [15]",
+      "page": 8,
+      "bbox": [
+        238.86,
+        105.164,
+        521.258,
+        132.313
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 71,
+      "type": "list",
+      "text": "",
+      "page": 9,
+      "bbox": [
+        74.22,
+        597.224,
+        279.269,
+        630.732
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "roman numbers",
+      "number of list items": 1,
+      "previous list id": 63,
+      "next list id": 87,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            74.22,
+            597.224,
+            279.269,
+            630.732
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "II. Family Members Living in the Home (Attach extra sheet if needed)",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "type": "paragraph",
+      "text": "Children (under",
+      "page": 9,
+      "bbox": [
+        74.22,
+        563.016,
+        157.927,
+        579.012
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 73,
+      "type": "paragraph",
+      "text": "19) living in the home",
+      "page": 9,
+      "bbox": [
+        74.22,
+        535.356,
+        153.901,
+        565.212
+      ],
+      "pdfua_tag": "P",
+      "level": "5",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 74,
+      "type": "paragraph",
+      "text": "NAMES [16]",
+      "page": 9,
+      "bbox": [
+        74.22,
+        512.804,
+        139.208,
+        526.093
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 75,
+      "type": "paragraph",
+      "text": "Date of Birth",
+      "page": 9,
+      "bbox": [
+        187.02,
+        536.624,
+        211.725,
+        577.513
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 76,
+      "type": "paragraph",
+      "text": "[17]",
+      "page": 9,
+      "bbox": [
+        189.42,
+        522.764,
+        209.368,
+        536.054
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 77,
+      "type": "paragraph",
+      "text": "Citizen",
+      "page": 9,
+      "bbox": [
+        236.82,
+        564.224,
+        271.552,
+        577.513
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 78,
+      "type": "paragraph",
+      "text": "(Yes or No -- If no, see also attachment) [18]",
+      "page": 9,
+      "bbox": [
+        225.9,
+        485.205,
+        282.564,
+        553.693
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 79,
+      "type": "paragraph",
+      "text": "Social Security Number [required for applicants -otherwise optional] [19]",
+      "page": 9,
+      "bbox": [
+        296.76,
+        439.965,
+        349.44,
+        577.514
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 80,
+      "type": "paragraph",
+      "text": "Mother’s Name [20]",
+      "page": 9,
+      "bbox": [
+        363.66,
+        536.565,
+        407.642,
+        577.514
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 81,
+      "type": "paragraph",
+      "text": "Father’s Name [21]",
+      "page": 9,
+      "bbox": [
+        427.38,
+        536.565,
+        466.737,
+        577.514
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 82,
+      "type": "paragraph",
+      "text": "Covered by Health Insurance other than Medicaid [Yes or No] If yes, what insurance? [22]",
+      "page": 9,
+      "bbox": [
+        486.48,
+        439.966,
+        537.753,
+        577.514
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 83,
+      "type": "paragraph",
+      "text": "Adults living in the home",
+      "page": 9,
+      "bbox": [
+        74.219,
+        201.578,
+        171.942,
+        231.434
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 84,
+      "type": "paragraph",
+      "text": "NAMES [23]",
+      "page": 9,
+      "bbox": [
+        74.219,
+        179.026,
+        139.207,
+        192.315
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 85,
+      "type": "paragraph",
+      "text": "Social Security Number [ optional][24]",
+      "page": 9,
+      "bbox": [
+        198.299,
+        164.137,
+        271.317,
+        206.115
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 86,
+      "type": "paragraph",
+      "text": "If employed by a public agency in the State, what agency? [25]",
+      "page": 9,
+      "bbox": [
+        296.759,
+        179.024,
+        534.67,
+        206.115
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 87,
+      "type": "list",
+      "text": "",
+      "page": 10,
+      "bbox": [
+        74.22,
+        579.396,
+        267.6,
+        595.392
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "roman numbers",
+      "number of list items": 1,
+      "previous list id": 71,
+      "next list id": 113,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            74.22,
+            579.396,
+            267.6,
+            595.392
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "III. Income and Child Care Payments",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "type": "paragraph",
+      "text": "List all the Income Received by Family Members Listed Above (Attach Extra Sheet if Needed)",
+      "page": 10,
+      "bbox": [
+        74.22,
+        523.904,
+        395.784,
+        557.412
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 89,
+      "type": "paragraph",
+      "text": "Name of person(s) working",
+      "page": 10,
+      "bbox": [
+        74.22,
+        475.836,
+        167.584,
+        505.632
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 90,
+      "type": "paragraph",
+      "text": "or receiving money* [26]",
+      "page": 10,
+      "bbox": [
+        74.22,
+        453.284,
+        196.529,
+        466.573
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 91,
+      "type": "paragraph",
+      "text": "Who provides the money? [27] Employer, program or person",
+      "page": 10,
+      "bbox": [
+        216.48,
+        439.424,
+        350.167,
+        505.632
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 92,
+      "type": "paragraph",
+      "text": "How Often? [28]",
+      "page": 10,
+      "bbox": [
+        365.58,
+        472.064,
+        437.378,
+        505.632
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 93,
+      "type": "paragraph",
+      "text": "Weekly, twice a month, monthly",
+      "page": 10,
+      "bbox": [
+        367.44,
+        439.424,
+        445.109,
+        466.573
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 94,
+      "type": "paragraph",
+      "text": "What amount? [29]",
+      "page": 10,
+      "bbox": [
+        461.1,
+        475.956,
+        529.418,
+        505.632
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 95,
+      "type": "paragraph",
+      "text": "Before taxes or any deductions",
+      "page": 10,
+      "bbox": [
+        462.78,
+        439.424,
+        536.059,
+        466.573
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 96,
+      "type": "list",
+      "text": "",
+      "page": 10,
+      "bbox": [
+        74.22,
+        254.085,
+        83.22,
+        414.734
+      ],
+      "pdfua_tag": "L",
+      "level": "5",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            74.22,
+            401.445,
+            83.22,
+            414.734
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "1.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            74.22,
+            315.885,
+            83.22,
+            329.174
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "2.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            74.22,
+            254.085,
+            83.22,
+            267.374
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "3.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "type": "paragraph",
+      "text": "*Be sure to include all sources of gross income (before taxes) such as wages, dividends & interest, TANF, SSI annuities, pension, disability, child support, alimony, cash gifts, & other unearned income.",
+      "page": 10,
+      "bbox": [
+        74.22,
+        164.625,
+        519.542,
+        205.574
+      ],
+      "pdfua_tag": "P",
+      "level": "6",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 98,
+      "type": "paragraph",
+      "text": "List the payments made for child care (or care for an adult who cannot care for himself) so that someone in your household can work. [30]",
+      "page": 10,
+      "bbox": [
+        74.22,
+        93.037,
+        528.174,
+        141.433
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 99,
+      "type": "paragraph",
+      "text": "Name of person(s) who works",
+      "page": 11,
+      "bbox": [
+        74.22,
+        679.236,
+        191.811,
+        709.032
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 100,
+      "type": "paragraph",
+      "text": "Name of Person Care For",
+      "page": 11,
+      "bbox": [
+        218.34,
+        665.436,
+        282.01,
+        709.032
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 101,
+      "type": "paragraph",
+      "text": "Under Age 2?",
+      "page": 11,
+      "bbox": [
+        298.02,
+        679.236,
+        333.012,
+        709.032
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 102,
+      "type": "paragraph",
+      "text": "How Often? What amount?",
+      "page": 11,
+      "bbox": [
+        365.58,
+        679.236,
+        522.118,
+        709.032
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 108,
+      "type": "paragraph",
+      "text": "Yes ¨ No ¨",
+      "page": 11,
+      "bbox": [
+        298.02,
+        586.064,
+        334.025,
+        618.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 113,
+      "type": "list",
+      "text": "",
+      "page": 11,
+      "bbox": [
+        74.22,
+        500.016,
+        195.274,
+        516.012
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "roman numbers",
+      "number of list items": 1,
+      "previous list id": 87,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 11,
+          "bounding box": [
+            74.22,
+            500.016,
+            195.274,
+            516.012
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "IV. Medicaid Questions",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "type": "paragraph",
+      "text": "Is any child",
+      "page": 11,
+      "bbox": [
+        74.22,
+        462.036,
+        133.648,
+        478.032
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 117,
+      "type": "paragraph",
+      "text": ": [31] Pregnant: Yes ¨ No ¨ In an Institution: Yes ¨ No ¨",
+      "page": 11,
+      "bbox": [
+        74.22,
+        430.724,
+        239.115,
+        457.813
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 119,
+      "type": "paragraph",
+      "text": "Do any of the children have unpaid medical bills from the last 3 months?",
+      "page": 11,
+      "bbox": [
+        336.78,
+        448.236,
+        525.446,
+        478.032
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 120,
+      "type": "paragraph",
+      "text": "[32] Yes ¨ No ¨",
+      "page": 11,
+      "bbox": [
+        336.78,
+        430.724,
+        409.957,
+        444.013
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 121,
+      "type": "heading",
+      "text": "Social Security Number (SSN)",
+      "page": 11,
+      "bbox": [
+        90.0,
+        340.703,
+        257.905,
+        358.058
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 122,
+      "type": "paragraph",
+      "text": "If you are applying for Medicaid for a child, you are not required to provide your own Social Security Number (SSN), but we must have the child’s SSN in order for the child to receive Medicaid. If you are applying for CHIP [State-specific program name] for a child, you are not required to provide either your own or the child’s SSN. If you are applying for Medicaid for yourself, you must provide your SSN. This policy is dictated by section 1137(a (1) of the Social Security Act and the Medicaid regulations at 42 CFR 435.910. The Medicaid agency will use the SSN to verify your income, eligibility, and the amount of medical assistance payments we will make on your behalf. It is possible that the Medicaid agency will also use the SSN to determine another person’s right to Medicaid or to comply with Federal law requiring that we release information from Medicaid records. The information may be matched with the records in other agencies, such as the Social Security Administration or the Internal Revenue Service. These matches may be done by computer or on an individual basis.",
+      "page": 11,
+      "bbox": [
+        90.0,
+        105.237,
+        521.411,
+        323.122
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 123,
+      "type": "heading",
+      "text": "Rights and Responsibilities",
+      "page": 12,
+      "bbox": [
+        90.0,
+        703.223,
+        240.207,
+        720.578
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 124,
+      "type": "paragraph",
+      "text": "I agree to the release of personal and financial information from this application form and supporting documents to the agencies that run these programs so that they can evaluate it and verify eligibility. I understand that the agencies that run the programs will determine confidentiality of this information according to the federal laws, 42CFR 431.300-431.307.1, and any applicable federal and state laws and regulations.",
+      "page": 12,
+      "bbox": [
+        90.0,
+        592.981,
+        518.577,
+        685.642
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 125,
+      "type": "paragraph",
+      "text": "Officials from the programs that I, or members of my household, have applied for may verify all information on this form.",
+      "page": 12,
+      "bbox": [
+        90.0,
+        544.02,
+        515.635,
+        574.099
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 126,
+      "type": "paragraph",
+      "text": "I understand that I must immediately tell the Medicaid agency about any changes in information on this form.",
+      "page": 12,
+      "bbox": [
+        90.0,
+        495.06,
+        512.477,
+        525.139
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 127,
+      "type": "paragraph",
+      "text": "I understand that I may be asked to provide additional information.",
+      "page": 12,
+      "bbox": [
+        90.0,
+        461.76,
+        438.491,
+        476.178
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 128,
+      "type": "paragraph",
+      "text": "I understand my eligibility will not be affected by my race, color, national origin, age, disability, or sex, except where this is required by law.",
+      "page": 12,
+      "bbox": [
+        90.0,
+        412.799,
+        512.395,
+        442.878
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 129,
+      "type": "heading",
+      "text": "Signature",
+      "page": 12,
+      "bbox": [
+        90.0,
+        333.979,
+        144.186,
+        351.335
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 130,
+      "type": "heading",
+      "text": "Date",
+      "page": 12,
+      "bbox": [
+        90.0,
+        300.679,
+        116.035,
+        318.035
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 131,
+      "type": "heading",
+      "text": "Date Received by Agency",
+      "page": 12,
+      "bbox": [
+        90.0,
+        253.583,
+        230.46,
+        270.939
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 132,
+      "type": "paragraph",
+      "text": "I understand that this application is an application for one kind of children’s health benefits under Medicaid and is not a full Medicaid application. I understand that if I am not found eligible for this kind of children’s health benefits under Medicaid, I may be eligible for Medicaid benefits on some other basis and have a right to complete a full Medicaid application.",
+      "page": 12,
+      "bbox": [
+        90.0,
+        162.842,
+        520.685,
+        239.842
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 133,
+      "type": "paragraph",
+      "text": "I have the right to appeal any decisions made by a local Medicaid program. Information on the appeals process can be obtained from the local Medicaid agency.",
+      "page": 12,
+      "bbox": [
+        90.0,
+        98.462,
+        485.328,
+        144.02
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 134,
+      "type": "paragraph",
+      "text": "I understand that anyone who knowingly lies or misrepresents the truth or arranges for someone to knowingly lie or misrepresent the truth is committing a crime which can be punished under federal law, state law, or both. I understand that I may also be liable for repaying in cash the value of the benefits received and my be subject to civil penalties.",
+      "page": 13,
+      "bbox": [
+        90.0,
+        641.942,
+        521.116,
+        718.942
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 135,
+      "type": "paragraph",
+      "text": "I certify under penalty of perjury that everything on this application form is the truth as best I know.",
+      "page": 13,
+      "bbox": [
+        90.001,
+        592.981,
+        501.205,
+        623.06
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 136,
+      "type": "heading",
+      "text": "Application and Enrollment Requirements for Medicaid and Separate State CHIP",
+      "page": 13,
+      "bbox": [
+        90.001,
+        398.06,
+        521.981,
+        430.416
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 137,
+      "type": "heading",
+      "text": "1. Requirements for Separate State (non-Medicaid) CHIP",
+      "page": 13,
+      "bbox": [
+        90.0,
+        351.683,
+        409.546,
+        369.039
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 138,
+      "type": "paragraph",
+      "text": "If a State chooses to develop a separate State (non-Medicaid) CHIP program, the only Federal requirements for the application and enrollment process for CHIP are:",
+      "page": 13,
+      "bbox": [
+        90.0,
+        288.423,
+        522.05,
+        334.162
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 139,
+      "type": "list",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        90.0,
+        210.963,
+        499.641,
+        270.202
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 13,
+          "bounding box": [
+            90.0,
+            240.843,
+            499.641,
+            270.202
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● A screening and enrollment process designed by the State to ensure that Medicaid eligible children are identified and enrolled in Medicaid; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 13,
+          "bounding box": [
+            90.0,
+            210.963,
+            494.739,
+            240.322
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● For qualified aliens, verification of applicant’s immigration status with INS.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "type": "heading",
+      "text": "2. Requirements for Medicaid",
+      "page": 13,
+      "bbox": [
+        90.0,
+        165.263,
+        256.14,
+        182.619
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 141,
+      "type": "paragraph",
+      "text": "The Federal requirements for the application and enrollment process for Medicaid (includingCHIP-related Medicaid programs) are explained in 42 CFR 435.900ff. Specifically, States must:",
+      "page": 13,
+      "bbox": [
+        90.0,
+        102.003,
+        476.802,
+        147.682
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 142,
+      "type": "list",
+      "text": "",
+      "page": 14,
+      "bbox": [
+        90.0,
+        316.503,
+        521.794,
+        719.602
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 8,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 14,
+          "bounding box": [
+            90.0,
+            675.303,
+            508.21,
+            719.602
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "●Give individuals the opportunity to apply for Medicaid without delay. Pregnant women and infants must have the opportunity to apply for Medicaid at required outstation locations other than welfare offices.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 14,
+          "bounding box": [
+            90.0,
+            615.482,
+            518.613,
+            674.782
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● Require a written application on a form prescribed by the State Medicaid agency and signed under a penalty of perjury. The application must be filed by the applicant, an authorized representative, or if the applicant is incompetent or incapacitated, someone acting responsibly for the applicant.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 14,
+          "bounding box": [
+            90.0,
+            540.722,
+            521.794,
+            614.962
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● Provide written (or oral, if appropriate) information to all applicants on Medicaid eligibility requirements, available services, and the rights and responsibilities of applicants and recipients. The State also must have pamphlets or bulletins that explain the eligibility rules and appeal rights in simple, understandable terms.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 14,
+          "bounding box": [
+            90.0,
+            495.903,
+            503.656,
+            540.202
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● Obtain the Social Security number (SSN) of the applicant. (Note that the SSN cannot be required of other family members who are not applying for Medicaid).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 14,
+          "bounding box": [
+            90.0,
+            436.082,
+            500.53,
+            495.382
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● If the applicant is a qualified alien, obtain documentation of satisfactory immigration status and verify immigration status with INS. (Note that this requirement does not apply to parents if the parents are not applying for Medicaid).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 14,
+          "bounding box": [
+            90.0,
+            391.262,
+            508.431,
+            435.562
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● Take action on applications within a time standard set by the State (not to exceed 45 days for individuals who apply on a basis other than disability) and inform the applicant about when a decision can be expected.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 14,
+          "bounding box": [
+            90.0,
+            361.383,
+            478.988,
+            390.742
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● Record in each applicant’s case record facts to support its eligibility decision.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 14,
+          "bounding box": [
+            90.0,
+            316.503,
+            513.279,
+            360.862
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 13.02,
+          "text color": "[0.0]",
+          "content": "● Send a written decision notice to every applicant. If the application is denied, the notice must include the reasons for the denial, the specific regulations supporting the action and an explanation of the applicant’s right to a hearing.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 143,
+      "type": "paragraph",
+      "text": "It also is important to note that the State’s application and enrollment process must be consistent with our data collection requirements.",
+      "page": 14,
+      "bbox": [
+        90.001,
+        270.484,
+        492.258,
+        300.442
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 144,
+      "type": "paragraph",
+      "text": "Federal law requires no verification of information pertaining to eligibility for children under Medicaid other than the requirement for verification of immigration status of qualified aliens, and the post-eligibility requirement in Section 1137 for an income and eligibility verification system (IEVS). Under IEVS, the State must request information from other Federal and State agencies to verify the applicant’s income and resources. The applicant must be informed in writing, at the time of application, that the agency will be requesting this information.",
+      "page": 14,
+      "bbox": [
+        90.001,
+        127.68,
+        504.474,
+        251.602
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 13.02,
+      "text color": "[0.0]"
+    }
+  ]
+}

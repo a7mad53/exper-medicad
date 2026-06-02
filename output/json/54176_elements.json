@@ -1,0 +1,625 @@
+{
+  "id": "54176",
+  "elements": [
+    {
+      "id": 9,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        345.6,
+        656.76,
+        547.2,
+        737.4
+      ],
+      "pdfua_tag": "Figure",
+      "source": "smd022504_images/imageFile1.png"
+    },
+    {
+      "id": 10,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        674.32,
+        284.66,
+        719.73
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 11,
+      "type": "paragraph",
+      "text": "Center for Medicaid and State Operations",
+      "page": 1,
+      "bbox": [
+        72.0,
+        647.493,
+        291.682,
+        661.96
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua-Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "SMDL #04-002 February 25, 2004",
+      "page": 1,
+      "bbox": [
+        288.0,
+        591.945,
+        526.32,
+        633.193
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "Dear State Medicaid Director: Disease management represents an exciting opportunity to significantly improve the care delivered to Medicaid beneficiaries with chronic conditions. It has emerged in both the public and private sector as a strategy to bring the benefits of care coordination techniques honed in managed care organizations (MCOs) to populations and regions that traditionally have not had access to those comprehensive capitated systems. This letter provides guidance on how states can cover disease management in their Medicaid programs. This letter outlines some of the more common options; states interested in other strategies should contact us for assistance. Background",
+      "page": 1,
+      "bbox": [
+        72.0,
+        396.046,
+        526.57,
+        577.274
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "Disease management is a set of interventions designed to improve the health of individuals, especially those with chronic diseases. Disease management programs usually include:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        354.166,
+        511.719,
+        381.435
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 16,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        90.0,
+        196.446,
+        537.982,
+        340.086
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 5,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            325.385,
+            425.803,
+            340.086
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• identification of patients and matching the intervention with need;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            282.706,
+            537.982,
+            325.326
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• support for adherence to evidence-based medical practice guidelines, including providing medical treatment guidelines to physicians and other providers, and providing support services to assist the physician in monitoring the patient;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            239.986,
+            520.727,
+            282.606
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• services designed to enhance patient management, and adherence to an individualized treatment plan (e.g., patient education, monitoring and reminders, and behavior modification programs aimed at encouraging lifestyle changes);",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            211.246,
+            491.61,
+            239.887
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• routine reporting and feedback loops (may include communication with patient, physician, health plan and ancillary providers, and practice profiling); and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            196.446,
+            384.818,
+            211.147
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• collection and analysis of process and outcome measures.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "Traditionally, disease management was part of the comprehensive care furnished by MCOs. Today, we are seeing a multitude of strategies in order to bring disease management to fee-forservice (FFS) populations. States are building comprehensive systems in-house or contracting out the function to Disease Management Organizations (DMOs). This letter outlines some of the options available to states with regard to designing and operating disease management programs.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        112.607,
+        538.736,
+        181.816
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 19,
+      "type": "heading",
+      "text": "Disease Management as a Medical Service",
+      "page": 2,
+      "bbox": [
+        72.0,
+        677.984,
+        287.866,
+        691.274
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "Disease management programs that focus interventions on the beneficiary may qualify as medical services under Medicaid. In order to qualify as a medical service, disease management must include direct services. Direct services require the use of licensed practitioners such as nurses, pharmacists, or physicians who provide services directly to individual beneficiaries in order to improve or maintain their health. Examples include medical assessments, disease and dietary education, instruction in health self-management, and medical monitoring. These medical state plan services are eligible for Federal financial participation at the state’s regular Federal Medical Assistance Percentage rate. Each proposal will be assessed to determine whether it qualifies as a medical service or administrative function, which in turn determines the Federal matching rate. There are a number of disease management models that may qualify as medical services under Medicaid, and we outline three major ones below.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        510.345,
+        535.508,
+        663.434
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "Disease Management through Contracting With a Disease Management Organization (DMO) One model is to contract with a DMO. The DMO manages the overall care of the beneficiary, but does not actually prior authorize or otherwise restrict access to other Medicaid services. In this model, the state often requires performance guarantees, including capitating the DMO for disease management services, as well as putting the DMO at risk for reducing overall expenditures. Capitated DMOs qualify as Prepaid Ambulatory Health Plans and are subject to a limited subset of the managed care regulations at 42 CFR Part 438. Disease Management through an Enhanced Primary Care Case Management (PCCM) Program A second model of beneficiary-focused disease management is to enhance a PCCM managed care program. In these programs, the state works with PCCM providers to enhance the care it delivers to its enrollees with certain chronic conditions. The state also may provide additional support in the form of case managers for complex cases and furnish ongoing monitoring reports on enrollee utilization. PCCM providers are often paid enhanced case management fees for providing disease management, in addition to the regular FFS reimbursement for other state plan services they provide. Disease Management through Individual Providers States can also offer disease management through individual FFS providers in the community (e.g., physicians, pharmacists, or dietitians). The providers often agree to undergo specified training, and bill on an FFS basis for disease management services provided. States may simply offer this option to interested providers, or build a more comprehensive system that provides additional support, training, and oversight.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        132.884,
+        537.008,
+        495.675
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 25,
+      "type": "heading",
+      "text": "Operating Authorities",
+      "page": 2,
+      "bbox": [
+        72.0,
+        76.665,
+        185.801,
+        89.954
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "All of the above models can be authorized through state plan amendments (SPAs) or waivers. Waiver authority can provide states with greater flexibility to design more focused programs. For instance, states that want to limit the number of disease management providers in order to achieve better cost and administrative efficiencies may request selective contracting authority under section 1915(b)(4) of the Social Security Act (the Act). Waiver authority also can be used to intentionally restrict geographic areas where disease management is available; restrict eligible beneficiaries (e.g., exclude Medicare beneficiaries); or mandate beneficiary enrollment.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        580.304,
+        536.88,
+        677.474
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "Additionally, a SPA authorized under section 1932(a) of the Act provides much of the same flexibility available under waivers, and also does not require the periodic renewals associated with programs operating under waiver authority. This SPA authority to mandate enrollment was created by the Balanced Budget Act of 1997 and applies to PCCM or MCO-model disease management programs. As with waiver authority, section 1932(a) SPA authority provides flexibility with respect to limiting providers, eligible populations, and geographic areas that is not normally available under traditional SPAs. In particular, states offering disease management delivered as part of an enhanced PCCM program may want to consider this option.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        454.485,
+        537.094,
+        565.634
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "A SPA may authorize disease management activities through expansions of the covered benefits for “other licensed practitioners” or “preventive services,” as appropriate. A disease management SPA must meet the requirements of section 1902(a) of the Act, including statewideness, comparability, and freedom of choice. These requirements apply to both capitated and FFS disease management providers.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        370.606,
+        534.905,
+        439.815
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 30,
+      "type": "heading",
+      "text": "Disease Management as an Administrative Function",
+      "page": 3,
+      "bbox": [
+        72.0,
+        342.466,
+        339.24,
+        355.755
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "A disease management program that is limited to administrative activities by the state and its contractors would not constitute “medical assistance,” but could be eligible for Federal matching funds for administration of the State plan at the standard administrative matching rate of 50 percent. For example, states or their contractors (e.g., a Quality Improvement Organization, Pharmacy Benefits Manager, or other outside vendor) may work with providers to: promote adherence to evidence-based guidelines; improve provider-patient communication skills; and provide routine feedback on beneficiary utilization of services. In this model, contact with beneficiaries is indirect: the change in provider practice patterns enhances beneficiary care. In addition, there may be targeted mailings to beneficiaries, but no face-to-face contact. The examples here are generally considered administrative functions, and may be eligible for Federal administrative match. State plan requirements such as statewideness and comparability do not apply to administrative functions.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        160.786,
+        537.559,
+        327.855
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 33,
+      "type": "heading",
+      "text": "Funding from Outside Sources",
+      "page": 4,
+      "bbox": [
+        72.0,
+        677.984,
+        229.795,
+        691.274
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "Pharmaceutical manufacturers may offer to fund disease management programs for Medicaid beneficiaries. Such funding would be considered a supplemental rebate under section 1927 of the Act, and, in accordance with the September 18, 2002, State Medicaid Director letter, the state needs to report an offset in the amount of Federal funds claimed based on the value of what the state received from the manufacturer.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        594.164,
+        539.35,
+        663.374
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 35,
+      "type": "heading",
+      "text": "Dual Eligibles",
+      "page": 4,
+      "bbox": [
+        72.0,
+        566.025,
+        143.76,
+        579.314
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 36,
+      "type": "paragraph",
+      "text": "In general, disease management is not a Medicare-covered service. As a result, states may voluntarily or mandatorily enroll dual eligibles into a Medicaid disease management program. This is because in either case, enrollment does not affect their access to Medicare services. When enrolling dual eligibles, states must ensure that Medicare is the primary payer with respect to the limited Medicare coverage of diabetes self-management training sessions, and when disease management is available through a Medicare demonstration (please see the CMS Web site at http://cms.hhs.gov/healthplans/research).",
+      "page": 4,
+      "bbox": [
+        72.0,
+        454.304,
+        538.212,
+        551.474
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 38,
+      "type": "heading",
+      "text": "For Further Information",
+      "page": 4,
+      "bbox": [
+        72.0,
+        426.164,
+        200.1,
+        439.454
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "We are available to provide technical assistance to states interested in establishing disease management programs for their populations. We encourage states to take advantage of the opportunities disease management programs offer to provide coordinated, cost-effective care that improves the health of Medicaid beneficiaries. If you have any questions about providing disease management, please call Ms. Jean Sheil, Director of the Family and Children’s Health Programs Group at (410) 786-5647, or e-mail her at jsheil@cms.hhs.gov.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        328.424,
+        539.316,
+        411.614
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "Sincerely, /s/ Dennis G. Smith Director",
+      "page": 4,
+      "bbox": [
+        288.0,
+        230.565,
+        368.273,
+        313.754
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "cc: CMS Regional Administrators",
+      "page": 4,
+      "bbox": [
+        72.0,
+        188.625,
+        218.777,
+        215.894
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "CMS Associate Regional Administrators for Medicaid and State Operations",
+      "page": 4,
+      "bbox": [
+        72.0,
+        146.685,
+        268.513,
+        173.954
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 44,
+      "type": "paragraph",
+      "text": "Kathryn Kotula Director, Health Policy Unit American Public Human Services Association",
+      "page": 4,
+      "bbox": [
+        72.0,
+        90.766,
+        294.678,
+        132.015
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "Joy Wilson Director, Health Committee National Conference of State Legislatures",
+      "page": 5,
+      "bbox": [
+        72.0,
+        650.205,
+        273.59,
+        691.454
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 47,
+      "type": "paragraph",
+      "text": "Matt Salo Director of Health Legislation National Governors Association",
+      "page": 5,
+      "bbox": [
+        72.0,
+        594.285,
+        226.871,
+        635.534
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 48,
+      "type": "paragraph",
+      "text": "Brent Ewig Senior Director, Access Policy Association of State and Territorial Health Officials",
+      "page": 5,
+      "bbox": [
+        72.0,
+        538.365,
+        321.674,
+        579.614
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 49,
+      "type": "paragraph",
+      "text": "Jim Frogue Director, Health and Human Services Task Force American Legislative Exchange Council",
+      "page": 5,
+      "bbox": [
+        72.0,
+        482.446,
+        309.137,
+        523.694
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "Trudi Matthews Senior Health Policy Analyst Council of State Governments",
+      "page": 5,
+      "bbox": [
+        72.0,
+        426.526,
+        217.716,
+        467.775
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 51,
+      "type": "paragraph",
+      "text": "Dr. Michael Trujillo Director Indian Health Service",
+      "page": 5,
+      "bbox": [
+        72.0,
+        370.606,
+        176.813,
+        411.855
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

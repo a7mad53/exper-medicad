@@ -1,0 +1,339 @@
+{
+  "id": "57336",
+  "elements": [
+    {
+      "id": 10,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        71.981,
+        704.748,
+        319.92,
+        757.53
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 14,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        398.8,
+        701.2,
+        540.0,
+        755.45
+      ],
+      "pdfua_tag": "Figure",
+      "source": "faq100518_images/imageFile1.png"
+    },
+    {
+      "id": 11,
+      "type": "paragraph",
+      "text": "Frequently Asked Questions: Office of Management and Budget (OMB) Circular A-87",
+      "page": 1,
+      "bbox": [
+        159.24,
+        635.064,
+        452.64,
+        671.352
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 12,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.0,
+        583.344,
+        506.4,
+        599.952
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 16,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            583.344,
+            506.4,
+            599.952
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Q1. What is the Office of Management and Budget (OMB) Circular A-87 Exception?",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 9,
+              "level": "2",
+              "page number": 1,
+              "bounding box": [
+                72.0,
+                168.876,
+                536.16,
+                574.272
+              ],
+              "numbering style": "arabic numbers",
+              "number of list items": 3,
+              "next list id": 17,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 1,
+                  "bounding box": [
+                    72.0,
+                    415.116,
+                    536.16,
+                    574.272
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A1. OMB Circular A-87 requires costs associated with building shared state-based Information Technology (IT) systems that support multiple health and human service programs be allocated across all benefitting programs in proportion to their use of the system. The OMB A-87 Exception revised this approach by allowing human service programs (e.g. SNAP, TANF, LIHEAP, etc.) and others to utilize a wide range of IT components, needed by Medicaid but also of use to these other programs, at no additional cost except for interfaces or other uniquely required services specific to those programs. The A-87 Exception applies only to design, development, and implementation. Maintenance and operations work should continue to be allocated in accordance with the A-87 Circular. OMB Circular A-87 – Cost Principles for State, Local, and Indian Tribal Governments, has been Relocated to 2 CFR, Part 225",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 7,
+                      "page number": 1,
+                      "bounding box": [
+                        72.0,
+                        388.704,
+                        323.28,
+                        405.312
+                      ],
+                      "font": "TimesNewRomanPS-BoldMT",
+                      "font size": 12.0,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "Q2. When does the OMB A-87 Exception expire?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 1,
+                  "bounding box": [
+                    72.0,
+                    315.756,
+                    534.0,
+                    379.752
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A2. On July 20, 2015, the U.S. Department of Health and Human Services and the U.S. Department of Agriculture announced a three-year extension of the Exception to the OMB A-87 cost allocation requirements from December 31, 2015 to December 31, 2018. We are currently making plans for the OMB A-87 exception to end.",
+                  "kids": [
+                    {
+                      "type": "paragraph",
+                      "pdfua_tag": "P",
+                      "id": 8,
+                      "page number": 1,
+                      "bounding box": [
+                        72.0,
+                        273.504,
+                        502.355,
+                        306.072
+                      ],
+                      "font": "TimesNewRomanPS-BoldMT",
+                      "font size": 12.0,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "Q3. What is the impact of the Expiration for states utilizing the exception for system integration development?"
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 1,
+                  "bounding box": [
+                    72.0,
+                    168.876,
+                    530.76,
+                    264.552
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A3. States will need to incur costs for goods and services furnished no later than December 31, 2018 to make use of this Exception. Therefore, if work is completed by December 31, 2018, it can be funded under the OMB A-87 Exception and states should follow typical invoicing and claiming processes. However, if an amount has been obligated by December 31, 2018, but the good or service is not furnished by that date, then such expenditure must be cost allocated by program in proportion to their use of the system in accordance with OMB A-87.",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.0,
+        689.064,
+        495.6,
+        721.512
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 12,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            689.064,
+            495.6,
+            721.512
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Q4. How should states account for OMB A-87 exception in their Advance Planning Documents (APD)?",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.0,
+        647.796,
+        510.576,
+        679.992
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 9,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            647.796,
+            510.576,
+            679.992
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A4. For FFY2019 annual APDs and budget tables, including the Medicaid Detailed Budget Table (MDBT), must be completed as follows:",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.0,
+        590.556,
+        526.2,
+        637.2
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            621.036,
+            514.68,
+            637.2
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• For Q1 FFY2019, states can allocate costs in accordance with the OMB A-87 Exception",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            590.556,
+            526.2,
+            621.48
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• For Q2-Q$ FFY2019, and all APDs going forward, states should allocate costs as required under the OMB A-87 Circular",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "If a state has already submitted their annual APDs without providing separate budgets they will need to complete an APDU with a revised MDBT and cost allocation plan. The update should address how cost allocation will be done prior to, and after, December 31, 2018. Budget tables should be completed as described above.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        519.876,
+        529.776,
+        583.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "The Data and Systems Group (DSG) that approves APDs does not approve cost allocation methodology. States working to develop their new methodologies should send operational cost allocation plans to Cost Allocation Services and the regional office fiscal staff for all benefiting programs.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        446.436,
+        530.639,
+        510.24
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

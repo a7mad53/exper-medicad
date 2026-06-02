@@ -1,0 +1,591 @@
+{
+  "id": "57976",
+  "elements": [
+    {
+      "id": 17,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        345.696,
+        679.16,
+        547.296,
+        759.81
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib-03-21-12_images/imageFile1.png"
+    },
+    {
+      "id": 8,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        696.583,
+        283.959,
+        742.11
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 9,
+      "type": "paragraph",
+      "text": "Center for Medicaid and CHIP Services",
+      "page": 1,
+      "bbox": [
+        72.0,
+        669.453,
+        272.448,
+        683.92
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 10,
+      "type": "paragraph",
+      "text": "DATE: March 21, 2012 FROM: Cindy Mann, Director",
+      "page": 1,
+      "bbox": [
+        72.0,
+        600.876,
+        224.556,
+        644.244
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 11,
+      "type": "paragraph",
+      "text": "Center for Medicaid and CHIP Services (CMCS) SUBJECT: Section 1104 of the Affordable Care Act This bulletin is one of a series intended to provide guidance on the implementation of the Patient Protection and Affordable Care Act (P.L. 111-148), as amended by the Health Care and Education Reconciliation Act of 2010 (P.L. 111-152), together referred to as the Affordable Care Act. This letter provides guidance on section 1104 of the Affordable Care Act pertaining to the Health Insurance Portability and Accountability Act of 1996 (P.L. 104-191) (HIPAA) Administrative Simplification. Specifically, the bulletin describes standards for the adoption of operating rules for eligibility for a health plan and health care claim status transactions. By implementing these requirements, States will improve the automation of health care administrative processes and benefit from reduced transaction costs (e.g., reduced time and effort related to contacting physicians and health plans for resolution of claims, denial of claims, and additional postage and paperwork costs). Background",
+      "page": 1,
+      "bbox": [
+        72.0,
+        353.436,
+        538.656,
+        602.844
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "Congress addressed the need for a consistent framework for electronic health care transactions and other Administrative Simplification issues through HIPAA, enacted on August 21, 1996. HIPAA amended the Social Security Act (the Act) by adding Part C, Administrative Simplification, to Title XI of the Act, and required the Secretary of the Department of Health and Human Services (HHS) to adopt standards for certain transactions to enable health information to be exchanged electronically, and to achieve greater uniformity in the transmission of health information. Electronic data interchange enables providers and payers to process financial and administrative transactions faster and at a lower cost than paper transactions.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        229.476,
+        539.16,
+        341.844
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "The National Committee on Vital and Health Statistics (NCVHS), established by Congress to serve as an advisory body to HHS on health data, statistics, and national health information policy, was assigned a significant role in the Secretary’s adoption of operating rules under section 1173(g)(3) of the Act, as amended by section 1104(b)(3)(C) of the Affordable Care Act. Section 1173(a)(4)(A) of the Act (as added by section 1104(b)(2) of the Affordable Care Act) requires that the standards and associated operating rules adopted by the Secretary shall:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        132.876,
+        532.44,
+        217.644
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 15,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        83.64,
+        90.636,
+        534.0,
+        120.204
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "roman numbers",
+      "number of list items": 1,
+      "next list id": 19,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            83.64,
+            90.636,
+            534.0,
+            120.204
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "i. To the extent feasible and appropriate, enable determination of an individual’s eligibility and financial responsibility for specific services prior to or at the point of care;",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        77.04,
+        631.476,
+        536.16,
+        743.724
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "roman numbers",
+      "number of list items": 3,
+      "previous list id": 15,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            80.28,
+            727.956,
+            529.296,
+            743.724
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "ii. Be comprehensive, requiring minimal augmentation by paper or other communications;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            77.04,
+            686.676,
+            532.776,
+            730.044
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "iii. Provide for timely acknowledgement, response, and status reporting that supports a transparent claims and denial management process (including adjudication and appeals); and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            77.64,
+            631.476,
+            536.16,
+            688.644
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "iv. Describe all data elements (including reason and remark codes) in unambiguous terms, require that such data elements be required or conditioned upon set values in other fields, and prohibit additional conditions (except where necessary to implement State or Federal law, or to protect against fraud and abuse).",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "On July 8, 2011, HHS published an Interim Final Rule with Comment (IFC) to adopt operating rules to support the adopted standard transactions for the eligibility for a health plan and health care claim status transactions effective January 1, 2013 (76 FR 40458). This rule implements section 1173(g) of the Act, as amended by section 1104(b)(2) of the Affordable Care Act. This IFC and these operating rules are expected to assist providers in receiving more robust and complete responses to their inquiries for eligibility and claim status information. For convenience, the IFC can be reviewed at http://edocket.access.gpo.gov/2011/pdf/2011-",
+      "page": 2,
+      "bbox": [
+        72.0,
+        521.076,
+        529.788,
+        619.644
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "16834.pdf. Frequently Asked Questions can be viewed on CMS’ Web site at https://questions.cms.hhs.gov/app/answers/list/kw/operating%20rules/search1",
+      "page": 2,
+      "bbox": [
+        72.0,
+        493.476,
+        448.656,
+        523.044
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 1.0]"
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "HHS has adopted operating rules for the eligibility and claim status transactions which require health plans, including Medicaid plans, to:",
+      "page": 2,
+      "bbox": [
+        72.0,
+        452.076,
+        524.808,
+        481.644
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 26,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.0,
+        251.676,
+        505.44,
+        453.084
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 6,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            437.316,
+            473.256,
+            453.084
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Use standardized companion guide templates for the format of these guides;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            408.876,
+            505.44,
+            438.444
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Normalize the submitted and stored last name (e.g., remove any special characters, suffixes/prefixes) before matching for eligibility inquiries;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            394.116,
+            366.216,
+            409.884
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Return specified AAA codes for each error condition;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            379.476,
+            269.496,
+            395.244
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Follow certain connectivity rules;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            364.836,
+            490.896,
+            380.604
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Meet certain content requirements for the eligibility transaction, including that:",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 7,
+              "level": "3",
+              "page number": 2,
+              "bounding box": [
+                108.0,
+                275.64,
+                531.096,
+                365.052
+              ],
+              "numbering style": "unordered",
+              "number of list items": 3,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 2,
+                  "bounding box": [
+                    108.0,
+                    335.316,
+                    526.176,
+                    365.052
+                  ],
+                  "font": "CourierNewPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "o At a minimum, eligibility responses must include dates of eligibility for past and future dates at a benefit level if the benefit level is different from the contract level;",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 2,
+                  "bounding box": [
+                    108.0,
+                    293.916,
+                    531.096,
+                    337.452
+                  ],
+                  "font": "CourierNewPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "o The patient’s financial responsibility is included for each benefit at the base contract amount for in- and out-of-network providers, as well as the patient’s co-pay, deductible, and coinsurance amounts prior to the point of care; and",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 2,
+                  "bounding box": [
+                    108.0,
+                    275.64,
+                    283.92,
+                    296.052
+                  ],
+                  "font": "CourierNewPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "o The name of the health plan; and",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            251.676,
+            496.188,
+            281.124
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Meet certain service and performance timeframes for eligibility and claim status transactions:",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        108.0,
+        178.2,
+        529.416,
+        253.812
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            108.0,
+            224.076,
+            529.416,
+            253.812
+          ],
+          "font": "CourierNewPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "o Systems be operational 86 percent of the time per calendar week and regular system downtimes are published;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            108.0,
+            196.476,
+            503.088,
+            226.212
+          ],
+          "font": "CourierNewPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "o Batch transactions, if received by 9:00 p.m. eastern standard time, must have a response sent by 7:00 a.m. eastern standard time the following day; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            108.0,
+            178.2,
+            488.04,
+            198.612
+          ],
+          "font": "CourierNewPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "o Real-time transactions must have a response sent within 20 seconds or less.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "We are highlighting the individual operating rules here so that States are aware of the requirements. It will be important for States to secure a copy of the operating rules which are available at no charge from the Council for Affordable Quality Healthcare (CAQH) Committee on Operating Rules for Information Exchange® (CORE) Web site at www.caqh.org. Further, CAQH CORE staff are available for technical questions and guidance, and CORE conducts frequent town hall meetings and webinars that are free of charge.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        86.076,
+        529.848,
+        170.844
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "In addition, we note the elements of the operating rules that HHS did NOT adopt. HHS did not adopt the requirement for CORE certification. This is the comprehensive testing process governed by CAQH CORE which is used to validate the use of the operating rules. CORE certification is voluntary; but testing the use of the standards and operating rules is important, and should be included in State implementation planning.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        672.876,
+        529.896,
+        743.724
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "HHS also did not adopt the requirements in the operating rule regulation that pertain to the use of the acknowledgement standards, though they may be used on a voluntary basis between trading partners. HHS did not require use of the acknowledgement standards because they had not been adopted through the regulatory process, even though NCVHS recommended their adoption. HHS is expected to publish a rule to adopt the standards, but, at this time, they are voluntary. State Medicaid agencies must conduct a gap analysis to determine if operational changes are needed to comply with these operating rules and to be able to provide the newly required information. Further, States must analyze their current Medicaid information technology (IT) infrastructure to determine if hardware and/or software modifications are needed in order to meet these requirements and the operating rule compliance date of January 1, 2013. Federal Financial Participation (FFP) is available to States that make modifications to their Medicaid IT infrastructure in order to comply with these operating rules; however, in order to be eligible for enhanced funding, a State’s system must comply with seven standards and conditions specified by CMS through regulation (see Federal Register, Vol. 76, No. 75, dated April 19, 2011 – http://www.gpo.gov/fdsys/pkg/FR-2011-04-19/pdf/2011-9340.pdf. Ninety percent FFP is available for the design, development, and implementation of the Medicaid management information system (MMIS) and/or the State’s eligibility and enrollment system that meet, among other things, the requirements of section 1104 of the Act. For continuing operations of the Medicaid system, States can receive 75 percent FFP. In order to be eligible for enhanced FFP, States must submit an Advanced Planning Document to CMS for review and prior approval. Over the next several years HHS will publish several additional regulations adopting operating rules for each of the transactions adopted under HIPAA. States are encouraged to participate with the NCVHS as they review and make recommendations about future operating rules to ensure that State Medicaid program interests and needs are addressed. We strongly encourage States to become involved in the development of operating rules and to ensure that there is consistent representation and participation in the work groups. Information regarding current work on operating rules and about participation is available on the CAQH Web site at www.caqh.org.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        202.596,
+        538.716,
+        661.044
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 35,
+      "type": "paragraph",
+      "text": "If you have any questions regarding the IFC or the aforementioned operating rules, please contact Donna Schmidt of my staff at 410-786-5532 or by email at donna.schmidt@cms.hhs.gov.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        161.196,
+        539.64,
+        190.764
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "We appreciate the strides States are making in ensuring a consistent framework for electronic health care transactions and Administrative Simplification.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        119.796,
+        520.128,
+        149.364
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

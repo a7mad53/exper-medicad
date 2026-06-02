@@ -1,0 +1,1239 @@
+{
+  "id": "192211",
+  "elements": [
+    {
+      "id": 10,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        710.133,
+        274.868,
+        752.383
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 19,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        392.5,
+        698.059,
+        533.7,
+        752.309
+      ],
+      "pdfua_tag": "Figure",
+      "source": "smd26002_images/imageFile1.png"
+    },
+    {
+      "id": 11,
+      "type": "paragraph",
+      "text": "SMD #26-002 RE: FFY 2027 Updates to the Health Home Core Quality Measure Sets",
+      "page": 1,
+      "bbox": [
+        360.0,
+        609.404,
+        511.008,
+        677.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "May 5, 2026 Dear State Medicaid Director: This State Medicaid Director letter (SMDL) serves to inform states of the FFY 2027 updates to the Social Security Act (Act) Section 1945 and 1945A Core Sets of Health Home Quality Measures for Medicaid (the Health Home Core Sets). All quality measures in the relevant Health Home Core Sets for FFY 2027 must be reported if a state or territory has a Health Home program under Section 1945 and/or 1945A of the Act. Additionally, 50 percent of the measures must be stratified in the third and fourth years of reporting pursuant to 42 C.F.R. § 437.10(d); this is the fourth year.0F",
+      "page": 1,
+      "bbox": [
+        72.0,
+        442.244,
+        537.6,
+        594.373
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "1 To enable alignment with and comparisons across other Medicaid programs and to reduce state burden, CMS selected stratification data standards (standards) and categories either established by the Office of Management and Budget (OMB) or in use in other CMS and Department of Health and Human Services (HHS) programs. CMS continues to be interested in stratifying quality measures, including those in Health Home programs, in the standards and categories referenced in regulation. However, the Secretary has discretion to add other standards and categories for stratification. In alignment with the Secretary’s health initiatives, CMS is adding two new mandatory stratification standards: Foster Care and the Medicaid adult expansion group, starting in FFY 2027. The Health Home Core Sets remain unchanged for FFY 2026 and FFY 2027.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        318.044,
+        532.956,
+        456.565
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "This letter discusses requirements that apply to all states, the District of Columbia, and territories included in the definition of “State” under section 1101 of the Act for purposes of Title XIX of the Act (hereinafter collectively referred to as states) that have an approved Health Home State Plan Amendment (SPA). Specifically, the letter addresses the following:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        249.044,
+        537.708,
+        303.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 15,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        90.0,
+        165.723,
+        461.867,
+        239.104
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 5,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            224.403,
+            418.92,
+            239.104
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Stakeholder Workgroup for the Health Home Core Sets for 2027",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            209.763,
+            273.588,
+            224.464
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• FFY 2027 Health Home Core Sets",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            195.003,
+            461.867,
+            209.704
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Updates to the FFY 2027 Health Home Core Sets Stratification Standards",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            180.363,
+            439.56,
+            195.064
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• FFY 2027 Health Home Core Sets Measures Subject to Stratification",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            165.723,
+            376.908,
+            180.424
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Effective Date of the FFY 2027 Health Home Core Sets",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.0,
+        72.002,
+        529.49,
+        94.934
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 33,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            72.002,
+            529.49,
+            94.934
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "1 Consistent with the Child and Adult Core Sets Data, states will be required to report stratified data for the Health Home measures under the following standards: race and ethnicity, sex, and geography.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "Stakeholder Workgroup for the Health Home Core Sets for 2027",
+      "page": 2,
+      "bbox": [
+        72.0,
+        706.244,
+        382.32,
+        719.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "Periodic reassessment of measures is an essential part of implementing an effective quality reporting program, as changes in clinical guidelines, experiences with reporting, and performance rates may warrant modification of the measure sets. An expert Workgroup, including representatives from states, enrollees, and providers, convenes annually to review and recommend updates to the measure sets. The Workgroup for 2027 included 11 members from various stakeholder groups and affiliations, all of whom have expertise and experience in quality measurement. The Workgroup was charged with assessing the Health Home Core Sets for FFY 2026 and recommending measures for addition or removal with the goal of strengthening and improving the FFY 2027 Health Home Core Sets. Workgroup members were asked to suggest, discuss, and vote on measures for addition to or removal from the Health Home Core Sets based on several criteria. These criteria support the adoption of measures that are feasible and viable for reporting at the Health Home program level, are actionable by state Medicaid agencies, and represent strategic priorities for improving health care delivery and health outcomes for Medicaid Health Home enrollees.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        503.084,
+        536.521,
+        695.773
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 23,
+      "type": "paragraph",
+      "text": "FFY 2027 Health Home Core Sets",
+      "page": 2,
+      "bbox": [
+        72.0,
+        479.204,
+        236.988,
+        492.493
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "CMS reviewed all input from the Workgroup process (public and stakeholder) described above and has not selected any measures for addition to or removal from the Health Home Core Sets for FFY 2027.1F",
+      "page": 2,
+      "bbox": [
+        72.0,
+        424.124,
+        528.528,
+        465.013
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "2",
+      "page": 2,
+      "bbox": [
+        142.08,
+        429.541,
+        146.1,
+        438.445
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 8.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "Updates to the FFY 2027 Health Home Core Sets Stratification Standards",
+      "page": 2,
+      "bbox": [
+        72.0,
+        400.244,
+        428.028,
+        413.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "CMS has made the decision to implement new stratification standards in addition to the existing standards of race and ethnicity, sex, and geography for state quality measure reporting, adding Foster Care and the Medicaid adult expansion group as mandatory stratification standards , beginning with FFY 2027 reporting.2F",
+      "page": 2,
+      "bbox": [
+        72.0,
+        331.244,
+        533.52,
+        385.933
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "3 CMS defines the foster care population stratification standard as beneficiaries who were in foster care at any time during the measurement period using enrollment data to determine foster care status.3F",
+      "page": 2,
+      "bbox": [
+        72.0,
+        303.644,
+        514.44,
+        345.565
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "4 CMS defines the Medicaid adult expansion group stratification standard as beneficiaries enrolled in adult expansion (under section 1902(a)(10)(A)(i)(VIII) of the Act, and in regulation at 42 C.F.R. § 435.119) in the state plan or through a section 1115 demonstration that provides eligibility for the entire adult group population. Stratification requirements for foster care will apply to both Health Home Core Sets. Stratification requirements for the Medicaid adult expansion group will apply to the 1945 Health Home Core Set only. The stratification requirements will apply only to those measures identified for stratification. CMS will offer technical assistance to assist states with the reporting on these additional two standards.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        193.244,
+        537.12,
+        317.965
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "FFY 2027 Health Home Core Sets Measures Subject to Stratification",
+      "page": 2,
+      "bbox": [
+        72.0,
+        169.484,
+        403.8,
+        182.773
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "As set out in the final rule (88 Fed. Reg. 60,278, 60,289-60,290 (Aug. 31, 2023)) and as further detailed in State Medicaid Director Letter #25-002 (Federal Fiscal Year 2026 Updates to the",
+      "page": 2,
+      "bbox": [
+        72.0,
+        131.924,
+        529.476,
+        159.013
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 33,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        71.993,
+        57.602,
+        526.253,
+        114.974
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "previous list id": 17,
+      "next list id": 43,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            103.566,
+            413.611,
+            114.974
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "2 Health Home Workgroup discussions are open to the public to attend and comment.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            80.641,
+            514.381,
+            103.454
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "3 CMS will make the Foster Care and Medicaid adult expansion stratification standards available for voluntary reporting in 2026 to allow states to prepare for 2027 mandatory reporting.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            71.993,
+            57.602,
+            526.253,
+            80.534
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "4 Foster Care: States should use enrollment data to identify that the beneficiary was either enrolled in Medicaid in the title IV-E foster care eligibility category or in another eligibility category and had a foster care indicator.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "type": "paragraph",
+      "text": "Health Home Core Quality Measure Sets), states are required to report stratified data for 50 percent of the mandatory 2026 Health Home Core Sets measures by December 31, 2026.4F",
+      "page": 3,
+      "bbox": [
+        72.0,
+        692.444,
+        510.839,
+        719.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 36,
+      "type": "paragraph",
+      "text": "5 For FFY 2027 reporting, states again will be required to report stratified data on 50 percent of the mandatory measures to the Quality Measure Reporting (QMR) system, by December 31, 2027.5F",
+      "page": 3,
+      "bbox": [
+        72.0,
+        664.844,
+        529.236,
+        706.765
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "6",
+      "page": 3,
+      "bbox": [
+        529.32,
+        670.261,
+        533.34,
+        679.165
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 8.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "The table below identifies the specific measures for which states will be required to report stratified data for the FFY 2027 Health Home Core Sets, which reflect 50 percent of each of the Health Home Core Sets (states may choose to report stratified data on additional quality measures).",
+      "page": 3,
+      "bbox": [
+        72.0,
+        609.644,
+        531.766,
+        664.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "CMS selected this subset of measures because they cover the lifespan, from birth through adulthood, and reflect high priority areas for improvement in health care delivery and health outcomes. CMS also prioritized measures that align with other Core Set measure sets across the agency.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        544.484,
+        531.528,
+        599.173
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 40,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        305.804,
+        108.36,
+        533.893
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            520.604,
+            108.36,
+            533.893
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Table 1",
+          "kids": [
+            {
+              "type": "table",
+              "pdfua_tag": "Table",
+              "id": 7,
+              "level": "4",
+              "page number": 3,
+              "bounding box": [
+                71.76,
+                333.36,
+                549.48,
+                510.6
+              ],
+              "number of rows": 7,
+              "number of columns": 1,
+              "rows": [
+                {
+                  "type": "table row",
+                  "row number": 1,
+                  "cells": [
+                    {
+                      "type": "table cell",
+                      "pdfua_tag": "TD",
+                      "page number": 3,
+                      "bounding box": [
+                        73.14,
+                        476.399,
+                        548.1,
+                        508.08
+                      ],
+                      "row number": 1,
+                      "column number": 1,
+                      "row span": 1,
+                      "column span": 1,
+                      "kids": [
+                        {
+                          "type": "heading",
+                          "pdfua_tag": "H1",
+                          "id": 2,
+                          "level": "Doctitle",
+                          "page number": 3,
+                          "bounding box": [
+                            104.04,
+                            492.404,
+                            516.96,
+                            505.693
+                          ],
+                          "heading level": 1,
+                          "font": "TimesNewRomanPS-BoldMT",
+                          "font size": 12.0,
+                          "text color": "[0.0]",
+                          "content": "1945 Health Home Measures for Stratification by FFY 2027 Core Sets Reporting"
+                        },
+                        {
+                          "type": "paragraph",
+                          "pdfua_tag": "P",
+                          "id": 4,
+                          "page number": 3,
+                          "bounding box": [
+                            285.6,
+                            479.772,
+                            335.494,
+                            491.998
+                          ],
+                          "font": "TimesNewRomanPS-ItalicMT",
+                          "font size": 11.04,
+                          "text color": "[0.0]",
+                          "content": "6 measures"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "table row",
+                  "row number": 2,
+                  "cells": [
+                    {
+                      "type": "table cell",
+                      "pdfua_tag": "TD",
+                      "page number": 3,
+                      "bounding box": [
+                        73.14,
+                        450.12,
+                        548.1,
+                        476.399
+                      ],
+                      "row number": 2,
+                      "column number": 1,
+                      "row span": 1,
+                      "column span": 1,
+                      "kids": [
+                        {
+                          "type": "paragraph",
+                          "pdfua_tag": "P",
+                          "id": 5,
+                          "page number": 3,
+                          "bounding box": [
+                            75.96,
+                            456.284,
+                            270.156,
+                            469.573
+                          ],
+                          "font": "TimesNewRomanPSMT",
+                          "font size": 12.0,
+                          "text color": "[0.0]",
+                          "content": "Colorectal Cancer Screening (COL-HH)"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "table row",
+                  "row number": 3,
+                  "cells": [
+                    {
+                      "type": "table cell",
+                      "pdfua_tag": "TD",
+                      "page number": 3,
+                      "bounding box": [
+                        73.14,
+                        427.68,
+                        548.1,
+                        450.12
+                      ],
+                      "row number": 3,
+                      "column number": 1,
+                      "row span": 1,
+                      "column span": 1,
+                      "kids": [
+                        {
+                          "type": "paragraph",
+                          "pdfua_tag": "P",
+                          "id": 6,
+                          "page number": 3,
+                          "bounding box": [
+                            75.96,
+                            431.804,
+                            377.796,
+                            445.093
+                          ],
+                          "font": "TimesNewRomanPSMT",
+                          "font size": 12.0,
+                          "text color": "[0.0]",
+                          "content": "Follow-Up After Hospitalization for Mental Illness (FUH-HH)"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "table row",
+                  "row number": 4,
+                  "cells": [
+                    {
+                      "type": "table cell",
+                      "pdfua_tag": "TD",
+                      "page number": 3,
+                      "bounding box": [
+                        73.14,
+                        405.24,
+                        548.1,
+                        427.68
+                      ],
+                      "row number": 4,
+                      "column number": 1,
+                      "row span": 1,
+                      "column span": 1,
+                      "kids": [
+                        {
+                          "type": "paragraph",
+                          "pdfua_tag": "P",
+                          "id": 7,
+                          "page number": 3,
+                          "bounding box": [
+                            75.96,
+                            409.364,
+                            289.236,
+                            422.653
+                          ],
+                          "font": "TimesNewRomanPSMT",
+                          "font size": 12.0,
+                          "text color": "[0.0]",
+                          "content": "Controlling High Blood Pressure (CBP-HH)"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "table row",
+                  "row number": 5,
+                  "cells": [
+                    {
+                      "type": "table cell",
+                      "pdfua_tag": "TD",
+                      "page number": 3,
+                      "bounding box": [
+                        73.14,
+                        382.8,
+                        548.1,
+                        405.24
+                      ],
+                      "row number": 5,
+                      "column number": 1,
+                      "row span": 1,
+                      "column span": 1,
+                      "kids": [
+                        {
+                          "type": "paragraph",
+                          "pdfua_tag": "P",
+                          "id": 8,
+                          "page number": 3,
+                          "bounding box": [
+                            75.96,
+                            386.924,
+                            447.276,
+                            400.213
+                          ],
+                          "font": "TimesNewRomanPSMT",
+                          "font size": 12.0,
+                          "text color": "[0.0]",
+                          "content": "Follow-Up After Emergency Department Visit for Substance Use (FUA-HH)"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "table row",
+                  "row number": 6,
+                  "cells": [
+                    {
+                      "type": "table cell",
+                      "pdfua_tag": "TD",
+                      "page number": 3,
+                      "bounding box": [
+                        73.14,
+                        360.36,
+                        548.1,
+                        382.8
+                      ],
+                      "row number": 6,
+                      "column number": 1,
+                      "row span": 1,
+                      "column span": 1,
+                      "kids": [
+                        {
+                          "type": "paragraph",
+                          "pdfua_tag": "P",
+                          "id": 9,
+                          "page number": 3,
+                          "bounding box": [
+                            75.96,
+                            364.484,
+                            447.276,
+                            377.773
+                          ],
+                          "font": "TimesNewRomanPSMT",
+                          "font size": 12.0,
+                          "text color": "[0.0]",
+                          "content": "Follow-Up After Emergency Department Visit for Mental Illness (FUM-HH)"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "table row",
+                  "row number": 7,
+                  "cells": [
+                    {
+                      "type": "table cell",
+                      "pdfua_tag": "TD",
+                      "page number": 3,
+                      "bounding box": [
+                        73.14,
+                        333.84,
+                        548.1,
+                        360.36
+                      ],
+                      "row number": 7,
+                      "column number": 1,
+                      "row span": 1,
+                      "column span": 1,
+                      "kids": [
+                        {
+                          "type": "paragraph",
+                          "pdfua_tag": "P",
+                          "id": 10,
+                          "page number": 3,
+                          "bounding box": [
+                            75.96,
+                            342.044,
+                            372.876,
+                            355.333
+                          ],
+                          "font": "TimesNewRomanPSMT",
+                          "font size": 12.0,
+                          "text color": "[0.0]",
+                          "content": "Use of Pharmacotherapy for Opioid Use Disorder (OUD-HH)"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            305.804,
+            108.36,
+            319.093
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Table 2",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "type": "table",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        71.76,
+        191.28,
+        549.48,
+        295.68
+      ],
+      "pdfua_tag": "Table",
+      "level": "5",
+      "number of rows": 4,
+      "number of columns": 1,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                73.14,
+                262.32,
+                548.1,
+                293.16
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "heading",
+                  "pdfua_tag": "H1",
+                  "id": 12,
+                  "level": "Doctitle",
+                  "page number": 3,
+                  "bounding box": [
+                    101.04,
+                    277.484,
+                    519.96,
+                    290.773
+                  ],
+                  "heading level": 1,
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "1945A Health Home Measures for Stratification in FFY 2027 Core Sets Reporting"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 14,
+                  "page number": 3,
+                  "bounding box": [
+                    174.96,
+                    264.852,
+                    224.851,
+                    277.078
+                  ],
+                  "font": "TimesNewRomanPS-ItalicMT",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "3 measures"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                73.14,
+                237.6,
+                548.1,
+                262.32
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 15,
+                  "page number": 3,
+                  "bounding box": [
+                    75.96,
+                    242.204,
+                    324.276,
+                    255.493
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Child and Adolescent Well-Care Visits (WVC-HH)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                73.14,
+                214.68,
+                548.1,
+                237.6
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 16,
+                  "page number": 3,
+                  "bounding box": [
+                    75.96,
+                    219.284,
+                    290.916,
+                    232.573
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Oral Evaluation, Dental Services (OEV-HH)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                73.14,
+                191.76,
+                548.1,
+                214.68
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 17,
+                  "page number": 3,
+                  "bounding box": [
+                    75.96,
+                    196.364,
+                    362.076,
+                    209.653
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Well-Child Visits in the First 30 Months of Life (W30-HH)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        57.606,
+        516.301,
+        92.054
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 33,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            69.126,
+            516.301,
+            92.054
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "5 https://www.medicaid.gov/federal-policy-guidance/downloads/smd25002.pdf; see also 42 C.F.R. § 437.10(d) found here: https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-C/part-437/subpart-A/section-437.10.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            57.606,
+            96.455,
+            69.014
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0]",
+          "content": "6 Ibid.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "Effective Date of the FFY 2027 Health Home Core Sets",
+      "page": 4,
+      "bbox": [
+        72.0,
+        706.244,
+        338.268,
+        719.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "The Health Home Core Sets will take effect for the FFY 2027 reporting cycle (for Health Home programs implemented between July 1, 2025, and June 30, 2026). To support states, CMS will release updated technical specifications for the Health Home Core Sets in the spring of 2027.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        651.044,
+        532.367,
+        691.933
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 47,
+      "type": "paragraph",
+      "text": "States can submit questions or request technical assistance for reporting the Health Home Core Sets by sending an email to: MACQualityTA@cms.hhs.gov.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        609.644,
+        527.448,
+        636.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 49,
+      "type": "paragraph",
+      "text": "If you have questions about this SMDL, please contact Sara Rhoades, Technical Director, Division of Health Homes, PACE and Coordination of Benefits/Third Party Liability, at sara.rhoades@cms.hhs.gov",
+      "page": 4,
+      "bbox": [
+        72.0,
+        554.444,
+        502.8,
+        595.333
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 51,
+      "type": "paragraph",
+      "text": "Sincerely, /s/ Daniel Brillman Deputy Administrator, CMS Director, Center for Medicaid and CHIP Services",
+      "page": 4,
+      "bbox": [
+        323.738,
+        441.939,
+        561.118,
+        540.133
+      ],
+      "pdfua_tag": "P",
+      "level": "4",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    }
+  ]
+}

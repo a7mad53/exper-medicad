@@ -1,0 +1,1876 @@
+{
+  "id": "56041",
+  "elements": [
+    {
+      "id": 17,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        345.6,
+        692.76,
+        547.2,
+        773.4
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD-05-003_images/imageFile1.png"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-01-16 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        710.131,
+        284.191,
+        755.73
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 19,
+      "type": "heading",
+      "text": "Center for Medicaid and State Operations",
+      "page": 1,
+      "bbox": [
+        72.0,
+        683.193,
+        291.276,
+        697.66
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "BookAntiqua-Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "SMDL #05-003 September 29, 2005",
+      "page": 1,
+      "bbox": [
+        288.0,
+        639.996,
+        469.632,
+        669.564
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "Dear State Medicaid Director: A new optional Medicaid benefit for sickle cell disease (SCD) was included in the American Jobs Creation Act of 2004 (AJCA) (Pub. L. No. 108-357), which was signed by the President on October 22, 2004. Section 712 of the AJCA amends title XIX of the Social Security Act (the Act) in order to provide a new optional benefit in the Medicaid program and to make available Federal matching funds for education and outreach to Medicaid eligible adults and children with SCD. This letter is intended to provide you with information regarding the new SCD benefit and to briefly explain its provisions. First, section 712(a) of the AJCA amends section 1905(a) of the Act, which contains the definition of medical assistance, to include primary and secondary medical benefits for individuals who have SCD. These benefits include:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        446.976,
+        538.322,
+        628.224
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 23,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        89.995,
+        322.896,
+        537.732,
+        435.144
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            405.636,
+            487.042,
+            435.144
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "1. Chronic blood transfusion (with deferoxamine chelation) to prevent strokes for individuals with SCD who are at high risk for strokes;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            89.995,
+            364.236,
+            537.732,
+            393.804
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "2. Genetic counseling and testing to treat SCD individuals or individuals with the sickle cell trait and prevent symptoms; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            322.896,
+            520.901,
+            352.464
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "3. Other treatments and services to prevent SCD individuals who have had a stroke from having another stroke.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "Section 712(a)(2) of the AJCA states that the addition of these SCD benefits shall not be construed as implying that a state Medicaid program, prior to the addition of these benefits, could not have treated any of the primary and secondary medical strategies and treatment and services as medical assistance under its Medicaid program, including early and periodic screening, diagnostic, and treatment services. However, the new provision offers additional flexibility to states. For example, under this benefit, states could:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        226.356,
+        520.5,
+        311.064
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 25,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        90.0,
+        86.736,
+        538.62,
+        213.684
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "next list id": 27,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            184.116,
+            533.376,
+            213.684
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Cover additional services as part of the SCD benefit that might not otherwise be covered in the state plan;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            86.736,
+            538.62,
+            171.444
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Reimburse for SCD services at a different rate than they pay for similar services provided to individuals with other diseases. For example, under this benefit, if a state wanted to increase reimbursement rates for SCD blood transfusions, it could do so through rate setting for the SCD benefit without having to increase reimbursement for all Medicaid blood transfusions. Reimbursement levels, however, must still be set within current Federal guidelines; and",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.0,
+        671.496,
+        535.721,
+        714.804
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 1,
+      "previous list id": 25,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            671.496,
+            535.721,
+            714.804
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Establish different coverage limits for SCD services under Federal amount, duration, and scope provisions at 42 CFR section 440.230 from those that apply to services in other benefit categories in section 1905(a) of the Act.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "Second, section 712(b) of the AJCA amends section 1903(a)(3) of the Act to add a new subsection (E) that emphasizes the availability of matching funds for the costs of certain administrative activities performed with respect to SCD. The administrative activities specified by this legislation, in general, would have been permitted under the previous Medicaid statute. However, this legislation makes it clear that the costs of activities related to conducting public education campaigns are allowable and may be claimed under Medicaid if they are performed specifically with respect to SCD. Expenditures related to any public education campaigns not specific to SCD remain unallowable under Medicaid.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        547.357,
+        532.031,
+        659.664
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "Also, the amended section 1903(a)(3)(E) of the Act makes clear that the Federal matching rate for these activities is 50 percent. The allowable administrative activities specified in section 1903(a)(3)(E) of the Act, essentially representing outreach, are as follows:",
+      "page": 2,
+      "bbox": [
+        72.0,
+        492.217,
+        525.617,
+        535.585
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 30,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.0,
+        380.197,
+        532.019,
+        479.545
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            436.237,
+            512.802,
+            479.545
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Services to identify and educate individuals who are likely to be eligible for medical assistance under the title and who have SCD or are carriers of the sickle cell gene, including education on how to identify such individuals; or",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            380.197,
+            532.019,
+            423.505
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Education regarding the risks of strokes and other complications, as well as the prevention of stroke and other complications, in individuals who are likely to be eligible for medical assistance under this title and who have SCD.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "The costs for administrative activities allowed under this subsection should be included and reported with all other administrative costs reported at the 50 percent Federal matching rate.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        338.857,
+        514.024,
+        368.365
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "Section 1903(a)(3)(E) of the Act, as amended by the AJCA, does not alter our view of what constitutes Medicaid outreach. Rather, the new provision specifies SCD as a target for outreach.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        297.457,
+        536.183,
+        327.025
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 33,
+      "type": "paragraph",
+      "text": "The Centers for Medicare & Medicaid Services (CMS) has developed state plan preprint pages for the new SCD optional benefit. They are currently going through the CMS clearance process. We will provide the regional offices with those preprint pages for distribution to states once they have been approved.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        228.518,
+        536.302,
+        285.685
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "The CMS contact for this new legislation is Ms. Jean Sheil, Director, Family and Children’s Health Program Group, who may be reached at (410) 786-5647 or Jean.Sheil@cms.hhs.gov.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        187.176,
+        549.377,
+        216.746
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "Enclosed is a copy of the legislation pertaining to the SCD benefit. We hope this information is helpful to you.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        686.136,
+        532.586,
+        715.704
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "Enclosure cc: CMS Regional Administrators CMS Associate Regional Administrators for Medicaid and State Operations",
+      "page": 3,
+      "bbox": [
+        72.0,
+        465.517,
+        268.339,
+        577.825
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "Sincerely, /s/ Dennis G. Smith Director",
+      "page": 3,
+      "bbox": [
+        288.0,
+        589.597,
+        368.28,
+        674.304
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 40,
+      "type": "paragraph",
+      "text": "Martha Roherty Director, Health Policy Unit American Public Human Services Association",
+      "page": 3,
+      "bbox": [
+        72.0,
+        410.377,
+        294.646,
+        453.685
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "Joy Wilson Director, Health Committee National Conference of State Legislatures",
+      "page": 3,
+      "bbox": [
+        72.0,
+        355.237,
+        273.401,
+        398.545
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "Matt Salo Director of Health Legislation National Governors Association",
+      "page": 3,
+      "bbox": [
+        72.0,
+        300.038,
+        226.709,
+        343.405
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "Brent Ewig Senior Director, Access Policy Association of State and Territorial Health Officials",
+      "page": 3,
+      "bbox": [
+        72.0,
+        244.898,
+        321.254,
+        288.266
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 44,
+      "type": "paragraph",
+      "text": "Sandy Bourne Legislative Director American Legislative Exchange Council",
+      "page": 3,
+      "bbox": [
+        72.0,
+        189.758,
+        267.116,
+        233.126
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "Trudi Matthews Senior Health Policy Analyst Council of State Governments",
+      "page": 3,
+      "bbox": [
+        72.0,
+        134.618,
+        217.661,
+        177.926
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 46,
+      "type": "heading",
+      "text": "SEC. 712. INCLUSION OF PRIMARY AND SECONDARY MEDICAL STRATEGIES FOR CHILDREN AND ADULTS WITH SICKLE CELL DISEASE AS MEDICAL ASSISTANCE UNDER THE MEDICAID PROGRAM.",
+      "page": 4,
+      "bbox": [
+        90.0,
+        628.622,
+        501.674,
+        717.329
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "ArialUnicodeMS",
+      "font size": 13.5,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 47,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        126.0,
+        141.819,
+        496.677,
+        612.984
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "english letters",
+      "number of list items": 2,
+      "next list id": 50,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            126.0,
+            597.216,
+            339.54,
+            612.984
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(a) OPTIONAL MEDICAL ASSISTANCE-",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 10,
+              "level": "4",
+              "page number": 4,
+              "bounding box": [
+                162.0,
+                569.616,
+                501.9,
+                599.184
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "(1) IN GENERAL- Section 1905 of the Social Security Act (42 U.S.C. 1396d) is amended--"
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 11,
+              "page number": 4,
+              "bounding box": [
+                198.0,
+                555.816,
+                305.03,
+                571.584
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "(A) in subsection (a)--"
+            },
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 12,
+              "level": "5",
+              "page number": 4,
+              "bounding box": [
+                234.0,
+                514.416,
+                515.902,
+                557.784
+              ],
+              "numbering style": "roman numbers",
+              "number of list items": 3,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 4,
+                  "bounding box": [
+                    234.0,
+                    542.016,
+                    466.434,
+                    557.784
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "(i) by striking `and' at the end of paragraph (26);",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 4,
+                  "bounding box": [
+                    234.0,
+                    528.216,
+                    515.902,
+                    543.984
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "(ii) by redesignating paragraph (27) as paragraph (28); and",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 4,
+                  "bounding box": [
+                    234.0,
+                    514.416,
+                    484.643,
+                    530.184
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "(iii) by inserting after paragraph (26), the following:",
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 13,
+              "page number": 4,
+              "bounding box": [
+                162.0,
+                473.017,
+                511.946,
+                516.385
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "`(27) subject to subsection (x), primary and secondary medical strategies and treatment and services for individuals who have Sickle Cell Disease; and'; and"
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 14,
+              "page number": 4,
+              "bounding box": [
+                126.0,
+                431.617,
+                497.592,
+                474.985
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "(B) by adding at the end the following: `(x) For purposes of subsection (a)(27), the strategies, treatment, and services described in that subsection include the following:"
+            },
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 15,
+              "level": "6",
+              "page number": 4,
+              "bounding box": [
+                162.0,
+                321.218,
+                517.701,
+                433.585
+              ],
+              "numbering style": "arabic numbers",
+              "number of list items": 3,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 4,
+                  "bounding box": [
+                    162.0,
+                    390.217,
+                    517.701,
+                    433.585
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "`(1) Chronic blood transfusion (with deferoxamine chelation) to prevent stroke in individuals with Sickle Cell Disease who have been identified as being at high risk for stroke.",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 4,
+                  "bounding box": [
+                    162.0,
+                    348.817,
+                    503.817,
+                    392.185
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "`(2) Genetic counseling and testing for individuals with Sickle Cell Disease or the sickle cell trait to allow health care professionals to treat such individuals and to prevent symptoms of Sickle Cell Disease.",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 4,
+                  "bounding box": [
+                    162.0,
+                    321.218,
+                    510.662,
+                    350.785
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "`(3) Other treatment and services to prevent individuals who have Sickle Cell Disease and who have had a stroke from having another stroke.'.",
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 16,
+              "level": "4",
+              "page number": 4,
+              "bounding box": [
+                162.0,
+                197.019,
+                520.888,
+                323.186
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "(2) RULE OF CONSTRUCTION- Nothing in subsections (a)(27) or (x) of section 1905 of the Social Security Act (42 U.S.C. 1396d), as added by paragraph (1), shall be construed as implying that a State medicaid program under title XIX of such Act could not have treated, prior to the date of enactment of this Act, any of the primary and secondary medical strategies and treatment and services described in such subsections as medical assistance under such program, including as early and periodic screening, diagnostic, and treatment services under section 1905(r) of such Act."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            126.0,
+            141.819,
+            496.677,
+            198.986
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(b) FEDERAL REIMBURSEMENT FOR EDUCATION AND OTHER SERVICES RELATED TO THE PREVENTION AND TREATMENT OF SICKLE CELL DISEASE- Section 1903(a)(3) of the Social Security Act (42 U.S.C. 1396b(a)(3)) is amended--",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        162.0,
+        72.819,
+        521.632,
+        143.787
+      ],
+      "pdfua_tag": "L",
+      "level": "6",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            162.0,
+            114.219,
+            507.318,
+            143.787
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(1) in subparagraph (D), by striking `plus' at the end and inserting `and'; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            162.0,
+            72.819,
+            521.632,
+            116.187
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(2) by adding at the end the following: `(E) 50 percent of the sums expended with respect to costs incurred during such quarter as are attributable to providing--",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        234.0,
+        581.077,
+        521.006,
+        721.044
+      ],
+      "pdfua_tag": "L",
+      "level": "7",
+      "numbering style": "roman numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            234.0,
+            650.076,
+            521.006,
+            721.044
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "`(i) services to identify and educate individuals who are likely to be eligible for medical assistance under this title and who have Sickle Cell Disease or who are carriers of the sickle cell gene, including education regarding how to identify such individuals; or",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            234.0,
+            581.077,
+            519.432,
+            652.044
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "`(ii) education regarding the risks of stroke and other complications, as well as the prevention of stroke and other complications, in individuals who are likely to be eligible for medical assistance under this title and who have Sickle Cell Disease; plus'.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        126.0,
+        539.677,
+        519.306,
+        583.045
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "english letters",
+      "number of list items": 1,
+      "previous list id": 47,
+      "next list id": 62,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            126.0,
+            539.677,
+            519.306,
+            583.045
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(c) DEMONSTRATION PROGRAM FOR THE DEVELOPMENT AND ESTABLISHMENT OF SYSTEMIC MECHANISMS FOR THE PREVENTION AND TREATMENT OF SICKLE CELL DISEASE-",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        162.0,
+        525.877,
+        501.61,
+        541.645
+      ],
+      "pdfua_tag": "L",
+      "level": "6",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 56,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            162.0,
+            525.877,
+            501.61,
+            541.645
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(1) AUTHORITY TO CONDUCT DEMONSTRATION PROGRAM-",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        198.0,
+        277.538,
+        511.232,
+        527.845
+      ],
+      "pdfua_tag": "L",
+      "level": "7",
+      "numbering style": "english letters",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            198.0,
+            429.278,
+            511.232,
+            527.845
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(A) IN GENERAL- The Administrator, through the Bureau of Primary Health Care and the Maternal and Child Health Bureau, shall conduct a demonstration program by making grants to up to 40 eligible entities for each fiscal year in which the program is conducted under this section for the purpose of developing and establishing systemic mechanisms to improve the prevention and treatment of Sickle Cell Disease, including through--",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 7,
+              "level": "5",
+              "page number": 5,
+              "bounding box": [
+                234.0,
+                291.338,
+                520.592,
+                431.246
+              ],
+              "numbering style": "roman numbers",
+              "number of list items": 5,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 5,
+                  "bounding box": [
+                    234.0,
+                    401.678,
+                    516.705,
+                    431.246
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "(i) the coordination of service delivery for individuals with Sickle Cell Disease;",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 5,
+                  "bounding box": [
+                    234.0,
+                    387.878,
+                    400.032,
+                    403.646
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "(ii) genetic counseling and testing;",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 5,
+                  "bounding box": [
+                    234.0,
+                    360.278,
+                    518.566,
+                    389.846
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "(iii) bundling of technical services related to the prevention and treatment of Sickle Cell Disease;",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 5,
+                  "bounding box": [
+                    234.0,
+                    346.538,
+                    426.985,
+                    362.306
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "(iv) training of health professionals; and",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 5,
+                  "bounding box": [
+                    234.0,
+                    291.338,
+                    520.592,
+                    348.506
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "(v) identifying and establishing other efforts related to the expansion and coordination of education, treatment, and continuity of care programs for individuals with Sickle Cell Disease.",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            198.0,
+            277.538,
+            406.254,
+            293.306
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(B) GRANT AWARD REQUIREMENTS-",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        234.0,
+        180.939,
+        516.708,
+        279.506
+      ],
+      "pdfua_tag": "L",
+      "level": "5",
+      "numbering style": "roman numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            234.0,
+            222.339,
+            516.708,
+            279.506
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(i) GEOGRAPHIC DIVERSITY- The Administrator shall, to the extent practicable, award grants under this section to eligible entities located in different regions of the United States.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            234.0,
+            180.939,
+            511.921,
+            224.306
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(ii) PRIORITY- In awarding grants under this subsection, the Administrator shall give priority to awarding grants to eligible entities that are--",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        270.0,
+        84.339,
+        519.725,
+        182.907
+      ],
+      "pdfua_tag": "L",
+      "level": "7",
+      "numbering style": "roman numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            270.0,
+            111.939,
+            519.725,
+            182.907
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(I) Federally-qualified health centers that have a partnership or other arrangement with a comprehensive Sickle Cell Disease treatment center that does not receive funds from the National Institutes of Health; or",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            270.0,
+            84.339,
+            516.66,
+            113.907
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(II) Federally-qualified health centers that intend to develop a partnership or other arrangement with a",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "type": "paragraph",
+      "text": "comprehensive Sickle Cell Disease treatment center that does not receive funds from the National Institutes of Health.",
+      "page": 6,
+      "bbox": [
+        270.0,
+        677.676,
+        519.725,
+        721.044
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 56,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        162.0,
+        318.938,
+        520.02,
+        679.644
+      ],
+      "pdfua_tag": "L",
+      "level": "6",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 51,
+      "next list id": 61,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            162.0,
+            622.477,
+            520.02,
+            679.644
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(2) ADDITIONAL REQUIREMENTS- An eligible entity awarded a grant under this subsection shall use funds made available under the grant to carry out, in addition to the activities described in paragraph (1)(A), the following activities:",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 8,
+              "level": "7",
+              "page number": 6,
+              "bounding box": [
+                198.0,
+                332.738,
+                513.253,
+                624.444
+              ],
+              "numbering style": "english letters",
+              "number of list items": 4,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 6,
+                  "bounding box": [
+                    198.0,
+                    581.077,
+                    507.952,
+                    624.444
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "(A) To facilitate and coordinate the delivery of education, treatment, and continuity of care for individuals with Sickle Cell Disease under--",
+                  "kids": [
+                    {
+                      "type": "list",
+                      "pdfua_tag": "L",
+                      "id": 6,
+                      "level": "5",
+                      "page number": 6,
+                      "bounding box": [
+                        234.0,
+                        470.677,
+                        519.979,
+                        583.045
+                      ],
+                      "numbering style": "roman numbers",
+                      "number of list items": 3,
+                      "list items": [
+                        {
+                          "type": "list item",
+                          "pdfua_tag": "LI",
+                          "page number": 6,
+                          "bounding box": [
+                            234.0,
+                            539.677,
+                            519.979,
+                            583.045
+                          ],
+                          "font": "TimesNewRomanPSMT",
+                          "font size": 12.0,
+                          "text color": "[0.0]",
+                          "content": "(i) the entity's collaborative agreement with a communitybased Sickle Cell Disease organization or a nonprofit entity that works with individuals who have Sickle Cell Disease;",
+                          "kids": []
+                        },
+                        {
+                          "type": "list item",
+                          "pdfua_tag": "LI",
+                          "page number": 6,
+                          "bounding box": [
+                            234.0,
+                            512.077,
+                            517.278,
+                            541.645
+                          ],
+                          "font": "TimesNewRomanPSMT",
+                          "font size": 12.0,
+                          "text color": "[0.0]",
+                          "content": "(ii) the Sickle Cell Disease newborn screening program for the State in which the entity is located; and",
+                          "kids": []
+                        },
+                        {
+                          "type": "list item",
+                          "pdfua_tag": "LI",
+                          "page number": 6,
+                          "bounding box": [
+                            234.0,
+                            470.677,
+                            519.726,
+                            514.045
+                          ],
+                          "font": "TimesNewRomanPSMT",
+                          "font size": 12.0,
+                          "text color": "[0.0]",
+                          "content": "(iii) the maternal and child health program under title V of the Social Security Act (42 U.S.C. 701 et seq.) for the State in which the entity is located.",
+                          "kids": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 6,
+                  "bounding box": [
+                    198.0,
+                    443.077,
+                    502.212,
+                    472.645
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "(B) To train nursing and other health staff who provide care for individuals with Sickle Cell Disease.",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 6,
+                  "bounding box": [
+                    198.0,
+                    387.878,
+                    513.253,
+                    445.045
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "(C) To enter into a partnership with adult or pediatric hematologists in the region and other regional experts in Sickle Cell Disease at tertiary and academic health centers and State and county health offices.",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 6,
+                  "bounding box": [
+                    198.0,
+                    332.738,
+                    509.941,
+                    389.846
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "(D) To identify and secure resources for ensuring reimbursement under the medicaid program, State children's health insurance program, and other health programs for the prevention and treatment of Sickle Cell Disease.",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            162.0,
+            318.938,
+            389.726,
+            334.706
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(3) NATIONAL COORDINATING CENTER-",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        198.0,
+        236.138,
+        494.946,
+        320.906
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "english letters",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            198.0,
+            263.738,
+            494.946,
+            320.906
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(A) ESTABLISHMENT- The Administrator shall enter into a contract with an entity to serve as the National Coordinating Center for the demonstration program conducted under this subsection.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            198.0,
+            236.138,
+            489.036,
+            265.706
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(B) ACTIVITIES DESCRIBED- The National Coordinating Center shall--",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        234.0,
+        84.339,
+        521.976,
+        238.106
+      ],
+      "pdfua_tag": "L",
+      "level": "5",
+      "numbering style": "roman numbers",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            234.0,
+            180.939,
+            521.976,
+            238.106
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(i) collect, coordinate, monitor, and distribute data, best practices, and findings regarding the activities funded under grants made to eligible entities under the demonstration program;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            234.0,
+            139.539,
+            491.952,
+            182.907
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(ii) develop a model protocol for eligible entities with respect to the prevention and treatment of Sickle Cell Disease;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            234.0,
+            111.939,
+            519.253,
+            141.507
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(iii) develop educational materials regarding the prevention and treatment of Sickle Cell Disease; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            234.0,
+            84.339,
+            507.569,
+            113.907
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(iv) prepare and submit to Congress a final report that includes recommendations regarding the effectiveness of",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "type": "paragraph",
+      "text": "the demonstration program conducted under this subsection and such direct outcome measures as--",
+      "page": 7,
+      "bbox": [
+        234.0,
+        691.476,
+        520.622,
+        721.044
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 60,
+      "type": "list",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        270.0,
+        594.877,
+        511.174,
+        693.444
+      ],
+      "pdfua_tag": "L",
+      "level": "6",
+      "numbering style": "roman numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            270.0,
+            636.276,
+            504.162,
+            693.444
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(I) the number and type of health care resources utilized (such as emergency room visits, hospital visits, length of stay, and physician visits for individuals with Sickle Cell Disease); and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            270.0,
+            594.877,
+            511.174,
+            638.244
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(II) the number of individuals that were tested and subsequently received genetic counseling for the sickle cell trait.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "type": "list",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        162.0,
+        208.539,
+        521.28,
+        596.845
+      ],
+      "pdfua_tag": "L",
+      "level": "6",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "previous list id": 56,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            162.0,
+            539.677,
+            521.28,
+            596.845
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(4) APPLICATION- An eligible entity desiring a grant under this subsection shall submit an application to the Administrator at such time, in such manner, and containing such information as the Administrator may require.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            162.0,
+            525.877,
+            348.091,
+            541.645
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(5) DEFINITIONS- In this subsection:",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 9,
+              "level": "7",
+              "page number": 7,
+              "bounding box": [
+                198.0,
+                249.938,
+                521.585,
+                527.845
+              ],
+              "numbering style": "english letters",
+              "number of list items": 3,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 7,
+                  "bounding box": [
+                    198.0,
+                    484.477,
+                    495.422,
+                    527.845
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "(A) ADMINISTRATOR- The term `Administrator' means the Administrator of the Health Resources and Services Administration.",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 7,
+                  "bounding box": [
+                    198.0,
+                    443.077,
+                    521.585,
+                    486.445
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "(B) ELIGIBLE ENTITY- The term `eligible entity' means a Federally-qualified health center, a nonprofit hospital or clinic, or a university health center that provides primary health care, that--",
+                  "kids": [
+                    {
+                      "type": "list",
+                      "pdfua_tag": "L",
+                      "id": 5,
+                      "level": "5",
+                      "page number": 7,
+                      "bounding box": [
+                        234.0,
+                        305.138,
+                        514.062,
+                        445.045
+                      ],
+                      "numbering style": "roman numbers",
+                      "number of list items": 2,
+                      "list items": [
+                        {
+                          "type": "list item",
+                          "pdfua_tag": "LI",
+                          "page number": 7,
+                          "bounding box": [
+                            234.0,
+                            387.878,
+                            514.062,
+                            445.045
+                          ],
+                          "font": "TimesNewRomanPSMT",
+                          "font size": 12.0,
+                          "text color": "[0.0]",
+                          "content": "(i) has a collaborative agreement with a community-based Sickle Cell Disease organization or a nonprofit entity with experience in working with individuals who have Sickle Cell Disease; and",
+                          "kids": []
+                        },
+                        {
+                          "type": "list item",
+                          "pdfua_tag": "LI",
+                          "page number": 7,
+                          "bounding box": [
+                            234.0,
+                            305.138,
+                            512.962,
+                            389.846
+                          ],
+                          "font": "TimesNewRomanPSMT",
+                          "font size": 12.0,
+                          "text color": "[0.0]",
+                          "content": "(ii) demonstrates to the Administrator that either the Federally-qualified health center, the nonprofit hospital or clinic, the university health center, the organization or entity described in clause (i), or the experts described in paragraph (2)(C), has at least 5 years of experience in working with individuals who have Sickle Cell Disease.",
+                          "kids": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 7,
+                  "bounding box": [
+                    198.0,
+                    249.938,
+                    517.392,
+                    307.106
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "(C) FEDERALLY-QUALIFIED HEALTH CENTER- The term `Federally-qualified health center' has the meaning given that term in section 1905(l)(2)(B) of the Social Security Act (42 U.S.C. 1396d(l)(2)(B)).",
+                  "kids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            162.0,
+            208.539,
+            519.288,
+            251.906
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(6) AUTHORIZATION OF APPROPRIATIONS- There is authorized to be appropriated to carry out this subsection, $10,000,000 for each of fiscal years 2005 through 2009.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "type": "list",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        126.0,
+        153.339,
+        509.726,
+        210.507
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "english letters",
+      "number of list items": 1,
+      "previous list id": 50,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            126.0,
+            153.339,
+            509.726,
+            210.507
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(d) EFFECTIVE DATE- The amendments made by subsections (a) and (b) take effect on the date of enactment of this Act and apply to medical assistance and services provided under title XIX of the Social Security Act (42 U.S.C. 1396 et seq.) on or after that date.",
+          "kids": []
+        }
+      ]
+    }
+  ]
+}

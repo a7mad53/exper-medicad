@@ -1,0 +1,1387 @@
+{
+  "id": "53911",
+  "elements": [
+    {
+      "id": 7,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        345.48,
+        656.88,
+        546.96,
+        737.52
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD11002_images/imageFile1.png"
+    },
+    {
+      "id": 8,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        674.026,
+        283.959,
+        719.67
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 9,
+      "type": "paragraph",
+      "text": "Center for Medicaid, CHIP and Survey & Certification",
+      "page": 1,
+      "bbox": [
+        72.0,
+        647.133,
+        357.252,
+        661.6
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua-Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 10,
+      "type": "paragraph",
+      "text": "SMDL# 11-002",
+      "page": 1,
+      "bbox": [
+        396.0,
+        632.916,
+        472.2,
+        648.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 11,
+      "type": "paragraph",
+      "text": "ARRA# 8 April 8, 2011",
+      "page": 1,
+      "bbox": [
+        72.0,
+        591.516,
+        447.36,
+        634.884
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "Re: Technical changes impacting the Medicaid EHR Incentive Program from the 2010 Medicare and Medicaid Extenders Act",
+      "page": 1,
+      "bbox": [
+        288.0,
+        536.076,
+        539.208,
+        579.672
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "Dear State Medicaid Director: This letter provides guidance to State Medicaid agencies regarding technical changes in section 4201 of the American Recovery and Reinvestment Act of 2009 (the Recovery Act), Pub. L. 1115, as a result of section 205(e) of the Medicare and Medicaid Extenders Act of 2010 (the Extenders Act), Pub. L. 111-309. The Extenders Act, enacted on December 15, 2010, amended sections 1903(t)(3)(E) and 1903(t)(6)(B) of the Social Security Act (the Act). The amended sections change the requirements for an Eligible Professional (EP) to demonstrate the “net average allowable costs,” the contributions from other sources, and the 15 percent provider contribution to participate in the Medicaid Electronic Health Record (EHR) Incentive Payment Program. The Extenders Act now provides that an EP has met this responsibility, as long as the incentive payment is not in excess of 85 percent of the net average allowable cost ($21,250 for first year payments).",
+      "page": 1,
+      "bbox": [
+        72.0,
+        343.116,
+        536.436,
+        524.484
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 15,
+      "type": "heading",
+      "text": "Summary",
+      "page": 1,
+      "bbox": [
+        72.0,
+        315.276,
+        122.52,
+        331.272
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "Prior to the Extenders Act, Medicaid EPs who wanted to participate in the EHR Incentive Payment Program were required to provide documentation of certain costs related to acquiring and implementing certified EHR technology. The Extenders Act amended the Medicaid EHR Incentive Program by allowing for providers to simply document and attest that they have adopted, implemented, upgraded, or meaningfully used certified EHR technology, while allowing the Centers for Medicare & Medicaid Services (CMS) to set these average costs.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        232.716,
+        525.84,
+        317.484
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 18,
+      "type": "heading",
+      "text": "Background",
+      "page": 1,
+      "bbox": [
+        72.0,
+        204.876,
+        135.432,
+        220.872
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "The documentation originally required by an EP for demonstrating the “net average allowable costs,” and the contribution amounts from other sources, is no longer required as the Extenders Act allows CMS to establish the average payment that Medicaid EPs will receive from other (non-governmental) sources. As a result, rather than requiring each EP to calculate the payments received from outside sources, each will use the average costs and contribution amount established by CMS. After conducting a meta-analysis of existing data of an EP’s costs to adopt, implement, or upgrade certified EHR technology, CMS has determined that average contributions from outside sources should not exceed $29,000.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        94.716,
+        538.68,
+        207.084
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "The documentation originally required by an EP to demonstrate that he or she contributed 15 percent (e.g., $3,750 for Year 1) of the “net average allowable costs” is also no longer needed. The Extenders Act now provides that an EP has met this responsibility as long as the incentive payment is not in excess of 85 percent of the net average allowable cost ($21,250).",
+      "page": 2,
+      "bbox": [
+        72.0,
+        664.116,
+        525.888,
+        721.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 24,
+      "type": "heading",
+      "text": "Calculations",
+      "page": 2,
+      "bbox": [
+        72.0,
+        636.276,
+        136.068,
+        652.272
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 23,
+      "type": "paragraph",
+      "text": "As shown in the table below, in rulemaking, CMS determined the average allowable cost to acquire certified EHR technology and implementation support for the purposes of this program to be $54,000. The statute – as amended by the Extenders Act – requires the agency to reduce net average allowable costs by average contributions from certain outside sources. In addition, the statute, as originally enacted, requires that in no case will net average allowable costs exceed $25,000 in Year 1 (or $10,000 in subsequent years). Thus, to reach the statutory maximum of $25,000 for net average allowable costs in Year 1, the average contribution from outside sources cannot exceed $29,000. As we have determined that average contributions are less than $29,000, the “net average allowable cost” for this program remains at the statutory maximum of $25,000 per EP for the first payment year.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        498.516,
+        539.04,
+        638.484
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "Also, as long as the State can verify that no more than 85 percent of the net average allowable cost was paid to the EP as an incentive payment, an EP is determined to have met the remaining 15 percent of the cost under section 1903(t)(6)(B) of the Act. Additionally, all EPs are deemed to have met the requirement that no more than $29,000 be received in contributions from other (non-governmental) sources.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        415.716,
+        532.92,
+        486.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 27,
+      "type": "heading",
+      "text": "Determination of Net Average Allowable Costs for the First Payment Year",
+      "page": 2,
+      "bbox": [
+        115.32,
+        395.676,
+        496.488,
+        411.672
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 29,
+      "type": "table",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        66.36,
+        126.0,
+        530.64,
+        390.6
+      ],
+      "pdfua_tag": "Table",
+      "level": "1",
+      "number of rows": 4,
+      "number of columns": 4,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                66.84,
+                362.28,
+                143.4,
+                390.12
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 2,
+                  "bounding box": [
+                    78.0,
+                    361.596,
+                    131.82,
+                    391.392
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "First Year Variables1"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                143.4,
+                362.28,
+                201.96,
+                390.12
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 2,
+                  "bounding box": [
+                    149.28,
+                    361.596,
+                    195.948,
+                    377.592
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Amounts"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                201.96,
+                362.28,
+                395.4,
+                390.12
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 7,
+                  "page number": 2,
+                  "bounding box": [
+                    216.96,
+                    361.596,
+                    380.268,
+                    377.592
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Prior to Extenders Act Changes"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                395.4,
+                362.28,
+                530.16,
+                390.12
+              ],
+              "row number": 1,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 2,
+                  "bounding box": [
+                    437.16,
+                    361.596,
+                    488.4,
+                    377.592
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Currently"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                66.84,
+                292.8,
+                143.4,
+                362.28
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 11,
+                  "page number": 2,
+                  "bounding box": [
+                    72.0,
+                    319.956,
+                    121.968,
+                    363.324
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Average Allowable Costs"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                143.4,
+                292.8,
+                201.96,
+                362.28
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 12,
+                  "page number": 2,
+                  "bounding box": [
+                    148.8,
+                    347.556,
+                    187.8,
+                    363.324
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$54,000"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                201.96,
+                292.8,
+                395.4,
+                362.28
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 13,
+                  "page number": 2,
+                  "bounding box": [
+                    207.36,
+                    292.356,
+                    387.288,
+                    363.324
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Determined through a CMS metaanalysis, described in both the Notice of Proposed Rulemaking (75 Fed. Reg. 1844) and the Final Rule (75 Fed. Reg. 44314)."
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                395.4,
+                292.8,
+                530.16,
+                362.28
+              ],
+              "row number": 2,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 14,
+                  "page number": 2,
+                  "bounding box": [
+                    400.8,
+                    347.556,
+                    455.28,
+                    363.324
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "No change."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                66.84,
+                209.52,
+                143.4,
+                292.8
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 15,
+                  "page number": 2,
+                  "bounding box": [
+                    72.0,
+                    250.476,
+                    138.108,
+                    293.844
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Contributions from Other Sources"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                143.4,
+                209.52,
+                201.96,
+                292.8
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 16,
+                  "page number": 2,
+                  "bounding box": [
+                    148.8,
+                    250.476,
+                    191.736,
+                    293.844
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Does not exceed $29,000"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                201.96,
+                209.52,
+                395.4,
+                292.8
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 17,
+                  "page number": 2,
+                  "bounding box": [
+                    207.36,
+                    209.076,
+                    381.648,
+                    293.844
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Subtracted from Average Allowable Costs to reach “Net” Average Allowable Costs. An EP was required to show documentation of all contributions from certain other sources."
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                395.4,
+                209.52,
+                530.16,
+                292.8
+              ],
+              "row number": 3,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 18,
+                  "page number": 2,
+                  "bounding box": [
+                    400.8,
+                    222.876,
+                    516.048,
+                    293.844
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "No documentation is needed. We have determined that average contributions do not exceed $29,000."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                66.84,
+                126.48,
+                143.4,
+                209.52
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 19,
+                  "page number": 2,
+                  "bounding box": [
+                    72.0,
+                    125.796,
+                    124.356,
+                    210.564
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Capped Amount of “Net” Average Allowable Costs"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                143.4,
+                126.48,
+                201.96,
+                209.52
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 20,
+                  "page number": 2,
+                  "bounding box": [
+                    148.8,
+                    194.796,
+                    187.8,
+                    210.564
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$25,000"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                201.96,
+                126.48,
+                395.4,
+                209.52
+              ],
+              "row number": 4,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 21,
+                  "page number": 2,
+                  "bounding box": [
+                    207.36,
+                    180.996,
+                    380.16,
+                    210.564
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Capped by statute and designated in CMS Final Rule."
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                395.4,
+                126.48,
+                530.16,
+                209.52
+              ],
+              "row number": 4,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 22,
+                  "page number": 2,
+                  "bounding box": [
+                    400.8,
+                    194.796,
+                    455.28,
+                    210.564
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "No change."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.0,
+        71.697,
+        518.34,
+        108.43
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 37,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            71.697,
+            518.34,
+            108.43
+          ],
+          "font": "Calibri",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1 These same concepts (but not figures) apply to the second through sixth years, integrating the figures from the Final Rule. Ultimately, the incentive paid in the second through sixth years is still the statutory maximum of $8,500.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "type": "table",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        66.36,
+        510.96,
+        530.64,
+        720.0
+      ],
+      "pdfua_tag": "Table",
+      "level": "3",
+      "number of rows": 3,
+      "number of columns": 4,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                66.84,
+                691.68,
+                143.4,
+                719.52
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 3,
+                  "bounding box": [
+                    78.6,
+                    690.996,
+                    131.448,
+                    720.792
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "First Year Variables"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                143.4,
+                691.68,
+                201.96,
+                719.52
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 3,
+                  "bounding box": [
+                    149.28,
+                    690.996,
+                    195.948,
+                    706.992
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Amounts"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                201.96,
+                691.68,
+                395.4,
+                719.52
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 3,
+                  "bounding box": [
+                    216.96,
+                    690.996,
+                    380.268,
+                    706.992
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Prior to Extenders Act Changes"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                395.4,
+                691.68,
+                530.16,
+                719.52
+              ],
+              "row number": 1,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 3,
+                  "bounding box": [
+                    437.16,
+                    690.996,
+                    488.4,
+                    706.992
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Currently"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                66.84,
+                608.4,
+                143.4,
+                691.68
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    663.156,
+                    133.44,
+                    692.724
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Contribution from the EP"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                143.4,
+                608.4,
+                201.96,
+                691.68
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 11,
+                  "page number": 3,
+                  "bounding box": [
+                    148.8,
+                    676.956,
+                    181.8,
+                    692.724
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$3,750"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                201.96,
+                608.4,
+                395.4,
+                691.68
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 12,
+                  "page number": 3,
+                  "bounding box": [
+                    207.36,
+                    621.756,
+                    386.256,
+                    692.724
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "An EP was required to demonstrate that he or she had contributed at least 15 percent of the net average allowable costs towards a certified EHR."
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                395.4,
+                608.4,
+                530.16,
+                691.68
+              ],
+              "row number": 2,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 13,
+                  "page number": 3,
+                  "bounding box": [
+                    400.8,
+                    607.956,
+                    518.088,
+                    692.724
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "No documentation needed. Determined to have been met by virtue of EP receiving no more than $21,250 in the first payment year."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                66.84,
+                511.44,
+                143.4,
+                608.4
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 14,
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    579.876,
+                    117.9,
+                    609.444
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Incentive payment2"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                143.4,
+                511.44,
+                201.96,
+                608.4
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 15,
+                  "page number": 3,
+                  "bounding box": [
+                    148.8,
+                    593.676,
+                    187.8,
+                    609.444
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$21,250"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                201.96,
+                511.44,
+                395.4,
+                608.4
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 16,
+                  "page number": 3,
+                  "bounding box": [
+                    207.36,
+                    524.676,
+                    387.6,
+                    609.444
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "85 percent of the Net Average Allowable Costs; determined through statute. An EP could receive less than this amount if he or she had contributions from other sources exceeding $29,000."
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                395.4,
+                511.44,
+                530.16,
+                608.4
+              ],
+              "row number": 3,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 17,
+                  "page number": 3,
+                  "bounding box": [
+                    400.8,
+                    510.876,
+                    518.076,
+                    609.444
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "All EPs will receive the maximum incentive payment of $21,250, as all EPs will be determined to have contributions from other sources under $29,000."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "type": "caption",
+      "text": "Please contact Mr. Rick Friedman, Director, Division of State Systems, of my staff, at 410-786-4451, or Richard.Friedman@cms.hhs.gov, if you have any questions.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        468.876,
+        485.136,
+        498.444
+      ],
+      "linked content id": 33,
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 35,
+      "type": "paragraph",
+      "text": "Sincerely, /s/ Cindy Mann",
+      "page": 3,
+      "bbox": [
+        288.0,
+        386.196,
+        348.24,
+        457.164
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 37,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        71.993,
+        71.459,
+        523.39,
+        97.125
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 31,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            71.993,
+            71.459,
+            523.39,
+            97.125
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2 This figure is further reduced to two-thirds for pediatricians qualifying with reduced Medicaid patient volumes. This is described at 42 CFR 495.310.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "cc: CMS Regional Administrators CMS Associate Regional Administrators Division of Medicaid and Children’s Health Matt Salo Executive Director National Association of Medicaid Directors Alan R. Weil, J.D., M.P.P. Executive Director National Academy for State Health Policy Director of Health Legislation National Governors Association Rick Fenton Acting Director Health Services Division American Public Human Services Association Christine Evans, M.P.H. Director, Government Relations Association of State and Territorial Health Officials Debra Miller Director for Health Policy Council of State Governments Joy Wilson Director, Health Committee National Conference of State Legislatures Christine Evans, M.P.H. Director, Government Relations Association of State and Territorial Health Officials Alan R. Weil, J.D., M.P.P. Executive Director National Academy for State Health Policy",
+      "page": 4,
+      "bbox": [
+        72.0,
+        139.716,
+        321.348,
+        721.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

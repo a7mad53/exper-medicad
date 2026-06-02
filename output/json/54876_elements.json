@@ -1,0 +1,2860 @@
+{
+  "id": "54876",
+  "elements": [
+    {
+      "id": 9,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        345.6,
+        678.78,
+        547.2,
+        759.42
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD073108_images/imageFile1.png"
+    },
+    {
+      "id": 10,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        696.151,
+        284.191,
+        741.75
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 11,
+      "type": "heading",
+      "text": "Center for Medicaid and State Operations",
+      "page": 1,
+      "bbox": [
+        72.0,
+        669.213,
+        291.276,
+        683.68
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "BookAntiqua-Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "SMDL #08-004 July 31, 2008",
+      "page": 1,
+      "bbox": [
+        324.0,
+        627.156,
+        508.32,
+        670.464
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "Dear State Medicaid Director: The Centers for Medicare & Medicaid Services (CMS) is issuing this State Medicaid Director Letter to provide guidance related to coordination of State Medicaid payment policies with policies recently adopted by the Medicare program. This is needed when hospital providers bill for selected hospital-acquired conditions (HACs), including some conditions on the National Quality Forum’s (NQF) list of Serious Reportable Events (commonly referred to as “Never Events”). This letter specifically:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        503.016,
+        532.358,
+        615.324
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 15,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        108.0,
+        406.536,
+        532.294,
+        491.244
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            108.0,
+            475.476,
+            515.561,
+            491.244
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(1) Provides a brief overview of CMS’ Medicare payment policy for selected HACs;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            108.0,
+            447.876,
+            532.294,
+            463.644
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(2) Provides a brief overview of policy considerations for State Medicaid programs; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            108.0,
+            406.536,
+            510.096,
+            436.104
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(3) Provides direction as to how States can implement policies that are aligned with Medicare to prevent payment liability as a secondary payer.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "type": "heading",
+      "text": "Background",
+      "page": 1,
+      "bbox": [
+        72.0,
+        378.816,
+        135.337,
+        394.812
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "According to a study by the Centers for Disease Control & Prevention (CDC), common medical errors total more than $4.5 billion in additional health spending a year. Other studies have shown that hospitals only bear a small percentage of the total costs associated with preventable medical errors. Prompted by the landmark study by the Institute of Medicine titled “To Err is Human: Building a Safer Health System,” the NQF created a list of 28 Never Events (Table A enclosed).",
+      "page": 1,
+      "bbox": [
+        72.0,
+        282.456,
+        533.707,
+        367.164
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "The NQF defines Never Events as errors in medical care that are of concern to both the public and health care professionals and providers, clearly identifiable and measurable (and thus feasible to include in a reporting system), and of a nature such that the risk of occurrence is significantly influenced by the policies and procedures of the health care organization. The Medicare HACs discussed below overlap to some extent with the 28 NQF Never Events, but not all HACs are included in the 28 NQF Never Events.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        185.916,
+        535.404,
+        270.624
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "For the Medicare HAC payment policy, certain conditions have been selected according to the criteria in section 5001(c) of the Deficit Reduction Act (DRA) of 2005. This provision amended Medicare hospital payment provisions at section 1886(d)(4)(D) of the Social Security Act to require the Secretary to select at least two HACs that are: (1) high cost, high volume, or both;",
+      "page": 1,
+      "bbox": [
+        72.0,
+        116.976,
+        536.602,
+        174.084
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "(2) identified through ICD-9-CM coding as a complicating condition or major complicating condition that, when present as a secondary diagnosis at discharge, results in payment at a higher Medicare Severity-Diagnosis Related Group (MS-DRG); and (3) reasonably preventable through",
+      "page": 1,
+      "bbox": [
+        72.0,
+        75.576,
+        538.291,
+        118.944
+      ],
+      "pdfua_tag": "P",
+      "level": "2",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "application of evidence-based guidelines. CMS required hospitals to begin reporting on claims for discharges, beginning October 1, 2007, whether or not the selected conditions were present on admission. When acquired in a hospital, these selected conditions will no longer lead to higher Medicare payment.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        672.096,
+        528.95,
+        729.264
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 23,
+      "type": "paragraph",
+      "text": "The CMS exercised its authority under section 5001(c) of the DRA by announcing that Medicare will no longer pay the extra cost of treating the following categories of conditions that occur while the patient is in the hospital.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        616.956,
+        537.904,
+        660.324
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 24,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.0,
+        472.116,
+        524.448,
+        604.284
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 8,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            588.516,
+            261.714,
+            604.284
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• pressure ulcer stages III and IV;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            573.816,
+            188.618,
+            589.584
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• falls and trauma;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            545.436,
+            524.448,
+            574.944
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• surgical site infection after bariatric surgery for obesity, certain orthopedic procedures, and bypass surgery (mediastinitis);",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            530.736,
+            291.33,
+            546.504
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• vascular-catheter associated infection;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            516.096,
+            310.394,
+            531.864
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• catheter-associated urinary tract infection;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            501.456,
+            289.754,
+            517.224
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• administration of incompatible blood;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            486.816,
+            194.578,
+            502.584
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• air embolism; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            472.116,
+            359.395,
+            487.884
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• foreign object unintentionally retained after surgery.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "Beginning October 1, 2008, Medicare will no longer pay the higher MS-DRG for these conditions. In the 2009 Medicare Inpatient Prospective Payment System Update Regulation (CMS-1390-F), Medicare announced that certain categories of conditions would be covered under the HAC policy effective October 1, 2008. Newly added conditions include deep vein thromboses and pulmonary emboli associated with knee and hip replacements, and certain manifestations of poor glycemic control. In addition, Medicare is announcing it is initiating the National Coverage Determination process to review Medicare coverage of three Never Events (surgery on wrong body part, surgery on wrong patient, and performing the wrong surgery on a patient).",
+      "page": 2,
+      "bbox": [
+        72.0,
+        334.296,
+        531.439,
+        460.344
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "Medicare will no longer pay the higher MS-DRGs arising from these selected conditions if they arose in the course of an admission. Theoretically, for dual eligibles, the hospital could then attempt to bill Medicaid as a secondary payer, and the decision to balance bill would vary by State as to whether a coordinated denial by the State Medicaid program and the Medicare program would occur.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        251.556,
+        531.986,
+        322.464
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "Additional information on the Medicare Payment policy can be found at: www.cms.hhs.gov/HospitalAcqCond.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        210.216,
+        422.03,
+        239.784
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 28,
+      "type": "heading",
+      "text": "Medicaid Policy Considerations",
+      "page": 2,
+      "bbox": [
+        72.0,
+        182.496,
+        234.73,
+        198.492
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "Given the large number of dual eligibles, CMS wants to clearly articulate the payment policy for Medicaid as a secondary payer for Medicare non-payment. The intention is to avoid Federal and State fiscal consequences from the provider’s improper patient care. Therefore, States are encouraged to implement Medicaid payment policies to coordinate their payment policies with the existing Medicare HAC payment policy and prevent this unintended consequence.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        99.876,
+        539.62,
+        170.844
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "To date, States have adopted varying approaches to address these events in their efforts to align payment and quality. According to responses to CMS queries, nearly 20 States already have, or are considering, methods to eliminate payment for some Never Events. Most of these methods utilize all, or a subset of, the 28 Never Events published by the NQF in 2006. Other States have attempted to use their “medical necessity” process to refuse to pay providers for some Never Events.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        644.556,
+        533.335,
+        729.264
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "A State wishing to avoid Medicaid payment liability for treatment for which Medicare will not pay (on a HAC as defined by Medicare) may do so by including a general statement in its section 4.19A of the Medicaid State plan governing inpatient hospital reimbursement. This section can be amended to indicate that approved inpatient hospital rates are not applicable for HACs that either: (1) are specifically listed in the State Plan; (2) are identified as non-payable by Medicare; or (3) that meet criteria identified in the State Plan Amendment. The State Plan Amendment should further indicate that such policy applies to all Medicaid reimbursement provisions contained in section 4.19A, including Medicaid supplemental or enhanced payments and Medicaid disproportionate share hospital payments. The State would also have to ensure the proper Medicaid claims systems are established to limit payment of such events to prevent any attempt by providers to bill Medicaid as a secondary payer. States that choose to submit such an amendment can avoid or limit additional costs by submitting the required Medicaid State plan amendment to CMS as soon as possible.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        451.536,
+        539.406,
+        632.724
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 33,
+      "type": "paragraph",
+      "text": "States are neither required nor limited to devising Never Event policies that deal with the Medicare-Medicaid payment interaction created by the Medicare HAC Policy. CMS encourages the States to consider the entire Medicaid population (not just dual eligibles) and all of the NQF Never Events in the creation of individual State policies. The guiding principle should be that payment and performance need to be linked.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        368.796,
+        537.269,
+        439.704
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "Please join CMS in this effort to improve the care that Medicare and Medicaid beneficiaries receive. This is an important part of the Secretary’s and CMS’ Value Driven Health Care initiative to ensure prudent use of resources to enhance quality care.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        313.656,
+        513.314,
+        356.964
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 35,
+      "type": "paragraph",
+      "text": "If you have questions or would like additional information on this guidance, please contact Mr. John M. Young, Division of Quality, Evaluations & Health Outcomes, at (410) 786-0505 or at john.young@cms.hhs.gov. Thank you for your assistance in this important endeavor.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        258.456,
+        534.408,
+        301.824
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 36,
+      "type": "paragraph",
+      "text": "Sincerely, /s/ Herb B. Kuhn Deputy Administrator Acting Director, Center for Medicaid and State Operations",
+      "page": 3,
+      "bbox": [
+        252.0,
+        148.176,
+        534.074,
+        246.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "Enclosure",
+      "page": 3,
+      "bbox": [
+        72.0,
+        120.576,
+        120.065,
+        136.344
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "cc: CMS Regional Administrators",
+      "page": 4,
+      "bbox": [
+        72.0,
+        699.696,
+        218.719,
+        729.264
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 40,
+      "type": "paragraph",
+      "text": "CMS Associate Regional Administrators Division of Medicaid and Children’s Health",
+      "page": 4,
+      "bbox": [
+        72.0,
+        658.356,
+        283.644,
+        687.864
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "Ann C. Kohler Executive Director National Association of State Medicaid Directors",
+      "page": 4,
+      "bbox": [
+        72.0,
+        603.156,
+        309.043,
+        646.524
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "Joy Wilson Director, Health Committee National Conference of State Legislatures",
+      "page": 4,
+      "bbox": [
+        72.0,
+        548.016,
+        273.401,
+        591.384
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "Matt Salo Director of Health Legislation National Governors Association",
+      "page": 4,
+      "bbox": [
+        72.0,
+        492.876,
+        226.709,
+        536.244
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 44,
+      "type": "paragraph",
+      "text": "Debra Miller Director for Health Policy Council of State Governments",
+      "page": 4,
+      "bbox": [
+        72.0,
+        437.736,
+        217.658,
+        481.044
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "Christie Raniszewski Herrera Director, Health and Human Services Task Force American Legislative Exchange Council",
+      "page": 4,
+      "bbox": [
+        72.0,
+        382.596,
+        308.905,
+        425.904
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "Barbara Levine Director of Policy and Programs Association of State and Territorial Health Officials",
+      "page": 4,
+      "bbox": [
+        72.0,
+        327.396,
+        321.254,
+        370.764
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 48,
+      "type": "paragraph",
+      "text": "Table A",
+      "page": 5,
+      "bbox": [
+        285.48,
+        699.576,
+        326.496,
+        715.572
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 49,
+      "type": "heading",
+      "text": "Patient Safety: CMS Initiatives Addressing Never Events",
+      "page": 5,
+      "bbox": [
+        109.38,
+        680.822,
+        502.581,
+        702.177
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 16.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 50,
+      "type": "table",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        35.22,
+        106.08,
+        549.24,
+        668.46
+      ],
+      "pdfua_tag": "Table",
+      "level": "4",
+      "number of rows": 34,
+      "number of columns": 2,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                616.14,
+                360.0,
+                666.96
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 5,
+                  "bounding box": [
+                    81.414,
+                    640.729,
+                    314.43,
+                    655.366
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Current NQF Serious Reportable Adverse Events"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                616.14,
+                548.745,
+                666.96
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 5,
+                  "bounding box": [
+                    366.247,
+                    628.069,
+                    542.77,
+                    655.366
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "HHS/CMS Value Driven Health Care Efforts"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                590.34,
+                360.0,
+                616.14
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 3,
+                  "page number": 5,
+                  "bounding box": [
+                    161.162,
+                    589.669,
+                    234.774,
+                    604.306
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Surgical Events"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                590.34,
+                548.745,
+                616.14
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                577.2,
+                360.0,
+                590.34
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 5,
+                  "bounding box": [
+                    41.4,
+                    576.589,
+                    165.385,
+                    591.017
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Surgery on wrong body part"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                577.2,
+                548.745,
+                590.34
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 5,
+                  "bounding box": [
+                    379.902,
+                    576.589,
+                    529.042,
+                    591.017
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "National Coverage Determination"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                564.06,
+                360.0,
+                577.2
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 5,
+                  "bounding box": [
+                    41.4,
+                    563.449,
+                    153.552,
+                    577.877
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Surgery on wrong patient"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                564.06,
+                548.745,
+                577.2
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 7,
+                  "page number": 5,
+                  "bounding box": [
+                    379.891,
+                    563.449,
+                    529.042,
+                    577.877
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "National Coverage Determination"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                550.86,
+                360.0,
+                564.06
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 5,
+                  "bounding box": [
+                    41.4,
+                    550.309,
+                    161.792,
+                    564.737
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Wrong surgery on a patient"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                550.86,
+                548.745,
+                564.06
+              ],
+              "row number": 5,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 5,
+                  "bounding box": [
+                    379.902,
+                    550.309,
+                    529.042,
+                    564.737
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "National Coverage Determination"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 6,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                537.72,
+                360.0,
+                550.86
+              ],
+              "row number": 6,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "page number": 5,
+                  "bounding box": [
+                    41.4,
+                    537.109,
+                    225.243,
+                    551.537
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Foreign object left in patient after surgery"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                537.72,
+                548.745,
+                550.86
+              ],
+              "row number": 6,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 11,
+                  "page number": 5,
+                  "bounding box": [
+                    390.092,
+                    537.109,
+                    518.815,
+                    551.537
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Hospital-Acquired Condition"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 7,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                524.58,
+                360.0,
+                537.72
+              ],
+              "row number": 7,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 12,
+                  "page number": 5,
+                  "bounding box": [
+                    41.4,
+                    523.969,
+                    239.15,
+                    538.397
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Post-operative death in normal health patient"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                524.58,
+                548.745,
+                537.72
+              ],
+              "row number": 7,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 8,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                511.44,
+                360.0,
+                524.58
+              ],
+              "row number": 8,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 13,
+                  "page number": 5,
+                  "bounding box": [
+                    41.4,
+                    510.829,
+                    159.171,
+                    525.257
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Implantation of wrong egg"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                511.44,
+                548.745,
+                524.58
+              ],
+              "row number": 8,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 9,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                485.64,
+                360.0,
+                511.44
+              ],
+              "row number": 9,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 14,
+                  "page number": 5,
+                  "bounding box": [
+                    138.302,
+                    484.969,
+                    257.689,
+                    499.606
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Product or Device Events"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                485.64,
+                548.745,
+                511.44
+              ],
+              "row number": 9,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 10,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                472.5,
+                360.0,
+                485.64
+              ],
+              "row number": 10,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 15,
+                  "page number": 5,
+                  "bounding box": [
+                    41.4,
+                    471.889,
+                    300.561,
+                    486.317
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Death/disability associated with use of contaminated drugs"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                472.5,
+                548.745,
+                485.64
+              ],
+              "row number": 10,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 11,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                459.36,
+                360.0,
+                472.5
+              ],
+              "row number": 11,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 16,
+                  "page number": 5,
+                  "bounding box": [
+                    41.4,
+                    458.749,
+                    342.375,
+                    473.177
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Death/disability associated with use of device other than as intended"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                459.36,
+                548.745,
+                472.5
+              ],
+              "row number": 11,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 12,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                446.22,
+                360.0,
+                459.36
+              ],
+              "row number": 12,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 17,
+                  "page number": 5,
+                  "bounding box": [
+                    41.4,
+                    445.609,
+                    302.052,
+                    460.037
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Death/disability associated with intravascular air embolism"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                446.22,
+                548.745,
+                459.36
+              ],
+              "row number": 12,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 18,
+                  "page number": 5,
+                  "bounding box": [
+                    390.169,
+                    445.609,
+                    518.892,
+                    460.037
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Hospital-Acquired Condition"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 13,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                420.42,
+                360.0,
+                446.22
+              ],
+              "row number": 13,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 19,
+                  "page number": 5,
+                  "bounding box": [
+                    138.115,
+                    419.749,
+                    257.83,
+                    434.386
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Patient Protection Events"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                420.42,
+                548.745,
+                446.22
+              ],
+              "row number": 13,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 14,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                407.22,
+                360.0,
+                420.42
+              ],
+              "row number": 14,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 20,
+                  "page number": 5,
+                  "bounding box": [
+                    41.4,
+                    406.669,
+                    192.355,
+                    421.097
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Infant discharged to wrong person"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                407.22,
+                548.745,
+                420.42
+              ],
+              "row number": 14,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 15,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                394.08,
+                360.0,
+                407.22
+              ],
+              "row number": 15,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 21,
+                  "page number": 5,
+                  "bounding box": [
+                    41.4,
+                    393.469,
+                    222.866,
+                    407.897
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Death/disability due to patient elopement"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                394.08,
+                548.745,
+                407.22
+              ],
+              "row number": 15,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 16,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                380.94,
+                360.0,
+                394.08
+              ],
+              "row number": 16,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 22,
+                  "page number": 5,
+                  "bounding box": [
+                    41.4,
+                    380.329,
+                    294.056,
+                    394.757
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Patient suicide or attempted suicide resulting in disability"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                380.94,
+                548.745,
+                394.08
+              ],
+              "row number": 16,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 17,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                355.14,
+                360.0,
+                380.94
+              ],
+              "row number": 17,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 23,
+                  "page number": 5,
+                  "bounding box": [
+                    136.863,
+                    354.469,
+                    259.064,
+                    369.106
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Care Management Events"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                355.14,
+                548.745,
+                380.94
+              ],
+              "row number": 17,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 18,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                342.0,
+                360.0,
+                355.14
+              ],
+              "row number": 18,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 24,
+                  "page number": 5,
+                  "bounding box": [
+                    41.4,
+                    341.389,
+                    257.833,
+                    355.817
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Death/disability associated with medication error"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                342.0,
+                548.745,
+                355.14
+              ],
+              "row number": 18,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 19,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                328.86,
+                360.0,
+                342.0
+              ],
+              "row number": 19,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 25,
+                  "page number": 5,
+                  "bounding box": [
+                    41.4,
+                    328.249,
+                    270.113,
+                    342.677
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Death/disability associated with incompatible blood"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                328.86,
+                548.745,
+                342.0
+              ],
+              "row number": 19,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 26,
+                  "page number": 5,
+                  "bounding box": [
+                    390.246,
+                    328.249,
+                    518.941,
+                    342.677
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Hospital-Acquired Condition"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 20,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                315.72,
+                360.0,
+                328.86
+              ],
+              "row number": 20,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 27,
+                  "page number": 5,
+                  "bounding box": [
+                    41.4,
+                    315.109,
+                    251.296,
+                    329.537
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Maternal death/disability with low risk delivery"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                315.72,
+                548.745,
+                328.86
+              ],
+              "row number": 20,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 21,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                302.58,
+                360.0,
+                315.72
+              ],
+              "row number": 21,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 28,
+                  "page number": 5,
+                  "bounding box": [
+                    41.4,
+                    301.969,
+                    247.105,
+                    316.397
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Death/disability associated with hypoglycemia"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                302.58,
+                548.745,
+                315.72
+              ],
+              "row number": 21,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 29,
+                  "page number": 5,
+                  "bounding box": [
+                    390.246,
+                    301.969,
+                    518.869,
+                    316.397
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Hospital-Acquired Condition"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 22,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                289.38,
+                360.0,
+                302.58
+              ],
+              "row number": 22,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 30,
+                  "page number": 5,
+                  "bounding box": [
+                    41.4,
+                    288.829,
+                    321.629,
+                    303.257
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Death/disability associated with hyperbilirubinemia in neonates"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                289.38,
+                548.745,
+                302.58
+              ],
+              "row number": 22,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 23,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                276.24,
+                360.0,
+                289.38
+              ],
+              "row number": 23,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 31,
+                  "page number": 5,
+                  "bounding box": [
+                    41.4,
+                    275.629,
+                    233.052,
+                    290.057
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Stage 3 or 4 pressure ulcers after admission"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                276.24,
+                548.745,
+                289.38
+              ],
+              "row number": 23,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 32,
+                  "page number": 5,
+                  "bounding box": [
+                    390.213,
+                    275.629,
+                    518.892,
+                    290.057
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Hospital-Acquired Condition"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 24,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                263.1,
+                360.0,
+                276.24
+              ],
+              "row number": 24,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 33,
+                  "page number": 5,
+                  "bounding box": [
+                    41.4,
+                    262.489,
+                    266.611,
+                    276.917
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Death/disability due to spinal manipulative therapy"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                263.1,
+                548.745,
+                276.24
+              ],
+              "row number": 24,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 25,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                237.3,
+                360.0,
+                263.1
+              ],
+              "row number": 25,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 34,
+                  "page number": 5,
+                  "bounding box": [
+                    149.578,
+                    236.629,
+                    246.402,
+                    251.266
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Environment Events"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                237.3,
+                548.745,
+                263.1
+              ],
+              "row number": 25,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 26,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                224.16,
+                360.0,
+                237.3
+              ],
+              "row number": 26,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 35,
+                  "page number": 5,
+                  "bounding box": [
+                    41.4,
+                    223.549,
+                    245.659,
+                    237.977
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Death/disability associated with electric shock"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                224.16,
+                548.745,
+                237.3
+              ],
+              "row number": 26,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 36,
+                  "page number": 5,
+                  "bounding box": [
+                    390.257,
+                    223.549,
+                    518.892,
+                    237.977
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Hospital-Acquired Condition"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 27,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                211.02,
+                360.0,
+                224.16
+              ],
+              "row number": 27,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 37,
+                  "page number": 5,
+                  "bounding box": [
+                    41.4,
+                    210.409,
+                    228.002,
+                    224.837
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Incident due to wrong oxygen or other gas"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                211.02,
+                548.745,
+                224.16
+              ],
+              "row number": 27,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 28,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                197.88,
+                360.0,
+                211.02
+              ],
+              "row number": 28,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 38,
+                  "page number": 5,
+                  "bounding box": [
+                    41.4,
+                    197.269,
+                    316.754,
+                    211.697
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Death/disability associated with a burn incurred within facility"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                197.88,
+                548.745,
+                211.02
+              ],
+              "row number": 28,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 39,
+                  "page number": 5,
+                  "bounding box": [
+                    390.169,
+                    197.269,
+                    518.892,
+                    211.697
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Hospital-Acquired Condition"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 29,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                184.74,
+                360.0,
+                197.88
+              ],
+              "row number": 29,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 40,
+                  "page number": 5,
+                  "bounding box": [
+                    41.4,
+                    184.129,
+                    271.741,
+                    198.557
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Death/disability associated with a fall within facility"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                184.74,
+                548.745,
+                197.88
+              ],
+              "row number": 29,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 41,
+                  "page number": 5,
+                  "bounding box": [
+                    390.158,
+                    184.129,
+                    518.853,
+                    198.557
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Hospital-Acquired Condition"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 30,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                171.54,
+                360.0,
+                184.74
+              ],
+              "row number": 30,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 42,
+                  "page number": 5,
+                  "bounding box": [
+                    41.4,
+                    170.989,
+                    319.227,
+                    185.417
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Death/disability associated with use of restraints within facility"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                171.54,
+                548.745,
+                184.74
+              ],
+              "row number": 30,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 31,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                145.74,
+                360.0,
+                171.54
+              ],
+              "row number": 31,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 43,
+                  "page number": 5,
+                  "bounding box": [
+                    159.361,
+                    145.135,
+                    236.646,
+                    159.772
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Criminal Events"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                145.74,
+                548.745,
+                171.54
+              ],
+              "row number": 31,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 32,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                132.6,
+                360.0,
+                145.74
+              ],
+              "row number": 32,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 44,
+                  "page number": 5,
+                  "bounding box": [
+                    41.4,
+                    131.989,
+                    300.74,
+                    146.593
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Impersonating a heath care provider (i.e., physician, nurse)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                132.6,
+                548.745,
+                145.74
+              ],
+              "row number": 32,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 33,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                119.46,
+                360.0,
+                132.6
+              ],
+              "row number": 33,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 45,
+                  "page number": 5,
+                  "bounding box": [
+                    41.4,
+                    118.849,
+                    140.039,
+                    133.277
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Abduction of a patient"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                119.46,
+                548.745,
+                132.6
+              ],
+              "row number": 33,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 34,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                35.97,
+                106.815,
+                360.0,
+                119.46
+              ],
+              "row number": 34,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 46,
+                  "page number": 5,
+                  "bounding box": [
+                    41.4,
+                    105.709,
+                    284.888,
+                    120.137
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 10.98,
+                  "text color": "[0.0]",
+                  "content": "Sexual assault of a patient within or on facility grounds"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                360.0,
+                106.815,
+                548.745,
+                119.46
+              ],
+              "row number": 34,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

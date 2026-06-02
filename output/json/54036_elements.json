@@ -1,0 +1,211 @@
+{
+  "id": "54036",
+  "elements": [
+    {
+      "id": 1,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        369.0,
+        700.25,
+        552.75,
+        774.0
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cmcs_informational_bulletin_dsh_images/imageFile1.png"
+    },
+    {
+      "id": 2,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        713.991,
+        287.217,
+        756.903
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 3,
+      "type": "caption",
+      "text": "Center for Medicaid, CHIP and Survey & Certification",
+      "page": 1,
+      "bbox": [
+        72.0,
+        686.076,
+        355.392,
+        702.072
+      ],
+      "linked content id": 4,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 4,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        74.4,
+        675.96,
+        537.36,
+        684.0
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cmcs_informational_bulletin_dsh_images/imageFile2.png"
+    },
+    {
+      "id": 5,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        72.0,
+        653.42,
+        277.182,
+        674.695
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 15.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 6,
+      "type": "paragraph",
+      "text": "DATE: June 21, 2011 FROM: Cindy Mann, Director",
+      "page": 1,
+      "bbox": [
+        72.0,
+        585.156,
+        250.236,
+        628.752
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 7,
+      "type": "paragraph",
+      "text": "Center for Medicaid, CHIP and Survey & Certification (CMCS)",
+      "page": 1,
+      "bbox": [
+        144.0,
+        571.356,
+        452.436,
+        587.124
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 8,
+      "type": "paragraph",
+      "text": "SUBJECT: Medicaid Disproportionate Share Hospital (DSH) Audit and Report Information – DSH Redistribution State Plan Amendments (SPA)",
+      "page": 1,
+      "bbox": [
+        72.0,
+        529.716,
+        491.796,
+        559.512
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 9,
+      "type": "paragraph",
+      "text": "As we approach the end of most States’ State plan rate year (SPRY), I am writing to provide you a reminder regarding the opportunity to submit a SPA enabling State redistribution of DSH payments if your independent certified DSH audit and associated reporting shows that payments have been made in excess of the hospital-specific DSH limit.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        460.956,
+        536.76,
+        518.124
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 10,
+      "type": "paragraph",
+      "text": "The 2008 DSH audit and reporting final rule, which implemented section 1001 of the Medicare Prescription Drug, Improvement, and Modernization Act of 2003 (MMA), provided a transition period to States for SPRYs 2005 through 2010. This period was designed to allow adequate time for the Centers for Medicare & Medicaid Services (CMS), States, auditors, and hospitals to work cooperatively in developing and refining DSH reporting and auditing techniques required by statute and regulation while attempting to mitigate or to eliminate the immediate and future fiscal impact realized by States and hospitals.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        350.556,
+        539.016,
+        449.124
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 11,
+      "type": "paragraph",
+      "text": "Beginning in Medicaid SPRY 2011, to the extent that audit findings demonstrate that DSH payments exceed the documented hospital-specific limits, these payments will be treated as overpayments to providers that, pursuant to 42 CFR Part 433, Subpart F, trigger the return of the Federal share to the Federal government. However, if the excess DSH payments are redistributed by the State to other qualifying hospitals as an integral part of the audit process, the Federal share is not required to be returned. If the State wishes to redistribute DSH payments that exceed hospital-specific limits, the Federally approved Medicaid State plan must reflect that payment policy. In order to preserve an effective date for SPRY 2011, States must submit the proposed SPA by the last day of SPRY 2011.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        212.556,
+        536.208,
+        338.724
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "States have considerable flexibility in establishing the redistribution methodology, as long as the methods and standards are consistent with applicable Federal requirements. CMS committed to providing technical guidance, as requested, to ensure that applicable Federal requirements are met.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        143.556,
+        535.488,
+        200.724
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "We look forward to continued efforts and commitment in ensuring that the DSH audits and reports comport with section 1923(j) of the Act, implementing regulations at 42 CFR 447.299 and 42 CFR 447 Subpart D, and related guidance. Should you have any questions please contact Rory Howe at 410-786-4878 or by email at rory.howe@cms.hhs.gov.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        74.556,
+        537.336,
+        131.724
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

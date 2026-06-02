@@ -1,0 +1,4499 @@
+{
+  "id": "56871",
+  "elements": [
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        710.026,
+        283.958,
+        755.67
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 47,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        360.0,
+        701.76,
+        501.24,
+        756.0
+      ],
+      "pdfua_tag": "Figure",
+      "source": "smd16009_images/imageFile1.png"
+    },
+    {
+      "id": 49,
+      "type": "paragraph",
+      "text": "June 27, 2016 Dear State Medicaid Director:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        570.276,
+        216.815,
+        614.04
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 48,
+      "type": "caption",
+      "text": "SMD # 16-009 Re: Mechanized Claims Processing and Information Retrieval Systems – APD Requirements",
+      "page": 1,
+      "bbox": [
+        324.0,
+        611.184,
+        512.52,
+        682.992
+      ],
+      "linked content id": 47,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "This letter provides guidance concerning Advance Planning Document (APD) requirements, specifically around the conditions and standards required for receipt of enhanced funding for Mechanized Claims Processing and Information Retrieval Systems, including both Medicaid eligibility and enrollment (E&E) systems and Medicaid Management Information Systems (MMIS).",
+      "page": 1,
+      "bbox": [
+        72.0,
+        483.156,
+        517.2,
+        558.72
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 51,
+      "type": "paragraph",
+      "text": "On December 4, 2015 the Centers for Medicare & Medicaid Services (CMS) published a final rule, “Mechanized Claims Processing and Information Retrieval Systems (90/10),” which became effective January 1, 2016. This final rule extended enhanced federal funding for Medicaid E&E systems and revised the conditions and standards state Medicaid IT systems must meet to qualify for enhanced federal funding to better support Medicaid eligibility, enrollment, and delivery systems. This final rule also supported existing requirements for modular systems development. This guidance reflects input from commenters in the rulemaking process, our state partners and other stakeholders.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        363.636,
+        538.128,
+        476.4
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 52,
+      "type": "heading",
+      "text": "Background",
+      "page": 1,
+      "bbox": [
+        72.0,
+        325.344,
+        135.432,
+        341.952
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 53,
+      "type": "paragraph",
+      "text": "The recently issued final rule made permanent the applicability of enhanced federal matching rates under section 1903(a)(3) of the Social Security Act (Act) to support the design, development and installation (DDI) and maintenance and operations (M&O) of E&E systems that are streamlined, interoperable with other systems and that provide a consumer-friendly experience. The enhanced federal matching rate is applicable under section 1903(a)(3) to “mechanized claims processing and information retrieval systems.” The final rule amended the regulatory definition of such systems at 42 CFR 433.111(b) to include E&E systems. The broadened definition of such systems, and additional changes made in the applicable requirements for such systems, supported an enterprise approach where individual processes, modules, sub-systems, and systems are interoperable and work together seamlessly to support a unified enterprise.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        165.996,
+        530.807,
+        320.16
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 54,
+      "type": "paragraph",
+      "text": "The final rule modified § 433.112(b) to establish new conditions that states must meet in order to receive approval for enhanced federal funding of E&E and MMIS information technology (IT) projects. The final rule also expanded two of the Medicaid Information Technology Architecture (MITA) conditions and standards that were established with the April 19, 2011 final rule (Refer to Appendix A). States must meet these conditions in order to receive approval for enhanced funding for DDI and M&O activities relating to Medicaid IT systems.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        75.276,
+        539.088,
+        160.44
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 56,
+      "type": "paragraph",
+      "text": "CMS expects that states will continue to submit APDs to support improvement of their Medicaid E&E systems now that enhanced federal matching funds are available on a permanent basis. Going forward, any APD that requests enhanced federal matching funds for Medicaid IT systems must describe how the proposed systems will meet these conditions. Unless otherwise noted, the new conditions apply to both MMIS and Medicaid E&E systems.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        650.316,
+        539.148,
+        721.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 57,
+      "type": "heading",
+      "text": "Expanded Conditions",
+      "page": 2,
+      "bbox": [
+        72.0,
+        619.944,
+        183.108,
+        636.552
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 58,
+      "type": "paragraph",
+      "text": "This final rule expands on two of the MITA conditions and standards originally established in the April 19, 2011 final rule. For the industry standards condition, the final rule revises 42 CFR 433.112(b)(12) to include industry standards adopted by the Office of the National Coordinator for Health Information Technology (ONC) in accordance with 45 CFR Part 170, Subpart B. These industry standards relate to electronic health records (EHRs) and the creation, storage, and exchange of electronic health information.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        523.836,
+        537.24,
+        609.0
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 59,
+      "type": "paragraph",
+      "text": "States and CMS are increasingly investing in health IT infrastructure. These investments are leading to new opportunities to improve program operations, care coordination, and cost efficiency. The MITA framework specifically addresses and supports the use of clinical data, in Medicaid business processes. We expect that states will continue to pursue systems that integrate with health information exchanges and take advantage of available clinical data to improve care coordination. This condition will promote a standardized, interoperable Medicaid IT landscape that will leverage other federal and state investments. States can reference the ONC document, “2016 Interoperability Standards Advisory1” as a resource for considering the standards contained in 45 CFR Part 170, Subpart B, as well as other standards and implementation specifications that help meet specific interoperability needs including the use of more promising standards such as those regarding provider directories, segmentation of sensitive data, or unique device identification.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        350.316,
+        537.288,
+        518.28
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 60,
+      "type": "paragraph",
+      "text": "CMS expects that states will describe how their plans comply with the 2016 Interoperability Standards Advisory (ISA) both in their APD and in relevant artifacts submitted to the Collaborative Application Lifecycle Tool (CALT), or a successor system, throughout the system lifecycle. System development that does not include plans to include clinical data need not reference the ONC standards.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        273.276,
+        535.416,
+        344.64
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 61,
+      "type": "paragraph",
+      "text": "For the interoperability condition and Medicaid E&E systems, the final rule revises 42 CFR 433.112(b)(16) to specify that the system must support seamless coordination and integration with the Marketplace, whether the Federally-facilitated Marketplace (FFM) or a State-based Marketplace (SBM), as well as the Federal Data Services Hub (FDSH).",
+      "page": 2,
+      "bbox": [
+        72.0,
+        210.156,
+        510.767,
+        267.72
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 62,
+      "type": "paragraph",
+      "text": "Interoperability with the FDSH requires that states develop systems and technology that will efficiently exchange data with the FDSH to enable electronic verifications, exchange electronic accounts (FFM states only) and a better overall application process for consumers. CMS expects that states will develop systems with the appropriate architecture and standards that will communicate with the FDSH on an ongoing basis and in conformance with published Business Service Descriptions (BSDs). States must ensure the security and privacy of sensitive data, which includes meeting the requirements of the respective federal agency (e.g., the Internal",
+      "page": 2,
+      "bbox": [
+        72.0,
+        105.516,
+        538.304,
+        204.48
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 64,
+      "type": "paragraph",
+      "text": "1 https://www.healthit.gov/sites/default/files/2016-interoperability-standards-advisory-final-508.pdf",
+      "page": 2,
+      "bbox": [
+        72.0,
+        71.462,
+        470.821,
+        84.878
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.96,
+      "text color": "[0.020004577934741974, 0.38800641894340515, 0.7570000886917114]"
+    },
+    {
+      "id": 67,
+      "type": "paragraph",
+      "text": "Revenue Service (IRS)) as well as MARS-E 2.0 (required for E&E systems only but a best practice for MMIS).",
+      "page": 3,
+      "bbox": [
+        72.0,
+        691.716,
+        507.816,
+        721.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 68,
+      "type": "paragraph",
+      "text": "CMS expects that when states are requesting additional enhanced match for relevant, new activities, they will describe their interoperability approach in Medicaid E&E systems APDs as well as in relevant artifacts submitted to CMS along the system lifecycle, as they have in the past for MITA conditions and standards.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        628.476,
+        537.817,
+        686.04
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 69,
+      "type": "heading",
+      "text": "New Condition - Modified Adjusted Gross Income (MAGI)-based System Functionality",
+      "page": 3,
+      "bbox": [
+        72.0,
+        598.224,
+        519.001,
+        614.832
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 70,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        241.236,
+        534.636,
+        587.28
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "next list id": 75,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            460.716,
+            534.636,
+            587.28
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "The condition described at § 433.112(b)(17) requires that Medicaid E&E systems be able to adequately process MAGI-based Medicaid applications with limited mitigations and workarounds. This condition requires that states demonstrate MAGI-based functionality by meeting critical success factors (CSFs) that we outlined in the final rule at 80 FR 75819. CMS will require states to use CSFs to document system development progress on an ongoing basis, where items remain incomplete and workarounds are still in place (e.g., an online, fillable PDF instead of a dynamic online application). When evaluating state submissions under this condition, CMS will consider the frequency and length of the proposed mitigation, the degree of manual intervention required, and the impact on beneficiaries’ access to benefits.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 38,
+              "page number": 3,
+              "bounding box": [
+                72.0,
+                356.076,
+                526.08,
+                455.04
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "The MAGI-based system functionality condition primarily applies to states’ Medicaid E&E systems. This condition would seldom impact states’ MMIS, and is therefore generally not applicable to those systems. MAGI-based system functionality could be relevant to an MMIS, for interoperability with the Medicaid E&E system for certain functions, for example, to carry out cost sharing requirements, or changes related to Medicaid expansion. CMS expects that states will demonstrate their satisfaction of this condition in the APD as well as in relevant artifacts submitted to CMS along the system lifecycle."
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 39,
+              "page number": 3,
+              "bounding box": [
+                72.0,
+                317.784,
+                241.272,
+                334.392
+              ],
+              "font": "TimesNewRomanPS-BoldMT",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "New Condition – Mitigation Plan"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            241.236,
+            528.155,
+            312.6
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "The condition described at § 433.112(b)(18) requires that states submit mitigation plans addressing strategies to reduce the consequences of failure for all major milestones and functionality. Maintaining a mitigation plan is an industry standard best practice for any major IT build; CMS expects that states will identify potential risks and develop strategies to address those risks throughout the system lifecycle.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "type": "paragraph",
+      "text": "Mitigation plans for major Medicaid E&E system or MMIS projects should address minimum expected functionality, critical success factors, and risk factors as tied to major milestones identified in the APD. The mitigation plans should also reflect key events and dates that would trigger the mitigation, and projected timeframe for the mitigation sunset. States should consider strategies to address risks for the M&O phase of the project, such as staffing issues and software upgrades.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        150.516,
+        534.888,
+        235.56
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 72,
+      "type": "paragraph",
+      "text": "CMS expects states to revise and resubmit their plans to CMS as risks and mitigations change along the system lifecycle. States’ proposed mitigations should be commensurate with the nature and scope of the identified risks. We also expect that states will submit their mitigation plans with the APDs to demonstrate compliance with this condition.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        87.276,
+        539.808,
+        144.84
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 74,
+      "type": "heading",
+      "text": "New Condition – Key Personnel",
+      "page": 4,
+      "bbox": [
+        72.0,
+        696.984,
+        235.296,
+        713.592
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 75,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        72.0,
+        117.036,
+        537.096,
+        686.04
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "previous list id": 70,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            628.476,
+            537.096,
+            686.04
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "The condition described at § 433.112(b)(19) requires that states identify their key state personnel assigned to each major project by name, role, and time commitment. Before we approve a state to launch a major IT initiative, CMS wants to ensure that the state team is adequately resourced. States do not need to provide key vendor personnel for this requirement.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 40,
+              "page number": 4,
+              "bounding box": [
+                72.0,
+                579.036,
+                532.319,
+                622.8
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "As stated in the provision, this information must be included in the APD. For changes to key personnel that occur after an APD is approved, states should notify their CMS points of contact in writing (including by email) and formally reflect the change in the next planned APD update."
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 41,
+              "page number": 4,
+              "bounding box": [
+                72.0,
+                488.316,
+                529.68,
+                573.48
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "This condition refines and strengthens the existing APD requirements regarding personnel resource statements as required under 45 CFR 95.610. For Medicaid E&E APDs, states should include this information in the “Medicaid Eligibility and Enrollment (EE) Implementation Advance Planning Document (IAPD) Template” (OMB Approval Number: 0938-1268). Although there is currently no APD template for MMIS APDs, states must include this information in all MMIS APDs for major IT initiatives."
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 42,
+              "page number": 4,
+              "bounding box": [
+                72.0,
+                457.944,
+                239.592,
+                474.552
+              ],
+              "font": "TimesNewRomanPS-BoldMT",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "New Condition – Documentation"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            306.636,
+            536.64,
+            447.0
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "The condition described at § 433.112(b)(20) requires that states maintain documentation for certain software such that the software could be operated by contractors and other users. This condition is limited to software that is developed using federal funds; it does not apply to Commercial Off-the-Shelf (COTS) software, Software-as-a-Service, or Business-Solutions-as-aService. Adequate documentation means that other users could operate the software with reasonable alterations for a specific hardware or operating system. CMS is neutral as to the specific hardware or operating system that the software uses. Documentation must follow industry standards and best practices, and must include components, procedures, layouts, interfaces, inputs, outputs, and other necessary information so that the systems could be installed and operated by a variety of contractors or other users.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 43,
+              "page number": 4,
+              "bounding box": [
+                72.0,
+                229.596,
+                538.561,
+                300.96
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "While the APD should address how the state plans to maintain documentation, such documentation is not required to be submitted along with the APD. It is the state’s responsibility to make the documentation available upon request and to upload documentation to CALT or successor systems as needed for gate reviews or for reuse. Submission to other repositories may be required as CMS explores other options."
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 44,
+              "page number": 4,
+              "bounding box": [
+                72.0,
+                199.344,
+                466.356,
+                215.952
+              ],
+              "font": "TimesNewRomanPS-BoldMT",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "New Condition – Minimization of Cost for Operation on an Alternate System"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            117.036,
+            529.608,
+            188.4
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "The condition described at § 433.112(b)(21) requires that states consider strategies to minimize the costs and difficulty of operating the software on alternate hardware or operating systems. This condition recognizes the significant federal and state investments that are involved with major Medicaid IT projects and requires that states consider options beyond software that will reduce costs or promote reuse.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "type": "paragraph",
+      "text": "States should describe in the APD the strategies that were considered when deciding which solution was the most economical and efficient. States are not required to adopt a particular",
+      "page": 4,
+      "bbox": [
+        72.0,
+        81.396,
+        513.876,
+        111.36
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 78,
+      "type": "paragraph",
+      "text": "strategy, but CMS must have sufficient description to evaluate the extent to which the state looked at other solutions. States should consider, at a minimum, the options that offer more opportunities for reuse, lower development costs, lower long-term operating costs, and shorter development time as well as the extent to which the solutions can be readily implemented with alternate hardware and operating systems.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        650.316,
+        526.8,
+        721.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 79,
+      "type": "paragraph",
+      "text": "States should consider this new condition in conjunction with existing APD requirements regarding cost benefit analyses required at 45 CFR 95.605 or § 95.610.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        614.676,
+        500.868,
+        644.64
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 80,
+      "type": "heading",
+      "text": "Formal Process for Determining New Conditions",
+      "page": 5,
+      "bbox": [
+        72.0,
+        576.384,
+        322.308,
+        592.992
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 81,
+      "type": "paragraph",
+      "text": "The final rule at § 433.112(b)(22) allows the Secretary to establish other conditions to implement statutory and regulatory systems requirements in the future, subject to certain limitations. This flexibility will allow CMS to evaluate states’ progress as well as evolving business processes on an ongoing basis and add additional conditions as necessary. Importantly, any new conditions established under this provision will be limited to ensuring that states properly develop their systems in accordance with the existing statutory and regulatory framework. New conditions that go beyond the scope of existing statutory and regulatory systems requirements would be established through formal rulemaking.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        452.676,
+        538.896,
+        565.44
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 82,
+      "type": "paragraph",
+      "text": "New conditions established under this provision would be formally issued in a State Medicaid Director Letter (SMDL). Furthermore, CMS will consult states and other stakeholders for input on any proposed conditions prior to implementing any new conditions. This process will ensure that any new conditions are fully vetted prior to publication and that states will be properly notified before any new conditions take effect.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        375.636,
+        534.288,
+        447.0
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 83,
+      "type": "heading",
+      "text": "Acquisition Threshold for Prior Approval",
+      "page": 5,
+      "bbox": [
+        72.0,
+        337.344,
+        286.537,
+        353.952
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 84,
+      "type": "paragraph",
+      "text": "The final rule amends the prior written approval requirements at 45 CFR 95.611(a)(2) by adding an acquisition threshold for requests for federal financial participation (FFP) at the enhanced matching rate authorized by 42 CFR part 433, subpart C. States will now be required to submit acquisition documents (such as requests for proposals (RFPs) or contracts) for prior approval only if the total cost is anticipated to or will exceed $500,000. This change aligns the prior approval requirements for Medicaid E&E system acquisitions with the existing policy for MMIS.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        241.236,
+        539.52,
+        326.4
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 85,
+      "type": "paragraph",
+      "text": "We still expect APDs to include all relevant information about planned acquisitions in order to justify the funding. This threshold applies only to RFP and contract requests, not prior funding approval. We strongly encourage states to still share the URLs for any open RFPs for Medicaid IT development or services with their CMS point of contact so that we can add them to the Medicaid.gov site on state IT procurements: https://www.medicaid.gov/medicaid-chip-programinformation/by-topics/data-and-systems/procurement-opportunities.html",
+      "page": 5,
+      "bbox": [
+        72.0,
+        150.516,
+        534.756,
+        235.56
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 86,
+      "type": "paragraph",
+      "text": "We have provided a chart at Appendix C that outlines the approval requirements for requests for FFP at the enhanced matching rate, including the changes made in the final rule.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        114.876,
+        534.876,
+        144.84
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 88,
+      "type": "heading",
+      "text": "APD Template",
+      "page": 6,
+      "bbox": [
+        72.0,
+        705.024,
+        148.248,
+        721.632
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 89,
+      "type": "paragraph",
+      "text": "CMS published an Implementation APD template that states are required to use when requesting prior approval for Medicaid E&E system activities. The template, “Medicaid Eligibility and Enrollment (EE) Implementation Advance Planning Document (IAPD) Template” (OMB Approval Number: 0938-1268), covers the requirements of 45 CFR 95.610 and can be found at https://www.medicaid.gov/affordablecareact/provisions/downloads/medicaid-eligibility-andenrollment-iapd-template.pdf. While the template is not required for other APDs, we recommend that states use it to help standardize their APD submissions.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        595.116,
+        536.28,
+        694.08
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 90,
+      "type": "paragraph",
+      "text": "In accordance with the regulations at 45 CFR Part 95 Subpart F, states must submit APDs to CMS for review and prior approval to receive FFP at the enhanced matching rate for MMIS and Medicaid E&E systems. With this final rule, CMS did not change the APD requirements described at 45 CFR 95.610. A chart outlining the elements for all APD types is included for your convenience at Appendix D. The state must include information regarding how the system(s) meet the MITA conditions and standards at 42 CFR §433.112(b)(10)-(16) and the new conditions at § 433.112(b)(17)-(22). Please see Appendix B for frequently asked questions on other APD topics.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        470.916,
+        536.424,
+        583.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 91,
+      "type": "paragraph",
+      "text": "This SMDL supersedes and takes precedence over previous guidance in the State Medicaid Manual (SMM) 11100 through 11281 (https://www.cms.gov/Regulations-andGuidance/guidance/Manuals/Paper-Based-Manuals-Items/CMS021927.html) with respect to Medicaid systems and certain other reimbursement rules. The appendices to this letter include additional detail on these topics.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        388.116,
+        526.007,
+        459.48
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 92,
+      "type": "paragraph",
+      "text": "If you have additional questions, please contact Martin Rice at 410-786-2417 or at martin.rice1@cms.hhs.gov. Additional SMDLs will be issued in the coming months to address other aspects of this final rule. We look forward to working with states to facilitate state system builds, to ensure compliance with this regulation, and to provide assistance implementing these requirements.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        305.316,
+        533.016,
+        376.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 93,
+      "type": "paragraph",
+      "text": "Sincerely, /s/",
+      "page": 6,
+      "bbox": [
+        360.0,
+        234.156,
+        408.6,
+        272.16
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 94,
+      "type": "paragraph",
+      "text": "Vikki Wachino Director",
+      "page": 6,
+      "bbox": [
+        360.0,
+        198.516,
+        434.16,
+        228.48
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 96,
+      "type": "paragraph",
+      "text": "cc: Jessica Kahn, Director of the Data and Systems Group, CMS National Association of Medicaid Directors National Academy for State Health Policy National Governors Association American Public Human Services Association Association of State Territorial Health Officials Council of State Governments National Conference of State Legislatures AcademyHealth",
+      "page": 7,
+      "bbox": [
+        72.0,
+        502.116,
+        367.63,
+        721.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 98,
+      "type": "list",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        274.92,
+        705.024,
+        336.984,
+        721.632
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "english letters",
+      "number of list items": 1,
+      "next list id": 102,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            274.92,
+            705.024,
+            336.984,
+            721.632
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Appendix A",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "type": "paragraph",
+      "text": "Changes to the Conditions under 42 CFR 433.112(b)",
+      "page": 8,
+      "bbox": [
+        171.96,
+        660.384,
+        440.076,
+        676.992
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 100,
+      "type": "table",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        32.4,
+        74.28,
+        599.88,
+        629.521
+      ],
+      "pdfua_tag": "Table",
+      "level": "3",
+      "number of rows": 9,
+      "number of columns": 2,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 8,
+              "bounding box": [
+                32.88,
+                606.24,
+                225.0,
+                629.04
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 8,
+                  "bounding box": [
+                    78.6,
+                    615.96,
+                    179.205,
+                    627.0
+                  ],
+                  "font": "Calibri-Bold",
+                  "font size": 11.04,
+                  "text color": "[1.0, 1.0, 1.0]",
+                  "content": "Description of Change"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 8,
+              "bounding box": [
+                225.0,
+                606.24,
+                599.4,
+                629.04
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 8,
+                  "bounding box": [
+                    379.32,
+                    615.96,
+                    445.369,
+                    627.0
+                  ],
+                  "font": "Calibri-Bold",
+                  "font size": 11.04,
+                  "text color": "[1.0, 1.0, 1.0]",
+                  "content": "New Provision"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 8,
+              "bounding box": [
+                32.88,
+                467.4,
+                225.0,
+                606.24
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 3,
+                  "page number": 8,
+                  "bounding box": [
+                    38.04,
+                    523.796,
+                    152.782,
+                    557.28
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Expand § 433.112(b)(12) New language underlined"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 8,
+              "bounding box": [
+                225.0,
+                467.4,
+                599.4,
+                606.24
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 8,
+                  "bounding box": [
+                    230.4,
+                    477.013,
+                    593.48,
+                    603.96
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "The agency ensures alignment with, and incorporation of, industry standards adopted by the Office of the National Coordinator for Health IT in accordance with 45 CFR part 170, subpart B: The HIPAA privacy, security and transaction standards; accessibility standards established under section 508 of the Rehabilitation Act, or standards that provide greater accessibility for individuals with disabilities, and compliance with Federal civil rights laws; standards adopted by the Secretary under section 1104 of the Affordable Care Act; and standards and protocols adopted by the Secretary under section 1561 of the Affordable Care Act."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 8,
+              "bounding box": [
+                32.88,
+                386.4,
+                225.0,
+                467.4
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 7,
+                  "page number": 8,
+                  "bounding box": [
+                    38.04,
+                    413.765,
+                    152.782,
+                    447.36
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Expand § 433.112(b)(16) New language underlined"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 8,
+              "bounding box": [
+                225.0,
+                386.4,
+                599.4,
+                467.4
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 8,
+                  "bounding box": [
+                    230.4,
+                    396.126,
+                    590.855,
+                    465.12
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "The system supports seamless coordination and integration with the Marketplace, the Federal Data Services Hub, and allows interoperability with health information exchanges, public health agencies, human services programs, and community organizations providing outreach and enrollment assistance services as applicable."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 8,
+              "bounding box": [
+                32.88,
+                334.44,
+                225.0,
+                386.4
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 12,
+                  "page number": 8,
+                  "bounding box": [
+                    38.04,
+                    358.56,
+                    136.763,
+                    369.6
+                  ],
+                  "font": "Calibri-Bold",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "New § 433.112(b)(17)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 8,
+              "bounding box": [
+                225.0,
+                334.44,
+                599.4,
+                386.4
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 13,
+                  "page number": 8,
+                  "bounding box": [
+                    230.4,
+                    344.164,
+                    589.642,
+                    384.12
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "For E&E systems, the State must have delivered acceptable MAGI-based system functionality, demonstrated by performance testing and results based on critical success factors, with limited mitigations and workarounds."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 8,
+              "bounding box": [
+                32.88,
+                282.48,
+                225.0,
+                334.44
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 14,
+                  "page number": 8,
+                  "bounding box": [
+                    38.04,
+                    306.6,
+                    136.763,
+                    317.64
+                  ],
+                  "font": "Calibri-Bold",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "New § 433.112(b)(18)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 8,
+              "bounding box": [
+                225.0,
+                282.48,
+                599.4,
+                334.44
+              ],
+              "row number": 5,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 15,
+                  "page number": 8,
+                  "bounding box": [
+                    230.4,
+                    292.082,
+                    594.054,
+                    332.16
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "The State must submit plans that contain strategies for reducing the operational consequences of failure to meet applicable requirements for all major milestones and functionality."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 6,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 8,
+              "bounding box": [
+                32.88,
+                245.04,
+                225.0,
+                282.48
+              ],
+              "row number": 6,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 16,
+                  "page number": 8,
+                  "bounding box": [
+                    38.04,
+                    261.84,
+                    136.763,
+                    272.88
+                  ],
+                  "font": "Calibri-Bold",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "New § 433.112(b)(19)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 8,
+              "bounding box": [
+                225.0,
+                245.04,
+                599.4,
+                282.48
+              ],
+              "row number": 6,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 17,
+                  "page number": 8,
+                  "bounding box": [
+                    230.4,
+                    254.64,
+                    572.935,
+                    280.2
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "The agency, in writing through the APD, must identify key state personnel by name, type and time commitment assigned to each project."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 7,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 8,
+              "bounding box": [
+                32.88,
+                193.081,
+                225.0,
+                245.04
+              ],
+              "row number": 7,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 18,
+                  "page number": 8,
+                  "bounding box": [
+                    38.04,
+                    217.2,
+                    136.762,
+                    228.24
+                  ],
+                  "font": "Calibri-Bold",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "New § 433.112(b)(20)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 8,
+              "bounding box": [
+                225.0,
+                193.081,
+                599.4,
+                245.04
+              ],
+              "row number": 7,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 19,
+                  "page number": 8,
+                  "bounding box": [
+                    230.4,
+                    202.682,
+                    581.41,
+                    242.76
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Systems and modules developed, installed or improved with 90 percent match must include documentation of components and procedures such that the systems could be operated by a variety of contractors or other users."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 8,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 8,
+              "bounding box": [
+                32.88,
+                141.0,
+                225.0,
+                193.081
+              ],
+              "row number": 8,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 20,
+                  "page number": 8,
+                  "bounding box": [
+                    38.04,
+                    165.24,
+                    136.763,
+                    176.28
+                  ],
+                  "font": "Calibri-Bold",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "New § 433.112(b)(21)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 8,
+              "bounding box": [
+                225.0,
+                141.0,
+                599.4,
+                193.081
+              ],
+              "row number": 8,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 21,
+                  "page number": 8,
+                  "bounding box": [
+                    230.4,
+                    150.722,
+                    588.807,
+                    190.68
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "For software systems and modules developed, installed or improved with 90 percent match, the State must consider strategies to minimize the costs and difficulty of operating the software on alternate hardware or operating systems."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 9,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 8,
+              "bounding box": [
+                32.88,
+                74.761,
+                225.0,
+                141.0
+              ],
+              "row number": 9,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 22,
+                  "page number": 8,
+                  "bounding box": [
+                    38.04,
+                    105.96,
+                    136.763,
+                    117.0
+                  ],
+                  "font": "Calibri-Bold",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "New § 433.112(b)(22)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 8,
+              "bounding box": [
+                225.0,
+                74.761,
+                599.4,
+                141.0
+              ],
+              "row number": 9,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 23,
+                  "page number": 8,
+                  "bounding box": [
+                    230.4,
+                    84.245,
+                    590.234,
+                    138.72
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Other conditions for compliance with existing statutory and regulatory requirements, issued through formal guidance procedures, determined by the Secretary to be necessary to update and ensure proper implementation of those existing requirements."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "type": "list",
+      "text": "",
+      "page": 9,
+      "bbox": [
+        275.16,
+        705.024,
+        336.564,
+        721.632
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "english letters",
+      "number of list items": 1,
+      "previous list id": 98,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            275.16,
+            705.024,
+            336.564,
+            721.632
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Appendix B",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "type": "paragraph",
+      "text": "Frequently Asked Questions and Answers",
+      "page": 9,
+      "bbox": [
+        197.64,
+        657.264,
+        414.107,
+        673.872
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 104,
+      "type": "list",
+      "text": "",
+      "page": 9,
+      "bbox": [
+        90.36,
+        109.464,
+        528.553,
+        625.992
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            90.36,
+            593.544,
+            528.553,
+            625.992
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Q1: When do the changes to the conditions at 45 CFR 433.112(b) need to be included in APD submissions?",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 34,
+              "level": "4",
+              "page number": 9,
+              "bounding box": [
+                90.0,
+                356.076,
+                529.968,
+                578.712
+              ],
+              "numbering style": "arabic numbers",
+              "number of list items": 1,
+              "next list id": 107,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 9,
+                  "bounding box": [
+                    90.0,
+                    356.076,
+                    529.968,
+                    578.712
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "A1: The new conditions described at 45 CFR 433.112(b), as well as the revisions to the previously existing conditions, will not be applied to APDs that were approved before the effective date of the regulation, January 1, 2016. As discussed in the final rule at 80 FR 75825, these changes will apply to APDs pending as of January 1, 2016 or submitted after that date. States must meet the new and revised conditions under the final rule for any requests for enhanced federal funding of IT initiatives after the effective date of the rule. Some states have submitted APDs since January 1, 2016, but prior to the issuance of this guidance. No additional information is required for those APDs that were approved prior to the issue date of this letter. CMS will work with states that have submitted APDs after the effective date of the rule but prior to the issue date of this letter to determine if additional information or clarifications are needed for approval of the APD. For APDs submitted after the issue date of this letter, states should comply with the guidance included herein to facilitate the review and approval process.",
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 35,
+              "page number": 9,
+              "bounding box": [
+                115.56,
+                260.796,
+                524.28,
+                340.44
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "In the case of the documentation condition, states may be required to include documentation for prior IT activities if it is necessary to complete the documentation for a future IT activity. For example, a major new enhancement to a Medicaid E&E system might require documentation from the existing Medicaid E&E system to be considered complete."
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 36,
+              "page number": 9,
+              "bounding box": [
+                115.56,
+                165.636,
+                522.12,
+                245.28
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "The new and revised conditions generally do not apply to legacy systems, especially as such systems are funded at the regular match rate. If a component of a legacy system is incorporated into a major new IT system or activity, then that component would need to meet all of the new and revised conditions in order to be eligible for funding at the enhanced match rate."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            90.36,
+            109.464,
+            488.087,
+            142.032
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Q2: If an APD was approved prior to the effective date of this rule, will the provisions of this rule be applicable to related RFPs, contracts and other",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "type": "heading",
+      "text": "procurement documents that are submitted to CMS for approval after the effective date of this rule?",
+      "page": 10,
+      "bbox": [
+        117.36,
+        689.064,
+        496.728,
+        721.512
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 107,
+      "type": "list",
+      "text": "",
+      "page": 10,
+      "bbox": [
+        90.0,
+        303.516,
+        526.956,
+        667.152
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 34,
+      "next list id": 113,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            90.36,
+            603.156,
+            526.956,
+            667.152
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A2: All RFPs, contracts and other procurement documents that are submitted to CMS for approval after the effective date of this rule will be reviewed against the conditions and standards contained in this rule and supporting sub-regulatory guidance, as well as all other applicable regulations and guidance.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 31,
+              "page number": 10,
+              "bounding box": [
+                117.0,
+                428.556,
+                520.968,
+                587.64
+              ],
+              "font": "TimesNewRomanPSMT",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "For example, an APD approved prior to January 1, 2016 may have been submitted and approved without having incorporated modularity into the systems design. Modularity and competition are underlying principles of this rule. When reviewing procurement documents submitted on or after January 1, 2016, CMS will consider whether or not the procurement is consistent with these principles. In this example, the regulation at 45 CFR 95.613 requires all procurements to facilitate competition and minimize risk of failure and increased cost. A procurement for a large, nonmodular, “monolithic” systems build could not be approved because it would not be in compliance with regulation at 45 CFR 95.613, due to its high risk of failure, and because such a procurement would substantially limit competition."
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 32,
+              "page number": 10,
+              "bounding box": [
+                90.36,
+                350.544,
+                530.137,
+                383.112
+              ],
+              "font": "TimesNewRomanPS-BoldMT",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Q3: How should states submit E&E APDs that request funding from multiple federal programs?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            90.0,
+            303.516,
+            495.528,
+            335.712
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A3: The APD submission process differs depending on which federal programs are included in the request:",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "type": "list",
+      "text": "",
+      "page": 10,
+      "bbox": [
+        117.0,
+        78.036,
+        530.712,
+        287.04
+      ],
+      "pdfua_tag": "L",
+      "level": "5",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            117.0,
+            238.956,
+            529.32,
+            287.04
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• E&E APDs and procurement documents that request only Medicaid (Title XIX) funding should be submitted to the mailbox at MedicaidE&E_APD@cms.hhs.gov as well as to the Medicaid E&E analyst assigned to the state.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            117.0,
+            134.676,
+            529.188,
+            214.56
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• State Multi-Program APDs and procurement documents that include funding for two or more of the following HHS programs: Titles IV-B/E (Children’s Bureau), IV-D (Office of Child Support Enforcement) and Title XIX (Medicaid) are to be submitted to the mailbox at HHSMulti-ProgramAPDSubmissions@acf.hhs.gov as well as to the respective state’s federal analysts.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            117.0,
+            78.036,
+            530.712,
+            110.28
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• APDs and procurement documents that request funding from Food and Nutrition Service (FNS) and Medicaid are to be submitted separately to each program. FNS",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "type": "paragraph",
+      "text": "guidance on APD submission can be found at http://www.fns.usda.gov/apd/fnsoversight-state-systems-advance-planning-document-process.",
+      "page": 11,
+      "bbox": [
+        135.0,
+        689.676,
+        517.956,
+        721.56
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 111,
+      "type": "paragraph",
+      "text": "For any questions regarding the APD submission process, we encourage states to reach out to the federal analysts assigned to their state.",
+      "page": 11,
+      "bbox": [
+        117.0,
+        633.876,
+        506.16,
+        666.0
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 112,
+      "type": "heading",
+      "text": "Q4: Should states include Children’s Health Insurance Program (CHIP) amounts in APDs?",
+      "page": 11,
+      "bbox": [
+        90.36,
+        553.944,
+        523.273,
+        586.392
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 113,
+      "type": "list",
+      "text": "",
+      "page": 11,
+      "bbox": [
+        90.0,
+        300.516,
+        527.928,
+        539.112
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 107,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 11,
+          "bounding box": [
+            90.0,
+            411.636,
+            527.928,
+            539.112
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A4: If CHIP funding is included in the project, States should include CHIP amounts in the APD budget table to illustrate the sources of funding, other than the Medicaid enhanced match that will support the project. States must include the total project cost and total proposed budget as part of the APD, including CHIP amounts. States must also include a cost allocation methodology between CHIP and Medicaid to demonstrate the distribution of costs between these programs. Because the CHIP funding is independent of the APD process and Medicaid funding, CMS does not include CHIP amounts in the APD approval letter.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 33,
+              "page number": 11,
+              "bounding box": [
+                90.36,
+                347.664,
+                500.089,
+                380.112
+              ],
+              "font": "TimesNewRomanPS-BoldMT",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Q5: Are states required to submit APDs and acquisitions that are funded at the regular matching rate, i.e., 50/50 federal and state funds?"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 11,
+          "bounding box": [
+            90.0,
+            300.516,
+            527.806,
+            332.832
+          ],
+          "font": "TimesNewRomanPS-BoldMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "A5: There are two types of activity that are matched at the 50 percent rate. Administrative activities, and automated data processing (ADP) equipment or services.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "type": "paragraph",
+      "text": "If administrative funding is included in a project for which an APD is submitted, States should include the administrative amounts in the APD budget table to illustrate the sources of funding, other than the enhanced match that will support the project. States must include the total project cost and total proposed budget as part of the APD, including administrative amounts. Since administrative costs matched at 50 percent do not require approval through the APD process, nor prior approval, these will not be included in the APD approval letter sent back to the state.",
+      "page": 11,
+      "bbox": [
+        117.0,
+        165.636,
+        528.408,
+        276.96
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 115,
+      "type": "paragraph",
+      "text": "Regulations at 45 CFR 95.611 describe the prior approval requirements for ADP acquisitions that are funded at the regular matching rate. States must submit APDs for approval when requesting FFP at the 50 percent matching rate for ADP projects, subject to certain thresholds. Acquisitions for ADP equipment or services must be",
+      "page": 11,
+      "bbox": [
+        115.56,
+        86.196,
+        532.595,
+        150.0
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 117,
+      "type": "paragraph",
+      "text": "submitted for prior approval if the total acquisition cost is $5,000,000 or more. For sole source or non-competitive acquisitions, the threshold is $1,000,000 or more. For Planning and Implementation APDs, the requirements are described at § 95.611(b)(1). For APD Updates, the requirements are described at § 95.611(c)(1). Accordingly, CMS must review and prior approve any ADP projects and procurements matched at the 50 percent matching rate (e.g., an asset verification system (AVS)) subject to these thresholds. CMS will include FFP at the 50 percent match rate in the APD approval letters when required under § 95.611.",
+      "page": 12,
+      "bbox": [
+        117.0,
+        594.276,
+        532.124,
+        721.56
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 118,
+      "type": "heading",
+      "text": "Q6: When states are implementing a project in phases, must mitigation plans be submitted for functionalities that have already been successfully implemented?",
+      "page": 12,
+      "bbox": [
+        72.0,
+        538.344,
+        511.201,
+        570.672
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 119,
+      "type": "paragraph",
+      "text": "A6: No, it is not necessary to submit mitigations for functionalities that have already been",
+      "page": 12,
+      "bbox": [
+        72.0,
+        490.704,
+        518.519,
+        507.312
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 120,
+      "type": "paragraph",
+      "text": "successfully implemented.",
+      "page": 12,
+      "bbox": [
+        108.0,
+        475.236,
+        235.32,
+        491.4
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 122,
+      "type": "heading",
+      "text": "Appendix C",
+      "page": 13,
+      "bbox": [
+        274.92,
+        705.024,
+        336.984,
+        721.632
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 123,
+      "type": "heading",
+      "text": "Approval Requirements for Medicaid Enhanced Match Funding under 45 CFR 95.611",
+      "page": 13,
+      "bbox": [
+        82.92,
+        659.184,
+        528.961,
+        675.792
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 124,
+      "type": "caption",
+      "text": "General Acquisition Requirements",
+      "page": 13,
+      "bbox": [
+        27.0,
+        615.36,
+        183.588,
+        626.4
+      ],
+      "linked content id": 125,
+      "font": "Calibri-Bold",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 125,
+      "type": "table",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        27.96,
+        485.52,
+        599.88,
+        606.0
+      ],
+      "pdfua_tag": "Table",
+      "level": "5",
+      "number of rows": 2,
+      "number of columns": 3,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                28.44,
+                582.72,
+                292.56,
+                605.52
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 13,
+                  "bounding box": [
+                    106.8,
+                    592.32,
+                    214.066,
+                    603.36
+                  ],
+                  "font": "Calibri-Bold",
+                  "font size": 11.04,
+                  "text color": "[1.0, 1.0, 1.0]",
+                  "content": "Enhanced FFP Requests"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                292.56,
+                582.72,
+                505.201,
+                605.52
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 13,
+                  "bounding box": [
+                    344.88,
+                    592.32,
+                    452.577,
+                    603.36
+                  ],
+                  "font": "Calibri-Bold",
+                  "font size": 11.04,
+                  "text color": "[1.0, 1.0, 1.0]",
+                  "content": "Prior Approval Needed:"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                505.201,
+                582.72,
+                599.4,
+                605.52
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 13,
+                  "bounding box": [
+                    519.48,
+                    592.32,
+                    585.387,
+                    603.36
+                  ],
+                  "font": "Calibri-Bold",
+                  "font size": 11.04,
+                  "text color": "[1.0, 1.0, 1.0]",
+                  "content": "CFR Reference"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                28.44,
+                486.0,
+                292.56,
+                582.72
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 13,
+                  "bounding box": [
+                    33.6,
+                    540.362,
+                    280.879,
+                    580.44
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Acquisition documents (e.g. Requests for Proposals or vendor contracts) for automated data processing (ADP) equipment or services"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 13,
+                  "bounding box": [
+                    33.6,
+                    495.365,
+                    119.625,
+                    506.405
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Operational APDUs"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                292.56,
+                486.0,
+                505.201,
+                582.72
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "list",
+                  "pdfua_tag": "L",
+                  "id": 7,
+                  "level": "1",
+                  "page number": 13,
+                  "bounding box": [
+                    297.84,
+                    514.444,
+                    498.914,
+                    582.659
+                  ],
+                  "numbering style": "unordered",
+                  "number of list items": 2,
+                  "list items": [
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 13,
+                      "bounding box": [
+                        297.84,
+                        541.924,
+                        498.914,
+                        582.659
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "• If authorized by 42 CFR part 433, subpart C (i.e., Medicaid), if the contract is expected to be > $500,000, or",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 13,
+                      "bounding box": [
+                        297.84,
+                        514.444,
+                        496.599,
+                        541.739
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "• Sole source/non-competitive acquisition with a total cost ≥ $1,000,000",
+                      "kids": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                505.201,
+                486.0,
+                599.4,
+                582.72
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "list",
+                  "pdfua_tag": "L",
+                  "id": 8,
+                  "level": "1",
+                  "page number": 13,
+                  "bounding box": [
+                    510.6,
+                    501.951,
+                    588.213,
+                    580.44
+                  ],
+                  "numbering style": "english letters",
+                  "number of list items": 2,
+                  "list items": [
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 13,
+                      "bounding box": [
+                        510.6,
+                        569.4,
+                        585.213,
+                        580.44
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "§ 95.611(a)(2)(ii)",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 13,
+                      "bounding box": [
+                        510.6,
+                        501.951,
+                        588.213,
+                        512.991
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "§ 95.611(b)(1)(iv)",
+                      "kids": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "type": "caption",
+      "text": "Specific Prior Approval Requirements",
+      "page": 13,
+      "bbox": [
+        27.001,
+        449.885,
+        197.507,
+        460.925
+      ],
+      "linked content id": 127,
+      "font": "Calibri-Bold",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 127,
+      "type": "table",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        27.96,
+        304.08,
+        599.88,
+        440.521
+      ],
+      "pdfua_tag": "Table",
+      "level": "6",
+      "number of rows": 5,
+      "number of columns": 3,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                28.44,
+                417.24,
+                292.56,
+                440.04
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 13,
+                  "bounding box": [
+                    106.8,
+                    426.96,
+                    214.066,
+                    438.0
+                  ],
+                  "font": "Calibri-Bold",
+                  "font size": 11.04,
+                  "text color": "[1.0, 1.0, 1.0]",
+                  "content": "Enhanced FFP Requests"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                292.56,
+                417.24,
+                513.0,
+                440.04
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "page number": 13,
+                  "bounding box": [
+                    348.84,
+                    426.96,
+                    456.537,
+                    438.0
+                  ],
+                  "font": "Calibri-Bold",
+                  "font size": 11.04,
+                  "text color": "[1.0, 1.0, 1.0]",
+                  "content": "Prior Approval Needed:"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                513.0,
+                417.24,
+                599.4,
+                440.04
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 12,
+                  "page number": 13,
+                  "bounding box": [
+                    523.44,
+                    426.96,
+                    589.347,
+                    438.0
+                  ],
+                  "font": "Calibri-Bold",
+                  "font size": 11.04,
+                  "text color": "[1.0, 1.0, 1.0]",
+                  "content": "CFR Reference"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                28.44,
+                394.32,
+                292.56,
+                417.24
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 13,
+                  "page number": 13,
+                  "bounding box": [
+                    33.6,
+                    403.92,
+                    93.542,
+                    414.96
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Planning APD"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                292.56,
+                394.32,
+                513.0,
+                417.24
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 14,
+                  "level": "1",
+                  "page number": 13,
+                  "bounding box": [
+                    297.84,
+                    403.32,
+                    393.938,
+                    417.179
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "• All Planning APDs"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                513.0,
+                304.56,
+                599.4,
+                417.24
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 4,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 15,
+                  "page number": 13,
+                  "bounding box": [
+                    520.895,
+                    403.92,
+                    584.262,
+                    414.96
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "§ 95.611(b)(2)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                28.44,
+                371.28,
+                292.56,
+                394.32
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 16,
+                  "page number": 13,
+                  "bounding box": [
+                    33.6,
+                    381.0,
+                    127.147,
+                    392.04
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Implementation APD"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                292.56,
+                371.28,
+                513.0,
+                394.32
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 17,
+                  "level": "1",
+                  "page number": 13,
+                  "bounding box": [
+                    297.84,
+                    380.4,
+                    427.541,
+                    394.259
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "• All Implementation APDs"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                28.44,
+                348.36,
+                292.56,
+                371.28
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 18,
+                  "page number": 13,
+                  "bounding box": [
+                    33.6,
+                    357.96,
+                    229.542,
+                    369.0
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Requests for proposals (RFPs) and contracts"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                292.56,
+                348.36,
+                513.0,
+                371.28
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 19,
+                  "level": "1",
+                  "page number": 13,
+                  "bounding box": [
+                    297.84,
+                    357.36,
+                    365.714,
+                    371.219
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "• > $500,000"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                28.44,
+                304.56,
+                292.56,
+                348.36
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 20,
+                  "page number": 13,
+                  "bounding box": [
+                    33.6,
+                    334.92,
+                    133.915,
+                    345.96
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Contract amendments"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                292.56,
+                304.56,
+                513.0,
+                348.36
+              ],
+              "row number": 5,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "list",
+                  "pdfua_tag": "L",
+                  "id": 21,
+                  "level": "1",
+                  "page number": 13,
+                  "bounding box": [
+                    297.84,
+                    320.4,
+                    420.367,
+                    348.179
+                  ],
+                  "numbering style": "unordered",
+                  "number of list items": 2,
+                  "list items": [
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 13,
+                      "bounding box": [
+                        297.84,
+                        334.32,
+                        420.367,
+                        348.179
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "• > $500,000 increase, or",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 13,
+                      "bounding box": [
+                        297.84,
+                        320.4,
+                        400.595,
+                        334.259
+                      ],
+                      "font": "SymbolMT",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "• > 60-day extension",
+                      "kids": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "type": "caption",
+      "text": "Specific Approval Requirements",
+      "page": 13,
+      "bbox": [
+        27.001,
+        268.556,
+        172.663,
+        279.596
+      ],
+      "linked content id": 129,
+      "font": "Calibri-Bold",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 129,
+      "type": "table",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        27.96,
+        161.16,
+        599.88,
+        259.081
+      ],
+      "pdfua_tag": "Table",
+      "level": "7",
+      "number of rows": 2,
+      "number of columns": 3,
+      "next table id": 131,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                28.44,
+                235.92,
+                292.56,
+                258.6
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 22,
+                  "page number": 13,
+                  "bounding box": [
+                    106.8,
+                    245.52,
+                    214.05,
+                    256.56
+                  ],
+                  "font": "Calibri-Bold",
+                  "font size": 11.04,
+                  "text color": "[1.0, 1.0, 1.0]",
+                  "content": "Enhanced FFP Requests"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                292.56,
+                235.92,
+                513.0,
+                258.6
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 23,
+                  "page number": 13,
+                  "bounding box": [
+                    361.2,
+                    245.52,
+                    444.06,
+                    256.56
+                  ],
+                  "font": "Calibri-Bold",
+                  "font size": 11.04,
+                  "text color": "[1.0, 1.0, 1.0]",
+                  "content": "Approval Needed:"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                513.0,
+                235.92,
+                599.4,
+                258.6
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 25,
+                  "page number": 13,
+                  "bounding box": [
+                    523.44,
+                    245.52,
+                    589.347,
+                    256.56
+                  ],
+                  "font": "Calibri-Bold",
+                  "font size": 11.04,
+                  "text color": "[1.0, 1.0, 1.0]",
+                  "content": "CFR Reference"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                28.44,
+                161.64,
+                292.56,
+                235.92
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 26,
+                  "page number": 13,
+                  "bounding box": [
+                    33.6,
+                    171.005,
+                    274.38,
+                    233.52
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Annual APDU Note: An Annual APDU should be submitted within 10 months of the date of the previous Annual APDU approval letter."
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                292.56,
+                161.64,
+                513.0,
+                235.92
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 27,
+                  "level": "1",
+                  "page number": 13,
+                  "bounding box": [
+                    297.84,
+                    221.88,
+                    440.505,
+                    235.739
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "• One year after last approval"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                513.0,
+                161.64,
+                599.4,
+                235.92
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 28,
+                  "page number": 13,
+                  "bounding box": [
+                    520.895,
+                    222.48,
+                    583.182,
+                    233.52
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "§ 95.611(c)(2)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 131,
+      "type": "table",
+      "text": "",
+      "page": 14,
+      "bbox": [
+        27.96,
+        453.48,
+        599.88,
+        720.0
+      ],
+      "pdfua_tag": "Table",
+      "level": "7",
+      "number of rows": 1,
+      "number of columns": 3,
+      "previous table id": 129,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 14,
+              "bounding box": [
+                28.44,
+                453.96,
+                292.56,
+                719.52
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 14,
+                  "bounding box": [
+                    33.6,
+                    654.96,
+                    284.148,
+                    717.48
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "As Needed APDU Note: An As Needed APDU should be submitted no later than 60 days after the occurrence of the project changes."
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 14,
+              "bounding box": [
+                292.56,
+                453.96,
+                513.0,
+                719.52
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "list",
+                  "pdfua_tag": "L",
+                  "id": 2,
+                  "page number": 14,
+                  "bounding box": [
+                    297.829,
+                    454.32,
+                    501.416,
+                    717.48
+                  ],
+                  "numbering style": "unordered",
+                  "number of list items": 8,
+                  "list items": [
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 14,
+                      "bounding box": [
+                        297.84,
+                        693.0,
+                        501.416,
+                        717.48
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "• A projected cost increase of $300,000 or 10% of the project cost, whichever is less;",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 14,
+                      "bounding box": [
+                        297.84,
+                        665.042,
+                        485.096,
+                        690.6
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "• A schedule extension of more than 60 days for major milestones;",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 14,
+                      "bounding box": [
+                        297.84,
+                        628.08,
+                        477.095,
+                        653.638
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "• A significant change in procurement approach;",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 14,
+                      "bounding box": [
+                        297.84,
+                        578.769,
+                        485.121,
+                        616.68
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "• A change in scope of procurement activities beyond that approved in the APD;",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 14,
+                      "bounding box": [
+                        297.829,
+                        550.815,
+                        492.207,
+                        576.373
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "• A change in system concept or scope of the project;",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 14,
+                      "bounding box": [
+                        297.829,
+                        513.853,
+                        501.14,
+                        539.411
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "• A change to the approved cost allocation methodology; or",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 14,
+                      "bounding box": [
+                        297.84,
+                        476.892,
+                        498.49,
+                        502.449
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "• A change of more than 10% of estimated costs or benefits;",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 14,
+                      "bounding box": [
+                        298.08,
+                        454.32,
+                        438.975,
+                        465.36
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "• Severing a vendor contract.",
+                      "kids": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 14,
+              "bounding box": [
+                513.0,
+                453.96,
+                599.4,
+                719.52
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 133,
+      "type": "paragraph",
+      "text": "Appendix D",
+      "page": 15,
+      "bbox": [
+        274.92,
+        705.024,
+        336.984,
+        721.632
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 134,
+      "type": "paragraph",
+      "text": "Required Medicaid APD Elements under 45 CFR 95.610",
+      "page": 15,
+      "bbox": [
+        160.08,
+        659.184,
+        451.799,
+        675.792
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 135,
+      "type": "table",
+      "text": "",
+      "page": 15,
+      "bbox": [
+        36.96,
+        96.24,
+        599.88,
+        628.441
+      ],
+      "pdfua_tag": "Table",
+      "level": "8",
+      "number of rows": 6,
+      "number of columns": 2,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                37.44,
+                605.16,
+                176.64,
+                627.96
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 15,
+                  "bounding box": [
+                    84.84,
+                    614.88,
+                    129.024,
+                    625.92
+                  ],
+                  "font": "Calibri-Bold",
+                  "font size": 11.04,
+                  "text color": "[1.0, 1.0, 1.0]",
+                  "content": "APD Type"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                176.64,
+                605.16,
+                599.4,
+                627.96
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 15,
+                  "bounding box": [
+                    356.04,
+                    614.88,
+                    420.324,
+                    625.92
+                  ],
+                  "font": "Calibri-Bold",
+                  "font size": 11.04,
+                  "text color": "[1.0, 1.0, 1.0]",
+                  "content": "APD Elements"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                37.44,
+                470.4,
+                176.64,
+                605.16
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 3,
+                  "page number": 15,
+                  "bounding box": [
+                    42.6,
+                    569.4,
+                    105.462,
+                    602.88
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Planning APD § 95.610(a)(2)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                176.64,
+                470.4,
+                599.4,
+                605.16
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "list",
+                  "pdfua_tag": "L",
+                  "id": 4,
+                  "level": "1",
+                  "page number": 15,
+                  "bounding box": [
+                    182.04,
+                    471.0,
+                    582.216,
+                    602.88
+                  ],
+                  "numbering style": "arabic numbers",
+                  "number of list items": 7,
+                  "list items": [
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.04,
+                        591.84,
+                        285.031,
+                        602.88
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "1. Statement of Need",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.04,
+                        578.4,
+                        316.231,
+                        589.44
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "2. Project Management Plan",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.051,
+                        564.964,
+                        317.618,
+                        576.004
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "3. Budget for planning phase",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.051,
+                        538.203,
+                        553.08,
+                        562.679
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "4. Estimated total project cost for planning and implementation phases, including state/federal allocation",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.051,
+                        497.896,
+                        582.216,
+                        535.808
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "5. Commitment to conduct problem needs assessment, feasibility study, alternatives analysis, cost/benefit analysis, and to develop a functional requirements specification and/or general systems design",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.062,
+                        484.461,
+                        413.052,
+                        495.501
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "6. Commitment to define functional requirements",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.04,
+                        471.0,
+                        294.068,
+                        482.04
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "7. Acquisition summary",
+                      "kids": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                37.44,
+                295.321,
+                176.64,
+                470.4
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "heading",
+                  "pdfua_tag": "H3",
+                  "id": 5,
+                  "level": "Subtitle",
+                  "page number": 15,
+                  "bounding box": [
+                    42.6,
+                    442.56,
+                    138.605,
+                    468.12
+                  ],
+                  "heading level": 3,
+                  "font": "Calibri-Bold",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Implementation APD § 95.610(b)"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 15,
+                  "bounding box": [
+                    42.6,
+                    399.129,
+                    130.589,
+                    424.686
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Note: see approved template"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                176.64,
+                295.321,
+                599.4,
+                470.4
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "list",
+                  "pdfua_tag": "L",
+                  "id": 7,
+                  "level": "1",
+                  "page number": 15,
+                  "bounding box": [
+                    182.04,
+                    295.92,
+                    576.912,
+                    468.12
+                  ],
+                  "numbering style": "arabic numbers",
+                  "number of list items": 12,
+                  "list items": [
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.04,
+                        457.08,
+                        348.202,
+                        468.12
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "1. Results of Planning APD activities",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.04,
+                        443.64,
+                        355.075,
+                        454.68
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "2. Statement of needs and objectives",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.051,
+                        430.204,
+                        576.912,
+                        441.244
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "3. Requirements analysis, feasibility study, and statement of alternative considerations",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.051,
+                        416.769,
+                        293.519,
+                        427.809
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "4. Cost/benefit analysis",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.062,
+                        403.333,
+                        335.041,
+                        414.373
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "5. Personnel resource statement",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.062,
+                        390.008,
+                        396.835,
+                        401.048
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "6. Description of nature and scope of activities",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.062,
+                        376.572,
+                        319.201,
+                        387.612
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "7. Proposed project schedule",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.073,
+                        363.136,
+                        276.732,
+                        374.176
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "8. Proposed budget",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.084,
+                        349.701,
+                        343.281,
+                        360.741
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "9. Statement of expected duration",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.095,
+                        336.265,
+                        266.242,
+                        347.305
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "10. Cost allocation",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.095,
+                        322.829,
+                        519.95,
+                        333.869
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "11. Statement of security and interface requirements and disaster recovery",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.04,
+                        295.92,
+                        555.277,
+                        320.4
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "12. Additional APD content requirements in 42 CFR 433.112, i.e. the conditions and standards",
+                      "kids": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                37.44,
+                187.44,
+                176.64,
+                295.321
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 15,
+                  "bounding box": [
+                    42.6,
+                    259.56,
+                    104.868,
+                    293.04
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Annual APDU § 95.610(c)(1)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                176.64,
+                187.44,
+                599.4,
+                295.321
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "list",
+                  "pdfua_tag": "L",
+                  "id": 9,
+                  "level": "1",
+                  "page number": 15,
+                  "bounding box": [
+                    182.04,
+                    188.04,
+                    583.365,
+                    293.04
+                  ],
+                  "numbering style": "arabic numbers",
+                  "number of list items": 8,
+                  "list items": [
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.04,
+                        282.0,
+                        412.526,
+                        293.04
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "1. Reference to the APD and all approved changes",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.04,
+                        268.56,
+                        297.59,
+                        279.6
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "2. Project activity report",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.04,
+                        255.124,
+                        465.078,
+                        266.164
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "3. Report of all completed and unfinished project deliverables",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.04,
+                        241.799,
+                        507.339,
+                        252.839
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "4. Updated project activity schedule and expected period of operations",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.04,
+                        228.363,
+                        583.365,
+                        239.403
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "5. Revised overall project cost, with new additional costs and the associated FFP request",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.04,
+                        214.928,
+                        323.861,
+                        225.968
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "6. Project expenditures report",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.051,
+                        201.492,
+                        301.956,
+                        212.532
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "7. Revised cost allocation",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.04,
+                        188.04,
+                        294.08,
+                        199.08
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "8. Acquisition summary",
+                      "kids": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                37.44,
+                141.96,
+                176.64,
+                187.44
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "page number": 15,
+                  "bounding box": [
+                    42.6,
+                    151.56,
+                    121.086,
+                    185.16
+                  ],
+                  "font": "Calibri-Bold",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "As Needed APDU § 95.610(c)(2)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                176.64,
+                141.96,
+                599.4,
+                187.44
+              ],
+              "row number": 5,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 11,
+                  "page number": 15,
+                  "bounding box": [
+                    200.04,
+                    159.6,
+                    570.567,
+                    185.16
+                  ],
+                  "font": "Calibri",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Description of significant changes to the project approach/scope, project schedule, procurement, or budget"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 6,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                37.44,
+                96.72,
+                176.64,
+                141.96
+              ],
+              "row number": 6,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 12,
+                  "page number": 15,
+                  "bounding box": [
+                    42.6,
+                    106.08,
+                    126.494,
+                    139.68
+                  ],
+                  "font": "Calibri-Bold",
+                  "font size": 11.04,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Operational APDU § 95.610(c)(3)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 15,
+              "bounding box": [
+                176.64,
+                96.72,
+                599.4,
+                141.96
+              ],
+              "row number": 6,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "list",
+                  "pdfua_tag": "L",
+                  "id": 13,
+                  "level": "1",
+                  "page number": 15,
+                  "bounding box": [
+                    182.04,
+                    101.764,
+                    296.379,
+                    139.68
+                  ],
+                  "numbering style": "arabic numbers",
+                  "number of list items": 3,
+                  "list items": [
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.04,
+                        128.64,
+                        296.379,
+                        139.68
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "1. Summary of activities",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.04,
+                        115.2,
+                        254.163,
+                        126.24
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "2. Acquisitions",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 15,
+                      "bounding box": [
+                        182.04,
+                        101.764,
+                        265.659,
+                        112.804
+                      ],
+                      "font": "Calibri",
+                      "font size": 11.04,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "3. Annual budget",
+                      "kids": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

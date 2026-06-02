@@ -1,0 +1,2859 @@
+{
+  "id": "57791",
+  "elements": [
+    {
+      "id": 5,
+      "type": "caption",
+      "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        36.0,
+        714.094,
+        248.862,
+        757.152
+      ],
+      "linked content id": 6,
+      "font": "TimesNewRomanPSMT",
+      "font size": 8.8,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 7,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        415.0,
+        710.9,
+        545.8,
+        763.1
+      ],
+      "pdfua_tag": "Figure",
+      "source": "faq061319_images/imageFile1.png"
+    },
+    {
+      "id": 6,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        38.4,
+        689.6,
+        573.6,
+        697.6
+      ],
+      "pdfua_tag": "Figure",
+      "source": "faq061319_images/imageFile2.png"
+    },
+    {
+      "id": 8,
+      "type": "paragraph",
+      "text": "Medicaid and CHIP Frequently Asked Questions (FAQs)",
+      "page": 1,
+      "bbox": [
+        186.4,
+        646.8,
+        412.853,
+        658.0
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Light",
+      "font size": 11.2,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 9,
+      "type": "paragraph",
+      "text": "Advanced Planning Documents (APD) for System Development Associated with 1115 Demonstrations June 13, 2019",
+      "page": 1,
+      "bbox": [
+        91.394,
+        620.4,
+        521.242,
+        644.8
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Light",
+      "font size": 11.2,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 10,
+      "type": "paragraph",
+      "text": "In the December 4, 2015 Federal Register, the Centers for Medicare & Medicaid Services (CMS) published a final rule, “Mechanized Claims Processing and Information Retrieval Systems (90/10),” which became effective January 1, 2016. The final rule extended increases in the level of federal support from 50 percent to 90 percent for new Eligibility and Enrollment (E&E) systems builds. It also increased federal support for maintenance and operations of such systems from 50 percent to 75 percent, if the systems meet certain standards and conditions. States may obtain this funding for IT system development needed to implement demonstrations under Section 1115 of the Social Security Act. Section 1115 authority permits the Secretary of Health and Human Services (Secretary) to approve certain experimental, pilot, or demonstration projects found by the Secretary to be likely to assist in promoting the objectives of the Medicaid program. The purpose of these demonstrations, which give states additional flexibility to design and improve their programs, is to demonstrate and evaluate state-specific policy approaches to better serve Medicaid populations. CMS is issuing the following frequently asked questions to provide states with information on how they can obtain funding for Medicaid information technology (IT) system development related to demonstrations under Section 1115 of the Social Security Act via the Advance Planning Document (APD)",
+      "page": 1,
+      "bbox": [
+        36.149,
+        432.427,
+        574.041,
+        604.403
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri",
+      "font size": 11.2,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 11,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        54.4,
+        70.0,
+        570.028,
+        416.4
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            54.4,
+            391.6,
+            567.278,
+            416.4
+          ],
+          "font": "Calibri-Light",
+          "font size": 11.2,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1. Is enhanced Federal financial participation (FFP) available to support system development related to section 1115 demonstration activities?",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 1,
+              "page number": 1,
+              "bounding box": [
+                72.0,
+                338.01,
+                567.443,
+                376.403
+              ],
+              "font": "Calibri-Light",
+              "font size": 11.2,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Enhanced FFP is available to support reasonable costs associated with systems development activities related to 1115 demonstrations. These costs will be subject to all applicable statutory and regulatory requirements and approval processes, as described in the Final Rule, and at 45 C.F.R. § 95.601-641."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            54.4,
+            284.4,
+            570.028,
+            322.8
+          ],
+          "font": "Calibri-Light",
+          "font size": 11.2,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2. Can states submit an APD for Medicaid IT design, development, installation, or enhancement (DDI) funding associated with activities for which they are seeking section 1115 demonstration approval, while they are awaiting approval?",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 3,
+              "page number": 1,
+              "bounding box": [
+                71.989,
+                244.403,
+                564.996,
+                269.2
+              ],
+              "font": "Calibri-Light",
+              "font size": 11.2,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "States may submit APDs including reasonable requests for funding for system development related to proposed section 1115 demonstration activities before the demonstration is approved."
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 4,
+              "page number": 1,
+              "bounding box": [
+                71.989,
+                110.026,
+                576.339,
+                228.41
+              ],
+              "font": "Calibri-Light",
+              "font size": 11.2,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "CMS is working to assist states in their efforts to promote the objectives of Medicaid, including improving Medicaid enrollee health and well-being, via successful demonstration implementations. We understand in order for timely implementation of demonstration-related activities to occur, some system DDI may need to occur prior to full demonstration approval. To the extent IT work is aligned with existing Medicaid Information Technology Architecture (MITA) business processes and will support the IT development needed to implement an 1115 demonstration, reasonable IT investments can be approved under an APD and associated expenditures made while CMS is reviewing the demonstration, prior to approval. CMS encourages states to share drafts of their APDs and work with their Medicaid Enterprise Systems State Officer early and throughout the APD and demonstration approval process."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            54.4,
+            70.0,
+            535.668,
+            94.0
+          ],
+          "font": "Calibri-Light",
+          "font size": 11.2,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "3. How will CMS provide technical assistance and oversight of state systems development projects in support of section 1115 demonstration activities?",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "CMS and states will use the Medicaid Eligibility and Enrollment Toolkit (MEET) and Medicaid Enterprise Certification Toolkit (MECT) lifecycle milestone review process to track systems development progress and provide technical assistance to states as with any other E&E or Medicaid Management Information System (MMIS) project. Prior to beginning system design and development, states should update their Project Partnership Understanding (PPU) to reflect the scope and schedule of their section 1115 demonstration-related activities. States should also provide CMS with state specific criteria tied to systems requirements for the state and CMS to track across the Medicaid Eligibility and Enrollment Life Cycle (MEELC) and the Medicaid Enterprise Certification Life Cycle (MECL). Successful system implementation and functionality are validated during a certification review as with any other Medicaid IT project for which the state receives enhanced FFP.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        635.616,
+        567.428,
+        754.0
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Light",
+      "font size": 11.2,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 13,
+      "type": "heading",
+      "text": "4. Do states have to submit a separate APD for system development related to section 1115 demonstration activities?",
+      "page": 2,
+      "bbox": [
+        54.4,
+        608.4,
+        576.351,
+        619.6
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Calibri-Light",
+      "font size": 11.2,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "No. Statesmay submit a separate APD, but it is not required. CMSis requiring states provide a separate budget within the APD for activities and funding related to section 1115 demonstrations, as shown in the examples below.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        554.806,
+        567.682,
+        593.2
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Light",
+      "font size": 11.2,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "Sample Medicaid Detailed Budget Table (MDBT) for an eligibility and enrollment (E&E) systems project including 1115 Demonstration activities.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        514.8,
+        559.653,
+        539.6
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Light",
+      "font size": 11.2,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 16,
+      "type": "table",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        59.2,
+        344.0,
+        552.0,
+        500.799
+      ],
+      "pdfua_tag": "Table",
+      "level": "2",
+      "number of rows": 5,
+      "number of columns": 8,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                60.0,
+                417.2,
+                92.399,
+                499.6
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 2,
+              "column span": 1,
+              "kids": []
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                92.399,
+                483.6,
+                219.6,
+                499.6
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 2,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 2,
+                  "bounding box": [
+                    147.2,
+                    485.2,
+                    165.478,
+                    496.4
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "E&E"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                219.6,
+                483.6,
+                346.8,
+                499.6
+              ],
+              "row number": 1,
+              "column number": 4,
+              "row span": 1,
+              "column span": 2,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 2,
+                  "bounding box": [
+                    236.8,
+                    484.4,
+                    329.818,
+                    495.6
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "1115 Demonstration"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                346.8,
+                483.6,
+                551.2,
+                499.6
+              ],
+              "row number": 1,
+              "column number": 6,
+              "row span": 1,
+              "column span": 3,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 2,
+                  "bounding box": [
+                    389.6,
+                    484.4,
+                    509.823,
+                    495.6
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "E&E + 1115 Demonstration"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                92.399,
+                417.2,
+                158.8,
+                483.6
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 2,
+                  "bounding box": [
+                    109.6,
+                    456.4,
+                    143.275,
+                    481.2
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Federal Share"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 11,
+                  "page number": 2,
+                  "bounding box": [
+                    104.8,
+                    418.0,
+                    148.155,
+                    442.8
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "(90% FFP) 28 A&B"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                158.8,
+                417.2,
+                219.6,
+                483.6
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 14,
+                  "page number": 2,
+                  "bounding box": [
+                    176.8,
+                    456.4,
+                    202.337,
+                    481.2
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "State Share"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 17,
+                  "page number": 2,
+                  "bounding box": [
+                    176.8,
+                    418.0,
+                    202.549,
+                    442.8
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "(10%) --"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                219.6,
+                417.2,
+                286.0,
+                483.6
+              ],
+              "row number": 2,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 20,
+                  "page number": 2,
+                  "bounding box": [
+                    236.8,
+                    456.4,
+                    270.475,
+                    481.2
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Federal Share"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 23,
+                  "page number": 2,
+                  "bounding box": [
+                    232.0,
+                    418.0,
+                    275.355,
+                    442.8
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "(90% FFP) 28 A&B"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                286.0,
+                417.2,
+                346.8,
+                483.6
+              ],
+              "row number": 2,
+              "column number": 5,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 26,
+                  "page number": 2,
+                  "bounding box": [
+                    304.0,
+                    456.4,
+                    329.537,
+                    481.2
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "State Share"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 29,
+                  "page number": 2,
+                  "bounding box": [
+                    304.0,
+                    418.0,
+                    329.749,
+                    442.8
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "(10%) --"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                346.8,
+                417.2,
+                413.2,
+                483.6
+              ],
+              "row number": 2,
+              "column number": 6,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 32,
+                  "page number": 2,
+                  "bounding box": [
+                    363.2,
+                    456.4,
+                    398.479,
+                    481.2
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Federal Share"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 35,
+                  "page number": 2,
+                  "bounding box": [
+                    357.6,
+                    418.0,
+                    403.35,
+                    442.8
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "(90% FFP) 28 A&B"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                413.2,
+                417.2,
+                474.799,
+                483.6
+              ],
+              "row number": 2,
+              "column number": 7,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 38,
+                  "page number": 2,
+                  "bounding box": [
+                    419.2,
+                    424.4,
+                    469.528,
+                    474.8
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "State Share (10%) --"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                474.799,
+                417.2,
+                551.2,
+                483.6
+              ],
+              "row number": 2,
+              "column number": 8,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 42,
+                  "page number": 2,
+                  "bounding box": [
+                    480.0,
+                    470.0,
+                    547.126,
+                    481.2
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Federal + State"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 44,
+                  "page number": 2,
+                  "bounding box": [
+                    485.6,
+                    418.0,
+                    541.533,
+                    456.4
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Grand Total Computable --"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                60.0,
+                390.0,
+                92.399,
+                417.2
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 48,
+                  "page number": 2,
+                  "bounding box": [
+                    64.8,
+                    390.8,
+                    87.278,
+                    415.6
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "FFY 2018"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                92.399,
+                390.0,
+                158.8,
+                417.2
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 51,
+                  "page number": 2,
+                  "bounding box": [
+                    101.6,
+                    397.2,
+                    151.279,
+                    408.4
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$3,999,994"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                158.8,
+                390.0,
+                219.6,
+                417.2
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 53,
+                  "page number": 2,
+                  "bounding box": [
+                    168.8,
+                    397.2,
+                    210.479,
+                    408.4
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$444,444"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                219.6,
+                390.0,
+                286.0,
+                417.2
+              ],
+              "row number": 3,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 55,
+                  "page number": 2,
+                  "bounding box": [
+                    228.8,
+                    397.2,
+                    278.479,
+                    408.4
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$8,953,765"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                286.0,
+                390.0,
+                346.8,
+                417.2
+              ],
+              "row number": 3,
+              "column number": 5,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 57,
+                  "page number": 2,
+                  "bounding box": [
+                    296.0,
+                    397.2,
+                    337.679,
+                    408.4
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$994,863"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                346.8,
+                390.0,
+                413.2,
+                417.2
+              ],
+              "row number": 3,
+              "column number": 6,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 59,
+                  "page number": 2,
+                  "bounding box": [
+                    352.8,
+                    397.2,
+                    408.079,
+                    408.4
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$12,953,759"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                413.2,
+                390.0,
+                474.799,
+                417.2
+              ],
+              "row number": 3,
+              "column number": 7,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 61,
+                  "page number": 2,
+                  "bounding box": [
+                    419.2,
+                    397.2,
+                    468.879,
+                    408.4
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$1,439,307"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                474.799,
+                390.0,
+                551.2,
+                417.2
+              ],
+              "row number": 3,
+              "column number": 8,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 63,
+                  "page number": 2,
+                  "bounding box": [
+                    484.8,
+                    397.2,
+                    541.679,
+                    408.4
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$14,393,066"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                60.0,
+                362.0,
+                92.399,
+                390.0
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 65,
+                  "page number": 2,
+                  "bounding box": [
+                    64.8,
+                    362.8,
+                    87.278,
+                    387.6
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "FFY 2019"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                92.399,
+                362.0,
+                158.8,
+                390.0
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 68,
+                  "page number": 2,
+                  "bounding box": [
+                    101.6,
+                    369.2,
+                    151.279,
+                    380.4
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$3,999,994"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                158.8,
+                362.0,
+                219.6,
+                390.0
+              ],
+              "row number": 4,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 70,
+                  "page number": 2,
+                  "bounding box": [
+                    168.8,
+                    369.2,
+                    210.479,
+                    380.4
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$444,444"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                219.6,
+                362.0,
+                286.0,
+                390.0
+              ],
+              "row number": 4,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 72,
+                  "page number": 2,
+                  "bounding box": [
+                    228.8,
+                    369.2,
+                    278.479,
+                    380.4
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$7,811,047"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                286.0,
+                362.0,
+                346.8,
+                390.0
+              ],
+              "row number": 4,
+              "column number": 5,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 74,
+                  "page number": 2,
+                  "bounding box": [
+                    296.0,
+                    369.2,
+                    337.679,
+                    380.4
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$867,894"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                346.8,
+                362.0,
+                413.2,
+                390.0
+              ],
+              "row number": 4,
+              "column number": 6,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 76,
+                  "page number": 2,
+                  "bounding box": [
+                    352.8,
+                    369.2,
+                    408.079,
+                    380.4
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$11,811,041"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                413.2,
+                362.0,
+                474.799,
+                390.0
+              ],
+              "row number": 4,
+              "column number": 7,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 78,
+                  "page number": 2,
+                  "bounding box": [
+                    419.2,
+                    369.2,
+                    468.879,
+                    380.4
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$1,312,338"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                474.799,
+                362.0,
+                551.2,
+                390.0
+              ],
+              "row number": 4,
+              "column number": 8,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 80,
+                  "page number": 2,
+                  "bounding box": [
+                    484.8,
+                    369.2,
+                    541.679,
+                    380.4
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$13,123,379"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                60.0,
+                344.8,
+                92.399,
+                362.0
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 82,
+                  "page number": 2,
+                  "bounding box": [
+                    64.8,
+                    347.6,
+                    88.075,
+                    358.8
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Total"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                92.399,
+                344.8,
+                158.8,
+                362.0
+              ],
+              "row number": 5,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 83,
+                  "page number": 2,
+                  "bounding box": [
+                    101.6,
+                    347.6,
+                    151.279,
+                    358.8
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$7,999,988"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                158.8,
+                344.8,
+                219.6,
+                362.0
+              ],
+              "row number": 5,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 84,
+                  "page number": 2,
+                  "bounding box": [
+                    168.8,
+                    347.6,
+                    210.479,
+                    358.8
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$888,888"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                219.6,
+                344.8,
+                286.0,
+                362.0
+              ],
+              "row number": 5,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 85,
+                  "page number": 2,
+                  "bounding box": [
+                    225.6,
+                    347.6,
+                    280.879,
+                    358.8
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$16,764,811"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                286.0,
+                344.8,
+                346.8,
+                362.0
+              ],
+              "row number": 5,
+              "column number": 5,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 86,
+                  "page number": 2,
+                  "bounding box": [
+                    292.0,
+                    347.6,
+                    341.679,
+                    358.8
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$1,862,758"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                346.8,
+                344.8,
+                413.2,
+                362.0
+              ],
+              "row number": 5,
+              "column number": 6,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 87,
+                  "page number": 2,
+                  "bounding box": [
+                    352.8,
+                    347.6,
+                    408.079,
+                    358.8
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$24,764,800"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                413.2,
+                344.8,
+                474.799,
+                362.0
+              ],
+              "row number": 5,
+              "column number": 7,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 88,
+                  "page number": 2,
+                  "bounding box": [
+                    419.2,
+                    347.6,
+                    468.879,
+                    358.8
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$2,751,645"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                474.799,
+                344.8,
+                551.2,
+                362.0
+              ],
+              "row number": 5,
+              "column number": 8,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 89,
+                  "page number": 2,
+                  "bounding box": [
+                    484.8,
+                    347.6,
+                    541.679,
+                    358.8
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$27,516,445"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "Sample Medicaid Detailed Budget Table (MDBT) for a Medicaid Management Information System (MMIS) project including 1115 Demonstration activities.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        304.4,
+        564.44,
+        329.2
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Light",
+      "font size": 11.2,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 18,
+      "type": "table",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        59.2,
+        133.6,
+        552.0,
+        290.4
+      ],
+      "pdfua_tag": "Table",
+      "level": "3",
+      "number of rows": 5,
+      "number of columns": 8,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                60.0,
+                206.8,
+                92.399,
+                289.2
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 2,
+              "column span": 1,
+              "kids": []
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                92.399,
+                273.2,
+                219.6,
+                289.2
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 2,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 93,
+                  "page number": 2,
+                  "bounding box": [
+                    143.2,
+                    274.8,
+                    169.871,
+                    286.0
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "MMIS"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                219.6,
+                273.2,
+                346.8,
+                289.2
+              ],
+              "row number": 1,
+              "column number": 4,
+              "row span": 1,
+              "column span": 2,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 95,
+                  "page number": 2,
+                  "bounding box": [
+                    236.8,
+                    274.0,
+                    329.818,
+                    285.2
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "1115 Demonstration"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                346.8,
+                273.2,
+                551.2,
+                289.2
+              ],
+              "row number": 1,
+              "column number": 6,
+              "row span": 1,
+              "column span": 3,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 97,
+                  "page number": 2,
+                  "bounding box": [
+                    385.6,
+                    274.0,
+                    513.812,
+                    285.2
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "MMIS + 1115 Demonstration"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                92.399,
+                206.8,
+                158.8,
+                273.2
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 99,
+                  "page number": 2,
+                  "bounding box": [
+                    109.6,
+                    246.0,
+                    143.275,
+                    270.8
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Federal Share"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 102,
+                  "page number": 2,
+                  "bounding box": [
+                    104.8,
+                    207.6,
+                    148.155,
+                    232.4
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "(90% FFP) 2 A&B"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                158.8,
+                206.8,
+                219.6,
+                273.2
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 105,
+                  "page number": 2,
+                  "bounding box": [
+                    176.8,
+                    246.0,
+                    202.337,
+                    270.8
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "State Share"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 108,
+                  "page number": 2,
+                  "bounding box": [
+                    176.8,
+                    207.6,
+                    202.549,
+                    232.4
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "(10%) --"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                219.6,
+                206.8,
+                286.0,
+                273.2
+              ],
+              "row number": 2,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 111,
+                  "page number": 2,
+                  "bounding box": [
+                    236.8,
+                    246.0,
+                    270.475,
+                    270.8
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Federal Share"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 114,
+                  "page number": 2,
+                  "bounding box": [
+                    232.0,
+                    207.6,
+                    275.355,
+                    232.4
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "(90% FFP) 2 A&B"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                286.0,
+                206.8,
+                346.8,
+                273.2
+              ],
+              "row number": 2,
+              "column number": 5,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 117,
+                  "page number": 2,
+                  "bounding box": [
+                    304.0,
+                    246.0,
+                    329.537,
+                    270.8
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "State Share"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 120,
+                  "page number": 2,
+                  "bounding box": [
+                    304.0,
+                    207.6,
+                    329.749,
+                    232.4
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "(10%) --"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                346.8,
+                206.8,
+                413.2,
+                273.2
+              ],
+              "row number": 2,
+              "column number": 6,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 123,
+                  "page number": 2,
+                  "bounding box": [
+                    363.2,
+                    246.0,
+                    398.479,
+                    270.8
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Federal Share"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 126,
+                  "page number": 2,
+                  "bounding box": [
+                    357.6,
+                    207.6,
+                    403.35,
+                    232.4
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "(90% FFP) 2 A&B"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                413.2,
+                206.8,
+                474.799,
+                273.2
+              ],
+              "row number": 2,
+              "column number": 7,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 129,
+                  "page number": 2,
+                  "bounding box": [
+                    419.2,
+                    214.0,
+                    469.529,
+                    264.4
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "State Share (10%) --"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                474.799,
+                206.8,
+                551.2,
+                273.2
+              ],
+              "row number": 2,
+              "column number": 8,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 133,
+                  "page number": 2,
+                  "bounding box": [
+                    480.0,
+                    259.6,
+                    547.126,
+                    270.8
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Federal + State"
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 135,
+                  "page number": 2,
+                  "bounding box": [
+                    485.6,
+                    207.6,
+                    541.533,
+                    246.0
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Grand Total Computable --"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                60.0,
+                178.8,
+                92.399,
+                206.8
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 139,
+                  "page number": 2,
+                  "bounding box": [
+                    64.8,
+                    179.6,
+                    87.278,
+                    204.4
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "FFY 2018"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                92.399,
+                178.8,
+                158.8,
+                206.8
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 142,
+                  "page number": 2,
+                  "bounding box": [
+                    101.6,
+                    186.8,
+                    151.279,
+                    198.0
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$3,999,994"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                158.8,
+                178.8,
+                219.6,
+                206.8
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 144,
+                  "page number": 2,
+                  "bounding box": [
+                    168.8,
+                    186.8,
+                    210.479,
+                    198.0
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$444,444"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                219.6,
+                178.8,
+                286.0,
+                206.8
+              ],
+              "row number": 3,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 146,
+                  "page number": 2,
+                  "bounding box": [
+                    228.8,
+                    186.8,
+                    278.479,
+                    198.0
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$8,953,765"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                286.0,
+                178.8,
+                346.8,
+                206.8
+              ],
+              "row number": 3,
+              "column number": 5,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 148,
+                  "page number": 2,
+                  "bounding box": [
+                    296.0,
+                    186.8,
+                    337.679,
+                    198.0
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$994,863"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                346.8,
+                178.8,
+                413.2,
+                206.8
+              ],
+              "row number": 3,
+              "column number": 6,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 150,
+                  "page number": 2,
+                  "bounding box": [
+                    352.8,
+                    186.8,
+                    408.079,
+                    198.0
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$12,953,759"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                413.2,
+                178.8,
+                474.799,
+                206.8
+              ],
+              "row number": 3,
+              "column number": 7,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 152,
+                  "page number": 2,
+                  "bounding box": [
+                    419.2,
+                    186.8,
+                    468.879,
+                    198.0
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$1,439,307"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                474.799,
+                178.8,
+                551.2,
+                206.8
+              ],
+              "row number": 3,
+              "column number": 8,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 154,
+                  "page number": 2,
+                  "bounding box": [
+                    484.8,
+                    186.8,
+                    541.679,
+                    198.0
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$14,393,066"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                60.0,
+                150.8,
+                92.399,
+                178.8
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 156,
+                  "page number": 2,
+                  "bounding box": [
+                    64.8,
+                    151.6,
+                    87.278,
+                    176.4
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "FFY 2019"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                92.399,
+                150.8,
+                158.8,
+                178.8
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 159,
+                  "page number": 2,
+                  "bounding box": [
+                    101.6,
+                    158.8,
+                    151.279,
+                    170.0
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$3,999,994"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                158.8,
+                150.8,
+                219.6,
+                178.8
+              ],
+              "row number": 4,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 161,
+                  "page number": 2,
+                  "bounding box": [
+                    168.8,
+                    158.8,
+                    210.479,
+                    170.0
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$444,444"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                219.6,
+                150.8,
+                286.0,
+                178.8
+              ],
+              "row number": 4,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 163,
+                  "page number": 2,
+                  "bounding box": [
+                    228.8,
+                    158.8,
+                    278.479,
+                    170.0
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$7,811,047"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                286.0,
+                150.8,
+                346.8,
+                178.8
+              ],
+              "row number": 4,
+              "column number": 5,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 165,
+                  "page number": 2,
+                  "bounding box": [
+                    296.0,
+                    158.8,
+                    337.679,
+                    170.0
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$867,894"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                346.8,
+                150.8,
+                413.2,
+                178.8
+              ],
+              "row number": 4,
+              "column number": 6,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 167,
+                  "page number": 2,
+                  "bounding box": [
+                    352.8,
+                    158.8,
+                    408.079,
+                    170.0
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$11,811,041"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                413.2,
+                150.8,
+                474.799,
+                178.8
+              ],
+              "row number": 4,
+              "column number": 7,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 169,
+                  "page number": 2,
+                  "bounding box": [
+                    419.2,
+                    158.8,
+                    468.879,
+                    170.0
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$1,312,338"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                474.799,
+                150.8,
+                551.2,
+                178.8
+              ],
+              "row number": 4,
+              "column number": 8,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 171,
+                  "page number": 2,
+                  "bounding box": [
+                    484.8,
+                    158.8,
+                    541.679,
+                    170.0
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$13,123,379"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                60.0,
+                134.4,
+                92.399,
+                150.8
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 173,
+                  "page number": 2,
+                  "bounding box": [
+                    64.8,
+                    136.4,
+                    88.075,
+                    147.6
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Total"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                92.399,
+                134.4,
+                158.8,
+                150.8
+              ],
+              "row number": 5,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 174,
+                  "page number": 2,
+                  "bounding box": [
+                    101.6,
+                    136.4,
+                    151.279,
+                    147.6
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$7,999,988"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                158.8,
+                134.4,
+                219.6,
+                150.8
+              ],
+              "row number": 5,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 175,
+                  "page number": 2,
+                  "bounding box": [
+                    168.8,
+                    136.4,
+                    210.479,
+                    147.6
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$888,888"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                219.6,
+                134.4,
+                286.0,
+                150.8
+              ],
+              "row number": 5,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 176,
+                  "page number": 2,
+                  "bounding box": [
+                    225.6,
+                    136.4,
+                    280.879,
+                    147.6
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$16,764,811"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                286.0,
+                134.4,
+                346.8,
+                150.8
+              ],
+              "row number": 5,
+              "column number": 5,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 177,
+                  "page number": 2,
+                  "bounding box": [
+                    292.0,
+                    136.4,
+                    341.679,
+                    147.6
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$1,862,758"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                346.8,
+                134.4,
+                413.2,
+                150.8
+              ],
+              "row number": 5,
+              "column number": 6,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 178,
+                  "page number": 2,
+                  "bounding box": [
+                    352.8,
+                    136.4,
+                    408.079,
+                    147.6
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$24,764,800"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                413.2,
+                134.4,
+                474.799,
+                150.8
+              ],
+              "row number": 5,
+              "column number": 7,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 179,
+                  "page number": 2,
+                  "bounding box": [
+                    419.2,
+                    136.4,
+                    468.879,
+                    147.6
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$2,751,645"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                474.799,
+                134.4,
+                551.2,
+                150.8
+              ],
+              "row number": 5,
+              "column number": 8,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 180,
+                  "page number": 2,
+                  "bounding box": [
+                    484.8,
+                    136.4,
+                    541.679,
+                    147.6
+                  ],
+                  "font": "Calibri-Light",
+                  "font size": 11.2,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$27,516,445"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

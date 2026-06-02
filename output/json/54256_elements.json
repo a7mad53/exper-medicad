@@ -1,0 +1,571 @@
+{
+  "id": "54256",
+  "elements": [
+    {
+      "id": 7,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        345.6,
+        656.76,
+        547.2,
+        737.4
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SHO110409_images/imageFile1.png"
+    },
+    {
+      "id": 8,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        674.071,
+        286.591,
+        719.67
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 9,
+      "type": "paragraph",
+      "text": "Center for Medicaid and State Operations",
+      "page": 1,
+      "bbox": [
+        72.0,
+        647.133,
+        291.264,
+        661.6
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua-Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 10,
+      "type": "paragraph",
+      "text": "SHO 09-014 CHIPRA #9",
+      "page": 1,
+      "bbox": [
+        468.0,
+        618.876,
+        528.96,
+        648.444
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "November 4, 2009",
+      "page": 1,
+      "bbox": [
+        72.0,
+        591.276,
+        161.644,
+        607.044
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "Dear State Health Official: The purpose of this letter is to provide general guidance on implementation of section 502 of the Children’s Health Insurance Program Reauthorization Act of 2009 (CHIPRA), Public Law 111-3, which imposes mental health and substance use disorder parity requirements on all Children’s Health Insurance Program (CHIP) State plans under title XXI of the Social Security Act (the Act). This letter also provides preliminary guidance to the extent that mental health and substance use disorder parity requirements apply to State Medicaid programs under title XIX of the Act. Statutory Basis for CHIPRA Parity Requirement",
+      "page": 1,
+      "bbox": [
+        72.0,
+        425.016,
+        538.411,
+        564.984
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "Section 502 of CHIPRA amended section 2103(c) of the Act to incorporate, by reference, provisions added to section 2705 of the Public Health Service (PHS) Act by the Paul Wellstone and Pete Domenici Mental Health Parity and Addiction Equity Act of 2008 (MHPAEA), Public Law 110-343. Prior to MHPAEA, the PHS Act required parity in annual or lifetime dollar limits between mental health and medical/surgical benefits (as a result of the Mental Health Parity Act of 1996). MHPAEA expanded the application of the existing mental health parity requirements in section 2705 to substance use disorder benefits, and added new requirements such as:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        314.796,
+        533.611,
+        413.304
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 16,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        90.0,
+        145.896,
+        534.017,
+        302.124
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            258.816,
+            534.017,
+            302.124
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Financial requirements (e.g., co-payments) that are applied to mental health or substance use disorder benefits must be no more restrictive than the predominant financial requirements that are applied to substantially all medical/surgical benefits.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            202.776,
+            521.61,
+            259.884
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Treatment limitations (e.g., numbers of visits or days of coverage) that are applied to mental health or substance use disorder benefits must be no more restrictive than the predominant treatment limitations that are applied to substantially all medical/surgical benefits.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            174.336,
+            512.954,
+            203.844
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• No separate financial requirements or treatment limitations can apply only to mental health or substance use disorder benefits.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            145.896,
+            531.941,
+            175.404
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• When out-of-network coverage is available for medical/surgical benefits, it also must be available for mental health or substance use disorder benefits.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "The MHPAEA was enacted on October 3, 2008, and will be effective for group health plans for plan years beginning after October 3, 2009. The Departments of Health and Human Services (HHS), Labor and the Treasury will jointly publish regulations on the application of MHPAEA to group health plans.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        76.956,
+        531.343,
+        134.064
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 19,
+      "type": "heading",
+      "text": "Application to Medicaid",
+      "page": 2,
+      "bbox": [
+        72.0,
+        699.816,
+        195.972,
+        715.812
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "The MHPAEA requirements apply to Medicaid only insofar as a State’s Medicaid agency contracts with one or more managed care organizations (MCOs) or Prepaid Inpatient Health Plans (PIHPs), to provide medical/surgical benefits as well as mental health or substance use disorder benefits. In this case, those MCOs or PIHPs must meet the parity requirements of MHPAEA, as incorporated by reference in title XIX of the Act, for contract years beginning after October 3, 2009. MHPAEA parity requirements do not apply to the Medicaid State plan if a State does not use MCOs or PIHPs to provide these benefits.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        589.596,
+        533.267,
+        688.104
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 22,
+      "type": "heading",
+      "text": "Application to CHIP",
+      "page": 2,
+      "bbox": [
+        72.0,
+        561.936,
+        178.001,
+        577.932
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "The application of MPHAEA to CHIP is somewhat broader. Section 2103(c)(6) of the Act applies the MPHAEA requirements to the entire “State child health plan” including, but not limited to, any MCOs that contract with the State CHIP program. Specifically, section 502 of CHIPRA requires that State child health plans comply with the requirements of section 2705(a) of the PHS Act “in the same manner” as such requirements apply to a group health plan. Therefore, if a CHIP State plan provides both medical/surgical benefits and mental health or substance use disorder benefits, any treatment limitations, lifetime or annual dollar limits or outof-pocket costs for both types of benefits must comply with the provisions added to the PHS Act by MHPAEA. Section 502 of CHIPRA also specifies that State CHIP plans are deemed to satisfy the mental health and substance use disorder parity requirements if they provide coverage of Early and Periodic, Screening, Diagnostic and Treatment (EPSDT) benefits (as defined under title XIX of the Act). This requirement was effective as of April 1, 2009.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        382.776,
+        536.976,
+        550.224
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 25,
+      "type": "heading",
+      "text": "Implementation of MHPAEA Requirements",
+      "page": 2,
+      "bbox": [
+        72.0,
+        355.116,
+        298.387,
+        371.112
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "States will need to begin to assess their own compliance with the MHPAEA parity requirements prior to the issuance of MHPAEA regulations. For States that use MCOs or PIHPs to provide Medicaid benefits, a review of current contract language with the plans should occur before the next contract year begins to ensure that MHPAEA parity requirements are in place.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        286.296,
+        534.005,
+        343.404
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "Similarly, each State will need to review its CHIP plan to determine if the CHIP State plan imposes more restrictive requirements on mental health or substance use disorder benefits than on medical/surgical benefits. As noted above, any State that either operates its CHIP program as an expansion of its Medicaid program, or which provides coverage of EPSDT benefits as defined under title XIX of the Act in its separate or combination CHIP program, already will be in compliance with these mental health and substance use disorder parity requirements.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        189.756,
+        538.944,
+        274.464
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "Until the MHPAEA regulations are issued or other guidance is provided, States will not have detailed information regarding how specific provisions in MHPAEA will be interpreted. However, section 3(d)(2) of CHIPRA provides that Federal financial participation in both CHIP and Medicaid shall not be denied if States make a good faith effort to comply with the requirements prior to the issuance of any regulations or guidance implementing the provisions in question. Examples of what might be considered a good faith effort could include States providing an assurance in their CHIP State plan that there is no significant difference in cost",
+      "page": 2,
+      "bbox": [
+        72.0,
+        79.476,
+        536.294,
+        177.924
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "sharing, lifetime or annual dollar limits, or treatment limits (e.g. the number of inpatient days) between mental health/substance use disorder benefits and medical/surgical benefits.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        686.136,
+        523.423,
+        715.704
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "In addition, section 3(b) of CHIPRA addresses the situation in which States need to pass legislation in order to bring their CHIP plans into compliance. In that case, a State will not be found to be in violation of the statutory requirements before its next legislative session, as long as it notifies the Secretary of HHS, and she concurs that legislation is needed. If your State requires such legislation, please submit a letter to the Center for Medicaid and State Operations to that effect as soon as possible. The letter should include the provision in question, the reason that State legislation is required for compliance, and the date the State will begin implementing the provision. For States with annual legislative sessions, this date must be no later than the first day of the first calendar quarter beginning after the close of the first regular session of the State legislature that begins after February 4, 2009 (the date CHIPRA was enacted). For States that have a 2-year legislative session, each year of the session is considered a separate regular session for this purpose.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        506.796,
+        537.854,
+        674.304
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 33,
+      "type": "paragraph",
+      "text": "Additional policy guidance will be provided on this issue after the MHPAEA regulation is published. However, in the meantime, we encourage all States to begin a dialogue with their Centers for Medicare & Medicaid Services regional office concerning their timeline for complying with these parity requirements.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        437.856,
+        522.742,
+        494.964
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "If you have any questions on the information provided in this letter, please send an email to CMSOCHIPRAQuestions@cms.hhs.gov or contact Ms. Maria Reed, Deputy Director, Family and Children’s Health Programs Group, at 410-786-5647.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        382.716,
+        524.69,
+        426.024
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 36,
+      "type": "paragraph",
+      "text": "Sincerely, /s/",
+      "page": 3,
+      "bbox": [
+        288.0,
+        327.516,
+        336.36,
+        370.884
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "Cindy Mann Director",
+      "page": 3,
+      "bbox": [
+        288.0,
+        286.176,
+        348.355,
+        315.744
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "cc: CMS Regional Administrators",
+      "page": 4,
+      "bbox": [
+        72.0,
+        686.136,
+        218.662,
+        715.704
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 40,
+      "type": "paragraph",
+      "text": "CMS Associate Regional Administrators Division of Medicaid and Children’s Health",
+      "page": 4,
+      "bbox": [
+        72.0,
+        644.736,
+        283.697,
+        674.304
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "Ann C. Kohler NASMD Executive Director American Public Human Services Association",
+      "page": 4,
+      "bbox": [
+        72.0,
+        589.596,
+        294.739,
+        632.964
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "Joy Wilson Director, Health Committee National Conference of State Legislatures",
+      "page": 4,
+      "bbox": [
+        72.0,
+        534.456,
+        273.401,
+        577.824
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "Matt Salo Director of Health Legislation National Governors Association",
+      "page": 4,
+      "bbox": [
+        72.0,
+        479.316,
+        226.612,
+        522.624
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 44,
+      "type": "paragraph",
+      "text": "Debra Miller Director for Health Policy Council of State Governments",
+      "page": 4,
+      "bbox": [
+        72.0,
+        424.176,
+        217.658,
+        467.484
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "Christine Evans, M.P.H. Director, Government Relations Association of State and Territorial Health Officials",
+      "page": 4,
+      "bbox": [
+        72.0,
+        368.976,
+        321.224,
+        412.344
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "Alan R. Weil, J.D., M.P.P. Executive Director National Academy for State Health Policy",
+      "page": 4,
+      "bbox": [
+        72.0,
+        313.836,
+        275.047,
+        357.204
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    }
+  ]
+}

@@ -1,0 +1,1738 @@
+{
+  "id": "137526",
+  "elements": [
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        77.946,
+        702.691,
+        290.134,
+        765.93
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 18,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        398.95,
+        711.7,
+        540.02,
+        765.9
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib07062022_images/imageFile1.png"
+    },
+    {
+      "id": 17,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        78.0,
+        675.456,
+        252.212,
+        690.938
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 13.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "DATE: July 6, 2022 FROM: Daniel Tsai, Deputy Administrator and Director SUBJECT: Medicaid and CHIP Managed Care Monitoring and Oversight Tools",
+      "page": 1,
+      "bbox": [
+        72.0,
+        583.004,
+        471.948,
+        651.493
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "The purpose of this Center for Medicaid and CHIP Services (CMCS) Informational Bulletin (CIB) is to provide additional tools for states and the Centers for Medicare & Medicaid Services (CMS) to improve the monitoring and oversight of managed care in Medicaid and the Children’s Health Insurance Program (CHIP).",
+      "page": 1,
+      "bbox": [
+        72.0,
+        500.204,
+        537.168,
+        554.893
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 21,
+      "type": "heading",
+      "text": "Introduction",
+      "page": 1,
+      "bbox": [
+        72.0,
+        472.604,
+        137.353,
+        485.893
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "In a CIB dated June 28, 2021, CMS recognized the need to develop tools to help states improve their monitoring and oversight of Medicaid and CHIP managed care programs. The June 2021 CIB also released a reporting template for the Managed Care Program Annual Report, announced the development of a web-based reporting portal for the collection of all required managed care reports, and released two technical assistance toolkits for state use. CMS also committed to developing additional tools for monitoring and oversight of managed care.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        376.004,
+        530.808,
+        458.293
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "Today, CMS is providing an update on the web-based reporting portal. We are also releasing two additional reporting templates, related to Medical Loss Ratio (MLR) and network adequacy and access assurances; a new technical assistance toolkit for states to oversee access in Managed Long-Term Services and Supports (MLTSS) programs; and initial recommended practices and strategies for ensuring timely and accurate payment to Indian health care providers.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        293.204,
+        538.86,
+        361.693
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 25,
+      "type": "heading",
+      "text": "Web-Based Reporting Portal for the Collection of Required Managed Care Reports",
+      "page": 1,
+      "bbox": [
+        72.0,
+        265.604,
+        500.022,
+        278.893
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "In June 2021, CMS announced its intention to develop a web-based reporting portal, creating a single submission process and repository for all state reporting requirements related to managed care. These reports include: the Managed Care Program Annual Report required in 42 CFR § 438.66(e), the Medical Loss Ratio (MLR) Summary Report required in 42 CFR § 438.74(a), and the Network Adequacy and Access Assurances Report required in 42 CFR § 438.207(d).",
+      "page": 1,
+      "bbox": [
+        72.0,
+        182.804,
+        535.98,
+        251.293
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "The web-based portal will be built within the Medicaid Data Collection Tool (MDCT) currently used by CMS to collect, and states to submit, several required Medicaid and CHIP reports including CARTS, SEDS, and QMR. A separate module titled “MDCT-Managed Care Reporting” will be built to house the managed care reports.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        113.804,
+        532.981,
+        168.493
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "MDCT-Managed Care Reporting will consist of fillable forms to be filled out by States based on the data they collected using the indicators contained in the Excel template. The structured data",
+      "page": 1,
+      "bbox": [
+        72.0,
+        72.464,
+        536.16,
+        99.493
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "captured by this system will allow CMS to generate and analyze state-specific and nationwide data across the universe of managed care programs and requirements. This data analysis will allow CMS to identify areas for technical assistance and to target efforts to assist states in improving their managed care programs, while also ensuring compliance with managed care statutes and regulations, such as ensuring access to care.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        650.984,
+        523.548,
+        719.473
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "Information about MDCT-Managed Care Reporting is available at https://www.medicaid.gov/medicaid/managed-care/guidance/medicaid-and-chip-managed-carereporting/index.html. Currently, the website contains basic information about each report and its deadlines, along with links to download the Excel template version of each report. It also contains a link to MDCT-Managed Care Reporting that will only be available to state staff with access to this web-based portal. CMCS staff will be reaching out to states directly to make sure that appropriate state staff are granted access. This will start in the very near future so that each state has access when the web-based forms are ready for use.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        526.784,
+        537.588,
+        636.673
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 35,
+      "type": "paragraph",
+      "text": "As the web-based forms are developed, CMS will announce their availability to states. At those times, states will be able to enter their information directly into the fillable forms, creating efficiency for states and CMS. The fillable forms will collect exactly the same information that is included in the Excel templates for each report. CMS anticipates that the Managed Care Program Annual Report will be available first, in early November 2022. Please note, CMS acknowledges that it is delayed in making this web-based portal available; however, the reporting deadlines communicated in the prior guidance will remain in effect because states are able to access the report templates now on Medicaid.gov. This gives states the ability to start compiling the information to be prepared for their first report. CMS believes this is particularly important for states whose first report is due no later than December 27, 2022.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        374.984,
+        533.568,
+        512.473
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "Reporting and New Templates Medical Loss Ratio (MLR) Reporting Template CMS regulations at 42 CFR § 438.74(a) require that states annually submit, with their rate certification required in 42 CFR § 438.7, a summary description of the MLR report(s) received from the managed care organization (MCOs), prepaid inpatient health plans (PIHPs), and prepaid ambulatory health plans (PAHPs) under contract with the state. CMS has developed a standard format, with instructions, for this required MLR Report. An Excel version of the report is available on Medicaid.gov at https://www.medicaid.gov/medicaid/managedcare/guidance/medicaid-and-chip-managed-care-reporting/index.html. During the development of this report template, CMS consulted with states and other stakeholders on the content and form of the report. The final report template includes changes made to address comments and concerns from those entities.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        168.044,
+        539.82,
+        360.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "The requirement for states to submit this information to CMS began for rating periods starting on or after July 1, 2017. However, to date, there has been no requirement to use a standard reporting template. The Excel template is available for states to use immediately if they choose. However, all states submitting rate certification packages on or after October 1, 2022 are required to use the template. Further, it should be submitted as additional documentation when",
+      "page": 2,
+      "bbox": [
+        72.0,
+        85.244,
+        538.98,
+        153.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "the annual rate certification is submitted. Once the web-based forms are available in MDCTManaged Care Reporting, states will be required to submit the report through the electronic portal. The web-based forms will collect exactly the same information that is included in the Excel workbook, and CMS will update states when they are available.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        664.784,
+        520.116,
+        719.473
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "CMS encourages states to review the template to ensure they understand the required fields and instructions. If states would like to request technical assistance related to the report, contact the CMCS managed care state lead for your respective State or complete the Medicaid Managed",
+      "page": 3,
+      "bbox": [
+        72.0,
+        609.584,
+        531.528,
+        650.473
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 48,
+      "type": "paragraph",
+      "text": "Care – State Technical Assistance Request Form. Network Adequacy and Access Assurances Report CMS regulations at 42 CFR § 438.207(d) require that states:",
+      "page": 3,
+      "bbox": [
+        72.0,
+        540.584,
+        362.016,
+        609.073
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 51,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        90.0,
+        483.704,
+        532.603,
+        540.604
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            512.144,
+            532.603,
+            540.604
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Submit an assurance of compliance to CMS that the each MCO, PIHP, and PAHP meets the state’s requirement for availability of services; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            483.704,
+            528.828,
+            512.164
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Include documentation of an analysis that supports the assurance of the adequacy of the network for each contracted MCO, PIHP, or PAHP related to its provider network.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "type": "paragraph",
+      "text": "These regulations require states to submit this information:",
+      "page": 3,
+      "bbox": [
+        72.0,
+        456.104,
+        354.876,
+        469.393
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 53,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        90.0,
+        356.024,
+        536.132,
+        456.124
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            441.423,
+            472.477,
+            456.124
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• At the time the state enters into a contract with each MCO, PIHP, or PAHP;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            426.723,
+            222.72,
+            441.424
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• On an annual basis; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            398.324,
+            536.132,
+            426.784
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Any time there is a significant change in the operations that would affect the adequacy of capacity and services of an MCO, PIHP, or PAHP.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            356.024,
+            534.883,
+            398.344
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Note: CMS recommends that the report be submitted at the same time a state submits the associated managed care contract to CMS for approval, including a new contract, a renewal, or an amendment.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "type": "paragraph",
+      "text": "CMS has developed a standard format, with instructions, for this required Network Adequacy and Access Assurances Report. An Excel version of the report is available on Medicaid.gov at https://www.medicaid.gov/medicaid/managed-care/guidance/medicaid-and-chip-managed-carereporting/index.html. During the development of this report template, CMS consulted with states and other stakeholders on the content and form of the report. The final report template includes changes made to address comments and concerns from those entities.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        259.484,
+        532.536,
+        341.713
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 57,
+      "type": "paragraph",
+      "text": "The requirement for states to submit this information to CMS began with all contracts with rating periods beginning on or after July 1, 2018. However, to date, there has been no requirement to use a standard reporting template. The Excel template is now available for states to use immediately if they choose. All states submitting the report on or after October 1, 2022 are required to use the template. Once the web-based forms are available in MDCT-Managed Care Reporting, states will be required to submit the report through the electronic portal. The webbased forms will collect exactly the same information that is included in the Excel workbook, and CMS will update states when they are available.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        135.284,
+        539.64,
+        245.173
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 58,
+      "type": "paragraph",
+      "text": "CMS encourages states to review the template on Medicaid.gov to ensure they understand the required fields and instructions. If states would like to request technical assistance related to the",
+      "page": 3,
+      "bbox": [
+        72.0,
+        93.884,
+        534.523,
+        120.973
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 60,
+      "type": "paragraph",
+      "text": "report, contact your CMCS managed care state lead or complete the Medicaid Managed Care – State Technical Assistance Request Form.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        692.384,
+        528.176,
+        719.473
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 1.0]"
+    },
+    {
+      "id": 63,
+      "type": "paragraph",
+      "text": "Transparency Requirements Relative to the Network Adequacy and Access Assurances Report CMS regulations at 42 CFR § 438.68(e) require states to publish their network adequacy standards developed pursuant to 42 CFR § 438.66(b) on their state operated website. Additionally, 42 CFR § 438.602(g)(2) requires states to post documentation described in 42 CFR § 438.207(b) on which it based its assurance of compliance of availability and accessibility of services as required in 42 CFR § 438.207(d). CMS expects the information that states publish pursuant to these requirements to include the Network Adequacy and Access Assurances Report for each program that it operates. Reminder: Managed Care Program Annual Report In the CIB dated June 28, 2021, CMS provided guidance on the Managed Care Program Annual Report, including information on the timing, content, and form of the report, and a standard reporting template available at https://www.medicaid.gov/medicaid/managedcare/guidance/medicaid-and-chip-managed-care-reporting/index.html. Note: The Excel version of the template has been updated slightly. The updates are cosmetic in nature to improve ease of use and align more closely to the format of the web-based form in MDCT-Managed Care Reporting. Both versions and the web form will collect exactly the same information. States can use the Excel template to begin collecting the information needed for the web form.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        402.584,
+        539.218,
+        678.073
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 70,
+      "type": "caption",
+      "text": "Because the requirement to submit the annual report was triggered by the June 2021 CIB, and the due dates are dependent upon the Contract Year of each managed care program, CMS is taking this opportunity to remind states of the upcoming due dates for the first round of reports.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        347.444,
+        539.568,
+        388.273
+      ],
+      "linked content id": 71,
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 71,
+      "type": "table",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        72.0,
+        219.24,
+        540.0,
+        333.66
+      ],
+      "pdfua_tag": "Table",
+      "level": "2",
+      "number of rows": 7,
+      "number of columns": 3,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                72.48,
+                305.28,
+                228.06,
+                333.18
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 4,
+                  "bounding box": [
+                    87.48,
+                    305.504,
+                    212.736,
+                    332.593
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Contract Year of the Managed Care Program"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                228.06,
+                305.28,
+                383.88,
+                333.18
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 4,
+                  "bounding box": [
+                    244.14,
+                    305.504,
+                    367.775,
+                    332.593
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "Contract Period of First Report"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                383.88,
+                305.28,
+                539.52,
+                333.18
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 4,
+                  "bounding box": [
+                    429.96,
+                    319.304,
+                    493.595,
+                    332.593
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "First Report"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                72.48,
+                291.001,
+                228.06,
+                305.28
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 4,
+                  "bounding box": [
+                    77.64,
+                    291.224,
+                    163.008,
+                    304.513
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "July through June"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                228.06,
+                291.001,
+                383.88,
+                305.28
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "page number": 4,
+                  "bounding box": [
+                    233.46,
+                    291.224,
+                    336.84,
+                    304.513
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "7/1/2021 – 6/30/2022"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                383.88,
+                291.001,
+                539.52,
+                305.28
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 11,
+                  "page number": 4,
+                  "bounding box": [
+                    389.28,
+                    291.224,
+                    483.6,
+                    304.513
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "December 27, 2022"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                72.48,
+                276.72,
+                228.06,
+                291.001
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 12,
+                  "page number": 4,
+                  "bounding box": [
+                    77.64,
+                    276.944,
+                    206.976,
+                    290.233
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "September through August"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                228.06,
+                276.72,
+                383.88,
+                291.001
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 13,
+                  "page number": 4,
+                  "bounding box": [
+                    233.46,
+                    276.944,
+                    336.84,
+                    290.233
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "9/1/2021 – 8/31/2022"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                383.88,
+                276.72,
+                539.52,
+                291.001
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 14,
+                  "page number": 4,
+                  "bounding box": [
+                    389.28,
+                    276.944,
+                    477.6,
+                    290.233
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "February 27, 2023"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                72.48,
+                262.381,
+                228.06,
+                276.72
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 15,
+                  "page number": 4,
+                  "bounding box": [
+                    77.64,
+                    262.604,
+                    210.936,
+                    275.893
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "October through September"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                228.06,
+                262.381,
+                383.88,
+                276.72
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 16,
+                  "page number": 4,
+                  "bounding box": [
+                    233.46,
+                    262.604,
+                    342.84,
+                    275.893
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "10/1/2021 – 9/30/2022"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                383.88,
+                262.381,
+                539.52,
+                276.72
+              ],
+              "row number": 4,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 17,
+                  "page number": 4,
+                  "bounding box": [
+                    389.28,
+                    262.604,
+                    465.6,
+                    275.893
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "March 29, 2023"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                72.48,
+                248.1,
+                228.06,
+                262.381
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 18,
+                  "page number": 4,
+                  "bounding box": [
+                    77.64,
+                    248.324,
+                    207.575,
+                    261.613
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "January through December"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                228.06,
+                248.1,
+                383.88,
+                262.381
+              ],
+              "row number": 5,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 19,
+                  "page number": 4,
+                  "bounding box": [
+                    233.46,
+                    248.324,
+                    342.84,
+                    261.613
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "1/1/2022 – 12/31/2022"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                383.88,
+                248.1,
+                539.52,
+                262.381
+              ],
+              "row number": 5,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 20,
+                  "page number": 4,
+                  "bounding box": [
+                    389.28,
+                    248.324,
+                    456.3,
+                    261.613
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "June 29, 2023"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 6,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                72.48,
+                233.82,
+                228.06,
+                248.1
+              ],
+              "row number": 6,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 21,
+                  "page number": 4,
+                  "bounding box": [
+                    77.64,
+                    234.044,
+                    201.6,
+                    247.333
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "February through January"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                228.06,
+                233.82,
+                383.88,
+                248.1
+              ],
+              "row number": 6,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 22,
+                  "page number": 4,
+                  "bounding box": [
+                    233.46,
+                    234.044,
+                    336.84,
+                    247.333
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "2/1/2022 – 1/31/2023"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                383.88,
+                233.82,
+                539.52,
+                248.1
+              ],
+              "row number": 6,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 23,
+                  "page number": 4,
+                  "bounding box": [
+                    389.28,
+                    234.044,
+                    454.26,
+                    247.333
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "July 30, 2023"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 7,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                72.48,
+                219.72,
+                228.06,
+                233.82
+              ],
+              "row number": 7,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 24,
+                  "page number": 4,
+                  "bounding box": [
+                    77.64,
+                    219.704,
+                    177.66,
+                    232.993
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "April through March"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                228.06,
+                219.72,
+                383.88,
+                233.82
+              ],
+              "row number": 7,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 25,
+                  "page number": 4,
+                  "bounding box": [
+                    233.46,
+                    219.704,
+                    336.84,
+                    232.993
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "4/1/2022 – 3/31/2023"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 4,
+              "bounding box": [
+                383.88,
+                219.72,
+                539.52,
+                233.82
+              ],
+              "row number": 7,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 26,
+                  "page number": 4,
+                  "bounding box": [
+                    389.28,
+                    219.704,
+                    485.58,
+                    232.993
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0]",
+                  "content": "September 27, 2023"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "type": "paragraph",
+      "text": "The report will be collected electronically through MDCT-Managed Care Reporting. Information about MDCT-Managed Care Reporting is available at https://www.medicaid.gov/medicaid/managed-care/guidance/medicaid-and-chip-managed-carereporting/index.html. Currently, the website contains basic information about the report and its deadlines, along with a link to download the Excel template version of the report. It also contains a link to MDCT-Managed Care Reporting that will only be available to state staff with access to this web-based portal. CMCS staff will be reaching out to states directly to make sure that appropriate state staff are granted access. This will start in the very near future so that each state has access when the web-based forms are ready for use. When the web-based form is",
+      "page": 4,
+      "bbox": [
+        72.0,
+        81.224,
+        532.536,
+        204.913
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 76,
+      "type": "paragraph",
+      "text": "ready, CMS will announce its availability to states. CMS anticipates that the web-based submission form for the Managed Care Program Annual Report will be available in early November 2022.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        678.584,
+        500.28,
+        719.473
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 77,
+      "type": "paragraph",
+      "text": "Public Availability of Reports CMS will make all reports submitted through MDCT-Managed Care Reporting available after CMS has completed an initial review of the reports. Once a Medicaid.gov page is established for the reports, CMS will announce its availability. Until that time, reports will be made available upon request.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        581.984,
+        539.192,
+        664.273
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 79,
+      "type": "heading",
+      "text": "Promoting Access in Medicaid and CHIP Managed Care: Managed Long-Term Services and Supports Access Monitoring Toolkit",
+      "page": 5,
+      "bbox": [
+        72.0,
+        540.584,
+        524.687,
+        567.673
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 80,
+      "type": "paragraph",
+      "text": "In the June 2021 CIB, CMS committed to developing a series of technical assistance toolkits to assist states in complying with various managed care standards and regulations, and to help improve state monitoring and oversight of their managed care programs. Today, CMS is releasing a toolkit entitled, “Promoting Access in Medicaid and CHIP Managed Care: Managed Long-Term Services and Supports Access Monitoring Toolkit”.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        457.784,
+        531.536,
+        526.273
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 81,
+      "type": "paragraph",
+      "text": "This toolkit is intended as a resource for state Medicaid and CHIP agency staff who are developing or implementing monitoring practices to oversee access in Managed Long-Term Services and Supports (MLTSS) programs. It highlights effective or promising practices currently used in states as examples. The toolkit was developed in response to the growth in MLTSS programs in recent years and concerns raised by federal oversight agencies about access to services and quality of care for individuals enrolled in MLTSS programs. Chapter I describes federal regulations issued from 2016 and 2020 and previous guidance from 2013 that establish access monitoring requirements for states operating MLTSS programs. Chapter I also highlights the importance of care quality, in particular the health and welfare of MLTSS enrollees. However, methods to assure quality of care broadly are outside the scope of this toolkit. The toolkit includes two additional Chapters: Chapter II describes key data sources and strategies for monitoring MLTSS access, and Chapter III provides examples of how to apply these strategies to monitor access to MLTSS. The toolkit is available on Medicaid.gov at www.medicaid.gov/medicaid/managed-care/guidance/medicaid-and-chip-managed-caremonitoring-and-oversight-initiative/index.html.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        237.044,
+        539.58,
+        443.473
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 84,
+      "type": "heading",
+      "text": "Ensuring Timely and Accurate Payment to Indian Health Care Providers",
+      "page": 5,
+      "bbox": [
+        72.0,
+        209.444,
+        447.713,
+        222.733
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 85,
+      "type": "paragraph",
+      "text": "In a 2016 final rule,1 CMS codified a range of Indian managed care protections at 42 C.F.R. §§ 438.14 and 457.1209 that allow Indians enrolled in Medicaid and CHIP managed care plans to continue to receive services from an Indian Health Care Provider (IHCP), even if the IHCP does not participate in the plan’s network, and ensures IHCPs are appropriately paid for services provided. The 2016 final rule also addressed other Tribal issues, such as sufficient network and payment requirements for managed care plans that serve Indians, network provider agreements",
+      "page": 5,
+      "bbox": [
+        72.0,
+        112.844,
+        534.468,
+        196.051
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 87,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        72.0,
+        71.993,
+        522.018,
+        94.934
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 96,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            71.993,
+            522.018,
+            94.934
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "1 The final 2016 rule is available at https://www.federalregister.gov/articles/2016/05/06/201609581/medicaid-and-childrens-health-insurance-program-chip-programs-medicaid-managedcare-chip-delivered.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "type": "paragraph",
+      "text": "with IHCPs, state-Tribal consultation requirements, and referrals and prior authorization requirements. In December 2016, CMS issued a CIB to summarize the Indian managed care protections set forth in the regulations.2",
+      "page": 6,
+      "bbox": [
+        72.0,
+        678.584,
+        517.248,
+        719.473
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 92,
+      "type": "paragraph",
+      "text": "To assist states in complying with the Indian managed care protections, CMS has been working with states, Tribes, IHCPs, and managed care plans to identify and resolve implementation and compliance issues on a state-by-state basis. To address the issues from a national perspective, CMS also collaborated with the National Indian Health Board (NIHB) to convene a Managed Care Listening Session of Tribal leaders and, in May 2021, NIHB convened a Roundtable of Tribal health directors and Medicaid staff to discuss strategies and identify recommended practices and resources to aid all states and managed care plans in implementing the statutory and regulatory Medicaid managed care protections for Indians. The recommended practices and strategies include:",
+      "page": 6,
+      "bbox": [
+        72.0,
+        540.584,
+        532.559,
+        664.273
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 93,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        108.0,
+        306.044,
+        536.88,
+        526.273
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "arabic numbers",
+      "number of list items": 6,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            108.0,
+            499.184,
+            536.88,
+            526.273
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(1) States should engage with Tribes through effective Tribal consultation to identify and resolve issues;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            108.0,
+            471.584,
+            530.88,
+            498.673
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(2) Medicaid and CHIP managed care plans should use the Indian contract addendum to negotiate contracts between plans and IHCPs (see Appendix A of the 2016 CIB);",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            108.0,
+            443.984,
+            533.28,
+            471.073
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(3) States and managed care plans should institutionalize knowledge of the Indian health care delivery system and Indian managed care protections;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            108.0,
+            416.384,
+            522.948,
+            443.473
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(4) States and managed care plans should have a single state point of contact to handle Medicaid managed care issues for IHCPs;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            108.0,
+            388.784,
+            517.842,
+            415.873
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(5) Medicaid managed care plans should develop internal claims processing practices specific to IHCPs to resolve claims in a timely manner; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            108.0,
+            306.044,
+            534.9,
+            388.273
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(6) For state Medicaid agencies, including a managed care contract provision requiring managed care plans pay IHCPs the full Indian Health Service All-Inclusive Rate, rather than the plan paying at the plan’s regular provider payment rate and requiring IHCPs to bill the state for a wrap-around payment.3 (This would also be a best practice for managed care plans to employ, even if not directed by the state Medicaid agency to do so).",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "type": "paragraph",
+      "text": "NIHB will be posting a full report of the findings from the Roundtable and CMS will alert states when it is available. CMS also will be providing additional guidance to assist states and managed care plans regarding implementing the statutory and regulatory Medicaid managed care protections for Indians, including a toolkit that will describe in more detail the practices and strategies identified through the NIHB Roundtable.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        223.244,
+        538.247,
+        291.733
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 96,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        72.0,
+        83.513,
+        534.684,
+        198.434
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 87,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            163.973,
+            512.753,
+            198.434
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "2 December 14, 2016 CIB, “Indian Provisions in the Final Medicaid and Children’s Health Insurance Program Managed Care Regulations.” available at https://www.medicaid.gov/federal-policyguidance/downloads/cib121416).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            83.513,
+            534.684,
+            140.894
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 10.02,
+          "text color": "[0.0]",
+          "content": "3 On an annual basis, the Indian Health Service calculates and publishes in the Federal Register calendar year inpatient and outpatient Medicare and Medicaid reimbursement rates, referred to as the “All-Inclusive Rates.” The rate is applicable to reimbursement methodologies under the Medicare and Medicaid programs. See 2022 IHS reimbursement rates: https://www.federalregister.gov/documents/2022/04/08/2022-07468/reimbursement-rates-forcalendar-year-2022",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "type": "paragraph",
+      "text": "Closing",
+      "page": 7,
+      "bbox": [
+        72.0,
+        707.362,
+        107.432,
+        719.521
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 10.98,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 103,
+      "type": "paragraph",
+      "text": "CMS is committed to strengthening the monitoring and oversight of Medicaid and CHIP managed care programs. CMS looks forward to continuing to collaborate with states on the implementation of these tools and anticipates issuing additional tools periodically to improve its monitoring and oversight activities in Medicaid and CHIP managed care. If you have any questions or need additional information, please contact John Giles, Director, Division of Managed Care Policy at 410-786-5545 or John.Giles1@cms.hhs.gov.",
+      "page": 7,
+      "bbox": [
+        72.0,
+        610.724,
+        533.268,
+        693.013
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    }
+  ]
+}

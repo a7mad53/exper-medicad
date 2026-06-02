@@ -1,0 +1,1735 @@
+{
+  "id": "54836",
+  "elements": [
+    {
+      "id": 8,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        369.0,
+        700.25,
+        552.75,
+        774.0
+      ],
+      "pdfua_tag": "Figure",
+      "source": "CIB-9-30-2011_images/imageFile1.png"
+    },
+    {
+      "id": 5,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        713.991,
+        287.217,
+        756.903
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 6,
+      "type": "caption",
+      "text": "Center for Medicaid, CHIP and Survey & Certification",
+      "page": 1,
+      "bbox": [
+        72.0,
+        686.076,
+        355.392,
+        702.072
+      ],
+      "linked content id": 7,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 7,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        74.4,
+        675.96,
+        537.36,
+        684.0
+      ],
+      "pdfua_tag": "Figure",
+      "source": "CIB-9-30-2011_images/imageFile2.png"
+    },
+    {
+      "id": 9,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        72.0,
+        653.42,
+        277.182,
+        674.695
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 15.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 10,
+      "type": "heading",
+      "text": "DATE: September 30, 2011",
+      "page": 1,
+      "bbox": [
+        72.0,
+        612.516,
+        244.2,
+        628.512
+      ],
+      "pdfua_tag": "H3",
+      "level": "Subtitle",
+      "heading level": 3,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 11,
+      "type": "paragraph",
+      "text": "FROM: Cindy Mann Director Center for Medicaid, CHIP and Survey & Certification (CMCS)",
+      "page": 1,
+      "bbox": [
+        72.0,
+        543.756,
+        452.436,
+        587.352
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "SUBJECT: Medicaid Cost Sharing – FY 2012 Update to Nominal Cost Sharing and",
+      "page": 1,
+      "bbox": [
+        72.0,
+        488.316,
+        487.32,
+        531.912
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "Calendar Year (CY) 2011 October through December and Calendar Year (CY) 2012 January through September Phased-down State Contribution Final Per-Capita Rates",
+      "page": 1,
+      "bbox": [
+        144.0,
+        433.116,
+        521.568,
+        476.712
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "This Informational Bulletin provides information regarding the FY2012 Medicaid nominal cost sharing amounts, as well as the phased-down State contribution full dual-eligible per capita Medicaid drug payment amount for October through December 2011 and January through September 2012.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        364.356,
+        529.896,
+        421.524
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 15,
+      "type": "heading",
+      "text": "Medicaid Cost Sharing – FY 2012 Update to Nominal Cost Sharing",
+      "page": 1,
+      "bbox": [
+        72.0,
+        336.516,
+        415.32,
+        352.512
+      ],
+      "pdfua_tag": "H3",
+      "level": "Subtitle",
+      "heading level": 3,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "Per section 1916(h) of the Social Security Act, the Centers for Medicare & Medicaid Services (CMS) is required to update the Medicaid nominal cost sharing amounts for each Federal fiscal year beginning on October 1. As described at 42 CFR 447.54, the following updated amounts, effective October 1, 2011, are calculated based on the change in the medical care component of the consumer price index for all urban consumers (CPI-U). The net change in CPI-U from September 2009 to September 2010 is 3.4 percent. The maximum copayment amounts were rounded up to the next highest 5-cent increment without considering any rounding adjustment in the prior year.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        212.556,
+        534.96,
+        324.924
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 18,
+      "type": "heading",
+      "text": "FY 2012 Maximum Nominal Copayment Amounts",
+      "page": 1,
+      "bbox": [
+        108.0,
+        184.716,
+        366.468,
+        200.712
+      ],
+      "pdfua_tag": "H3",
+      "level": "Subtitle",
+      "heading level": 3,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 19,
+      "type": "table",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        107.76,
+        82.68,
+        481.8,
+        185.64
+      ],
+      "pdfua_tag": "Table",
+      "level": "1",
+      "number of rows": 5,
+      "number of columns": 2,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 1,
+              "bounding box": [
+                108.24,
+                164.88,
+                292.56,
+                185.16
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 1,
+                  "bounding box": [
+                    113.4,
+                    167.316,
+                    243.648,
+                    183.312
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "State payment for service"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 1,
+              "bounding box": [
+                292.56,
+                164.88,
+                481.32,
+                185.16
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 1,
+                  "bounding box": [
+                    297.84,
+                    167.316,
+                    456.156,
+                    183.312
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "FY 2012 Maximum copayment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 1,
+              "bounding box": [
+                108.24,
+                144.36,
+                292.56,
+                164.88
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 3,
+                  "page number": 1,
+                  "bounding box": [
+                    113.4,
+                    147.036,
+                    165.348,
+                    162.804
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$10 or less"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 1,
+              "bounding box": [
+                292.56,
+                144.36,
+                481.32,
+                164.88
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 1,
+                  "bounding box": [
+                    297.84,
+                    147.036,
+                    324.84,
+                    162.804
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$0.65"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 1,
+              "bounding box": [
+                108.24,
+                123.96,
+                292.56,
+                144.36
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 1,
+                  "bounding box": [
+                    113.4,
+                    126.516,
+                    179.76,
+                    142.284
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$10.01 to $25"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 1,
+              "bounding box": [
+                292.56,
+                123.96,
+                481.32,
+                144.36
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 1,
+                  "bounding box": [
+                    297.84,
+                    126.516,
+                    324.84,
+                    142.284
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$1.30"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 1,
+              "bounding box": [
+                108.24,
+                103.44,
+                292.56,
+                123.96
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 7,
+                  "page number": 1,
+                  "bounding box": [
+                    113.4,
+                    106.116,
+                    179.76,
+                    121.884
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$25.01 to $50"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 1,
+              "bounding box": [
+                292.56,
+                103.44,
+                481.32,
+                123.96
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 1,
+                  "bounding box": [
+                    297.84,
+                    106.116,
+                    324.84,
+                    121.884
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$2.55"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 1,
+              "bounding box": [
+                108.24,
+                83.16,
+                292.56,
+                103.44
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 1,
+                  "bounding box": [
+                    113.4,
+                    85.596,
+                    187.008,
+                    101.364
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$50.01 or more"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 1,
+              "bounding box": [
+                292.56,
+                83.16,
+                481.32,
+                103.44
+              ],
+              "row number": 5,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "page number": 1,
+                  "bounding box": [
+                    297.84,
+                    85.596,
+                    324.84,
+                    101.364
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$3.80"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "type": "heading",
+      "text": "FY 2012 Maximum Nominal Deductible and MCO Copayment Amounts",
+      "page": 2,
+      "bbox": [
+        108.0,
+        713.676,
+        479.388,
+        729.672
+      ],
+      "pdfua_tag": "H3",
+      "level": "Subtitle",
+      "heading level": 3,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 21,
+      "type": "table",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        107.76,
+        645.0,
+        481.8,
+        714.6
+      ],
+      "pdfua_tag": "Table",
+      "level": "2",
+      "number of rows": 3,
+      "number of columns": 2,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                108.24,
+                693.84,
+                292.56,
+                714.12
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 2,
+                  "bounding box": [
+                    113.4,
+                    696.276,
+                    243.648,
+                    712.272
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "State payment for service"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                292.56,
+                693.84,
+                481.32,
+                714.12
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 2,
+                  "bounding box": [
+                    297.84,
+                    696.276,
+                    456.156,
+                    712.272
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "FY 2012 Maximum copayment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                108.24,
+                673.32,
+                292.56,
+                693.84
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 3,
+                  "page number": 2,
+                  "bounding box": [
+                    113.4,
+                    675.996,
+                    166.008,
+                    691.764
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Deductible"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                292.56,
+                673.32,
+                481.32,
+                693.84
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 2,
+                  "bounding box": [
+                    297.84,
+                    675.996,
+                    324.84,
+                    691.764
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$2.55"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                108.24,
+                645.48,
+                292.56,
+                673.32
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 2,
+                  "bounding box": [
+                    113.4,
+                    644.796,
+                    249.36,
+                    674.364
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Managed Care Organization Copayment"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 2,
+              "bounding box": [
+                292.56,
+                645.48,
+                481.32,
+                673.32
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 2,
+                  "bounding box": [
+                    297.84,
+                    651.756,
+                    324.84,
+                    667.524
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "$3.80"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "type": "caption",
+      "text": "Questions related to these cost sharing amounts may be directed to Rebecca Bruno at 410-7865568 or Rebecca.Bruno@cms.hhs.gov",
+      "page": 2,
+      "bbox": [
+        72.0,
+        602.916,
+        527.196,
+        632.484
+      ],
+      "linked content id": 21,
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "Calendar Year (CY) 2011 October through December and Calendar Year (CY) 2012 January through September Phased-down State Contribution Final Per-Capita Rates",
+      "page": 2,
+      "bbox": [
+        72.0,
+        561.276,
+        509.268,
+        591.072
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "The Medicare Prescription Drug, Improvement, and Modernization Act of 2003 (MMA) requires that CMS notify each State, no later than October 15 of each CY, of its annual per capita drug payment expenditure amount for the following year. Payments for the phased-down State contribution are made on a monthly basis. These payments are defined by the MMA to be the product of the annual per capita full dual-eligible drug payment amount and the monthly State enrollment of full dual eligibles. The phased-down State contribution full dual-eligible per capita Medicaid drug payment amount for January through September 2012 are included in this bulletin, as required by the MMA.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        437.316,
+        538.068,
+        549.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "Since State phased-down per capita rates have reverted to using original, unenhanced Federal Medical Assistance Percentages (FMAPs), we have also included in Attachment 1 the phaseddown State contribution full dual-eligible per capita Medicaid drug payment amount for October through December 2011. The per capita drug expenditure amount for October through December 2011 is based on the value for July through September 2011, adjusted for the change in FMAP, if any, between FY 2011 and FY 2012. The per capita drug expenditure amount for January through September 2012 is based on the value for October through September 2011 with the following adjustments:",
+      "page": 2,
+      "bbox": [
+        72.0,
+        313.116,
+        539.556,
+        425.484
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 29,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.0,
+        133.716,
+        538.44,
+        301.284
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            244.116,
+            538.44,
+            301.284
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1. The value is adjusted by the annual percentage increase (API) in per capita Part D expenditures for the 2012 contract year (3.34 percent), along with an adjustment to account for revisions to prior year estimates of per capita drug cost growth from 2003 to 2006 (0.74 percent). This results in a total growth rate of 4.10 percent.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            202.716,
+            524.808,
+            232.284
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2. The phased-down contribution percentage is reduced from 81-2/3 percent of projected State per capita expenditures to 80 percent.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            133.716,
+            529.116,
+            190.884
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "3. Based on the effects of the API update and the reduction in the phased-down contribution percentage, the net change in the State phased-down per capita drug payment amount for CY2012 is 1.98 percent. Details are described in Attachment 2, provided by the CMS Office of the Actuary.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "Questions regarding these calculations may be directed to Yong Li, Division of Information Analysis and Technical Assistance, Data and Systems Group, at 410-786-3882 or via email at yong.li@cms.hhs.gov.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        78.516,
+        522.096,
+        121.884
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "ATTACHMENT 1: Phased-down State Contribution Rates October 2011 through September 2012",
+      "page": 3,
+      "bbox": [
+        72.0,
+        713.368,
+        534.257,
+        753.412
+      ],
+      "pdfua_tag": "P",
+      "font": "ArialUnicodeMS",
+      "font size": 12.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 33,
+      "type": "paragraph",
+      "text": "STATE STATE NAME OCT - DEC 2011 JAN - SEP 2012",
+      "page": 3,
+      "bbox": [
+        79.051,
+        698.31,
+        404.046,
+        708.27
+      ],
+      "pdfua_tag": "P",
+      "font": "Calibri-Bold",
+      "font size": 9.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 38,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        76.8,
+        356.535,
+        404.096,
+        696.15
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "english letters",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            76.8,
+            686.19,
+            404.046,
+            696.15
+          ],
+          "font": "Calibri",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "AK Alaska 149.09 152.03",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            76.8,
+            356.535,
+            404.096,
+            683.909
+          ],
+          "font": "Calibri",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "AL Alabama 64.53 65.80 AR Arkansas 55.17 56.26 AZ Arizona 50.06 51.05 CA California 100.77 102.76 CO Colorado 129.84 132.41 CT Connecticut 159.74 162.89 DC District of Columbia 57.29 58.42 DE Delaware 117.35 119.67 FL Florida 122.53 124.95 GA Georgia 78.17 79.71 HI Hawaii 92.00 93.82 IA Iowa 108.28 110.42 ID Idaho 85.56 87.25 IL Illinois 130.52 133.10 IN Indiana 88.94 90.69 KS Kansas 117.32 119.63 KY Kentucky 74.50 75.97 LA Louisiana 77.25 78.78 MA Massachusetts 106.96 109.07 MD Maryland 136.45 139.15 ME Maine 83.59 85.24 MI Michigan 65.51 66.81 MN Minnesota 131.70 134.30 MO Missouri 117.78 120.11 MS Mississippi 51.79 52.82 MT Montana 88.64 90.39 NC North Carolina 92.98 94.82",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        76.8,
+        75.378,
+        404.106,
+        354.254
+      ],
+      "pdfua_tag": "L",
+      "level": "5",
+      "numbering style": "english letters",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            76.85,
+            344.294,
+            404.096,
+            354.254
+          ],
+          "font": "Calibri",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "ND North Dakota 102.08 104.10",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            76.8,
+            75.378,
+            404.106,
+            342.013
+          ],
+          "font": "Calibri",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "NE Nebraska 118.35 120.69 NH New Hampshire 151.69 154.69 NJ New Jersey 163.20 166.43 NM New Mexico 54.24 55.31 NV Nevada 108.26 110.40 NY New York 120.34 122.71 OH Ohio 116.37 118.67 OK Oklahoma 71.56 72.98 OR Oregon 98.85 100.81 PA Pennsylvania 126.49 128.99 RI Rhode Island 124.26 126.72 SC South Carolina 54.82 55.90 SD South Dakota 108.76 110.91 TN Tennessee 100.35 102.34 TX Texas 85.12 86.80 UT Utah 88.21 89.96 VA Virginia 137.43 140.14 VT Vermont 105.72 107.81 WA Washington 130.09 132.66 WI Wisconsin 106.58 108.68 WV West Virginia 66.23 67.54 WY Wyoming 143.63 146.47",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "type": "heading",
+      "text": "ATTACHMENT 2: Phased-Down State Contribution to Part D Annual Rate Update for 2012",
+      "page": 4,
+      "bbox": [
+        130.2,
+        668.128,
+        481.821,
+        708.172
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "ArialUnicodeMS",
+      "font size": 12.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "The Medicare Prescription Drug, Improvement, and Modernization Act of 2003 (MMA) requires CMS to calculate the payment rates for the Phased-Down State Contribution (PDSC) to Part D each year using the latest available National Health Expenditure (NHE) estimates of per capita drug expenditure growth for the period 2003 to 2006, combined with the annual percentage increase (API) in average per capita aggregate Part D expenditures for 2007 and later years, as defined in section 1860D-2(b)(6) of the Social Security Act. As announced on April 4, 2011, the API for 2012 is 3.34%.1 Details of the API calculation are contained in the advance notice dated February 18, 2011.2",
+      "page": 4,
+      "bbox": [
+        72.0,
+        441.568,
+        535.981,
+        640.132
+      ],
+      "pdfua_tag": "P",
+      "font": "ArialUnicodeMS",
+      "font size": 12.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "The 2012 API includes an adjustment for revisions to the 2007, 2008, 2009, 2010, and 2011 percentage increases, based on subsequent data and projections, as described in the February 18 advance notice. Since the MMA requires use of the latest NHE estimates for 2003 through 2006, the 2012 PDSC rates also reflect updates to estimates of per capita prescription drug expenditure growth for the period 2003 to 2006 that have occurred since the promulgation of the 2011 rates. The 2011 rates were based on historical NHE estimates from January 2010 and reflected a cumulative per capita prescription drug expenditure growth rate of 21.00% from 2003 to 2006. The current, January 2011, NHE estimates show a cumulative growth rate of 21.89% for the same period.3",
+      "page": 4,
+      "bbox": [
+        72.0,
+        192.441,
+        538.962,
+        413.692
+      ],
+      "pdfua_tag": "P",
+      "font": "ArialUnicodeMS",
+      "font size": 12.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 44,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        72.0,
+        71.462,
+        538.679,
+        132.67
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            119.582,
+            93.582,
+            132.67
+          ],
+          "font": "ArialUnicodeMS",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1 See",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 1,
+              "page number": 4,
+              "bounding box": [
+                71.996,
+                169.879,
+                528.201,
+                187.244
+              ],
+              "font": "ArialUnicodeMS",
+              "font size": 12.96,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Accordingly, the 2012 PDSC rates include a multiplicative adjustment of 0.74%"
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 2,
+              "page number": 4,
+              "bounding box": [
+                71.994,
+                105.907,
+                484.089,
+                133.286
+              ],
+              "font": "ArialUnicodeMS",
+              "font size": 9.96,
+              "text color": "[0.0, 0.0, 1.0]",
+              "content": "http://www.cms.gov/MedicareAdvtgSpecRateStats/Downloads/Announcement2012.pdf, Attachment IV."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            94.382,
+            488.731,
+            108.525
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2 See http://www.cms.gov/MedicareAdvtgSpecRateStats/Downloads/Advance2012.pdf, Attachment IV.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            71.462,
+            538.679,
+            97.125
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "3 The current per capita estimates are $603 for 2003 and $735 for 2006. These values are derived from data found at https://www.cms.gov/NationalHealthExpendData/downloads/nhe2009.zip.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "(1.2189/1.2100 – 1) to account for the updated 2003 to 2006 growth estimates. When applied to the 2012 API of 3.34%, this adjustment results in a net per capita prescription drug expenditure increase for 2012 of 4.10% (1.0334 × 1.0074",
+      "page": 5,
+      "bbox": [
+        72.0,
+        690.805,
+        539.532,
+        753.412
+      ],
+      "pdfua_tag": "P",
+      "font": "ArialUnicodeMS",
+      "font size": 12.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 47,
+      "type": "paragraph",
+      "text": "– 1). The final PDSC payment rates include a discount factor (the “factor for the month” specified in section 1935(c)(5)), which is 80% in 2012. Since the factor for 2011 was 812/3%, the 2012 payment rates will include an adjustment of −2.04% (80 / 812/3 – 1) and the net payment rate will increase by 1.98% (1.0410 × (1 – 0.0204) – 1 = 0.0198). The table below summarizes these calculations.",
+      "page": 5,
+      "bbox": [
+        71.987,
+        548.381,
+        529.631,
+        685.489
+      ],
+      "pdfua_tag": "P",
+      "level": "5",
+      "font": "ArialUnicodeMS",
+      "font size": 12.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 48,
+      "type": "heading",
+      "text": "2012 Phased-down State Contribution Payment Rate Increase",
+      "page": 5,
+      "bbox": [
+        126.12,
+        503.608,
+        485.775,
+        520.972
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "ArialUnicodeMS",
+      "font size": 12.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 49,
+      "type": "table",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        164.88,
+        288.0,
+        447.12,
+        494.88
+      ],
+      "pdfua_tag": "Table",
+      "level": "6",
+      "number of rows": 5,
+      "number of columns": 2,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                165.36,
+                448.8,
+                387.0,
+                494.4
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 5,
+                  "bounding box": [
+                    170.52,
+                    451.768,
+                    353.295,
+                    491.812
+                  ],
+                  "font": "ArialUnicodeMS",
+                  "font size": 12.96,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Annual Percentage Increase for 2012"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                387.0,
+                448.8,
+                446.64,
+                494.4
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 5,
+                  "bounding box": [
+                    404.642,
+                    474.448,
+                    441.384,
+                    491.812
+                  ],
+                  "font": "ArialUnicodeMS",
+                  "font size": 12.96,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "3.34%"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                165.36,
+                403.08,
+                387.0,
+                448.8
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 3,
+                  "page number": 5,
+                  "bounding box": [
+                    170.52,
+                    405.928,
+                    370.7,
+                    445.972
+                  ],
+                  "font": "ArialUnicodeMS",
+                  "font size": 12.96,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Adjustment for updated 2003-2006 growth"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                387.0,
+                403.08,
+                446.64,
+                448.8
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 5,
+                  "bounding box": [
+                    404.642,
+                    428.608,
+                    441.384,
+                    445.972
+                  ],
+                  "font": "ArialUnicodeMS",
+                  "font size": 12.96,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "0.74%"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                165.36,
+                357.24,
+                387.0,
+                403.08
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 5,
+                  "bounding box": [
+                    170.52,
+                    360.205,
+                    371.439,
+                    400.132
+                  ],
+                  "font": "ArialUnicodeMS",
+                  "font size": 12.96,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "2012 PDSC per capita expenditure increase"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                387.0,
+                357.24,
+                446.64,
+                403.08
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 5,
+                  "bounding box": [
+                    404.642,
+                    382.768,
+                    441.384,
+                    400.132
+                  ],
+                  "font": "ArialUnicodeMS",
+                  "font size": 12.96,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "4.10%"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                165.36,
+                334.08,
+                387.0,
+                357.24
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 7,
+                  "page number": 5,
+                  "bounding box": [
+                    170.52,
+                    337.048,
+                    317.888,
+                    354.412
+                  ],
+                  "font": "ArialUnicodeMS",
+                  "font size": 12.96,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Change in discount factor"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                387.0,
+                334.08,
+                446.64,
+                357.24
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 5,
+                  "bounding box": [
+                    397.45,
+                    337.048,
+                    441.384,
+                    354.412
+                  ],
+                  "font": "ArialUnicodeMS",
+                  "font size": 12.96,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "−2.04%"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                165.36,
+                288.48,
+                387.0,
+                334.08
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 5,
+                  "bounding box": [
+                    170.52,
+                    291.208,
+                    350.418,
+                    331.252
+                  ],
+                  "font": "ArialUnicodeMS",
+                  "font size": 12.96,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Final 2012 PDSC payment rate increase"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                387.0,
+                288.48,
+                446.64,
+                334.08
+              ],
+              "row number": 5,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "page number": 5,
+                  "bounding box": [
+                    404.642,
+                    313.888,
+                    441.384,
+                    331.252
+                  ],
+                  "font": "ArialUnicodeMS",
+                  "font size": 12.96,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "1.98%"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "type": "caption",
+      "text": "Note: Percentages in this table are multiplicative, not additive. Calculations based on displayed values may vary from results shown, since values are carried to additional decimal places.",
+      "page": 5,
+      "bbox": [
+        103.56,
+        253.141,
+        528.225,
+        284.006
+      ],
+      "linked content id": 49,
+      "font": "ArialUnicodeMS",
+      "font size": 9.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 51,
+      "type": "paragraph",
+      "text": "Office of the Actuary August 31, 2011",
+      "page": 5,
+      "bbox": [
+        72.0,
+        202.528,
+        189.729,
+        242.572
+      ],
+      "pdfua_tag": "P",
+      "font": "ArialUnicodeMS",
+      "font size": 12.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

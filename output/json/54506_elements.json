@@ -1,0 +1,277 @@
+{
+  "id": "54506",
+  "elements": [
+    {
+      "id": 5,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        345.6,
+        656.76,
+        547.2,
+        737.4
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD080907_images/imageFile1.png"
+    },
+    {
+      "id": 6,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        674.079,
+        284.191,
+        719.67
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 7,
+      "type": "paragraph",
+      "text": "Center for Medicaid and State Operations",
+      "page": 1,
+      "bbox": [
+        72.0,
+        649.604,
+        238.918,
+        662.77
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 10,
+      "type": "paragraph",
+      "text": "SMDL #07-008 August 9, 2007",
+      "page": 1,
+      "bbox": [
+        342.0,
+        594.216,
+        472.32,
+        637.584
+      ],
+      "pdfua_tag": "P",
+      "level": "1",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 11,
+      "type": "paragraph",
+      "text": "Dear State Medicaid Director: The purpose of this letter is to inform you of changes to the reporting specifications for the Medicaid Statistical Information System (MSIS). These changes are effective with the quarterly tape extracts submitted after February 15, 2009, which would typically be the data captured from the first quarter of Federal fiscal year (FFY) 2009. Effective in FFY 1999, MSIS became the primary Federal reporting medium for general Medicaid program information, replacing the hard-copy HCFA-2082 report. Under MSIS, States submit quarterly tape extracts of eligibility and claims data from their claims processing and administrative systems. These changes affect only the four MSIS claims tape files: inpatient (CLAIMIP), long term care (CLAIMLT), other or outpatient (CLAIMOT), and prescription drug (CLAIMRX). No changes are required for the eligibility tape file submittals. These changes are documented in the enclosed MSIS Data Dictionary replacement pages and will be available on the Centers for Medicare & Medicaid Services’ (CMS) Web site at http://www.cms.hhs.gov/MSIS at a later date. These changes provide for the expansion of the logical record length for the CLAIMIP, CLAIMLT, CLAIMOT, and CLAIMRX files to allow us to collect the National Provider Identifier [NPI] number, the provider taxonomy code, and claims internal control numbers. This update will enhance the analysis of general program information and utilization patterns. Again, for MSIS purposes these changes to the reporting specifications are effective with the quarterly tape extracts submitted after February 15, 2009. To lessen the need for another record expansion at some future time, and avoid additional burdens for the States, added space is also included in the diagnosis, procedure, and service code fields at this time. As is our policy, we are providing as much lead time as possible for these changes to be developed, tested, and implemented before February 15, 2009, which is when the first quarter files for FFY 2009 are due to CMS. In order to minimize the burden of this transition for both States and CMS, we will not maintain two different claims record layouts for pre- and post-FFY 2009. All MSIS claims files submitted after the February 15, 2009, date will be submitted using the updated record layout described in the enclosure. This same record layout will be used for any submissions of pre-FFY 2009 claims files which are received after February 15, 2009.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        97.476,
+        539.959,
+        582.384
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "Null values will be acceptable for pre-FFY 2009 files and edits will be conducted on first quarter FFY 2009 files forward.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        663.876,
+        537.216,
+        693.444
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "Please forward this information, along with the enclosed modifications to the MSIS Data Dictionary, to the appropriate State staff. We have an ongoing working relationship with the reporting staffs from the States, and we look forward to providing any needed information or assistance to facilitate these changes.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        594.876,
+        518.237,
+        652.044
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "We very much appreciate your efforts to implement the dramatic improvements in program information represented by MSIS. Please refer any questions or concerns about these MSIS changes to Mr. Roger Buchanan, at (410) 786-0780 or e-mail him, at roger.buchanan@cms.hhs.gov.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        525.876,
+        513.944,
+        583.044
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "Sincerely, /s/ Dennis G. Smith Director",
+      "page": 2,
+      "bbox": [
+        288.0,
+        429.276,
+        368.273,
+        514.044
+      ],
+      "pdfua_tag": "P",
+      "level": "2",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "Enclosure cc: CMS Regional Administrators CMS Associate Regional Administrators",
+      "page": 2,
+      "bbox": [
+        72.0,
+        332.736,
+        268.3,
+        417.444
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 23,
+      "type": "paragraph",
+      "text": "Division of Medicaid and Children’s Health",
+      "page": 2,
+      "bbox": [
+        81.0,
+        318.936,
+        292.687,
+        334.704
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "Martha Roherty Director, Health Policy Unit American Public Human Services Association",
+      "page": 2,
+      "bbox": [
+        72.0,
+        263.736,
+        294.695,
+        307.104
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "Joy Wilson Director, Health Committee National Conference of State Legislatures",
+      "page": 2,
+      "bbox": [
+        72.0,
+        208.536,
+        273.384,
+        251.904
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "Matt Salo Director of Health Legislation National Governors Association",
+      "page": 2,
+      "bbox": [
+        72.0,
+        153.336,
+        226.709,
+        196.704
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 27,
+      "type": "paragraph",
+      "text": "Jacalyn Bryan Carden Director of Policy and Programs Association of State and Territorial Health Officials",
+      "page": 2,
+      "bbox": [
+        72.0,
+        98.136,
+        321.254,
+        141.504
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "Christie Raniszewski Herrera Director, Health and Human Services Task Force American Legislative Exchange Council",
+      "page": 3,
+      "bbox": [
+        72.0,
+        650.076,
+        308.831,
+        693.444
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "Debra Miller Director for Health Policy Council of State Governments",
+      "page": 3,
+      "bbox": [
+        72.0,
+        594.876,
+        217.63,
+        638.244
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    }
+  ]
+}

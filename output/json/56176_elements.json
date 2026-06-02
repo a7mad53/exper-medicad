@@ -1,0 +1,347 @@
+{
+  "id": "56176",
+  "elements": [
+    {
+      "id": 6,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        674.026,
+        283.959,
+        719.67
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 5,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        374.714,
+        665.187,
+        516.264,
+        719.387
+      ],
+      "pdfua_tag": "Figure",
+      "source": "CIB-07-05-2013-MITA_images/imageFile1.png"
+    },
+    {
+      "id": 7,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        72.0,
+        627.62,
+        271.021,
+        648.991
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 15.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 8,
+      "type": "paragraph",
+      "text": "DATE: July 5, 2013 FROM: Cindy Mann, Director",
+      "page": 1,
+      "bbox": [
+        72.0,
+        575.316,
+        250.236,
+        618.912
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 9,
+      "type": "paragraph",
+      "text": "Center for Medicaid & CHIP Services (CMCS)",
+      "page": 1,
+      "bbox": [
+        144.0,
+        561.516,
+        371.916,
+        577.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 10,
+      "type": "paragraph",
+      "text": "SUBJECT: Medicaid Information Technology Architecture Guidance – Draft Eligibility and Enrollment Supplement, Version 3.0",
+      "page": 1,
+      "bbox": [
+        72.0,
+        519.876,
+        534.36,
+        549.672
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 11,
+      "type": "paragraph",
+      "text": "This informational bulletin announces the release of the draft Eligibility and Enrollment Supplement to the Medicaid Information Technology Architecture (MITA) Framework, Version 3.0.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        464.916,
+        535.2,
+        508.284
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 13,
+      "type": "heading",
+      "text": "Background",
+      "page": 1,
+      "bbox": [
+        72.0,
+        438.876,
+        135.432,
+        454.872
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "The MITA is an evolving initiative of the Centers for Medicare & Medicaid Services (CMS) to establish national guidelines for technologies and processes that improve program administration for the State Medicaid Enterprise. A Medicaid Enterprise is made up of communities with interest in meeting Medicaid goals. MITA fosters nationally integrated business and information technology transformations. Collectively, each State Medicaid Enterprise shares common goals and objectives for the outcomes of the Medicaid Program. The MITA initiative includes an architecture framework, processes, and planning guidelines for enabling the State Medicaid Enterprise to meet common objectives within the MITA Framework, while supporting unique local needs.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        308.916,
+        538.2,
+        435.084
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "MITA has a number of goals, including development of seamless and integrated systems that communicate effectively through interoperability and common standards. MITA promotes flexibility, adaptability, and rapid response to changes in programs and technology. The MITA enterprise view supports technologies that align with Medicaid business processes and enable coordination with public health and other partners, including human services.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        226.236,
+        530.544,
+        297.084
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "CMS released the overarching MITA Framework, Version 3.0, on March 28, 2012, and issued an informational bulletin to announce that release. This may be viewed at http://medicaid.gov/Federal-Policy-Guidance/Downloads/CIB-03-28-12.pdf. That informational bulletin advised we were releasing the MITA Framework without the member eligibility and enrollment business processes and capabilities matrices. This was done because we had released the final rule, Medicaid Program; Eligibility Changes Under the Affordable Care Act of 2010; Final Rule (Federal Register, Vol.77, No. 75) regarding the Medicaid Eligibility Changes under the Affordable Care Act on March 16, 2012 and we needed the opportunity to address the specific eligibility and enrollment requirements outlined in that final",
+      "page": 1,
+      "bbox": [
+        72.0,
+        87.156,
+        539.52,
+        214.404
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "rule prior to publishing eligibility and enrollment information. We have now completed a draft of the eligibility and enrollment supplement to MITA 3.0 Part 1, Appendices C and D.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        665.916,
+        532.416,
+        695.484
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "In Appendix C, under the Eligibility and Enrollment Management business area, the following business categories were updated: Determine Member Eligibility, Enroll Member, Dis-enroll Member, and Inquire Member Eligibility. The Determine Member Eligibility business process includes flow diagrams to illustrate the business logic associated with the new Modified Adjusted Gross Income (MAGI) rules. Appendix D contains the companion Business Capability Matrix with the corresponding business capabilities. The business processes in conjunction with the business capabilities are used to define the boundaries of activity in the Business Process Template (BPT).",
+      "page": 2,
+      "bbox": [
+        72.0,
+        541.716,
+        538.44,
+        654.084
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "Request for Comments on the Draft We are releasing the draft update to MITA 3.0 Part 1, Appendices C and D at http://medicaid.gov/Medicaid-CHIP-Program-Information/By-Topics/Data-and-Systems/Dataand-Systems.html and are providing a 30-day comment period. We invite you to submit comments on this draft to https://cmsideas.uservoice.com/forums/170691-mita-3-0-e-e-",
+      "page": 2,
+      "bbox": [
+        72.0,
+        454.716,
+        527.436,
+        531.672
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "supplement. CMS will schedule teleconferences with stakeholders in the near future to discuss the MITA Framework, the MITA 3.0 Eligibility and Enrollment Supplement, and the comment process.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        413.316,
+        528.936,
+        456.684
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "After consideration of the comments, CMS will release the final version of MITA 3.0 including the Eligibility and Enrollment Supplement.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        371.916,
+        531.36,
+        401.484
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 29,
+      "type": "heading",
+      "text": "State Self-Assessment (SS-A) Requirement",
+      "page": 2,
+      "bbox": [
+        72.0,
+        345.876,
+        290.196,
+        361.872
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "In March 2012, CMS affirmed the overarching MITA 3.0 Framework with our final rule at 42 CFR Part 433 entitled, Medicaid Program: Federal Funding for Medicaid Eligibility Determination and Enrollment Activities, effective April 19, 2011, which provides states with the opportunity to receive enhanced federal funding in order to improve interaction and interoperability across the Medicaid Enterprise. The final rule requires that states complete a State Self-Assessment (SS-A) within twelve months of release of the MITA 3.0 Framework. The SS-A will help states determine their “as is” environment across the Medicaid Enterprise. CMS will provide 90 percent federal financial participation for the completion of the SS-A.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        229.716,
+        523.32,
+        342.084
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 31,
+      "type": "paragraph",
+      "text": "At this time, MITA 3.0 Framework is considered incomplete as it is pending Member Management business processes and corresponding business capability matrices. Therefore, although the twelve month timeline for completion of the SS-A has not yet started, CMS encourages states to continue developing and submitting their MITA 3.0 SS-A in compliance with the MITA maturity levels. CMS will issue updates for the other business areas once they are complete in subsequent releases.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        133.236,
+        525.0,
+        218.004
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "We look forward to continuing our work together to improve systems development across the Medicaid Enterprise.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        91.836,
+        521.568,
+        121.404
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 34,
+      "type": "heading",
+      "text": "Should you have questions regarding MITA 3.0, or the information contained herein, please contact Charles Lehman, Director, Division of State Systems, at 410-786-4451, or by email at charles.lehman@cms.hhs.gov.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        638.316,
+        522.936,
+        681.684
+      ],
+      "pdfua_tag": "H3",
+      "level": "Subtitle",
+      "heading level": 3,
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

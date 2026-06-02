@@ -1,0 +1,1467 @@
+{
+  "id": "56866",
+  "elements": [
+    {
+      "id": 9,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        404.16,
+        705.48,
+        534.96,
+        757.68
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib062416_images/imageFile1.png"
+    },
+    {
+      "id": 7,
+      "type": "caption",
+      "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        702.613,
+        293.767,
+        753.96
+      ],
+      "linked content id": 8,
+      "font": "Calibri",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 8,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        74.5,
+        691.45,
+        537.5,
+        699.5
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib062416_images/imageFile2.png"
+    },
+    {
+      "id": 10,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        72.0,
+        674.196,
+        221.472,
+        690.264
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 11,
+      "type": "paragraph",
+      "text": "DATE: June 24, 2016",
+      "page": 1,
+      "bbox": [
+        72.0,
+        628.224,
+        211.08,
+        644.832
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "FROM: Vikki Wachino, Director",
+      "page": 1,
+      "bbox": [
+        72.0,
+        598.464,
+        263.556,
+        615.072
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "Center for Medicaid and CHIP Services",
+      "page": 1,
+      "bbox": [
+        144.0,
+        583.836,
+        335.508,
+        600.0
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "SUBJECT: Federal public notice and public process requirements for changes to Medicaid payment rates",
+      "page": 1,
+      "bbox": [
+        72.0,
+        538.584,
+        539.951,
+        570.192
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "The purpose of this CMCS Informational Bulletin is to summarize procedures states must follow when making changes to provider payments under the Medicaid state plan and to emphasize the importance of public notice content and timing requirements. Specific to payment changes, there are three types of procedures:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        464.796,
+        539.448,
+        525.48
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 16,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        90.0,
+        364.836,
+        538.536,
+        457.08
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            426.036,
+            522.756,
+            457.08
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• public notice policies that pertain to all proposed changes to provider payment rates or methodologies",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            395.436,
+            496.608,
+            426.48
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• public input process policies, which apply when states reduce rates or restructure payments, and are designed to obtain input related access to care",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            90.0,
+            364.836,
+            538.536,
+            395.76
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• public input process policies that are specific to changes to institutional provider payment rates",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "Some of these requirements are longstanding; others were codified in CMS’ November 2, 2015 final rule: “Medicaid Program: Methods for Assuring Access to Covered Medicaid Services” (80 FR 67576). This rule updated public notice requirements and provided guidance on public process procedures to identify and analyze access to care concerns, among other policies. The final rule established a new transparent, data-driven process for states to document whether Medicaid payments are sufficient to enlist providers to assure beneficiary access to covered care and services consistent with section 1902(a)(30)(A) of the Social Security Act (the Act). The final rule applies to services covered under the Medicaid state plan and paid on a fee-for-service basis. Where relevant, these new requirements are noted below.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        222.876,
+        537.84,
+        357.96
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "Public Notice for All Proposed Changes to Payment Rates or Methodologies",
+      "page": 1,
+      "bbox": [
+        72.0,
+        199.956,
+        440.508,
+        215.916
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "Longstanding federal regulations at 42 CFR 447.205 require states to issue public notice of proposed changes in statewide methods and standards for setting Medicaid payment rates. Public notice is necessary to inform providers and other stakeholders of any changes states intend to make to their Medicaid payment methodologies, so that providers and others do not rely on prior payment methodologies. The notice must be issued at least one day prior to the effective date of the state’s proposed change. CMS’ November 2015 final rule modified these requirements slightly to authorize states to issue public notice on state websites or, as was previously allowable, in newspapers and state registers.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        72.756,
+        524.808,
+        193.08
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 21,
+      "type": "paragraph",
+      "text": "Importantly, the final rule issued in November 2015 did not modify the requirements regarding the content states must include in the public notice, which have been in place for many years. Failure to issue proper public notice can result in states being required to re-issue notice and a delay in the effective date of the state plan amendment (SPA) implementing the proposed change. It can also result in disapproval of the SPA.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        645.996,
+        528.6,
+        721.56
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "Public Input Processes Related to Access to Care",
+      "page": 2,
+      "bbox": [
+        72.0,
+        623.076,
+        309.528,
+        639.036
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 23,
+      "type": "paragraph",
+      "text": "The final rule also described new requirements for provider and public input processes to inform determinations about access to care when states propose to reduce rates or restructure Medicaid payments. These new requirements, effective January 4, 2016, were established in the November 2015 final rule and are described in regulations at 42 CFR 447.204. Prior to submitting SPAs to CMS, states are required to make information available so that beneficiaries, providers and other stakeholders may provide input on beneficiary access to the affected services and the impact that the proposed payment change will have, if any, on continued service access. States are expected to obtain input from beneficiaries, providers and other stakeholders, and analyze the input to identify and address access to care concerns. States must obtain this information prior to submitting a SPA to CMS and maintain a record of the public input and how the agency responded to the input. When a state submits the SPA to CMS, the regulation requires the state to also submit a specific analysis of the information and concerns expressed in input from affected stakeholders. CMS will rely on this and other documentation submitted by the state to inform our SPA approval decisions. Failure to conduct the public processes and analyze input from beneficiaries, providers and stakeholders on the impact payment changes will have, if any, on access to care can also result in a delay of the SPA approval or disapproval of the SPA.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        361.956,
+        539.806,
+        616.2
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "Public Input Processes Specific to Changes to Institutional Provider Rates",
+      "page": 2,
+      "bbox": [
+        72.0,
+        339.036,
+        430.308,
+        354.996
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-ItalicMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "Specific public input processes pertain when states propose to change institutional provider payment methodologies. These are described in statute at section 1903(a)(13)(A) of the Act and predate the November 2015 rulemaking.1 These public input processes are designed to give providers and other affected stakeholders an opportunity to review and comment on changes to institutional provider payment rates.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        256.596,
+        534.72,
+        332.16
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "The attachment to this informational bulletin, Summary of Public Notice and Public Process Requirements, provides a summary of the three above requirements.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        218.796,
+        514.908,
+        249.72
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "Public Notice Content Requirements: To meet CMS public notice requirements, states must include all of the information required by 42 CFR 447.205 in their public notice of rate changes. The public notice must identify the",
+      "page": 2,
+      "bbox": [
+        72.0,
+        157.956,
+        531.72,
+        212.04
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "1 Section 1902(a)(13)(A) of the Act requires a public process for institutional payment rate or methodology changes. For more information see State Medicaid Director’s letter dated 12/10/97: https://www.medicaid.gov/FederalPolicy-Guidance/downloads/SMD121097.pdf .",
+      "page": 2,
+      "bbox": [
+        71.994,
+        92.582,
+        538.282,
+        131.558
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 36,
+      "type": "paragraph",
+      "text": "specific services and/or benefits that are affected by changes in state plan methods and standards for setting payment rates. In addition, states should not rely on information referenced external to the public notice, such as state legislative websites or provider bulletins, to meet the content requirements in the regulation. The actual published notice must include all of the required content.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        645.996,
+        535.786,
+        721.56
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "The public notice content requirements are described in Federal regulations: 42 CFR 447.205(c) Content of notice. The notice must –",
+      "page": 3,
+      "bbox": [
+        72.0,
+        600.156,
+        437.496,
+        639.24
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 38,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        108.0,
+        413.076,
+        524.88,
+        593.076
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "arabic numbers",
+      "number of list items": 6,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            108.0,
+            577.116,
+            402.036,
+            593.076
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "(1) Describe the proposed change in methods and standards;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            108.0,
+            541.356,
+            486.528,
+            572.196
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "(2) Give an estimate of any expected increase or decrease in annual aggregate expenditures;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            108.0,
+            520.476,
+            430.716,
+            536.436
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "(3) Explain why the agency is changing its methods and standards;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            108.0,
+            484.716,
+            524.88,
+            515.556
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "(4) Identify a local agency in each county (such as the social services agency or health department) where copies of the proposed changes are available for public review;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            108.0,
+            448.956,
+            519.275,
+            479.796
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "(5) Give an address where written comments may be sent and reviewed by the public; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            108.0,
+            413.076,
+            521.964,
+            444.036
+          ],
+          "font": "TimesNewRomanPS-ItalicMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "(6) If there are public hearing, give the location, date and time for hearing or tell how this information may be obtained.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "With respect to the above regulations, CMS expects states will issue public notices that:",
+      "page": 3,
+      "bbox": [
+        72.0,
+        392.316,
+        494.016,
+        408.48
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 40,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        90.0,
+        196.476,
+        538.294,
+        385.56
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 5,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            354.516,
+            506.496,
+            385.56
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1) Explicitly identify the Medicaid service(s) being affected by the proposed payment change.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            318.636,
+            535.968,
+            349.68
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2) Identify the dollar amount of any rate change(s) or the percent increase or decrease in the rate(s).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            282.876,
+            538.294,
+            313.92
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "3) Explain the expected increase or decrease in annual aggregate expenditures by the benefit category or service being affected.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            232.236,
+            514.368,
+            278.16
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "4) In instances where the changes in methods and standards are applied across benefit categories, such as across the board percentage rate increases or decreases, provide a comprehensive list of the services that will be affected by the change.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            196.476,
+            524.928,
+            227.52
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "5) Provide all relevant information required by the regulation within the text of the public notice without reliance on websites or documents external to the public notice.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "Efficiencies for Operationalizing Notices and Processes: States may find it efficient to coordinate the implementation of these public notice and public input process requirements. States may use a single mechanism to meet all three requirements as long as:",
+      "page": 3,
+      "bbox": [
+        72.0,
+        123.036,
+        538.428,
+        191.88
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 43,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        90.0,
+        99.156,
+        456.816,
+        115.32
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 1,
+      "next list id": 45,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            99.156,
+            456.816,
+            115.32
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• all of the statutory and regulatory requirements for each process are met;",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        90.0,
+        583.836,
+        539.64,
+        720.72
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "previous list id": 43,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            689.676,
+            531.216,
+            720.72
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• the public is notified of changes in state plan methods and standards for setting payment rates prior to the effective date of the change;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            658.956,
+            508.2,
+            690.12
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• parties interested in institutional rates have a reasonable opportunity for review and comment on the proposed rates, methodologies, and justifications; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            583.836,
+            539.64,
+            659.4
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• beneficiaries, providers and stakeholders are able to provide input to the Medicaid agency on the impact payment changes will have on access to care before the state submits the SPA to CMS for review. These processes could include input received through: face-toface meetings, written letters, emails, online forms, or other effective mechanisms a state uses to solicit public input.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "For example, a state proposing to decrease inpatient hospital payment rates could use the state Medicaid agency’s website as the source of public notice and the processes for institutional ratesetting and informing access to care. Prior to submitting the SPA to CMS, the state could issue a public notice that includes all of the information required for the notice, the proposed inpatient hospital rates, methodologies and justifications, and a state agency email box address available for stakeholders to submit comments and concerns about the rates or the effects the changes may have on beneficiary access to care. The state would need to analyze and consider the public input and republish the rates once they are finalized. The state would also need to submit its analysis of the public comments on access to care to CMS with the SPA submission. Such a process would fulfill the three requirements for notice and public process.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        426.876,
+        537.888,
+        576.96
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 47,
+      "type": "paragraph",
+      "text": "If states have further questions, they may contact their CMS Regional Office.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        403.956,
+        443.52,
+        420.12
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 48,
+      "type": "paragraph",
+      "text": "CMCS Informational Bulletin - Page 5",
+      "page": 5,
+      "bbox": [
+        36.0,
+        561.516,
+        222.12,
+        577.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 51,
+      "type": "table",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        39.96,
+        133.32,
+        701.76,
+        549.36
+      ],
+      "pdfua_tag": "Table",
+      "level": "2",
+      "number of rows": 4,
+      "number of columns": 4,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                40.44,
+                534.84,
+                169.08,
+                548.881
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 5,
+                  "bounding box": [
+                    45.6,
+                    533.904,
+                    112.836,
+                    550.512
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Requirement"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                169.08,
+                534.84,
+                268.321,
+                548.881
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 5,
+                  "bounding box": [
+                    174.48,
+                    533.904,
+                    225.12,
+                    550.512
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Authority"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                268.321,
+                534.84,
+                395.52,
+                548.881
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 3,
+                  "page number": 5,
+                  "bounding box": [
+                    273.72,
+                    533.904,
+                    311.04,
+                    550.512
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Timing"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                395.52,
+                534.84,
+                701.28,
+                548.881
+              ],
+              "row number": 1,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 5,
+                  "bounding box": [
+                    400.8,
+                    533.904,
+                    442.728,
+                    550.512
+                  ],
+                  "font": "TimesNewRomanPS-BoldMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Purpose"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                40.44,
+                368.761,
+                169.08,
+                534.84
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 5,
+                  "bounding box": [
+                    45.6,
+                    492.516,
+                    133.188,
+                    536.28
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Public Process for Determining Institutional Rates"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                169.08,
+                368.761,
+                268.321,
+                534.84
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 5,
+                  "bounding box": [
+                    174.48,
+                    520.116,
+                    248.316,
+                    536.28
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "1903(a)(13)(A)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                268.321,
+                368.761,
+                395.52,
+                534.84
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 7,
+                  "page number": 5,
+                  "bounding box": [
+                    273.72,
+                    451.116,
+                    384.72,
+                    536.28
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "The state agency must allow time to publish the proposed rates, allow for review and comments, and publish the final rates."
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                395.52,
+                368.761,
+                701.28,
+                534.84
+              ],
+              "row number": 2,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 5,
+                  "bounding box": [
+                    400.8,
+                    492.516,
+                    687.624,
+                    536.28
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Gives interested parties a reasonable opportunity for review and comment on the proposed rates, methodologies, and justifications."
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 5,
+                  "bounding box": [
+                    400.8,
+                    437.316,
+                    693.288,
+                    481.08
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "In the case of hospitals, such rates must take into account the situation of hospitals which serve a disproportionate number of low-income patients with special needs."
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "page number": 5,
+                  "bounding box": [
+                    400.8,
+                    382.116,
+                    692.688,
+                    425.88
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "States must publish proposed and final rates, the methodologies underlying the rates, and justifications for the rates."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                40.44,
+                230.28,
+                169.08,
+                368.761
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 11,
+                  "page number": 5,
+                  "bounding box": [
+                    45.6,
+                    340.236,
+                    153.888,
+                    370.2
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Public Process to Inform Access to Care"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                169.08,
+                230.28,
+                268.321,
+                368.761
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 12,
+                  "page number": 5,
+                  "bounding box": [
+                    174.48,
+                    340.236,
+                    254.16,
+                    370.2
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "1902(a)(30)(A) 42 CFR 447.204"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                268.321,
+                230.28,
+                395.52,
+                368.761
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 13,
+                  "page number": 5,
+                  "bounding box": [
+                    273.72,
+                    326.436,
+                    389.388,
+                    370.2
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Before the state submits the SPA to CMS for consideration."
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                395.52,
+                230.28,
+                701.28,
+                368.761
+              ],
+              "row number": 3,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 14,
+                  "page number": 5,
+                  "bounding box": [
+                    400.8,
+                    312.636,
+                    681.936,
+                    370.2
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Ensures beneficiaries, providers and other affected stakeholders an opportunity to provide input on the impact that proposed payment changes will have, if any, on continued service access."
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 15,
+                  "page number": 5,
+                  "bounding box": [
+                    400.8,
+                    243.636,
+                    686.399,
+                    301.2
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "The state should maintain a record of the public input and how it responded to such input. States must also conduct a specific analysis of the information and concerns expressed in input from affected stakeholders."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                40.44,
+                133.8,
+                169.08,
+                230.28
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 16,
+                  "page number": 5,
+                  "bounding box": [
+                    45.6,
+                    160.356,
+                    158.148,
+                    231.72
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Public Notice of Changes in Statewide Methods and Standards for Setting Payment Rates"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                169.08,
+                133.8,
+                268.321,
+                230.28
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 17,
+                  "page number": 5,
+                  "bounding box": [
+                    174.48,
+                    187.956,
+                    254.16,
+                    231.72
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "1902(a)(4) 1902(a)(30) 42 CFR 447.205"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                268.321,
+                133.8,
+                395.52,
+                230.28
+              ],
+              "row number": 4,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 18,
+                  "page number": 5,
+                  "bounding box": [
+                    273.72,
+                    160.356,
+                    386.928,
+                    231.72
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "At least one day before the effective date of the methodology change. Prior to CMS SPA approval."
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 5,
+              "bounding box": [
+                395.52,
+                133.8,
+                701.28,
+                230.28
+              ],
+              "row number": 4,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 19,
+                  "page number": 5,
+                  "bounding box": [
+                    400.8,
+                    187.956,
+                    691.428,
+                    231.72
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Ensures providers are aware of changes in payment methods and standards and are not relying on prior payment methodologies."
+                },
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 20,
+                  "page number": 5,
+                  "bounding box": [
+                    400.8,
+                    160.356,
+                    695.28,
+                    176.52
+                  ],
+                  "font": "TimesNewRomanPSMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "See informational bulletin for content of notice requirements."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "type": "heading",
+      "text": "Attachment: Summary of Public Notice and Public Process Requirements",
+      "page": 5,
+      "bbox": [
+        40.56,
+        118.224,
+        417.948,
+        134.832
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

@@ -1,0 +1,3850 @@
+{
+  "id": "53831",
+  "elements": [
+    {
+      "id": 59,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        345.6,
+        665.75,
+        547.2,
+        746.4
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile1.png"
+    },
+    {
+      "id": 60,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop C2-21-15 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.024,
+        683.48,
+        283.965,
+        728.67
+      ],
+      "pdfua_tag": "P",
+      "font": "Book Antiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 61,
+      "type": "paragraph",
+      "text": "Center for Medicaid, CHIP and Survey & Certification",
+      "page": 1,
+      "bbox": [
+        72.024,
+        658.464,
+        335.82,
+        671.753
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 62,
+      "type": "paragraph",
+      "text": "SMD# 10-016 August 17, 2010",
+      "page": 1,
+      "bbox": [
+        72.024,
+        603.264,
+        465.068,
+        644.153
+      ],
+      "pdfua_tag": "P",
+      "font": "Times",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 63,
+      "type": "heading",
+      "text": "Re: Federal Funding for Medicaid HIT Activities",
+      "page": 1,
+      "bbox": [
+        252.05,
+        575.424,
+        506.93,
+        588.713
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Times,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 64,
+      "type": "paragraph",
+      "text": "Dear State Medicaid Director: This letter provides guidance to State Medicaid agencies regarding implementation of section 4201 of the American Recovery and Reinvestment Act of 2009 (the Recovery Act), Pub. L. 111-5, and our recently published regulations at 42 CFR Part 495, Subpart D. Section 4201, as well as our final regulations, will allow the payment of incentives to eligible professionals (EPs) and eligible hospitals to promote the adoption and meaningful use of certified electronic health record (EHR) technology.",
+      "page": 1,
+      "bbox": [
+        72.024,
+        451.554,
+        534.144,
+        561.443
+      ],
+      "pdfua_tag": "P",
+      "font": "Times",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 65,
+      "type": "paragraph",
+      "text": "The Recovery Act provides 100 percent Federal financial participation (FFP) to States for incentive payments to eligible Medicaid providers to adopt, implement, upgrade, and meaningfully use certified EHR technology, and 90 percent FFP for State administrative expenses related to the program.",
+      "page": 1,
+      "bbox": [
+        72.024,
+        382.654,
+        503.208,
+        437.343
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 66,
+      "type": "paragraph",
+      "text": "The Centers for Medicare & Medicaid Services (CMS) issued a State Medicaid Director (SMD) letter on September 1, 2009, that provided guidance to States on allowable expenses for activities supporting the administration of incentive payments to providers. CMS has now promulgated final regulations that also govern State administrative expenses related to administering the program. Both the SMD letter and our regulations at 42 CFR section 495.318 explain that, in order to qualify for the 90 percent FFP administrative match, a State must, at a minimum, demonstrate to the satisfaction of the Secretary compliance with three requirements:",
+      "page": 1,
+      "bbox": [
+        72.024,
+        272.224,
+        539.088,
+        368.343
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 67,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        108.02,
+        148.024,
+        533.284,
+        257.913
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            108.02,
+            230.824,
+            497.0,
+            257.913
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Administration of Medicaid incentive payments to Medicaid EPs and eligible hospitals;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            108.02,
+            189.424,
+            514.904,
+            216.513
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Oversight of the Medicaid EHR Incentive Program, including routine tracking of meaningful use attestations and reporting mechanisms; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            108.02,
+            148.024,
+            533.284,
+            175.113
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Pursuit of initiatives that encourage the adoption of certified EHR technology for the promotion of health care quality and the electronic exchange of health information.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "type": "paragraph",
+      "text": "This letter and the accompanying enclosures provide more detailed guidance from CMS on the expectations relating to the activities and potential uses of the 90/10 matching funds.",
+      "page": 2,
+      "bbox": [
+        72.024,
+        701.184,
+        527.4,
+        728.273
+      ],
+      "pdfua_tag": "P",
+      "font": "Times",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 72,
+      "type": "heading",
+      "text": "I. Administration of the Medicaid EHR Incentive Program",
+      "page": 2,
+      "bbox": [
+        72.024,
+        673.344,
+        397.844,
+        686.633
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Times,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 74,
+      "type": "paragraph",
+      "text": "Title IV, Division B of the Recovery Act established the Medicare and Medicaid EHR incentives programs, as one component of the Health Information Technology for Economic and Clinical Health (HITECH) Act. This initiative supports the goals of health reform by helping to improve",
+      "page": 2,
+      "bbox": [
+        72.024,
+        618.504,
+        538.272,
+        659.393
+      ],
+      "pdfua_tag": "P",
+      "font": "Times",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 75,
+      "type": "paragraph",
+      "text": "Americans’ health, and increase safety and efficiency in health care through expanded use of EHRs. Accordingly, States’ administration of the Medicaid EHR Incentive Program, and their role in fostering adoption and meaningful use of certified EHR technology, are essential components of broader reforms. States can receive the enhanced FFP for approved design, development, and implementation of systems and processes that are necessary to effectively administer the Medicaid EHR Incentive Program. When developing their implementation timelines, States should consider the critical role the Medicaid EHR Incentive Program plays in the success of related HITECH programs. In order for States to benefit most from available Federal resources, including time-limited funding and technical assistance, timely initiation of their Medicaid EHR Incentive Programs (i.e., as soon as possible in 2011) is important.",
+      "page": 2,
+      "bbox": [
+        72.024,
+        466.794,
+        530.604,
+        604.193
+      ],
+      "pdfua_tag": "P",
+      "font": "Times",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 76,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.024,
+        204.784,
+        536.942,
+        452.483
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "english letters",
+      "number of list items": 2,
+      "next list id": 83,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.024,
+            425.374,
+            497.7,
+            452.483
+          ],
+          "font": "Times",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Enclosure A outlines CMS’ expectations and provides examples of potentially allowable activities and reasonable costs related to State administration of the program.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 45,
+              "page number": 2,
+              "bounding box": [
+                72.024,
+                397.534,
+                369.9,
+                410.823
+              ],
+              "font": "Times,Bold",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "II. Oversight of the Medicaid EHR Incentive Program"
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 47,
+              "page number": 2,
+              "bounding box": [
+                72.024,
+                246.064,
+                539.232,
+                383.583
+              ],
+              "font": "Times",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "Under section 1903(t)(9)(B) of the Social Security Act and our recently published regulations at 42 CFR Part 495, Subpart D, States are required to conduct adequate oversight of the Medicaid EHR Incentive Program. Although the provider incentive payments are paid by the States, they are 100 percent reimbursable under Medicaid. States must ensure that the program meets all statutory and regulatory requirements and is implemented in a manner that minimizes the potential for fraud, waste and abuse. The 90 percent matching rate for FFP is available to States for approved processes, systems, and activities necessary to ensure that the incentive payments are being properly made to the appropriate providers, in the appropriate circumstances, and in an auditable and defensible manner. We emphasize that an effective and efficient oversight strategy is one that is timely, targeted, and balances risk with available auditing resources."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.024,
+            204.784,
+            536.942,
+            231.873
+          ],
+          "font": "Times",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Enclosure B provides additional information about CMS’ initial expectations for States’ auditing and oversight of their Medicaid EHR Incentive Program.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "type": "heading",
+      "text": "III. Pursuing Initiatives to Encourage the Adoption of Certified EHR Technology and Health Information Exchange",
+      "page": 2,
+      "bbox": [
+        72.024,
+        163.144,
+        525.876,
+        190.233
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Times,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 80,
+      "type": "paragraph",
+      "text": "CMS expects that State Medicaid agencies will have a role in the promotion of EHR adoption and health information exchange. HITECH provided several funding sources, including various grant programs through the Office of the National Coordinator for HIT (ONC) for States to achieve improved health care outcomes through health information technology (HIT). Medicaid plays an important role as both a payer and a collaborator with these other HIT initiatives to produce the desired impact on the health care system. Where possible, CMS encourages State Medicaid agencies to collaborate on HIT initiatives with Federal programs and other partners in",
+      "page": 2,
+      "bbox": [
+        72.024,
+        53.084,
+        535.632,
+        149.053
+      ],
+      "pdfua_tag": "P",
+      "font": "Times",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 82,
+      "type": "paragraph",
+      "text": "the States, such as public health departments, county governments, and local governments. Costs will be distributed equitably across all payers following fair share and cost allocation principles, per section 495.358.",
+      "page": 3,
+      "bbox": [
+        72.024,
+        687.384,
+        509.46,
+        728.273
+      ],
+      "pdfua_tag": "P",
+      "font": "Times",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 83,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.024,
+        397.774,
+        530.976,
+        673.073
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "english letters",
+      "number of list items": 2,
+      "previous list id": 76,
+      "next list id": 180,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.024,
+            632.304,
+            530.976,
+            673.073
+          ],
+          "font": "Times",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Enclosure C outlines the CMS guiding principles for the availability of the 90 percent FFP administrative matching funds for basic administration and oversight of the Medicaid EHR Incentive Program, as well as efforts to promote its success among eligible Medicaid providers.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 48,
+              "page number": 3,
+              "bounding box": [
+                72.024,
+                590.664,
+                469.824,
+                617.753
+              ],
+              "font": "Times,Bold",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "IV. State Medicaid Health Information Technology Plan (SMHP) and HIT Implementation Advance Planning Document (HIT IAPD)"
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 51,
+              "page number": 3,
+              "bounding box": [
+                72.024,
+                439.194,
+                535.502,
+                576.563
+              ],
+              "font": "Times",
+              "font size": 12.0,
+              "text color": "[0.0]",
+              "content": "The SMHP (the product of the initial HITECH planning funds awarded to States) should outline the State’s current (“As-Is”) and future (“To-Be”) HIT landscape and plan for the administration and oversight of its Medicaid EHR Incentive Program in compliance with our regulations. As States establish the broad vision for their Medicaid EHR Incentive Programs in the SMHP, however, not all activities will necessarily be eligible for FFP under HITECH. States must use the HIT Implementation Advance Planning Document (IAPD) to request FFP and receive approval before implementing proposed State Medicaid HIT plan activities and services or acquire equipment. There may be activities that are more appropriately reimbursed as Medicaid Management Information Systems (MMIS) or general program administration expenditures, or may not be eligible for any CMS funding at all."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.024,
+            397.774,
+            529.428,
+            424.863
+          ],
+          "font": "Times",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Enclosure D outlines the CMS process for reviewing the SMHP and associated funding request documents (HITECH and MMIS).",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "type": "paragraph",
+      "text": "CMS expects that States will take an incremental approach to the initial implementation of their Medicaid EHR Incentive Programs. For example States may begin by focusing on provider outreach and registration, then on provider attestation and verification of eligibility, next on provider payments, and finally on capturing meaningful use data. Toward that end, we have identified elements of an SMHP that are considered critical for the initial submission and those that may be deferred for future updates. States must outline their timeline, noting critical benchmarks and dependencies. An updated template for the SMHP for States to use as a guide is available on the CMS Web site for download at: http://www.cms.gov/EHRIncentivePrograms/91_Information_for_States.asp#TopOfPage. CMS will seek ONC input as we review SMHPs to ensure a coordinated approach for the State EHR Incentive Program and health information exchange (HIE) efforts. While the SMHP focuses on the Medicaid strategy for moving toward meaningful use of certified EHR technology, it should be consistent with and complementary to the overall State HIT strategy developed under section 3013 of the Public Health Service Act (PHS). CMS and ONC will work together in the review of both strategies to prevent duplicative efforts of statewide HIT/HIE activities, provider outreach activities, and Medicaid HIT activities.",
+      "page": 3,
+      "bbox": [
+        72.024,
+        163.264,
+        539.664,
+        383.463
+      ],
+      "pdfua_tag": "P",
+      "font": "Times",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 86,
+      "type": "paragraph",
+      "text": "We encourage States to use the resources, tools, Frequently Asked Questions, and information available at the Federal level, particularly through the CMS EHR Incentive Program Web site: http://www.cms.gov/EHRIncentivePrograms/ and the ONC Web site: http://www.healthit.gov.",
+      "page": 3,
+      "bbox": [
+        72.024,
+        108.044,
+        529.9,
+        148.933
+      ],
+      "pdfua_tag": "P",
+      "font": "Times",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 89,
+      "type": "paragraph",
+      "text": "We look forward to collaborating with State Medicaid agencies and learning from your experiences as we provide technical assistance, policy guidance, and Federal resources to ensure successful development and implementation of Medicaid EHR Incentive Programs. CMS believes that health information technology can be a transformative tool, improving the quality,",
+      "page": 3,
+      "bbox": [
+        72.024,
+        52.964,
+        535.188,
+        107.653
+      ],
+      "pdfua_tag": "P",
+      "font": "Times",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 91,
+      "type": "paragraph",
+      "text": "efficacy, timeliness, and safety of patient care. With the States, as our partners, we can leverage the momentum provided by the Recovery Act’s EHR incentive programs to ensure that the innovations enabled by technology can support the framework of health care reform.",
+      "page": 4,
+      "bbox": [
+        72.024,
+        687.384,
+        534.192,
+        728.273
+      ],
+      "pdfua_tag": "P",
+      "font": "Times",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 92,
+      "type": "paragraph",
+      "text": "For further information or clarification on this State Medicaid Director letter, please contact Mr. Rick Friedman at 410-786-4451, or Richard.Friedman@cms.hhs.gov.",
+      "page": 4,
+      "bbox": [
+        72.024,
+        646.104,
+        512.832,
+        673.073
+      ],
+      "pdfua_tag": "P",
+      "font": "Times",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 94,
+      "type": "paragraph",
+      "text": "Sincerely,",
+      "page": 4,
+      "bbox": [
+        288.044,
+        618.504,
+        336.26,
+        631.793
+      ],
+      "pdfua_tag": "P",
+      "font": "Times",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 97,
+      "type": "paragraph",
+      "text": "Enclosures:",
+      "page": 4,
+      "bbox": [
+        72.024,
+        522.474,
+        127.908,
+        535.763
+      ],
+      "pdfua_tag": "P",
+      "font": "Times",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 95,
+      "type": "paragraph",
+      "text": "/s/",
+      "page": 4,
+      "bbox": [
+        288.05,
+        591.368,
+        298.913,
+        604.126
+      ],
+      "pdfua_tag": "P",
+      "font": "Times",
+      "font size": 11.52,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 96,
+      "type": "paragraph",
+      "text": "Cindy Mann Director",
+      "page": 4,
+      "bbox": [
+        288.044,
+        550.074,
+        348.26,
+        577.163
+      ],
+      "pdfua_tag": "P",
+      "font": "Times",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 98,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        72.024,
+        399.574,
+        441.948,
+        508.096
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "english letters",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.024,
+            495.338,
+            333.597,
+            508.096
+          ],
+          "font": "Times",
+          "font size": 11.52,
+          "text color": "[0.0]",
+          "content": "A) Administering the Medicaid EHR Incentive Program",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.024,
+            482.138,
+            324.3,
+            494.896
+          ],
+          "font": "Times",
+          "font size": 11.52,
+          "text color": "[0.0]",
+          "content": "B) Oversight of the Medicaid EHR Incentive Program",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.024,
+            468.474,
+            441.948,
+            481.763
+          ],
+          "font": "Times",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "C) Guiding Principles for the Use of the 90 Percent FFP for EHR Promotion",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.024,
+            399.574,
+            233.808,
+            467.963
+          ],
+          "font": "Times",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "D) SMHP/IAPD Review Process cc: CMS Regional Administrators",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "type": "paragraph",
+      "text": "CMS Associate Regional Administrators Division of Medicaid and Children’s Health Operations",
+      "page": 4,
+      "bbox": [
+        72.024,
+        358.174,
+        339.288,
+        385.263
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 100,
+      "type": "paragraph",
+      "text": "Ann C. Kohler NASMD Executive Director American Public Human Services Association",
+      "page": 4,
+      "bbox": [
+        72.024,
+        302.974,
+        294.432,
+        343.863
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 101,
+      "type": "paragraph",
+      "text": "Joy Wilson Director, Health Committee National Conference of State Legislatures",
+      "page": 4,
+      "bbox": [
+        72.024,
+        247.744,
+        273.036,
+        288.633
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 102,
+      "type": "paragraph",
+      "text": "Matt Salo Director of Health Legislation National Governors Association",
+      "page": 4,
+      "bbox": [
+        72.024,
+        192.544,
+        226.644,
+        233.433
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 103,
+      "type": "paragraph",
+      "text": "Debra Miller Director for Health Policy Council of State Governments",
+      "page": 4,
+      "bbox": [
+        72.024,
+        137.324,
+        217.644,
+        178.233
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 104,
+      "type": "paragraph",
+      "text": "Christine Evans, M.P.H. Director, Government Relations Association of State and Territorial Health Officials",
+      "page": 4,
+      "bbox": [
+        72.024,
+        82.124,
+        321.264,
+        123.013
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 106,
+      "type": "paragraph",
+      "text": "Alan R. Weil, J.D., M.P.P. Executive Director National Academy for State Health Policy",
+      "page": 5,
+      "bbox": [
+        72.024,
+        687.384,
+        275.064,
+        728.273
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 107,
+      "type": "paragraph",
+      "text": "David Blumenthal, M.D. National Coordinator Office of the National Coordinator for HIT",
+      "page": 5,
+      "bbox": [
+        72.024,
+        632.184,
+        278.496,
+        673.073
+      ],
+      "pdfua_tag": "P",
+      "font": "Times",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 109,
+      "type": "paragraph",
+      "text": "Enclosure A Administering the Medicaid EHR Incentive Program",
+      "page": 6,
+      "bbox": [
+        196.82,
+        687.144,
+        495.058,
+        728.033
+      ],
+      "pdfua_tag": "P",
+      "font": "Times,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 110,
+      "type": "paragraph",
+      "text": "Under the Recovery Act, States have the option to participate in the Medicaid EHR incentive program. States may receive 90 percent FFP for reasonable administrative expenditures incurred in planning and implementing the program.",
+      "page": 6,
+      "bbox": [
+        72.024,
+        632.304,
+        538.032,
+        673.073
+      ],
+      "pdfua_tag": "P",
+      "font": "Times",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 111,
+      "type": "paragraph",
+      "text": "States will undertake a number of activities relative to the administration of the Medicaid EHR Incentive program. As indicated in the CMS Electronic Health Record Incentive Program Final Rule at § 495.332, States will be expected to describe in detail in the State Medicaid HIT Plan (SMHP) a number of activities that CMS considers vital to the effective administration of the EHR Incentive Program. In order for States to claim the 90 percent FFP match, they must submit both a State Medicaid HIT Plan and an HIT Implementation Advance Planning Document (HIT IAPD). We recognize that not all States will administer the program using the same systems and processes; therefore we will assess each State’s SMHP to determine which activities would most appropriately be funded with the HITECH enhanced match and which might be better applicable to MMIS or regular program administration funding, or which may not be eligible for any CMS funding at all. In order to be eligible for the HITECH 90 percent FFP, activities must be directly related to the success of the Medicaid EHR Incentive Program, as described further in Enclosure C. In addition, please see Enclosure D for additional details about submitting SMHPs with HIT IAPD’s for both HITECH and MMIS funding.",
+      "page": 6,
+      "bbox": [
+        72.024,
+        425.374,
+        532.308,
+        617.993
+      ],
+      "pdfua_tag": "P",
+      "font": "Times",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 112,
+      "type": "caption",
+      "text": "States may potentially receive 90 percent FFP for the following program administration activities (not an exhaustive list), subject to CMS prior approval. (Note, as required by § 495.358, all costs are subject to cost allocation rules in 45 CFR Part 95.):",
+      "page": 6,
+      "bbox": [
+        72.024,
+        370.174,
+        539.712,
+        411.063
+      ],
+      "linked content id": 113,
+      "font": "Times",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 113,
+      "type": "image",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        97.224,
+        341.57,
+        108.264,
+        356.33
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile2.png"
+    },
+    {
+      "id": 115,
+      "type": "image",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        97.224,
+        327.05,
+        108.264,
+        341.81
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile3.png"
+    },
+    {
+      "id": 116,
+      "type": "image",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        97.224,
+        299.93,
+        108.264,
+        314.69
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile4.png"
+    },
+    {
+      "id": 117,
+      "type": "image",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        97.224,
+        285.5,
+        108.264,
+        300.26
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile5.png"
+    },
+    {
+      "id": 118,
+      "type": "image",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        97.224,
+        271.1,
+        108.264,
+        285.86
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile6.png"
+    },
+    {
+      "id": 119,
+      "type": "image",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        97.224,
+        243.98,
+        108.264,
+        258.74
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile7.png"
+    },
+    {
+      "id": 120,
+      "type": "image",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        97.224,
+        229.58,
+        108.264,
+        244.34
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile8.png"
+    },
+    {
+      "id": 121,
+      "type": "image",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        97.224,
+        215.06,
+        108.264,
+        229.82
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile9.png"
+    },
+    {
+      "id": 122,
+      "type": "image",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        97.224,
+        200.66,
+        108.264,
+        215.42
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile10.png"
+    },
+    {
+      "id": 123,
+      "type": "image",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        97.224,
+        186.26,
+        108.264,
+        201.02
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile11.png"
+    },
+    {
+      "id": 124,
+      "type": "image",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        97.224,
+        171.74,
+        108.264,
+        186.5
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile12.png"
+    },
+    {
+      "id": 125,
+      "type": "image",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        97.224,
+        144.62,
+        108.264,
+        159.38
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile13.png"
+    },
+    {
+      "id": 126,
+      "type": "image",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        97.224,
+        130.2,
+        108.264,
+        144.96
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile14.png"
+    },
+    {
+      "id": 127,
+      "type": "image",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        97.224,
+        103.08,
+        108.264,
+        117.84
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile15.png"
+    },
+    {
+      "id": 128,
+      "type": "image",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        97.224,
+        88.68,
+        108.264,
+        103.44
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile16.png"
+    },
+    {
+      "id": 129,
+      "type": "image",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        97.224,
+        74.16,
+        108.264,
+        88.92
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile17.png"
+    },
+    {
+      "id": 130,
+      "type": "image",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        97.224,
+        59.76,
+        108.264,
+        74.52
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile18.png"
+    },
+    {
+      "id": 114,
+      "type": "paragraph",
+      "text": "System and resource costs associated with the National Level Repository (NLR) Interface System and resource costs associated with State interfaces of a Health Information Exchange (HIE)--(e.g., laboratories, immunization registries, public health databases, other HIEs, etc.) Creation or enhancement of a Data Warehouse/Repository (should be cost allocated) Development of a Master Patient Index (should be cost allocated) Communications/Materials Development about the EHR Incentive Program and/or EHR Adoption/meaningful use Provider Outreach Activities (workshops, webinars, meetings, presentations, etc). Provider Help-Line/Dedicated E-mail Address/Call Center (hardware, software, staffing) Web site for Provider Enrollment/FAQs Hosting Conferences/Convening Stakeholder Meetings Business Process Modeling System and resource costs associated with the collection and verification of meaningful use data from providers’ EHRs System and resource costs to develop, capture, and audit provider attestations Evaluation of the EHR Incentive Program (Independent Verification (IV) & Validations (V) and program’s impact on costs/quality outcomes) Data Analysis, Oversight/Auditing and Reporting on EHR Adoption and Meaningful Use Environmental Scans/Gap Analyses SMHP updates/reporting; IAPD updates Developing Data Sharing & Business Associate Agreements (legal support, staff)",
+      "page": 6,
+      "bbox": [
+        115.22,
+        60.132,
+        539.885,
+        354.168
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 11.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 133,
+      "type": "image",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        97.224,
+        713.86,
+        108.264,
+        728.62
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile19.png"
+    },
+    {
+      "id": 134,
+      "type": "image",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        97.224,
+        699.46,
+        108.264,
+        714.22
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile20.png"
+    },
+    {
+      "id": 135,
+      "type": "image",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        97.224,
+        684.94,
+        108.264,
+        699.7
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile21.png"
+    },
+    {
+      "id": 136,
+      "type": "image",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        97.224,
+        657.94,
+        108.264,
+        672.7
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile22.png"
+    },
+    {
+      "id": 132,
+      "type": "paragraph",
+      "text": "Ongoing costs for Quality Assurance activities Multi-State Collaborative for Health IT annual dues Staff/contractual costs related to the development of State-Specific meaningful use and patient volume criteria Medicaid Staff Training/Prof. Development (consultants, registration fees, etc.)",
+      "page": 7,
+      "bbox": [
+        115.22,
+        658.312,
+        531.086,
+        726.458
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 11.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 137,
+      "type": "caption",
+      "text": "CMS strongly encourages States to collaborate with other State-level and local partners in the design, development, and even procurement of systems needed to administer their EHR Incentive Programs. Doing so would make more effective use of both CMS’ and States’ share of the cost and would shorten the timeline for actually dispersing incentive payments to eligible providers. CMS is available to provide technical assistance to States interested in exploring collaborative approaches, and will disseminate information on approved and successful models.",
+      "page": 7,
+      "bbox": [
+        72.024,
+        561.834,
+        538.68,
+        644.033
+      ],
+      "linked content id": 136,
+      "font": "Times",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 138,
+      "type": "paragraph",
+      "text": "CMS also strongly encourages States to consider the activities they plan to undertake to administer their EHR Incentive Program and to identify any that may overlap with other Federally-funded activities, such as provider outreach, development of a Master Patient Index, external inquiry management, etc. Where possible, these activities should be accomplished collaboratively, in which case costs are allocated across partners.",
+      "page": 7,
+      "bbox": [
+        72.024,
+        479.034,
+        525.108,
+        547.523
+      ],
+      "pdfua_tag": "P",
+      "font": "Times",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 139,
+      "type": "paragraph",
+      "text": "Budgeting for the 90 Percent FFP States will be responsible for estimating the expenditures for the Medicaid EHR Incentive Program on the State’s quarterly budget estimate reports via Form CMS-37. These reports are used as the basis for Medicaid quarterly grant awards that would be advanced to the State for the Medicaid EHR incentive program. These forms are submitted electronically to CMS via the Medicaid and State CHIP Budget and Expenditure System (MBES/CBES). On Form CMS-37, States should include any projections of administration related expenditures for the implementation costs. On Form CMS-64, a State submits on a quarterly basis actual expenses incurred, which is used to reconcile the Medicaid funding advanced to States for the quarter made on the basis of the Form CMS-37. (Refer to Enclosure D and its section on State Reporting of Estimates, Expenditures, and Timing of the Grant Award Letter.)",
+      "page": 7,
+      "bbox": [
+        72.024,
+        313.534,
+        536.22,
+        464.603
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 140,
+      "type": "paragraph",
+      "text": "To assist States in properly reporting expenditures using the MBES/CBES, the CMS-37 and CMS-64 reports will include a new category for reporting the 90 percent FFP match for State administrative expenses associated with the Medicaid EHR Incentive Program. The new category will be called “Health Information Technology Administration.” This reporting category is located on the 64.10 base page lines 24A and 24B for Administration. Implementation expenditures are included on lines 24C and 24D.",
+      "page": 7,
+      "bbox": [
+        72.024,
+        217.024,
+        519.612,
+        299.193
+      ],
+      "pdfua_tag": "P",
+      "font": "Times",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 141,
+      "type": "paragraph",
+      "text": "CMS will monitor State agency compliance through systems performance reviews, focused reviews, and audits of the processes documented in the SMHP, and other planning documents. CMS may review States’ EHR Incentive Programs using a variety of audit/review tools, including, but not limited to, financial audits, State Program Integrity Reviews, and payment data analysis. CMS is allowed to suspend payments if the State fails to provide access to information, per our final regulations, § 495.330.",
+      "page": 7,
+      "bbox": [
+        72.024,
+        120.404,
+        539.292,
+        202.713
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 143,
+      "type": "caption",
+      "text": "In order to track progress made towards the nationwide implementation of the Medicaid EHR Incentive Programs, CMS requests that States indicate to us through their State Medicaid HIT Plans, the target date by which they plan to launch their program. For consistency’s sake, we will consider a State’s Medicaid EHR Incentive Program ready to launch when a State has met all of the following criteria:",
+      "page": 8,
+      "bbox": [
+        72.024,
+        659.784,
+        526.752,
+        728.273
+      ],
+      "linked content id": 145,
+      "font": "Times",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 145,
+      "type": "image",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        90.024,
+        631.18,
+        101.064,
+        645.94
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile23.png"
+    },
+    {
+      "id": 147,
+      "type": "image",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        90.024,
+        616.42,
+        101.064,
+        631.18
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile24.png"
+    },
+    {
+      "id": 148,
+      "type": "image",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        90.024,
+        587.98,
+        101.064,
+        602.74
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile25.png"
+    },
+    {
+      "id": 149,
+      "type": "image",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        90.024,
+        559.51,
+        101.064,
+        574.27
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile26.png"
+    },
+    {
+      "id": 150,
+      "type": "image",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        90.024,
+        531.07,
+        101.064,
+        545.83
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile27.png"
+    },
+    {
+      "id": 151,
+      "type": "image",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        90.024,
+        502.63,
+        101.064,
+        517.39
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile28.png"
+    },
+    {
+      "id": 146,
+      "type": "paragraph",
+      "text": "The State has an approved SMHP and an approved IAPD. The State has initiated outreach and communications about the Medicaid EHR Incentive Program, including posting information on its Web site. The State has an effective and tested interface to accept provider registration information from the CMS NLR (i.e., has successfully tested with the NLR). The State is now capable, or will be capable within 3 months, of accepting provider attestations. The State is now capable, or will be capable within 5 months, of making provider incentive payments. The State has sufficient controls in place to ensure that the right incentive payments are made to the right providers before initiating provider incentive payments.",
+      "page": 8,
+      "bbox": [
+        108.02,
+        489.114,
+        535.208,
+        644.633
+      ],
+      "pdfua_tag": "P",
+      "level": "4",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 153,
+      "type": "paragraph",
+      "text": "Prior to the release of the 100 percent FFP provider incentive funding, CMS will require that States provide a brief written update regarding the launch criteria above.",
+      "page": 8,
+      "bbox": [
+        72.024,
+        447.714,
+        517.164,
+        474.803
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 155,
+      "type": "paragraph",
+      "text": "Enclosure B Oversight of the Medicaid EHR Incentive Program",
+      "page": 9,
+      "bbox": [
+        201.98,
+        687.144,
+        539.998,
+        728.033
+      ],
+      "pdfua_tag": "P",
+      "font": "Times,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 156,
+      "type": "paragraph",
+      "text": "Under Section 1903(t)(9)(B) of the Social Security Act, States are required to conduct adequate oversight of the Medicaid incentive program. Our regulations, including §§ 495.318(b), 495.332, 495.366, and 495.368, also require States to conduct oversight to monitor, among other things, provider eligibility, payments, fraud, waste, and abuse.",
+      "page": 9,
+      "bbox": [
+        72.024,
+        618.504,
+        535.704,
+        673.073
+      ],
+      "pdfua_tag": "P",
+      "font": "Times",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 157,
+      "type": "paragraph",
+      "text": "In addition, CMS is developing a joint Medicare/Medicaid audit strategy. In the interim, this enclosure provides initial CMS expectations regarding State responsibilities for oversight and audit in the early stage of EHR incentive program implementation. CMS will expand and build upon these requirements after the joint strategy is finalized and States begin implementing their programs.",
+      "page": 9,
+      "bbox": [
+        72.024,
+        535.674,
+        531.288,
+        604.193
+      ],
+      "pdfua_tag": "P",
+      "font": "Times",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 158,
+      "type": "caption",
+      "text": "CMS expects States to implement a risk-based auditing approach to prevent making improper Medicaid EHR Incentive payments and to monitor the program for potential fraud, waste, and abuse. For 2011, CMS expects that, at a minimum, States will focus their auditing resources on the following specific items:",
+      "page": 9,
+      "bbox": [
+        72.024,
+        466.794,
+        531.588,
+        521.483
+      ],
+      "linked content id": 159,
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 159,
+      "type": "image",
+      "text": "",
+      "page": 9,
+      "bbox": [
+        90.024,
+        439.27,
+        100.104,
+        452.83
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile29.png"
+    },
+    {
+      "id": 161,
+      "type": "image",
+      "text": "",
+      "page": 9,
+      "bbox": [
+        90.024,
+        397.85,
+        100.104,
+        411.41
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile30.png"
+    },
+    {
+      "id": 162,
+      "type": "image",
+      "text": "",
+      "page": 9,
+      "bbox": [
+        90.024,
+        370.25,
+        100.104,
+        383.81
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile31.png"
+    },
+    {
+      "id": 163,
+      "type": "image",
+      "text": "",
+      "page": 9,
+      "bbox": [
+        90.024,
+        301.25,
+        100.104,
+        314.81
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile32.png"
+    },
+    {
+      "id": 160,
+      "type": "paragraph",
+      "text": "Provider eligibility: for example, an identified means to verify that providers are credentialed, not-sanctioned, not hospital-based, practicing predominately, and are one of the types of eligible professionals or institutions under the EHR incentive program. Patient volume: for example, an identified means to audit or verify the attestation data, including use of proxy data (such as claims) where appropriate to identify risk. Adopt, implement, or upgrade (AIU): for example, have an identified means to audit or verify that providers have actually adopted, implemented, or upgraded certified EHR technology. (Note: CMS does not anticipate that States will audit meaningful use in 2011 as all eligible Medicaid providers can receive an EHR incentive payment for AIU in their first participation year.) Certified EHR technology: for example, States should collect the certified EHR technology code (see below) as part of provider attestation for AIU, and should verify that the code is on the Office of the National Coordinator (ONC) list of certified EHR technology prior to issuing an incentive payment to that provider.",
+      "page": 9,
+      "bbox": [
+        108.02,
+        259.744,
+        538.928,
+        452.483
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 164,
+      "type": "paragraph",
+      "text": "Prior to January 2011, ONC will make available through a public Web service (URL is still tobe-determined), a list of all certified EHR technology, including the name of the vendor and product, the product’s unique certification code, and the meaningful use criteria for which the product was certified. After January 2011, the ONC Web service is expected to have additional functionality related to combinations of certified EHR modules. For combinations of separate certified EHR technology that collectively could achieve meaningful use (e.g., modules), the ONC Web service would allow providers to enter the codes from the different certified modules and request a unique certification code that represents that specific combination. The Web service would then store and reflect for other providers that particular combination of certified EHR technology and the unique code associated with it. States should utilize the ONC Web service to automate the pre-payment verification of providers’ attestations regarding use of certified EHR technology. States should plan to test this process prior to accepting provider attestations. CMS will provide further details as soon as they become available.",
+      "page": 9,
+      "bbox": [
+        72.024,
+        66.524,
+        533.076,
+        245.433
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 166,
+      "type": "paragraph",
+      "text": "Using either their attestation system or other means, States must notify providers that it is the provider’s responsibility to ensure that its certified EHR technology code is listed on the ONC Web service before attesting to the State. Otherwise, the State’s verification system might produce a false negative result (e.g., the EHR technology was certified but there was a delay before it was added to the ONC Web service).",
+      "page": 10,
+      "bbox": [
+        72.024,
+        659.784,
+        524.376,
+        728.273
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 167,
+      "type": "caption",
+      "text": "States may receive enhanced matching funds for the following audit/oversight activities, subject to CMS prior approval:",
+      "page": 10,
+      "bbox": [
+        72.024,
+        618.384,
+        533.1,
+        645.473
+      ],
+      "linked content id": 168,
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 168,
+      "type": "image",
+      "text": "",
+      "page": 10,
+      "bbox": [
+        79.224,
+        603.46,
+        90.264,
+        618.22
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile33.png"
+    },
+    {
+      "id": 169,
+      "type": "paragraph",
+      "text": "Auditing contractor(s)/Auditing In-House Activities Systems costs for interfaces to verify provider identity/eligibility (e.g., provider enrollment, license verification, sanctions, patient volume) System and Resource Costs associated with Provider Appeals for EHR Incentive Payments Staff and resources for data analysis and reporting requirements for the CMS EHR Incentive Program Privacy/Security Controls",
+      "page": 10,
+      "bbox": [
+        97.224,
+        520.762,
+        533.845,
+        616.058
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 11.04,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 170,
+      "type": "image",
+      "text": "",
+      "page": 10,
+      "bbox": [
+        79.224,
+        589.06,
+        90.264,
+        603.82
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile34.png"
+    },
+    {
+      "id": 171,
+      "type": "image",
+      "text": "",
+      "page": 10,
+      "bbox": [
+        79.224,
+        561.91,
+        90.264,
+        576.67
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile35.png"
+    },
+    {
+      "id": 172,
+      "type": "image",
+      "text": "",
+      "page": 10,
+      "bbox": [
+        79.224,
+        547.51,
+        90.264,
+        562.27
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile36.png"
+    },
+    {
+      "id": 173,
+      "type": "image",
+      "text": "",
+      "page": 10,
+      "bbox": [
+        79.224,
+        520.39,
+        90.264,
+        535.15
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile37.png"
+    },
+    {
+      "id": 174,
+      "type": "paragraph",
+      "text": "We strongly recommend that States consider the data sources and partners (such as Regional Extension Centers and HIEs, etc.) that are available to support their auditing and oversight responsibilities- including using them as tools for conducting risk assessments for fraud, waste and abuse. For example, where appropriate, States should utilize reliable third-party data sources rather than conduct resource-intense individual on-site reviews. As noted above, we will be issuing further guidance related to oversight and auditing of meaningful use in the Medicare and Medicaid EHR Incentive Programs. At that time, CMS will share with States its auditing plans for the Medicare EHR Incentive Program. We will look for opportunities where appropriate to leverage Federal efforts on behalf of the States, including, but not limited to our auditing strategy for hospitals that are eligible for both Medicare and Medicaid EHR incentive payments. Further details regarding potential State and CMS collaboration on the auditing of meaningful use for hospitals that are eligible for both incentive payments is forthcoming. States should recognize that it is their sole responsibility to audit hospitals that are Medicaid-only (e.g., children’s and cancer hospitals).",
+      "page": 10,
+      "bbox": [
+        72.024,
+        313.894,
+        539.796,
+        506.483
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 175,
+      "type": "paragraph",
+      "text": "The primary means for CMS and States to avoid duplicate payments to eligible professionals is through joint use of the National Level Repository (NLR). States must interface with the NLR not just to receive provider registration data and to ensure that there are no duplicative payments prior to issuing provider incentives, but also to notify the NLR when they have made an incentive payment. CMS expects that States will notify the NLR that an incentive payment has been made within 5 business days. Similarly, if a State has determined that the provider is ineligible for a payment, CMS expects that the State will notify the NLR within 5 business days. Finally, in accordance with our regulations, § 495.332, the State must make a payment within 45 days of completing all eligibility verification checks. In the case of providers registering at the end of a calendar year, a payment for that year must be made no later than 60 days into the next calendar year for EPs, or fiscal year, for hospitals. The full requirements document and interface control document developed for States’ interface with the NLR was made available to States through the CMS regional offices, with the July 13, 2010, release of the CMS final rule.",
+      "page": 10,
+      "bbox": [
+        72.024,
+        121.724,
+        537.696,
+        300.663
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 177,
+      "type": "paragraph",
+      "text": "CMS will monitor State agency compliance with audit and oversight requirements through systems performance reviews, focused reviews, and audits of the processes documented in the SMHP, and other planning documents. CMS may review States’ EHR Incentive Programs using a variety of audit/review tools, including, but not limited to, financial audits, State Program Integrity Reviews, and payment data analysis. CMS is allowed to suspend payments if the State fails to provide access to information, per our final regulations, § 495.330.",
+      "page": 11,
+      "bbox": [
+        72.024,
+        645.984,
+        537.624,
+        728.273
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 178,
+      "type": "paragraph",
+      "text": "In accordance with the CMS final rule, Medicaid agencies must implement a provider appeals process. See § 495.370 of our final regulations for details regarding provider appeals, as well as the SMHP template, which is located on the CMS Web site at: http://www.cms.gov/EHRIncentivePrograms/91_Information_for_States.asp#TopOfPage.",
+      "page": 11,
+      "bbox": [
+        72.024,
+        576.984,
+        533.996,
+        631.673
+      ],
+      "pdfua_tag": "P",
+      "font": "Times",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 180,
+      "type": "list",
+      "text": "",
+      "page": 11,
+      "bbox": [
+        72.024,
+        549.354,
+        526.476,
+        576.443
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "english letters",
+      "number of list items": 1,
+      "previous list id": 83,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 11,
+          "bounding box": [
+            72.024,
+            549.354,
+            526.476,
+            576.443
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Enclosure E also discusses information regarding provider appeals in the context of the SMHP contents.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 182,
+      "type": "paragraph",
+      "text": "Enclosure C Guiding Principles for Use of the CMS 90 Percent Administrative Matching Funds for the Medicaid EHR Incentive Program",
+      "page": 12,
+      "bbox": [
+        138.98,
+        673.348,
+        540.058,
+        728.033
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 183,
+      "type": "paragraph",
+      "text": "State Medicaid agencies can receive enhanced matching funds at a 90-percent rate for their administration and oversight of the Medicaid EHR incentive program. CMS also expects that States will request the enhanced matching funds for reasonable administrative expenses related to their efforts to promote the adoption of certified EHR technology and health information exchange (HIE).",
+      "page": 12,
+      "bbox": [
+        72.024,
+        590.784,
+        528.0,
+        659.273
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 184,
+      "type": "paragraph",
+      "text": "We recognize that not all States will implement their programs in the same manner, and each State may face unique barriers to adoption and meaningful use. The principles below provide an overarching framework by which CMS will consider State requests for 90 percent FFP. Each proposal will be examined by CMS (with input from ONC) to ensure funds provide direct support to the success of the Medicaid EHR incentive program, are coordinated with other State HIT-related activities, do not duplicate other funding sources, and are implemented in the most efficient and effective manner. In addition, we strongly encourage States to collaborate with other States and local partners in the design, development, and procurement of any new systems.",
+      "page": 12,
+      "bbox": [
+        72.024,
+        466.554,
+        536.184,
+        576.443
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 185,
+      "type": "caption",
+      "text": "CMS will consider approval for 90 percent FFP for EHR/HIE promotion initiatives that will meet all of the following criteria:",
+      "page": 12,
+      "bbox": [
+        72.024,
+        425.134,
+        514.248,
+        452.243
+      ],
+      "linked content id": 186,
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 186,
+      "type": "image",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        90.024,
+        396.41,
+        101.064,
+        411.17
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile38.png"
+    },
+    {
+      "id": 187,
+      "type": "paragraph",
+      "text": "Serve as a direct accelerant to the success of the State’s Medicaid EHR Incentive Program and facilitate the adoption and meaningful use of certified EHR technology. Expenses that do not directly correlate to the EHR Incentive Program will not be approved. Examples that may correlate include:",
+      "page": 12,
+      "bbox": [
+        108.02,
+        355.294,
+        516.38,
+        409.863
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 188,
+      "type": "paragraph",
+      "text": "- Expenditures related to provider needs assessments, provider outreach about adoption and meaningful use of certified EHR technology, staff training, identification and development of tools to connect to health information exchanges, record locater services, secure messaging gateways, provider directories, development of privacy and governance policies and procedures, master patient indexes, interfaces for data (e.g., laboratory) that is important to Medicaid providers to be fully successful in an HIE environment, and procuring technical assistance for Medicaid providers to achieve meaningful use.",
+      "page": 12,
+      "bbox": [
+        126.02,
+        244.864,
+        528.62,
+        354.783
+      ],
+      "pdfua_tag": "P",
+      "level": "4",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 189,
+      "type": "image",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        90.024,
+        216.14,
+        101.064,
+        230.9
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile39.png"
+    },
+    {
+      "id": 190,
+      "type": "paragraph",
+      "text": "Are consistent with the ONC long-term vision for health information exchange, and are supportive of the activities prioritized by ONC cooperative agreement funding, namely secure messaging, the electronic reporting of structured laboratory data and enabling eprescribing.",
+      "page": 12,
+      "bbox": [
+        108.02,
+        175.024,
+        528.128,
+        229.593
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 191,
+      "type": "image",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        90.024,
+        146.3,
+        101.064,
+        161.06
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile40.png"
+    },
+    {
+      "id": 192,
+      "type": "paragraph",
+      "text": "Are not duplicating meaningful use technical assistance efforts conducted by the ONCfunded Regional Extension Centers, Workforce Grantees, Beacon Grantees or other Federally-funded projects whose target population is the same, as well as ONC cooperative agreement grant funding for the development of HIE.",
+      "page": 12,
+      "bbox": [
+        108.02,
+        105.164,
+        526.94,
+        159.753
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 194,
+      "type": "paragraph",
+      "text": "Will, to the extent possible, be normalized and integrated into the Medicaid business enterprise. Examples include:",
+      "page": 13,
+      "bbox": [
+        108.02,
+        700.344,
+        513.968,
+        727.313
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 195,
+      "type": "paragraph",
+      "text": "- Expenditures related to technical bridges between Medicaid and health information exchanges or all-payer clinical/claims data warehouses or technologies to authenticate providers and beneficiaries (e.g., master provider or patient indices).",
+      "page": 13,
+      "bbox": [
+        126.02,
+        645.144,
+        529.904,
+        699.833
+      ],
+      "pdfua_tag": "P",
+      "level": "4",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 196,
+      "type": "image",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        90.024,
+        616.42,
+        101.064,
+        631.18
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile42.png"
+    },
+    {
+      "id": 197,
+      "type": "paragraph",
+      "text": "Cannot otherwise be funded by the MMIS matching funds. MMIS will be examined as a more appropriate funding source before HITECH because HITECH funds should be targeted toward scenarios that contribute to the transformation of the MMIS into a clinical- and claims-based engine that supports Medicaid’s broader health care reform goals. Examples of expenditures that relate to the Medicaid EHR Incentive Program but that might more appropriately be funded through the enhanced MMIS match include: - Expenditures related to the design, development, and testing of a standard continuity of care record (CCR) or continuity of care document (CCD) based upon Medicaid claims; or building a portal between the MMIS and a clinical data repository or an immunization registry.",
+      "page": 13,
+      "bbox": [
+        108.02,
+        492.474,
+        535.928,
+        629.873
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 198,
+      "type": "image",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        90.024,
+        463.75,
+        101.064,
+        478.51
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile43.png"
+    },
+    {
+      "id": 199,
+      "type": "paragraph",
+      "text": "Are designed to be well-defined, developmental, and time-limited projects, with specific goals that would enable eligible Medicaid providers who qualify for the Medicaid EHR Incentive Program to achieve meaningful use of certified EHR technology.",
+      "page": 13,
+      "bbox": [
+        108.02,
+        436.434,
+        532.868,
+        477.203
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 200,
+      "type": "paragraph",
+      "text": "- Providers’ transactional and on-going expenses derived from participation in health information exchange would not be eligible for the 90 percent HITECH Medicaid administrative match. Instead, CMS believes such costs are more appropriately addressed through State reimbursement to providers. CMS will entertain State plan amendments that speak to payment policies designed to incentivize providers to report data, such as the medical home per-member/permonth model.",
+      "page": 13,
+      "bbox": [
+        126.02,
+        339.814,
+        525.728,
+        435.903
+      ],
+      "pdfua_tag": "P",
+      "level": "4",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 201,
+      "type": "image",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        90.024,
+        311.09,
+        101.064,
+        325.85
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile44.png"
+    },
+    {
+      "id": 202,
+      "type": "paragraph",
+      "text": "Are not intended to be permanent initiatives but will lead within a reasonably short timeframe to sustainable outcomes.",
+      "page": 13,
+      "bbox": [
+        108.02,
+        297.574,
+        506.144,
+        324.543
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 203,
+      "type": "list",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        126.02,
+        214.744,
+        538.34,
+        297.033
+      ],
+      "pdfua_tag": "L",
+      "level": "5",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 13,
+          "bounding box": [
+            126.02,
+            256.144,
+            531.932,
+            297.033
+          ],
+          "font": "Times",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Sustainability refers to the responsibility for on-going costs for operations and maintenance of systems initially developed or enhanced using HITECH funding. After a defined milestone, funding sources other than HITECH must be used.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 13,
+          "bounding box": [
+            126.02,
+            214.744,
+            538.34,
+            255.633
+          ],
+          "font": "Times",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Personnel costs for those who work directly on the Medicaid EHR Incentive Program are permissible expenditures for the enhanced match over the short term; however, States must plan to absorb or bear those costs in the future.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 204,
+      "type": "image",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        90.024,
+        186.02,
+        101.064,
+        200.78
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile45.png"
+    },
+    {
+      "id": 205,
+      "type": "paragraph",
+      "text": "Are developed in accordance with Medicaid Information Technology Architecture (MITA) principles, as required by §495.332.",
+      "page": 13,
+      "bbox": [
+        108.02,
+        172.504,
+        503.756,
+        199.473
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 206,
+      "type": "image",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        90.024,
+        143.78,
+        101.064,
+        158.54
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile46.png"
+    },
+    {
+      "id": 207,
+      "type": "paragraph",
+      "text": "Are distributed equitably across all payers following the fair share principle. CMS recognizes that Medicaid is often one of the largest insurers in a State and, as such, stands to benefit from efficiencies associated with health information exchange and meaningful use of EHRs. However, Medicaid’s contribution to health information technology should be weighted and allocated based on contributions by other payers, and not be the sole or primary source of start-up or operational funding.",
+      "page": 13,
+      "bbox": [
+        108.02,
+        74.924,
+        539.228,
+        157.233
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 209,
+      "type": "paragraph",
+      "text": "Are cost-allocated per Office of Management and Budget (OMB) Circular A-87. CMS will work with States on an individual basis to determine the most appropriate cost allocation methodology.",
+      "page": 14,
+      "bbox": [
+        108.02,
+        686.544,
+        526.952,
+        727.313
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 210,
+      "type": "list",
+      "text": "",
+      "page": 14,
+      "bbox": [
+        126.02,
+        520.914,
+        536.528,
+        672.233
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 14,
+          "bounding box": [
+            126.02,
+            631.344,
+            515.216,
+            672.233
+          ],
+          "font": "Times",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- HITECH cost allocation formulas should be based on the direct benefit to the Medicaid EHR incentive program, taking into account State projections of eligible Medicaid provider participation in the incentive program.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 14,
+          "bounding box": [
+            126.02,
+            589.944,
+            535.664,
+            630.833
+          ],
+          "font": "Times",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Cost allocation must account for other available Federal funding sources, the division of resources and activities across relevant payers, and the relative benefit to the State Medicaid program, among other factors.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 14,
+          "bounding box": [
+            126.02,
+            520.914,
+            536.528,
+            589.433
+          ],
+          "font": "Times",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "- Cost allocations should involve the timely and ensured financial participation of all parties so that Medicaid funds are neither the sole contributor at the onset nor the primary source of funding. Other payers who stand to benefit must contribute their share from the beginning. The absence of other payers is not sufficient cause for Medicaid to be the primary payer.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 212,
+      "type": "paragraph",
+      "text": "Enclosure D State Medicaid HIT Plan and Implementation Advance Planning Process",
+      "page": 15,
+      "bbox": [
+        145.94,
+        687.144,
+        520.016,
+        728.033
+      ],
+      "pdfua_tag": "P",
+      "font": "Times,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 213,
+      "type": "caption",
+      "text": "This Enclosure provides guidance on the following topics regarding the State’s Medicaid HIT Plan (SMHP) and the State’s HIT Implementation Advance Planning Document (HIT IAPD):",
+      "page": 15,
+      "bbox": [
+        72.024,
+        645.984,
+        522.384,
+        673.073
+      ],
+      "linked content id": 214,
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 214,
+      "type": "image",
+      "text": "",
+      "page": 15,
+      "bbox": [
+        92.184,
+        617.26,
+        103.224,
+        632.02
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile48.png"
+    },
+    {
+      "id": 216,
+      "type": "image",
+      "text": "",
+      "page": 15,
+      "bbox": [
+        92.184,
+        602.62,
+        103.224,
+        617.38
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile49.png"
+    },
+    {
+      "id": 217,
+      "type": "image",
+      "text": "",
+      "page": 15,
+      "bbox": [
+        92.184,
+        587.98,
+        103.224,
+        602.74
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile50.png"
+    },
+    {
+      "id": 218,
+      "type": "image",
+      "text": "",
+      "page": 15,
+      "bbox": [
+        92.184,
+        559.51,
+        103.224,
+        574.27
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile51.png"
+    },
+    {
+      "id": 219,
+      "type": "image",
+      "text": "",
+      "page": 15,
+      "bbox": [
+        92.184,
+        544.87,
+        103.224,
+        559.63
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile52.png"
+    },
+    {
+      "id": 215,
+      "type": "paragraph",
+      "text": "HIT IAPD Preparation and On-Going Planning Activities Budget Preparation Tips State Submission and CMS Review and Approval Process for the SMHP and the HIT IAPD State Reporting of Estimates, Expenditures, and Timing of the Grant Award Letter Retroactive Requests for Planning Activities Funded at 90/10 Federal Financial Participation (FFP)",
+      "page": 15,
+      "bbox": [
+        110.18,
+        531.354,
+        507.08,
+        630.713
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 220,
+      "type": "heading",
+      "text": "HIT IAPD Preparation and On-Going Planning Activities",
+      "page": 15,
+      "bbox": [
+        72.024,
+        503.518,
+        367.908,
+        514.234
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 222,
+      "type": "paragraph",
+      "text": "Since the publication of the State Medicaid Director’s Letter on September 1, 2009, nearly every State and Territorial Medicaid agency has been approved to conduct HIT planning activities through the HIT Planning Advance Planning Document process (HIT PAPD), with the remaining agencies expected to submit funding requests in the coming months. A required deliverable of the HIT PAPD is the completion of a State Medicaid HIT Plan (SMHP), which must include the elements contained at §495.332 of the Medicare and Medicaid Programs’ EHR Incentive Program Final Rule. Once approved, the SMHP and the results of the planning activities must be included in the States’ HIT Implementation Advance Planning Document (HIT IAPD). The HIT IAPD is a plan of action that requests FFP and approval to acquire and implement the proposed State Medicaid HIT Plan activities, services or equipment. The end result of implementation will be the ability for the State Medicaid agency to successfully operate its EHR Incentive Program. States will then be able to make provider incentive payments with 100 percent FFP for State expenditures.",
+      "page": 15,
+      "bbox": [
+        72.024,
+        310.534,
+        539.256,
+        489.443
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 223,
+      "type": "paragraph",
+      "text": "To the extent possible, the HIT IAPD must include the list of the HIT IAPD required elements that are contained in the Final Rule at: §495.338. In addition, the State should consider incorporating the optional SMHP elements included in the revised SMHP template located on the CMS Web site at: http://www.cms.gov/EHRIncentivePrograms/91_Information_for_States.asp#TopOfPage. It is possible that some planning activities may be on-going. In these instances, the State should continue to describe on-going planning activities using the As-Needed HIT Advance Planning Document Update (HIT APDU) process to request funding approval for project continuation, scope, and schedule changes, for incremental funding authority and project continuation when approval is being granted by phases.",
+      "page": 15,
+      "bbox": [
+        72.024,
+        158.704,
+        529.024,
+        296.193
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 226,
+      "type": "heading",
+      "text": "Budget Preparation Tips",
+      "page": 16,
+      "bbox": [
+        72.024,
+        714.748,
+        199.32,
+        725.464
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 227,
+      "type": "paragraph",
+      "text": "We believe the provisions of the HITECH Act provide the necessary assistance and technical support to providers, enable coordination and alignment within and among States, establish connectivity to the public health community in case of emergencies, and ensure that the workforce is properly trained and equipped to be meaningful users of certified EHR technology. It is therefore important that the HIT IAPD include information about any grants, State or local funds, or other funding sources that are available to the State and that will contribute to the costs of activities for which the State is requesting HITECH matching funds. This information is not meant to duplicate what is in the SMHP but rather to provide CMS with adequate information to determine if the proposed cost allocation and/or division of labor and responsibilities among the various State partners are appropriate to existing rules and regulations and CMS expectations. For example, if a State wishes to build System X, it should indicate all other sources of funding that will contribute to System X, including other Federal HIT grant funding.",
+      "page": 16,
+      "bbox": [
+        72.024,
+        535.554,
+        537.478,
+        700.673
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 229,
+      "type": "paragraph",
+      "text": "Example:",
+      "page": 16,
+      "bbox": [
+        72.024,
+        507.954,
+        118.056,
+        521.243
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 243,
+      "type": "table",
+      "text": "",
+      "page": 16,
+      "bbox": [
+        66.36,
+        318.89,
+        545.74,
+        498.07
+      ],
+      "pdfua_tag": "Table",
+      "level": "4",
+      "number of rows": 3,
+      "number of columns": 5,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 16,
+              "bounding box": [
+                66.84,
+                433.992,
+                155.062,
+                497.59
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 16,
+                  "bounding box": [
+                    75.024,
+                    472.285,
+                    146.663,
+                    494.744
+                  ],
+                  "font": "Times New Roman,Bold",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "Grant/Funding Source:"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 16,
+              "bounding box": [
+                155.062,
+                433.992,
+                295.725,
+                497.59
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 16,
+                  "bounding box": [
+                    184.82,
+                    472.285,
+                    265.832,
+                    494.744
+                  ],
+                  "font": "Times New Roman,Bold",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "Share of the Cost Allocation"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 16,
+              "bounding box": [
+                295.725,
+                433.992,
+                373.512,
+                497.59
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 3,
+                  "page number": 16,
+                  "bounding box": [
+                    302.69,
+                    434.365,
+                    366.369,
+                    494.744
+                  ],
+                  "font": "Times New Roman,Bold",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "Timing of the Funding Contribution (e.g., current, FY11, TBD)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 16,
+              "bounding box": [
+                373.512,
+                433.992,
+                472.39,
+                497.59
+              ],
+              "row number": 1,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 16,
+                  "bounding box": [
+                    392.23,
+                    484.885,
+                    453.767,
+                    494.744
+                  ],
+                  "font": "Times New Roman,Bold",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "Lead Agency"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 16,
+              "bounding box": [
+                472.39,
+                433.992,
+                545.257,
+                497.59
+              ],
+              "row number": 1,
+              "column number": 5,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 16,
+                  "bounding box": [
+                    480.19,
+                    472.285,
+                    537.775,
+                    494.744
+                  ],
+                  "font": "Times New Roman,Bold",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "Contact Information"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 16,
+              "bounding box": [
+                66.84,
+                382.97,
+                155.062,
+                433.992
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 16,
+                  "bounding box": [
+                    72.024,
+                    383.462,
+                    125.866,
+                    433.608
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "State HIE Cooperative Agreement Program"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 16,
+              "bounding box": [
+                155.062,
+                382.97,
+                295.725,
+                433.992
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 7,
+                  "page number": 16,
+                  "bounding box": [
+                    200.54,
+                    421.382,
+                    250.22,
+                    433.608
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "$5,000,000"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 16,
+              "bounding box": [
+                295.725,
+                382.97,
+                373.512,
+                433.992
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 16,
+              "bounding box": [
+                373.512,
+                382.97,
+                472.39,
+                433.992
+              ],
+              "row number": 2,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 16,
+                  "bounding box": [
+                    378.91,
+                    408.782,
+                    456.986,
+                    433.608
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "State Office of EHealth"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 16,
+              "bounding box": [
+                472.39,
+                382.97,
+                545.257,
+                433.992
+              ],
+              "row number": 2,
+              "column number": 5,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 16,
+                  "bounding box": [
+                    477.79,
+                    383.462,
+                    511.33,
+                    433.608
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "Name Phone number E-mail"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 16,
+              "bounding box": [
+                66.84,
+                319.37,
+                155.062,
+                382.97
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "page number": 16,
+                  "bounding box": [
+                    72.024,
+                    319.742,
+                    148.134,
+                    382.488
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "ONC Regional Extension Center Cooperative Agreement Program"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 16,
+              "bounding box": [
+                155.062,
+                319.37,
+                295.725,
+                382.97
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 11,
+                  "page number": 16,
+                  "bounding box": [
+                    200.54,
+                    370.262,
+                    250.22,
+                    382.488
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "$3,500,000"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 16,
+              "bounding box": [
+                295.725,
+                319.37,
+                373.512,
+                382.97
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": []
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 16,
+              "bounding box": [
+                373.512,
+                319.37,
+                472.39,
+                382.97
+              ],
+              "row number": 3,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 12,
+                  "page number": 16,
+                  "bounding box": [
+                    378.91,
+                    357.662,
+                    462.019,
+                    382.488
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "State University of XYZ"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 16,
+              "bounding box": [
+                472.39,
+                319.37,
+                545.257,
+                382.97
+              ],
+              "row number": 3,
+              "column number": 5,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 13,
+                  "page number": 16,
+                  "bounding box": [
+                    477.79,
+                    332.342,
+                    511.33,
+                    382.488
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 11.04,
+                  "text color": "[0.0]",
+                  "content": "Name Phone number E-mail"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 230,
+      "type": "caption",
+      "text": "Follow this link for a full description of each grant, listed in the bullets below: http://healthit.hhs.gov/portal/server.pt?open=512&objID=1487&parentname=CommunityPage& parentid=4&mode=2&in_hi_userid=10741&cached=true.",
+      "page": 16,
+      "bbox": [
+        72.024,
+        250.264,
+        537.204,
+        291.153
+      ],
+      "linked content id": 233,
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 1.0]"
+    },
+    {
+      "id": 233,
+      "type": "image",
+      "text": "",
+      "page": 16,
+      "bbox": [
+        90.024,
+        221.54,
+        101.064,
+        236.3
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile53.png"
+    },
+    {
+      "id": 235,
+      "type": "image",
+      "text": "",
+      "page": 16,
+      "bbox": [
+        90.024,
+        206.9,
+        101.064,
+        221.66
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile54.png"
+    },
+    {
+      "id": 236,
+      "type": "image",
+      "text": "",
+      "page": 16,
+      "bbox": [
+        90.024,
+        192.26,
+        101.064,
+        207.02
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile55.png"
+    },
+    {
+      "id": 237,
+      "type": "image",
+      "text": "",
+      "page": 16,
+      "bbox": [
+        90.024,
+        177.62,
+        101.064,
+        192.38
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile56.png"
+    },
+    {
+      "id": 238,
+      "type": "image",
+      "text": "",
+      "page": 16,
+      "bbox": [
+        90.024,
+        162.98,
+        101.064,
+        177.74
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile57.png"
+    },
+    {
+      "id": 239,
+      "type": "image",
+      "text": "",
+      "page": 16,
+      "bbox": [
+        90.024,
+        134.4,
+        101.064,
+        149.16
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile58.png"
+    },
+    {
+      "id": 240,
+      "type": "image",
+      "text": "",
+      "page": 16,
+      "bbox": [
+        90.024,
+        119.76,
+        101.064,
+        134.52
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile59.png"
+    },
+    {
+      "id": 241,
+      "type": "image",
+      "text": "",
+      "page": 16,
+      "bbox": [
+        90.024,
+        105.12,
+        101.064,
+        119.88
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile60.png"
+    },
+    {
+      "id": 234,
+      "type": "paragraph",
+      "text": "State Health Information Exchange Cooperative Agreement Program Health Information Technology Extension Program Strategic Health IT Advanced Research Projects (SHARP) Program Beacon Community Program Community College Consortia to Educate Health Information Technology Professionals Program Curriculum Development Centers Program Program of Assistance for University-Based Training Competency Examination for Individuals Completing Non-Degree Training Program",
+      "page": 16,
+      "bbox": [
+        108.02,
+        105.284,
+        531.752,
+        234.993
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 242,
+      "type": "paragraph",
+      "text": "The HIT IAPD proposed budget should follow the requirements at § 495.338 in the Final Rule and include the source of all funds which will be utilized by the State Medicaid agency for the",
+      "page": 16,
+      "bbox": [
+        72.024,
+        50.204,
+        525.768,
+        77.293
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 245,
+      "type": "paragraph",
+      "text": "specific activities outlined in the IAPD. This includes the following grants to the Medicaid agency:",
+      "page": 17,
+      "bbox": [
+        72.024,
+        701.184,
+        510.12,
+        728.273
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 247,
+      "type": "image",
+      "text": "",
+      "page": 17,
+      "bbox": [
+        90.024,
+        686.26,
+        101.064,
+        701.02
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile61.png"
+    },
+    {
+      "id": 246,
+      "type": "paragraph",
+      "text": "CHIPRA Quality Demonstration Grant, if HIT related Medicaid Transformation Grant Primary Care Stabilization Grant",
+      "page": 17,
+      "bbox": [
+        108.02,
+        652.944,
+        367.58,
+        699.713
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 248,
+      "type": "image",
+      "text": "",
+      "page": 17,
+      "bbox": [
+        90.024,
+        669.58,
+        101.064,
+        684.34
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile62.png"
+    },
+    {
+      "id": 249,
+      "type": "image",
+      "text": "",
+      "page": 17,
+      "bbox": [
+        90.024,
+        652.78,
+        101.064,
+        667.54
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile63.png"
+    },
+    {
+      "id": 250,
+      "type": "caption",
+      "text": "Enhancements to the State’s MMIS, such as building an interface to a source of HIT data, or shared reporting between the multiple projects, which will be cost allocated between the different projects, should be described in a separate MMIS APD. The separate MMIS APD may be included in the submission of the State’s HIT IAPD and, as an example, may be titled Part 1 – HIT, Part 2 – MMIS. Recovery funds must be tracked separately. That is the reason for separating the two documents. Funding requests for the MMIS APD should follow MMIS-specific guidance about the matching levels and permitted expenditures.",
+      "page": 17,
+      "bbox": [
+        72.024,
+        541.674,
+        512.568,
+        637.793
+      ],
+      "linked content id": 249,
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 251,
+      "type": "heading",
+      "text": "State Submission and CMS Review and Approval Process for the SMHP and the HIT IAPD",
+      "page": 17,
+      "bbox": [
+        72.024,
+        500.038,
+        508.74,
+        524.554
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 254,
+      "type": "paragraph",
+      "text": "The State may simultaneously submit to CMS for approval both the SMHP and the HIT IAPD; or the State may choose to submit the SMHP first, receive CMS approval, and then submit the HIT IAPD to CMS. Either way, implementation activities cannot begin until the SMHP and the HIT IAPD have both been approved by CMS. As with the HIT Planning Advance Planning Document (PAPD), prior approval is required for States requesting FFP before conducting implementation activities. Exceptions will be made for States that have previously conducted planning activities and are requesting retroactive approval for 90 percent FFP for activities that occurred on or after February 18, 2009. Instructions for submitting these requests are described below under the heading, “Retroactive Approval of FFP with an Effective Date of February 18, 2009.”",
+      "page": 17,
+      "bbox": [
+        72.024,
+        348.574,
+        533.544,
+        485.963
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 255,
+      "type": "paragraph",
+      "text": "CMS will determine which activities will be eligible for a 90 percent FFP match for State expenses for administration of the incentive payments and for promoting EHR adoption implementation activities. States should contact their CMS regional office representatives regarding funding questions. Enclosures A, B, and C contain examples of partial lists of implementation expenditures/activities that may be considered eligible for 90 percent FFP for administrative expenses to implement the activities contained in the State’s SMHP and HIT IAPD.",
+      "page": 17,
+      "bbox": [
+        72.024,
+        238.144,
+        521.4,
+        334.263
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 256,
+      "type": "paragraph",
+      "text": "CMS will be using a joint Central Office/Regional Office review approach. In addition, CMS will share the States’ SMHPs with the Office of the National Coordinator for HIT (ONC) to ensure a coordinated approach for the State EHR Incentive Program and HIE efforts. While the SMHP focuses on the Medicaid strategy for moving toward meaningful use of certified EHR technology, it should be consistent with and complementary to the overall State HIT strategy developed under section 3013 of the Public Health Service Act (PHS). CMS and ONC will work together in the review of both strategies to prevent duplicative efforts of statewide HIT/HIE activities, provider outreach activities, and Medicaid HIT activities.",
+      "page": 17,
+      "bbox": [
+        72.024,
+        113.924,
+        539.662,
+        223.833
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 258,
+      "type": "heading",
+      "text": "State Reporting of Estimates, Expenditures and Timing of the Grant Award Letter",
+      "page": 18,
+      "bbox": [
+        72.024,
+        714.748,
+        495.78,
+        725.464
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 259,
+      "type": "paragraph",
+      "text": "For the purposes of this guidance, CMS is using the term “grant award” when approving Federal funding for allowable Medicaid expenditures. This should not be confused with competitive grant awards (e.g., Transformation Grants, CHIPRA grants, etc.) made by CMS or other Federal agencies, such as ONC, for HITECH activities. Once CMS has officially approved the SMHP and HIT IAPD, a CMS HIT approval letter will be issued notifying the State of the approved funding to conduct implementation activities. Only then may a State request to receive the grant award on a quarterly basis. On the Forms CMS-37.9 and CMS-37.10, the new line items listed below have been added to reflect provisions under section 4201 of the Recovery Act:",
+      "page": 18,
+      "bbox": [
+        72.024,
+        590.784,
+        535.632,
+        700.673
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 261,
+      "type": "image",
+      "text": "",
+      "page": 18,
+      "bbox": [
+        90.024,
+        562.03,
+        101.064,
+        576.79
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile64.png"
+    },
+    {
+      "id": 262,
+      "type": "list",
+      "text": "",
+      "page": 18,
+      "bbox": [
+        108.02,
+        366.574,
+        518.9,
+        575.483
+      ],
+      "pdfua_tag": "L",
+      "level": "5",
+      "numbering style": "english letters",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 18,
+          "bounding box": [
+            108.02,
+            534.714,
+            518.9,
+            575.483
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Line 24A - HIT: Planning: Cost of In-house Activities Planning Activities for administrative expenses to oversee incentive payments made to providers: Cost of Inhouse Activities",
+          "kids": [
+            {
+              "type": "image",
+              "pdfua_tag": "Figure",
+              "id": 42,
+              "page number": 18,
+              "bounding box": [
+                90.024,
+                505.99,
+                101.064,
+                520.75
+              ],
+              "source": "SMD10016_images/imageFile65.png"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 18,
+          "bounding box": [
+            108.02,
+            478.674,
+            504.848,
+            519.443
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Line 24B - HIT: Planning: Cost of Private Contractors Planning Activities for administrative expenses to oversee incentive payments made to providers: Cost of Private Sector Contractors",
+          "kids": [
+            {
+              "type": "image",
+              "pdfua_tag": "Figure",
+              "id": 43,
+              "page number": 18,
+              "bounding box": [
+                90.024,
+                449.95,
+                101.064,
+                464.71
+              ],
+              "source": "SMD10016_images/imageFile66.png"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 18,
+          "bounding box": [
+            108.02,
+            422.614,
+            516.308,
+            463.403
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Line 24C - HIT: Implementation and Operation: Cost of In-house Activities Implementation Activities for administrative expenses to oversee incentive payments made to providers: Cost of In-house Activities",
+          "kids": [
+            {
+              "type": "image",
+              "pdfua_tag": "Figure",
+              "id": 44,
+              "page number": 18,
+              "bounding box": [
+                90.024,
+                393.89,
+                101.064,
+                408.65
+              ],
+              "source": "SMD10016_images/imageFile67.png"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 18,
+          "bounding box": [
+            108.02,
+            366.574,
+            516.452,
+            407.343
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Line 24D - HIT: Implementation and Operation: Cost of Private Contractors Implementation Activities for administrative expenses to oversee incentive payments made to providers: Cost of Private Sector Contractors",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 263,
+      "type": "caption",
+      "text": "In addition, the CMS 64.10 report includes expenditure reporting for the following line items:",
+      "page": 18,
+      "bbox": [
+        72.024,
+        338.974,
+        522.156,
+        352.263
+      ],
+      "linked content id": 264,
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 264,
+      "type": "image",
+      "text": "",
+      "page": 18,
+      "bbox": [
+        90.024,
+        310.25,
+        101.064,
+        325.01
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD10016_images/imageFile68.png"
+    },
+    {
+      "id": 265,
+      "type": "list",
+      "text": "",
+      "page": 18,
+      "bbox": [
+        108.02,
+        266.344,
+        477.032,
+        323.703
+      ],
+      "pdfua_tag": "L",
+      "level": "5",
+      "numbering style": "english letters",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 18,
+          "bounding box": [
+            108.02,
+            310.414,
+            371.42,
+            323.703
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Line 24A - HIT Planning: Cost of In-house Activities",
+          "kids": [
+            {
+              "type": "image",
+              "pdfua_tag": "Figure",
+              "id": 39,
+              "page number": 18,
+              "bounding box": [
+                90.024,
+                295.49,
+                101.064,
+                310.25
+              ],
+              "source": "SMD10016_images/imageFile69.png"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 18,
+          "bounding box": [
+            108.02,
+            295.654,
+            371.84,
+            308.943
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Line 24B - HIT Planning: Cost of Private Contractors",
+          "kids": [
+            {
+              "type": "image",
+              "pdfua_tag": "Figure",
+              "id": 40,
+              "page number": 18,
+              "bounding box": [
+                90.024,
+                280.82,
+                101.064,
+                295.58
+              ],
+              "source": "SMD10016_images/imageFile70.png"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 18,
+          "bounding box": [
+            108.02,
+            280.984,
+            475.244,
+            294.273
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Line 24C - HIT Implementation and Operation: Cost of In-house Activities",
+          "kids": [
+            {
+              "type": "image",
+              "pdfua_tag": "Figure",
+              "id": 41,
+              "page number": 18,
+              "bounding box": [
+                90.024,
+                266.18,
+                101.064,
+                280.94
+              ],
+              "source": "SMD10016_images/imageFile71.png"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 18,
+          "bounding box": [
+            108.02,
+            266.344,
+            477.032,
+            279.633
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "Line 24D - HIT Implementation and Operation: Cost of Private Contractors",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 266,
+      "type": "paragraph",
+      "text": "For both the CMS 37.9, 37.10 and 64.10 reports, estimates and expenditures only pertain to HITECH and not to MMIS reporting for the line items listed above. In that regard, do not include any projections or expenditures of provider incentive payment for this provision for either FY 2010 or FY 2011 on the CMS-37.9, CMS-37.10, or 64.10 reports. When State staff are preparing the budget for the HIT IAPD, it is critical that both program and financial staff communicate with each other to ensure consistent State reporting to CMS’ Financial Management Group in order to eliminate discrepancies in both the APD estimates and the information being reported by the State fiscal staff pertaining to Form CMS-37.9 and Form CMS-37.10.",
+      "page": 18,
+      "bbox": [
+        72.024,
+        128.444,
+        531.934,
+        252.153
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 267,
+      "type": "paragraph",
+      "text": "On the quarterly CMS-37 budget submission, a State may request to receive its HIT IAPD CMS grant award by including an estimated HIT IAPD expenditure in the CMS-37.10 Form. This estimated expenditure will result in a grant award to cover those expenses specified for that quarter. Therefore, it is imperative to accurately estimate the HIT IAPD expenditures by quarter.",
+      "page": 18,
+      "bbox": [
+        72.024,
+        59.444,
+        538.764,
+        114.133
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 269,
+      "type": "paragraph",
+      "text": "CMS will finalize the HIT IAPD grant award against the 64 HIT IAPD expenditures. The HIT IAPD grant award will be issued separately with a specified Payment Management System subaccount code.",
+      "page": 19,
+      "bbox": [
+        72.024,
+        687.384,
+        527.964,
+        728.273
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 270,
+      "type": "paragraph",
+      "text": "If a State has not received its HIT IAPD approval letter, the State may still include a footnote in the Form CMS-37.12 of anticipated HIT IAPD expenditures, broken out by quarter.",
+      "page": 19,
+      "bbox": [
+        72.024,
+        645.984,
+        531.408,
+        673.073
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 271,
+      "type": "heading",
+      "text": "Retroactive Approval of 90/10 FFP with an Effective Date of February 18, 2009",
+      "page": 19,
+      "bbox": [
+        72.024,
+        618.148,
+        477.468,
+        628.864
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 273,
+      "type": "paragraph",
+      "text": "For administrative activities performed by a State, prior to having an approved HIT PAPD, which are in support of administrative expenditures for planning activities for incentive payments to providers, a State may request consideration of retrospective FFP by including a request in a HIT advance planning document or implementation advance planning document update. In considering such a request, the agency takes into consideration overall Federal interests which may include any of the following:",
+      "page": 19,
+      "bbox": [
+        72.024,
+        521.754,
+        518.28,
+        604.073
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 274,
+      "type": "list",
+      "text": "",
+      "page": 19,
+      "bbox": [
+        99.024,
+        430.554,
+        495.18,
+        509.243
+      ],
+      "pdfua_tag": "L",
+      "level": "6",
+      "numbering style": "english letters",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 19,
+          "bounding box": [
+            99.024,
+            495.954,
+            379.716,
+            509.243
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(a) The acquisition must not be before February 18, 2009.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 19,
+          "bounding box": [
+            99.024,
+            470.154,
+            399.396,
+            483.443
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(b) The acquisition must be reasonable, useful, and necessary.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 19,
+          "bounding box": [
+            99.024,
+            430.554,
+            495.18,
+            457.643
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(c) The acquisition must be attributable to payments for reasonable administrative expenses per our regulations in §495.362.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 275,
+      "type": "paragraph",
+      "text": "The activities must be related to planning, and can be requested in the HIT APD that is active at the time of the request. As an example, if the HIT PAPD has ended and the State is preparing the HIT IAPD, then this request can be included in a separate section titled: “Request for Retroactive HIT Planning Funding” and must follow the criteria above. It can also be included in an Update or in the Annual APD report due 60 days from the approved APD anniversary date.",
+      "page": 19,
+      "bbox": [
+        72.024,
+        349.534,
+        536.916,
+        418.023
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    }
+  ]
+}

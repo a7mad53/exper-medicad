@@ -1,0 +1,461 @@
+{
+  "id": "53961",
+  "elements": [
+    {
+      "id": 2,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        365.25,
+        687.0,
+        549.0,
+        760.5
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib-10-31-11_images/imageFile1.png"
+    },
+    {
+      "id": 1,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.024,
+        705.796,
+        287.169,
+        745.077
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 3,
+      "type": "caption",
+      "text": "Center for Medicaid and CHIP Services",
+      "page": 1,
+      "bbox": [
+        72.024,
+        678.148,
+        276.974,
+        688.864
+      ],
+      "linked content id": 4,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 4,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.0,
+        666.85,
+        540.0,
+        673.8
+      ],
+      "pdfua_tag": "Figure",
+      "source": "cib-10-31-11_images/imageFile2.png"
+    },
+    {
+      "id": 5,
+      "type": "heading",
+      "text": "CMCS Informational Bulletin",
+      "page": 1,
+      "bbox": [
+        72.024,
+        645.853,
+        270.981,
+        660.105
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "Times New Roman,BoldItalic",
+      "font size": 15.96,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 6,
+      "type": "paragraph",
+      "text": "DATE: October 31, 2011 FROM: Cindy Mann",
+      "page": 1,
+      "bbox": [
+        72.024,
+        591.028,
+        227.564,
+        629.536
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 7,
+      "type": "paragraph",
+      "text": "Director Center for Medicaid, CHIP and Survey and & Certification (CMCS)",
+      "page": 1,
+      "bbox": [
+        144.02,
+        563.428,
+        472.556,
+        588.136
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 8,
+      "type": "paragraph",
+      "text": "SUBJECT: Implementation of Section 3309 of the Affordable Care Act",
+      "page": 1,
+      "bbox": [
+        72.024,
+        535.798,
+        430.94,
+        546.706
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 9,
+      "type": "paragraph",
+      "text": "This Informational Bulletin provides information that we hope will be helpful to States as they work with CMS to implement section 3309 of the Affordable Care Act which eliminates Part D cost-sharing for full benefit dual eligible individuals receiving home and community-based services. The effective date for Section 3309 is January 1, 2012.",
+      "page": 1,
+      "bbox": [
+        72.024,
+        452.998,
+        531.004,
+        505.306
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 10,
+      "type": "heading",
+      "text": "Background",
+      "page": 1,
+      "bbox": [
+        72.024,
+        425.158,
+        135.408,
+        435.874
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 11,
+      "type": "paragraph",
+      "text": "Section 3309 of the Affordable Care Act amends section 1860D-14 (a)(1)(D)(i) of the Social Security Act (the Act) to extend elimination of Medicare Part D cost-sharing to full benefit dual eligible individuals who would be institutionalized if they were not receiving services under a home and community-based waiver authorized by a State under section 1115, or subsections (c) or (d) of section 1915, or under a State plan amendment under section 1915(i), or if such services are provided through enrollment in a Medicaid managed care organization with a contract under section 1903(m) or under section 1932.",
+      "page": 1,
+      "bbox": [
+        72.024,
+        314.978,
+        538.846,
+        408.706
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 12,
+      "type": "heading",
+      "text": "New State Data",
+      "page": 1,
+      "bbox": [
+        72.024,
+        287.138,
+        151.2,
+        297.854
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "In order to implement section 3309 of the Affordable Care Act, CMS needs data from States identifying full benefit dual eligible individuals who are receiving home and community-based services (HCBS) through one of the authorities listed in section 3309. States are to report these data through an additional value in the Institutional Indicator field of the Medicare Modernization Act (MMA) file report. The new value will be “H” for HCBS. This new code now appears in the MMA File Specifications and Data Dictionary. Beginning no later than January 1, 2012, States must identify their full dual beneficiaries who are receiving HCBS and code these individuals “H” for HCBS in the Institutional Indicator field of the MMA file report.",
+      "page": 1,
+      "bbox": [
+        72.024,
+        163.144,
+        531.874,
+        270.686
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 14,
+      "type": "heading",
+      "text": "Process for Beneficiaries to Correct HCBS Status",
+      "page": 1,
+      "bbox": [
+        72.024,
+        135.308,
+        324.588,
+        146.024
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "Times New Roman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "In situations when CMS data systems do not reflect State data verifying HCBS status, individuals may provide certain State documents to verify their status as a full dual beneficiary receiving HCBS. These documents would constitute Best Available Evidence (BAE), that is,",
+      "page": 1,
+      "bbox": [
+        72.024,
+        80.352,
+        527.34,
+        118.856
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "proof that the full dual beneficiary is receiving HCBS. The individual would present the BAE document to their Part D plan sponsor, and the plan sponsor must forward the document to CMS’ agent for a correction of CMS data. Plan sponsors will also be required to correct these individuals’ cost sharing levels in their own data systems, assigning copayment level 3 ($0) to a full dual individual receiving HCBS. Below is a list of the types of State documents that Part D plan sponsors should accept as Best Available Evidence for receipt of HCBS. Please note that CMS is not requesting States to create new documents to verify receipt of Home and Community-Based Services. CMS expects plan sponsors to use existing State notices for the BAE process.",
+      "page": 2,
+      "bbox": [
+        72.024,
+        623.188,
+        539.71,
+        744.516
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "One of the following forms of evidence from beneficiaries or pharmacists should be accepted as proof that a full dual beneficiary is receiving HCBS and qualifies for zero cost-sharing:",
+      "page": 2,
+      "bbox": [
+        72.024,
+        581.788,
+        533.074,
+        606.496
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 20,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        103.58,
+        377.394,
+        537.074,
+        578.776
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "english letters",
+      "number of list items": 5,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            103.58,
+            536.158,
+            521.564,
+            578.776
+          ],
+          "font": "Times New Roman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "a) A copy of a State-issued Notice of Action, Notice of Determination, or Notice of Enrollment that includes the beneficiary’s name and HCBS eligibility date during a month after June of the previous calendar year;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            105.02,
+            504.358,
+            530.984,
+            533.483
+          ],
+          "font": "Times New Roman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "b) A copy of a State-approved HCBS Service Plan that includes the beneficiary’s name and effective date beginning during a month after June of the previous calendar year;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            105.02,
+            456.718,
+            537.074,
+            499.426
+          ],
+          "font": "Times New Roman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "c) A copy of a State-issued prior authorization approval letter for HCBS that includes the beneficiary’s name and effective date beginning during a month after June of the previous calendar year;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            105.02,
+            425.038,
+            528.884,
+            451.786
+          ],
+          "font": "Times New Roman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "d) Other documentation provided by the State showing HCBS eligibility status during a month after June of the previous calendar year;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            105.02,
+            377.394,
+            533.158,
+            420.106
+          ],
+          "font": "Times New Roman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "e) A copy of a State-issued document confirming Medicaid payment for dates of HCBS service on or after January 1, 2012, such as Remittance Advice, including the beneficiary’s name and dates of HCBS.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "type": "paragraph",
+      "text": "For any other State-issued document to be acceptable as BAE the minimum data elements are:",
+      "page": 2,
+      "bbox": [
+        72.024,
+        347.858,
+        525.02,
+        358.766
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 24,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        108.02,
+        318.098,
+        232.892,
+        347.223
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "english letters",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            108.02,
+            333.934,
+            222.812,
+            347.223
+          ],
+          "font": "Times New Roman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "a) Beneficiary’s name;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            108.02,
+            318.098,
+            232.892,
+            329.006
+          ],
+          "font": "Times New Roman",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "b) HCBS eligibility date.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "For further information or clarification on this Informational Bulletin letter, please contact Katherine Pokrzywa at 410-786-5530, or katherine.pokrzywa@cms.hhs.gov.",
+      "page": 2,
+      "bbox": [
+        72.024,
+        274.778,
+        505.222,
+        299.486
+      ],
+      "pdfua_tag": "P",
+      "font": "Times New Roman",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    }
+  ]
+}

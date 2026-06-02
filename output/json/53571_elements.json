@@ -1,0 +1,3328 @@
+{
+  "id": "53571",
+  "elements": [
+    {
+      "id": 32,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        345.6,
+        656.76,
+        547.2,
+        737.4
+      ],
+      "pdfua_tag": "Figure",
+      "source": "smd060402_images/imageFile1.png"
+    },
+    {
+      "id": 33,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        674.139,
+        284.194,
+        719.73
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "Center for Medicaid and State Operations",
+      "page": 1,
+      "bbox": [
+        72.0,
+        646.953,
+        283.64,
+        661.42
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 36,
+      "type": "paragraph",
+      "text": "SMDL #02-011 June 4, 2002",
+      "page": 1,
+      "bbox": [
+        324.0,
+        605.744,
+        508.32,
+        632.833
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "Dear State Medicaid Director: The purpose of this letter is to provide you with updated information about new procedures for requesting retrospective Medicare claims from Medicare's National Claims History (NCH) Standard Analytical Files (SAF) files for your State. You will continue to receive “crossover” claims from the Medicare contractors according to the terms of your partnership agreements with them. This letter replaces the State Medicaid Director (SMD) letter, dated June 21, 2000, regarding access to the Adjudicated Claims File (ACF) directly from Medicare's Fiscal Intermediaries (FIs) and Carriers. As of May 31, 2002, Medicare contractors will no longer provide ad-hoc retrospective claims to you. This change is being made because these requests require special software that is not part of the core business of the Medicare contractors, which is to adjudicate current Medicare bills. Instead, you may access Medicare claims files for adjusted, denied and paid claims for your dually eligible population directly from the Centers for Medicare and Medicaid Services (CMS) on a one time basis.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        371.385,
+        538.936,
+        591.494
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "In order to ensure that states may access all the Medicare data they need to effectively and efficiently administer the Medicaid program for their dually eligible beneficiaries, we will provide those states that need it, up to 36 months of retrospective claims (see Enclosures A and D for more detail) to facilitate the coordination of benefits (COB) between the Medicare and Medicaid Programs. Also, to ensure that you have complete current data from crossover files, the state should request all Part A, Part B, durable medical equipment (DME), and regional home health intermediary (RHHI) claims as part of the selection criteria in your Trading Partner Agreements (TPA).",
+      "page": 1,
+      "bbox": [
+        72.0,
+        247.306,
+        539.344,
+        357.074
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "In addition, we strongly urge that those states which have not done so to review our SMD letter of January 9, 2002, which outlines procedures for submitting finder files to produce a more complete and accurate matching of Medicaid beneficiary files with Medicare's Enrollment Database (EDB). Following these procedures (beginning with entering into a data use agreement (DUA) with CMS) will result in states having current and complete \"matches\" for identifying their dual eligible population. These \"matched\" eligibles can then constitute a finder file including Medicare Health Insurance Claim Numbers (HICs), which can be submitted to CMS for retrospective claims data.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        123.166,
+        539.322,
+        232.995
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 40,
+      "type": "paragraph",
+      "text": "In an effort to conserve expensive CMS data systems resources, a state should only select those bill types that were not received through a retrospective claims request in the recent past.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        81.826,
+        529.947,
+        108.915
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 41,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        72.0,
+        706.364,
+        231.682,
+        719.653
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 52,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            72.0,
+            706.364,
+            231.682,
+            719.653
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Page 2 – State Medicaid Director",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "Additionally, if a state Medicaid agency receives a specified retrospective claim file from CMS, CMS will not send duplicate copies of the same file to another state agency or entity requesting it on behalf of the state. Rather, the state Medicaid agency should request (via a DUA) that the data provided to them by CMS be used for another allowable purpose (e.g., provided to the Attorney General’s office for fraud and abuse purposes).",
+      "page": 2,
+      "bbox": [
+        72.0,
+        623.624,
+        539.784,
+        692.054
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "With the more accurate and complete set of identified dual eligibles in their state, States will have established finder files that can be submitted to contractors on a current basis, making subsequent requests for retrospective claims histories unnecessary for COB. This process does not, however, preclude you from making special requests for Medicare data under separate DUAs (e.g., special requests for Medicare data from non-duals for comparison or research purposes, or for Medicare data that is older than 3 years).",
+      "page": 2,
+      "bbox": [
+        72.0,
+        527.145,
+        528.314,
+        609.374
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 44,
+      "type": "paragraph",
+      "text": "To ensure that you are receiving all of the crossover claims data you need, you should evaluate existing TPAs and if needed, pursue new or revised TPAs with appropriate Medicare contractors. We would also note that by utilizing TPA's to receive prospective, current Medicare claims through the crossover process, as well as the one-time, CMS direct approach to receive retrospective Medicare claims, you are provided with accurate and complete data on your dually eligible beneficiary population's medical experience, as well as a historical perspective on past experiences. The materials needed to participate in this improved dually eligible retrospective claims extraction process include:",
+      "page": 2,
+      "bbox": [
+        72.0,
+        403.005,
+        539.675,
+        512.834
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 45,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.0,
+        276.345,
+        539.563,
+        389.225
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            374.524,
+            448.326,
+            389.225
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Updated NCH File Process and Steps for States to take (Enclosure A).",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            318.585,
+            539.563,
+            360.785
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• An updated DUA template (Enclosure B) for retrospective file requests, which is returned to CMS for approval. The enclosed package includes instructions for preparation of a DUA (Enclosure C);",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            276.345,
+            515.256,
+            304.745
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• The record specifications for state finder file as well as the available NCH SAF Files (Enclosure D); and",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "If you have any questions about any aspect of this process, please direct them to Rebecca (Goldy) Rogers at (410) 786-6450 or rrogers1@cms.hhs.gov, or Cheryl Sample at",
+      "page": 2,
+      "bbox": [
+        72.0,
+        235.004,
+        500.006,
+        262.034
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 48,
+      "type": "paragraph",
+      "text": "(410) 786-7185 or csample@cms.hhs.gov.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        221.204,
+        276.42,
+        234.494
+      ],
+      "pdfua_tag": "P",
+      "level": "3",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 1.0]"
+    },
+    {
+      "id": 51,
+      "type": "paragraph",
+      "text": "Enclosures",
+      "page": 2,
+      "bbox": [
+        72.0,
+        83.325,
+        124.732,
+        96.614
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "Sincerely, /s/ Dennis G. Smith Director",
+      "page": 2,
+      "bbox": [
+        252.0,
+        97.125,
+        332.273,
+        179.354
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 52,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        637.424,
+        231.67,
+        705.853
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 41,
+      "next list id": 90,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            637.424,
+            231.67,
+            705.853
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Page 3 – State Medicaid Director cc: CMS Regional Administrators",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "type": "paragraph",
+      "text": "CMS Associate Regional Administrator for Medicaid and State Operations",
+      "page": 3,
+      "bbox": [
+        72.0,
+        596.085,
+        263.707,
+        623.114
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 54,
+      "type": "paragraph",
+      "text": "CMS Associate Regional Administrator for Medicare",
+      "page": 3,
+      "bbox": [
+        72.0,
+        554.685,
+        263.707,
+        581.774
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 55,
+      "type": "paragraph",
+      "text": "Lee Partridge Director, Health Policy Unit American Public Human Services Association",
+      "page": 3,
+      "bbox": [
+        72.0,
+        499.545,
+        294.646,
+        540.434
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 56,
+      "type": "paragraph",
+      "text": "Joy Wilson Director, Health Committee National Conference of State Legislatures",
+      "page": 3,
+      "bbox": [
+        72.0,
+        444.405,
+        273.401,
+        485.234
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 57,
+      "type": "paragraph",
+      "text": "Matt Salo Director of Health Legislation National Governors Association",
+      "page": 3,
+      "bbox": [
+        72.0,
+        389.265,
+        226.709,
+        430.094
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 58,
+      "type": "paragraph",
+      "text": "Brent Ewig Senior Director Access Policy Association of State and Territorial Health Officials",
+      "page": 3,
+      "bbox": [
+        72.0,
+        334.066,
+        321.254,
+        374.955
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 59,
+      "type": "paragraph",
+      "text": "Jim Frogue Acting Director, Health and Human Services Task Force American Legislative Exchange Council",
+      "page": 3,
+      "bbox": [
+        72.0,
+        278.926,
+        344.644,
+        319.815
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 60,
+      "type": "paragraph",
+      "text": "Trudi Matthews Senior Health Policy Analyst Council of State Governments",
+      "page": 3,
+      "bbox": [
+        72.0,
+        223.786,
+        217.658,
+        264.675
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 61,
+      "type": "paragraph",
+      "text": "Ned Burford, OIS Robyn Thomas, OIS Geraldine Nicholson, CMM",
+      "page": 3,
+      "bbox": [
+        72.0,
+        141.046,
+        206.984,
+        209.475
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 62,
+      "type": "paragraph",
+      "text": "ENCLOSURE A Medicare National Claims History Standard Analytical File DATA REQUEST STEPS TO FOLLOW FOR A NEW REQUEST OR A REUSE REQUEST",
+      "page": 4,
+      "bbox": [
+        115.02,
+        646.484,
+        496.871,
+        701.173
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 63,
+      "type": "paragraph",
+      "text": "NEW DATA REQUEST",
+      "page": 4,
+      "bbox": [
+        72.0,
+        605.085,
+        197.994,
+        618.374
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 65,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        72.0,
+        108.824,
+        535.998,
+        590.894
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            536.264,
+            506.371,
+            590.894
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1. On a one-time only basis, each state should submit a request letter with a detailed justification for the data and the original signed Data Use Agreement (DUA) to the Centers for Medicare and Medicaid Services (CMS). See the attached DUA with instructions. This package should be submitted to:",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 28,
+              "page number": 4,
+              "bounding box": [
+                108.0,
+                412.185,
+                314.332,
+                521.954
+              ],
+              "font": "TimesNewRoman",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "Rebecca (Goldy) Rogers Centers for Medicare & Medicaid Services Center for Medicaid & State Operations Mailstop:S3-13-15 7500 Security Blvd. Baltimore, MD 21244-1850 Phone: (410) 786-6450 E-Mail: rrogers1@cms.hhs.gov"
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 30,
+              "page number": 4,
+              "bounding box": [
+                108.0,
+                343.244,
+                517.688,
+                397.873
+              ],
+              "font": "TimesNewRoman",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "If another agency within your state has received claims data for the prior three years, CMS will identify to whom in the state those claims were released and ask that you submit a request for “reuse” of these data. Please follow process listed under “reuse” request."
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            246.704,
+            535.998,
+            328.934
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2. CMS will review the DUA and justification. The state will be contacted to clarify any questions CMS may have. Once the DUA and data justifications are approved, the DUA will be signed by the CMS representative and assigned a DUA number. Please allow 4 to 8 weeks for initial processing of the DUA and justification. If you have any questions about the DUA or need any assistance completing the DUA, please contact Cheryl Sample on (410) 786-7185 or via e-mail at csample@cms.hhs.gov.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            205.364,
+            500.59,
+            232.393
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "3. A CMS approval letter and a completed copy of the DUA with the assigned DUA number will be returned to the state.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            108.824,
+            532.944,
+            191.054
+          ],
+          "font": "CourierNewPSMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "4. The State's eligibility finder file should be submitted in the CMS required finder file format and contain no more than 3,000,000 records. If the finder file is in excess of this amount, additional finders should be submitted. Finder Files must be provided using IBM standard 3480 cartridges or a 3½ inch diskette. Please see ENCLOSURE D for the finder file format specifications. Also please see ENCLOSURE D for NCH SAF record specifications.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "type": "heading",
+      "text": "REUSE REQUEST",
+      "page": 5,
+      "bbox": [
+        72.0,
+        706.244,
+        172.345,
+        719.533
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 70,
+      "type": "paragraph",
+      "text": "Reuse of CMS data occurs when a requestor, from the same or a different organization requests permission to use CMS data already obtained for a prior approved project. If another agency within your state has received claims data for the prior three years, CMS will identify to whom in the state those claims were released.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        637.424,
+        539.915,
+        692.053
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 71,
+      "type": "paragraph",
+      "text": "The state must submit a formal request seeking written permission from CMS for the reuse of CMS data for third party liability purposes. The requirements are as follows.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        596.025,
+        521.724,
+        623.114
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 72,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        72.0,
+        152.265,
+        538.998,
+        581.774
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            568.485,
+            251.378,
+            581.774
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1. This package should include:",
+          "kids": [
+            {
+              "type": "list",
+              "pdfua_tag": "L",
+              "id": 23,
+              "level": "4",
+              "page number": 5,
+              "bounding box": [
+                126.0,
+                441.724,
+                457.029,
+                554.645
+              ],
+              "numbering style": "unordered",
+              "number of list items": 3,
+              "list items": [
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 5,
+                  "bounding box": [
+                    126.0,
+                    498.645,
+                    434.731,
+                    554.645
+                  ],
+                  "font": "SymbolMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "• Written Letter of Request should specify: Name of data files and years of data files DUA number in which data files was originally obtained New purpose for which data needs to be reused",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 5,
+                  "bounding box": [
+                    126.0,
+                    470.164,
+                    457.029,
+                    484.865
+                  ],
+                  "font": "SymbolMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "• Written Letter of Support (from original requesting organization)",
+                  "kids": []
+                },
+                {
+                  "type": "list item",
+                  "pdfua_tag": "LI",
+                  "page number": 5,
+                  "bounding box": [
+                    126.0,
+                    441.724,
+                    244.65,
+                    456.425
+                  ],
+                  "font": "SymbolMT",
+                  "font size": 12.0,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "• Data Use Agreement",
+                  "kids": []
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 24,
+              "page number": 5,
+              "bounding box": [
+                108.0,
+                290.145,
+                314.331,
+                427.514
+              ],
+              "font": "TimesNewRoman",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "This package should be submitted to: Rebecca (Goldy) Rogers Centers for Medicare & Medicaid Services Center for Medicaid & State Operations Mailstop:S3-13-15 7500 Security Blvd. Baltimore, MD 21244-1850 Phone: (410) 786-6450 E-Mail: rrogers1@cms.hhs.gov"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            193.604,
+            538.998,
+            275.834
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2. CMS will review the DUA and justification. The state will be contacted to clarify any questions CMS may have. Once the DUA and data justifications are approved, the DUA will be signed by the CMS representative and assigned a DUA number. Please allow 4 to 8 weeks for initial processing of the DUA and justification. If you have any questions about the DUA or need any assistance completing the DUA, please contact Cheryl Sample on (410) 786-7185 or via e-mail at csample@cms.hhs.gov.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            152.265,
+            503.59,
+            179.294
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "3. A CMS approval letter and a completed copy of the DUA with the assigned DUA number will be returned to the state.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "type": "paragraph",
+      "text": "ENCLOSURE B DATA USE AGREEMENT BETWEEN CENTERS FOR MEDICARE & MEDICAID SERVICES (CMS) AND THE STATE OF_____________________________________ AGREEMENT FOR USE OF CMS DATA CONTAINING INDIVIDUAL-SPECIFIC INFORMATION",
+      "page": 6,
+      "bbox": [
+        78.18,
+        582.165,
+        533.806,
+        719.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 74,
+      "type": "paragraph",
+      "text": "In order to secure data that resides in a CMS Privacy Act System of Records, and in order to ensure the integrity, security, and confidentiality of information maintained by CMS, and to permit appropriate disclosure and use of such data as permitted by law, CMS and the State of __________________________________________, enter into this agreement to comply with the following specific paragraphs.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        485.745,
+        524.68,
+        554.174
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 75,
+      "type": "list",
+      "text": "",
+      "page": 6,
+      "bbox": [
+        72.0,
+        85.906,
+        539.016,
+        471.434
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 4,
+      "next list id": 82,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            430.605,
+            535.98,
+            471.434
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1. This Agreement is by and between CMS, a component of the U.S. Department of Health and Human Services (DHHS), and ______________________________________, hereinafter termed “User.”",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            251.325,
+            539.016,
+            416.294
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2. This Agreement addresses the conditions under which CMS will disclose and the User will obtain and use the National Claims History (NCH) Standard Analytical Files (SAFs) in section 7. This Agreement supersedes any and all agreements between the parties with respect to the use of the NCH SAFs and preempts and overrides any instructions, directions, agreements, or other understanding in or pertaining to any grant award or other prior communication from the Department of Health and Human Services or any of its components with respect to the data specified within. Further, the terms of this Agreement can be changed only by a written modification to this Agreement, or by the parties adopting a new agreement. The parties agree further that instructions or interpretations issued to the User concerning this Agreement or the data specified herein, shall not be valid unless issued in writing by the CMS point-of-contact specified in section 5, or the CMS signatory to this Agreement shown in section 20.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            196.186,
+            538.969,
+            237.075
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "3. The parties mutually agree that CMS retains all ownership rights to the data file(s) referred to in this Agreement, and that the User does not obtain any right, title, or interest in any of the data furnished by CMS.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 6,
+          "bounding box": [
+            72.0,
+            85.906,
+            534.034,
+            181.935
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "4. The parties mutually agree that the following named individual is designated as “Custodian” of the file(s) on behalf of the User, and will be personally responsible for the observance of all conditions of use and for establishment and maintenance of security arrangements as specified in this Agreement to prevent unauthorized use. The User agrees to notify CMS within fifteen (15) days of any change of custodianship. The parties mutually agree that CMS may disapprove the appointment of a custodian, or may require the appointment of a new custodian at any time.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "type": "paragraph",
+      "text": "(Name of Custodian)",
+      "page": 7,
+      "bbox": [
+        90.0,
+        665.024,
+        191.347,
+        678.313
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 78,
+      "type": "paragraph",
+      "text": "(Company/Organization)",
+      "page": 7,
+      "bbox": [
+        90.0,
+        623.625,
+        210.723,
+        636.914
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 79,
+      "type": "paragraph",
+      "text": "(Street Address)",
+      "page": 7,
+      "bbox": [
+        90.0,
+        582.285,
+        168.36,
+        595.574
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 80,
+      "type": "paragraph",
+      "text": "(City/State/ZIP Code)",
+      "page": 7,
+      "bbox": [
+        90.0,
+        540.885,
+        195.712,
+        554.174
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 81,
+      "type": "paragraph",
+      "text": "(Phone Number Including Area Code and E-mail Address if applicable)",
+      "page": 7,
+      "bbox": [
+        90.0,
+        499.545,
+        435.041,
+        512.834
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 82,
+      "type": "list",
+      "text": "",
+      "page": 7,
+      "bbox": [
+        72.0,
+        209.986,
+        536.002,
+        485.234
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 75,
+      "next list id": 88,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            458.205,
+            496.645,
+            485.234
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "5. The parties mutually agree that the following named individual will be designated as “point-of-contact” for the Agreement on behalf of CMS.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 11,
+              "page number": 7,
+              "bounding box": [
+                90.0,
+                416.805,
+                180.023,
+                430.094
+              ],
+              "font": "TimesNewRoman",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "(Name of Contact)"
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 12,
+              "page number": 7,
+              "bounding box": [
+                90.0,
+                375.465,
+                180.084,
+                388.754
+              ],
+              "font": "TimesNewRoman",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "(Title/Component)"
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 13,
+              "page number": 7,
+              "bounding box": [
+                90.0,
+                334.066,
+                168.36,
+                347.355
+              ],
+              "font": "TimesNewRoman",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "(Street Address)"
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 14,
+              "page number": 7,
+              "bounding box": [
+                90.0,
+                292.726,
+                195.712,
+                306.015
+              ],
+              "font": "TimesNewRoman",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "(City/State/ZIP Code)"
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 15,
+              "page number": 7,
+              "bounding box": [
+                90.0,
+                251.386,
+                435.041,
+                264.675
+              ],
+              "font": "TimesNewRoman",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "(Phone Number Including Area Code and E-mail Address if applicable)"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 7,
+          "bounding box": [
+            72.0,
+            209.986,
+            536.002,
+            237.075
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "6. The User represents, and in furnishing the NCH SAFs, CMS relies upon such representation, that this file(s) will be used solely for the purpose(s) outlined below.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "type": "heading",
+      "text": "To facilitate the coordination of benefits between the Medicare and Medicaid programs",
+      "page": 7,
+      "bbox": [
+        108.0,
+        168.526,
+        502.034,
+        195.555
+      ],
+      "pdfua_tag": "H2",
+      "level": "Subtitle",
+      "heading level": 2,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 84,
+      "type": "paragraph",
+      "text": "The User represents further that, except as specified in an Enclosure to this Agreement or except as CMS shall authorize in writing, the User shall not disclose, release, reveal, show, sell, rent, lease, loan, or otherwise grant access to the data covered by this Agreement to any person(s). The User agrees that, within the User organization, access",
+      "page": 7,
+      "bbox": [
+        90.0,
+        99.646,
+        533.206,
+        154.335
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 86,
+      "type": "paragraph",
+      "text": "to the data covered by this Agreement shall be limited to the minimum number of individuals necessary to achieve the purpose stated in this section and to those individuals on a need-toknow basis only. Disclosure of this data is made pursuant to:",
+      "page": 8,
+      "bbox": [
+        90.0,
+        651.164,
+        538.279,
+        692.054
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 87,
+      "type": "list",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        108.0,
+        568.425,
+        487.556,
+        636.854
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "unordered",
+      "number of list items": 5,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            108.0,
+            623.565,
+            359.716,
+            636.854
+          ],
+          "font": "TimesNewRoman,Bold",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "- Freedom of Information Act (5 U.S.C. §552)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            108.0,
+            609.765,
+            285.737,
+            623.054
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "- Privacy Act (5 U.S.C. §552a)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            108.0,
+            596.025,
+            425.318,
+            609.314
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "- Section 1106 of the Social Security Act (42 U.S.C. §1306)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            108.0,
+            582.225,
+            487.556,
+            595.514
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "- Computer Matching and Privacy Protection Act of 1988 (P.L. 100-503)",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            108.0,
+            568.425,
+            431.318,
+            581.714
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "- Section 1843 of the Social Security Act (42 U.S.C. §1395v)",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "type": "list",
+      "text": "",
+      "page": 8,
+      "bbox": [
+        72.0,
+        99.645,
+        540.02,
+        554.114
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 82,
+      "next list id": 91,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            72.0,
+            471.885,
+            538.716,
+            554.114
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "7. CMS will provide the User with all paid, adjusted, and denied Standard Analytical Files, which is an extract from the National Claims History, System Number 09-70-0005. Medicare beneficiaries included in the NCH SAFs will vary from State to State depending on the number of Medicare beneficiaries residing in the State, present or past and on the size of the finder file submitted. The following files and timeframe are covered under this Agreement:",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 17,
+              "page number": 8,
+              "bounding box": [
+                108.0,
+                334.005,
+                485.268,
+                457.634
+              ],
+              "font": "TimesNewRoman",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "File Timeframe Inpatient Claims Outpatient Claims Home Health Agency Claims Skilled Nursing Facility Claims Hospice Claims Durable Medical Equipment Claims Physician Supplier Part B Claims"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 8,
+          "bounding box": [
+            72.0,
+            99.645,
+            540.02,
+            319.754
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "8. The parties mutually agree that the aforesaid file(s) (and/or any derivative file(s) [includes any file that maintains or continues identification of individuals]) may be retained by the User for a 2-year time period from the effective date of this Agreement, hereinafter known as the retention date. The User agrees to notify CMS within 30 days of the completion of the purpose specified above in section 6. Upon such notice, CMS will notify the User either to return all data files to CMS at the User’s expense, or to destroy such data. If CMS elects to have the User destroy the data, the User agrees to certify the destruction of the files in writing within 30 days of CMS’s instruction. A statement certifying this action must be sent to CMS. If CMS elects to have the data returned, the User agrees to return all files to CMS within 30 days of receiving notice to that effect. The User agrees that no data from CMS records, or any parts thereof, shall be retained when the aforementioned file(s) are returned or destroyed unless authorization in writing for the retention of such file(s) has been received from the appropriate Systems Manager or the person designated in section 20 of this Agreement. The User acknowledges that stringent adherence to the aforementioned information outlined in this paragraph is required. The User also acknowledges that stringent adherence to the aforementioned retention date is required, and that the User shall ask CMS for instructions",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "type": "paragraph",
+      "text": "under this paragraph if instructions have not been received after 30 days after the retention date.",
+      "page": 9,
+      "bbox": [
+        90.0,
+        692.564,
+        524.624,
+        719.653
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 90,
+      "type": "list",
+      "text": "",
+      "page": 9,
+      "bbox": [
+        72.0,
+        665.024,
+        104.338,
+        678.313
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 52,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            72.0,
+            665.024,
+            104.338,
+            678.313
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "Page 4",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "type": "list",
+      "text": "",
+      "page": 9,
+      "bbox": [
+        72.0,
+        113.446,
+        539.367,
+        650.713
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 5,
+      "previous list id": 88,
+      "next list id": 93,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            72.0,
+            485.744,
+            537.01,
+            650.713
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "9. The User agrees to establish appropriate administrative, technical, and physical safeguards to protect the confidentiality of the data, and to prevent its unauthorized use or access. The safeguards shall provide a level and scope of security that is not less than the level and scope of security established by the Office of Management and Budget (OMB) in OMB Circular No. A-130, Appendix III--Security of Federal Automated Information Resources (http://www.whitehouse.gov/omb/circulars/a130/a130.html), which sets forth guidelines for security plans for automated information systems in Federal agencies. The User acknowledges that the use of unsecured telecommunications, including the Internet, to transmit individually identifiable or deducible information derived from the file(s) specified in section 7 is strictly prohibited. Further, the User agrees that the data must not be physically moved or transmitted in any way from the site indicated above in section 4, without written approval from CMS.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            72.0,
+            416.805,
+            527.236,
+            471.434
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "10. The User agrees that the authorized representatives of CMS, DHHS Office of the Inspector General or Comptroller General, will be granted access to premises where the aforesaid file(s) are kept for the purpose of inspecting security arrangements confirming whether the User is in compliance with the security requirements specified in section 9.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            72.0,
+            251.325,
+            539.367,
+            402.494
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "11. The User agrees that no findings, listing, or information derived from the file(s) specified in section 7, with or without identifiers, may be released if such findings, listing, or information contain any combination of data elements that might allow the deduction of a beneficiary’s identification, without first obtaining written authorization from the appropriate System Manager or the person designated in section 20 of this Agreement. (Examples of such data elements include, but are not limited to, address, sex, age, medical diagnosis, procedure, admission/discharge dates, date of death, etc.) The User agrees further that CMS shall be the sole judge as to whether any finding, listing, or information, or any combination of data extracted or derived from CMS’s files identifies or would, with reasonable effort, permit one to identify an individual or to deduce the identity of an individual with a reasonable degree of certainty.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            72.0,
+            168.585,
+            536.985,
+            237.075
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "12. The User agrees that, absent express written authorization from the appropriate System Manager or the person designated in section 20 to do so or as outlined in this agreement, the User shall make no attempt to link records included in the file(s) specified in section 7 to any other identifiable source of information. This includes attempts to link to other CMS data files.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 9,
+          "bounding box": [
+            72.0,
+            113.446,
+            522.768,
+            154.335
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "13. The User understands and agrees that they may not reuse original or derivative data file(s) without prior written approval from the appropriate System Manager or the person designated in section 20 of this Agreement.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "type": "list",
+      "text": "",
+      "page": 10,
+      "bbox": [
+        72.0,
+        119.746,
+        538.972,
+        692.054
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 5,
+      "previous list id": 91,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            72.0,
+            665.024,
+            481.423,
+            692.054
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "14. The parties mutually agree that the following specified Enclosures are part of this Agreement:",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            72.0,
+            436.844,
+            536.832,
+            601.813
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "15. The User agrees that in the event CMS determines or has a reasonable belief that the User has made or may have made disclosure of the aforesaid file(s) that is not authorized by this Agreement, or other written authorization from the appropriate Systems Manager or the person designated in section 20, CMS in its sole discretion may require the User to: (a) promptly investigate and report to CMS the User’s determinations regarding any alleged or actual unauthorized disclosure, (b) promptly resolve any problems identified by the investigation; (c) if requested by CMS, submit a formal written response to an allegation of unauthorized disclosure; (d) if requested by CMS, submit a corrective action plan with steps designed to prevent any future unauthorized disclosures; and (e) if requested by CMS, return data files to CMS immediately. The User understands that as a result of CMS’s determination or reasonable belief that unauthorized disclosures have taken place, CMS may refuse to release further CMS data to the User for a period of time to be determined by CMS.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            72.0,
+            243.825,
+            538.972,
+            422.594
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "16. The User hereby acknowledges that criminal penalties under §1106(a) of the Social Security Act (42 U.S.C. §1306(a)), including a fine not exceeding $10,000 or imprisonment not exceeding 5 years, or both, may apply to disclosures of information that are covered by §1106 and that are not authorized by regulation or by Federal law. The User further acknowledges that criminal penalties under the Privacy Act (5 U.S.C. §552a(i)(3)) may apply if it is determined that the Requestor or Custodian, or any individual employed or affiliated therewith, knowingly and willfully obtained the file(s) under false pretenses. Any person found guilty under the Privacy Act shall be guilty of a misdemeanor and fined not more than $5,000. Finally, the User acknowledges that criminal penalties may be imposed under 18 U.S.C. §641 if it is determined that the User, or any individual employed or affiliated therewith, has taken or converted to his own use data file(s), or received the file(s) knowing that they were stolen or converted. Under such circumstances, they shall be fined under Title 18 or imprisoned not more than ten years, or both.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            72.0,
+            174.886,
+            537.65,
+            229.515
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "17. By signing this Agreement, the User agrees to abide by all provisions set out in this Agreement for protection of the data file(s) specified in section 7, and acknowledges having received notice of potential criminal and administrative penalties for violation of the terms of the Agreement.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 10,
+          "bounding box": [
+            72.0,
+            119.746,
+            533.618,
+            160.575
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "18. On behalf of the User, the undersigned individual hereby attests that he or she is authorized to enter into this Agreement and agrees to all the terms specified herein. The duration of this Agreement is two years from the effective date. Either party may",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "type": "paragraph",
+      "text": "independently terminate the agreement upon written request to the other party, in which case the termination shall be effective 30 days after the date of the notice, or at a later date specified in the notice.",
+      "page": 11,
+      "bbox": [
+        90.0,
+        651.164,
+        535.236,
+        692.054
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 96,
+      "type": "paragraph",
+      "text": "___________________________________________________________ (Name/Title of Individual)",
+      "page": 11,
+      "bbox": [
+        90.0,
+        609.825,
+        444.0,
+        636.914
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 97,
+      "type": "paragraph",
+      "text": "___________________________________________________________ (State Agency/Organization)",
+      "page": 11,
+      "bbox": [
+        90.0,
+        568.425,
+        444.0,
+        595.514
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 98,
+      "type": "paragraph",
+      "text": "___________________________________________________________ (Street Address)",
+      "page": 11,
+      "bbox": [
+        90.0,
+        527.085,
+        444.0,
+        554.174
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 99,
+      "type": "paragraph",
+      "text": "___________________________________________________________ (City/State/ZIP Code)",
+      "page": 11,
+      "bbox": [
+        90.0,
+        485.745,
+        444.0,
+        512.774
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 100,
+      "type": "paragraph",
+      "text": "___________________________________________________________ (Phone Number Including Area Code and E-mail Address if applicable)",
+      "page": 11,
+      "bbox": [
+        90.0,
+        444.345,
+        444.0,
+        471.434
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 101,
+      "type": "paragraph",
+      "text": "___________________________________________________________ Signature Date",
+      "page": 11,
+      "bbox": [
+        90.0,
+        403.005,
+        444.0,
+        430.094
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 102,
+      "type": "list",
+      "text": "",
+      "page": 11,
+      "bbox": [
+        72.0,
+        209.866,
+        522.948,
+        388.695
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 11,
+          "bounding box": [
+            72.0,
+            361.606,
+            522.948,
+            388.695
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "20. On behalf of CMS the undersigned individual hereby attests that he or she is authorized to enter into this Agreement and agrees to all the terms specified herein.",
+          "kids": [
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 9,
+              "page number": 11,
+              "bounding box": [
+                90.0,
+                320.266,
+                444.0,
+                347.355
+              ],
+              "font": "TimesNewRoman",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "___________________________________________________________ (Typed or Printed Name and Title of CMS Representative)"
+            },
+            {
+              "type": "paragraph",
+              "pdfua_tag": "P",
+              "id": 10,
+              "page number": 11,
+              "bounding box": [
+                90.0,
+                278.926,
+                444.0,
+                305.955
+              ],
+              "font": "TimesNewRoman",
+              "font size": 12.0,
+              "text color": "[0.0, 0.0, 0.0]",
+              "content": "___________________________________________________________ Signature Date"
+            }
+          ]
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 11,
+          "bounding box": [
+            72.0,
+            209.866,
+            490.79,
+            264.615
+          ],
+          "font": "TimesNewRoman",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "21. The disclosure provision(s) that allow the discretionary release of CMS data for the purpose(s) stated in paragraph 6 follow(s). (To be completed by CMS staff) National Claims History, Systems of Record #09-70-0005, routine use #12",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "type": "paragraph",
+      "text": "ENCLOSURE C INSTRUCTIONS FOR COMPLETING THE DATA USE AGREEMENT (DUA) This agreement is needed in order for you to receive the NCH SAFs to ensure compliance to the requirements of the Privacy Act, and must be completed prior to the release of file. Directions for the completion of the agreement follow:",
+      "page": 12,
+      "bbox": [
+        72.0,
+        609.825,
+        536.793,
+        719.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 105,
+      "type": "paragraph",
+      "text": "Before completing the DUA, please note the language contained in this agreement cannot be altered in any form .",
+      "page": 12,
+      "bbox": [
+        72.0,
+        568.364,
+        530.03,
+        595.394
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman,BoldItalic",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 108,
+      "type": "list",
+      "text": "",
+      "page": 12,
+      "bbox": [
+        72.0,
+        342.483,
+        524.532,
+        554.524
+      ],
+      "pdfua_tag": "L",
+      "level": "4",
+      "numbering style": "unordered",
+      "number of list items": 6,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 12,
+          "bounding box": [
+            72.0,
+            539.823,
+            361.951,
+            554.524
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• First paragraph, enter the Name of the State Agency.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 12,
+          "bounding box": [
+            72.0,
+            511.383,
+            318.612,
+            526.084
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Item #1, enter the Name of the State Agency.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 12,
+          "bounding box": [
+            72.0,
+            427.844,
+            524.532,
+            497.644
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Item #4, enter the Custodian Name, State Agency Department or Contractor Organization, Address, Phone Number (including area code), and E-Mail Address (if applicable). The Custodian of files is defined as that person who will have actual possession of and responsibility for the data files. This section should be completed even if the Custodian and Requestor/User are the same.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 12,
+          "bounding box": [
+            72.0,
+            399.363,
+            331.308,
+            414.064
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Item #18 is to be completed by Requestor/User.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 12,
+          "bounding box": [
+            72.0,
+            370.923,
+            303.918,
+            385.624
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Item #19 is to be completed by Custodian.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 12,
+          "bounding box": [
+            72.0,
+            342.483,
+            370.975,
+            357.184
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "• Item #20 will be completed by the CMS representative.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "type": "paragraph",
+      "text": "If you have any questions about the DUA or need any assistance completing the DUA, please contact Cheryl Sample on (410) 786-7185 or via e-mail at csample@cms.hhs.gov. Submit the original signed DUA and request letter to:",
+      "page": 12,
+      "bbox": [
+        72.0,
+        273.704,
+        525.067,
+        314.593
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 111,
+      "type": "paragraph",
+      "text": "Rebecca (Goldy) Rogers Centers for Medicare & Medicaid Services Center for Medicaid & State Operations Mailstop S3-13-15 7500 Security Boulevard Baltimore, MD 21244-1850 Phone: (410) 786-6450 E-Mail: rrogers1@cms.hhs.gov",
+      "page": 12,
+      "bbox": [
+        72.0,
+        149.625,
+        278.332,
+        259.453
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 113,
+      "type": "paragraph",
+      "text": "ENCLOSURE D",
+      "page": 13,
+      "bbox": [
+        262.86,
+        706.244,
+        349.103,
+        719.533
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 114,
+      "type": "heading",
+      "text": "CMS FINDER FILE RECORD SPECIFICATIONS 14 Byte HIC Finder File",
+      "page": 13,
+      "bbox": [
+        72.001,
+        647.643,
+        450.39,
+        691.942
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRoman,Bold",
+      "font size": 13.02,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 115,
+      "type": "table",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        71.58,
+        515.1,
+        540.42,
+        647.64
+      ],
+      "pdfua_tag": "Table",
+      "level": "5",
+      "number of rows": 4,
+      "number of columns": 4,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                72.0,
+                625.98,
+                243.0,
+                646.8
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 13,
+                  "bounding box": [
+                    135.18,
+                    629.453,
+                    179.896,
+                    640.549
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Field name"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                243.0,
+                625.98,
+                319.5,
+                646.8
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 13,
+                  "bounding box": [
+                    261.121,
+                    629.453,
+                    301.481,
+                    640.549
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Field Size"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                319.5,
+                625.98,
+                396.0,
+                646.8
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 3,
+                  "page number": 13,
+                  "bounding box": [
+                    340.02,
+                    629.453,
+                    375.59,
+                    640.549
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Location"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                396.0,
+                625.98,
+                539.58,
+                646.8
+              ],
+              "row number": 1,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 13,
+                  "bounding box": [
+                    450.24,
+                    629.453,
+                    485.821,
+                    640.549
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Remarks"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                72.0,
+                593.22,
+                243.0,
+                625.98
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 13,
+                  "bounding box": [
+                    78.0,
+                    608.213,
+                    208.324,
+                    619.309
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Health Insurance Claim Number"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                243.0,
+                593.22,
+                319.5,
+                625.98
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 13,
+                  "bounding box": [
+                    276.241,
+                    608.213,
+                    286.291,
+                    619.309
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "11"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                319.5,
+                593.22,
+                396.0,
+                625.98
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 7,
+                  "page number": 13,
+                  "bounding box": [
+                    346.08,
+                    608.213,
+                    369.451,
+                    619.309
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "1 - 11"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                396.0,
+                593.22,
+                539.58,
+                625.98
+              ],
+              "row number": 2,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 13,
+                  "bounding box": [
+                    402.0,
+                    596.693,
+                    472.221,
+                    619.309
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "User Supplied Search Argument"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                72.0,
+                559.74,
+                243.0,
+                593.22
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 13,
+                  "bounding box": [
+                    78.0,
+                    575.453,
+                    99.693,
+                    586.549
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Filler"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                243.0,
+                559.74,
+                319.5,
+                593.22
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "page number": 13,
+                  "bounding box": [
+                    278.761,
+                    575.453,
+                    283.771,
+                    586.549
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "2"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                319.5,
+                559.74,
+                396.0,
+                593.22
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 11,
+                  "page number": 13,
+                  "bounding box": [
+                    343.621,
+                    575.453,
+                    371.958,
+                    586.549
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "12 - 13"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                396.0,
+                559.74,
+                539.58,
+                593.22
+              ],
+              "row number": 3,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 12,
+                  "page number": 13,
+                  "bounding box": [
+                    402.0,
+                    563.178,
+                    491.732,
+                    586.549
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Blank or Requestor=s Identifier"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                72.0,
+                515.52,
+                243.0,
+                559.74
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 13,
+                  "page number": 13,
+                  "bounding box": [
+                    78.0,
+                    541.973,
+                    93.06,
+                    553.069
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Sex"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                243.0,
+                515.52,
+                319.5,
+                559.74
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 14,
+                  "page number": 13,
+                  "bounding box": [
+                    278.761,
+                    541.973,
+                    283.771,
+                    553.069
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "1"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                319.5,
+                515.52,
+                396.0,
+                559.74
+              ],
+              "row number": 4,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 15,
+                  "page number": 13,
+                  "bounding box": [
+                    352.741,
+                    541.973,
+                    362.791,
+                    553.069
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "14"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                396.0,
+                515.52,
+                539.58,
+                559.74
+              ],
+              "row number": 4,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "list",
+                  "pdfua_tag": "L",
+                  "id": 16,
+                  "level": "1",
+                  "page number": 13,
+                  "bounding box": [
+                    402.0,
+                    518.993,
+                    457.116,
+                    553.069
+                  ],
+                  "numbering style": "arabic numbers",
+                  "number of list items": 3,
+                  "list items": [
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 13,
+                      "bounding box": [
+                        402.0,
+                        541.973,
+                        457.116,
+                        553.069
+                      ],
+                      "font": "TimesNewRoman",
+                      "font size": 10.02,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "0 = Unknown",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 13,
+                      "bounding box": [
+                        402.0,
+                        530.453,
+                        438.252,
+                        541.549
+                      ],
+                      "font": "TimesNewRoman",
+                      "font size": 10.02,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "1 = Male",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 13,
+                      "bounding box": [
+                        402.0,
+                        518.993,
+                        447.022,
+                        530.089
+                      ],
+                      "font": "TimesNewRoman",
+                      "font size": 10.02,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "2 = Female",
+                      "kids": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "type": "heading",
+      "text": "14 Byte SSN Finder File",
+      "page": 13,
+      "bbox": [
+        72.0,
+        489.844,
+        205.598,
+        504.262
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRoman,Bold",
+      "font size": 13.02,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 117,
+      "type": "table",
+      "text": "",
+      "page": 13,
+      "bbox": [
+        71.58,
+        357.3,
+        540.42,
+        489.78
+      ],
+      "pdfua_tag": "Table",
+      "level": "6",
+      "number of rows": 4,
+      "number of columns": 4,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                72.0,
+                468.12,
+                243.0,
+                488.94
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 17,
+                  "page number": 13,
+                  "bounding box": [
+                    135.18,
+                    471.593,
+                    179.896,
+                    482.689
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Field name"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                243.0,
+                468.12,
+                319.5,
+                488.94
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 18,
+                  "page number": 13,
+                  "bounding box": [
+                    261.121,
+                    471.593,
+                    301.481,
+                    482.689
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Field Size"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                319.5,
+                468.12,
+                396.0,
+                488.94
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 19,
+                  "page number": 13,
+                  "bounding box": [
+                    340.02,
+                    471.593,
+                    375.59,
+                    482.689
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Location"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                396.0,
+                468.12,
+                539.58,
+                488.94
+              ],
+              "row number": 1,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 20,
+                  "page number": 13,
+                  "bounding box": [
+                    450.24,
+                    471.593,
+                    485.821,
+                    482.689
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Remarks"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                72.0,
+                435.42,
+                243.0,
+                468.12
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 21,
+                  "page number": 13,
+                  "bounding box": [
+                    78.0,
+                    450.353,
+                    176.703,
+                    461.449
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Social Security Number"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                243.0,
+                435.42,
+                319.5,
+                468.12
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 22,
+                  "page number": 13,
+                  "bounding box": [
+                    278.761,
+                    450.353,
+                    283.771,
+                    461.449
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "9"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                319.5,
+                435.42,
+                396.0,
+                468.12
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 23,
+                  "page number": 13,
+                  "bounding box": [
+                    348.6,
+                    450.353,
+                    366.933,
+                    461.449
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "1 - 9"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                396.0,
+                435.42,
+                539.58,
+                468.12
+              ],
+              "row number": 2,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 24,
+                  "page number": 13,
+                  "bounding box": [
+                    402.0,
+                    438.893,
+                    472.221,
+                    461.449
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "User Supplied Search Argument"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                72.0,
+                401.94,
+                243.0,
+                435.42
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 25,
+                  "page number": 13,
+                  "bounding box": [
+                    78.0,
+                    417.653,
+                    99.693,
+                    428.749
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Filler"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                243.0,
+                401.94,
+                319.5,
+                435.42
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 26,
+                  "page number": 13,
+                  "bounding box": [
+                    278.761,
+                    417.653,
+                    283.771,
+                    428.749
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "2"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                319.5,
+                401.94,
+                396.0,
+                435.42
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 27,
+                  "page number": 13,
+                  "bounding box": [
+                    343.621,
+                    417.653,
+                    371.958,
+                    428.749
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "10 - 13"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                396.0,
+                401.94,
+                539.58,
+                435.42
+              ],
+              "row number": 3,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 28,
+                  "page number": 13,
+                  "bounding box": [
+                    402.0,
+                    405.319,
+                    491.732,
+                    428.749
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Blank or Requestor=s Identifier"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                72.0,
+                357.72,
+                243.0,
+                401.94
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 29,
+                  "page number": 13,
+                  "bounding box": [
+                    78.0,
+                    384.173,
+                    93.06,
+                    395.269
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Sex"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                243.0,
+                357.72,
+                319.5,
+                401.94
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 30,
+                  "page number": 13,
+                  "bounding box": [
+                    278.761,
+                    384.173,
+                    283.771,
+                    395.269
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "1"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                319.5,
+                357.72,
+                396.0,
+                401.94
+              ],
+              "row number": 4,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 31,
+                  "page number": 13,
+                  "bounding box": [
+                    352.741,
+                    384.173,
+                    362.791,
+                    395.269
+                  ],
+                  "font": "TimesNewRoman",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "14"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 13,
+              "bounding box": [
+                396.0,
+                357.72,
+                539.58,
+                401.94
+              ],
+              "row number": 4,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "list",
+                  "pdfua_tag": "L",
+                  "id": 32,
+                  "level": "1",
+                  "page number": 13,
+                  "bounding box": [
+                    402.0,
+                    361.193,
+                    457.116,
+                    395.269
+                  ],
+                  "numbering style": "arabic numbers",
+                  "number of list items": 3,
+                  "list items": [
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 13,
+                      "bounding box": [
+                        402.0,
+                        384.173,
+                        457.116,
+                        395.269
+                      ],
+                      "font": "TimesNewRoman",
+                      "font size": 10.02,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "0 = Unknown",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 13,
+                      "bounding box": [
+                        402.0,
+                        372.653,
+                        438.252,
+                        383.749
+                      ],
+                      "font": "TimesNewRoman",
+                      "font size": 10.02,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "1 = Male",
+                      "kids": []
+                    },
+                    {
+                      "type": "list item",
+                      "pdfua_tag": "LI",
+                      "page number": 13,
+                      "bounding box": [
+                        402.0,
+                        361.193,
+                        446.556,
+                        372.289
+                      ],
+                      "font": "TimesNewRoman",
+                      "font size": 10.02,
+                      "text color": "[0.0, 0.0, 0.0]",
+                      "content": "2 = Female",
+                      "kids": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

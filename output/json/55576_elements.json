@@ -1,0 +1,1042 @@
+{
+  "id": "55576",
+  "elements": [
+    {
+      "id": 11,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        345.6,
+        656.76,
+        547.2,
+        737.4
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD011609_images/imageFile1.png"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        674.071,
+        284.191,
+        719.67
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 13,
+      "type": "heading",
+      "text": "Center for Medicaid and State Operations",
+      "page": 1,
+      "bbox": [
+        72.0,
+        647.133,
+        291.346,
+        661.6
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "BookAntiqua-Bold",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "SMDL #09-001 January 16, 2009",
+      "page": 1,
+      "bbox": [
+        72.0,
+        606.876,
+        540.0,
+        648.444
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "Dear State Medicaid Director: The Center for Medicaid and State Operations (CMSO) is issuing this State Medicaid Director Letter to strengthen the integrity of the Medicaid program and help States reduce improper payments to providers. This letter advises States of their obligation to direct providers to screen their own employees and contractors for excluded persons. This letter specifically:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        501.876,
+        533.288,
+        584.844
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 17,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.0,
+        288.276,
+        534.314,
+        491.844
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 4,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            448.476,
+            530.203,
+            491.844
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(1) Clarifies Federal statutory and regulatory prohibitions regarding Medicaid payments for any items or services furnished or ordered by individuals or entities that have been excluded from participation in Federal health care programs;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            408.876,
+            534.314,
+            438.444
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(2) Reminds States of the consequences for failure to prevent payments for items or services furnished or ordered by excluded individuals and entities;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            327.876,
+            528.289,
+            398.844
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(3) Sets forth the Centers for Medicare & Medicaid Services’ (CMS) policy with respect to States’ responsibility to communicate to providers their obligation to screen employees and contractors for excluded individuals and entities both prior to hiring or contracting and on a periodic basis, and the manner in which overpayment calculations should be made; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            288.276,
+            526.176,
+            317.844
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "(4) Identifies the List of Excluded Individuals/Entities (LEIE) as a resource providers may utilize to determine whether any of their employees and contractors has been excluded.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "type": "heading",
+      "text": "Background",
+      "page": 1,
+      "bbox": [
+        72.0,
+        262.356,
+        135.337,
+        278.352
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "The HHS Office of Inspector General (HHS-OIG) excludes individuals and entities from participation in Medicare, Medicaid, the State Children’s Health Insurance Program (SCHIP), and all Federal health care programs (as defined in section 1128B(f) of the Social Security Act (the Act)) based on the authority contained in various sections of the Act, including sections 1128, 1128A, and 1156.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        181.476,
+        526.025,
+        252.444
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "When the HHS-OIG has excluded a provider, Federal health care programs (including Medicaid and SCHIP programs) are generally prohibited from paying for any items or services furnished, ordered, or prescribed by excluded individuals or entities. (Section 1903(i)(2) of the Act; and 42",
+      "page": 1,
+      "bbox": [
+        72.0,
+        128.076,
+        536.867,
+        171.444
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 21,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.0,
+        100.476,
+        535.972,
+        130.044
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "english letters",
+      "number of list items": 1,
+      "next list id": 33,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            100.476,
+            535.972,
+            130.044
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "CFR section 1001.1901(b)) This payment ban applies to any items or services reimbursable under a Medicaid program that are furnished by an excluded individual or entity, and extends to:",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.0,
+        566.496,
+        537.586,
+        694.344
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 3,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            664.836,
+            505.285,
+            694.344
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• all methods of reimbursement, whether payment results from itemized claims, cost reports, fee schedules, or a prospective payment system;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            608.736,
+            537.586,
+            665.904
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• payment for administrative and management services not directly related to patient care, but that are a necessary component of providing items and services to Medicaid recipients, when those payments are reported on a cost report or are otherwise payable by the Medicaid program; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            566.496,
+            531.742,
+            609.804
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• payment to cover an excluded individual's salary, expenses or fringe benefits, regardless of whether they provide direct patient care, when those payments are reported on a cost report or are otherwise payable by the Medicaid program.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "In addition, no Medicaid payments can be made for any items or services directed or prescribed by an excluded physician or other authorized person when the individual or entity furnishing the services either knew or should have known of the exclusion. This prohibition applies even when the Medicaid payment itself is made to another provider, practitioner or supplier that is not excluded. (42 CFR section 1001.1901(b))",
+      "page": 2,
+      "bbox": [
+        72.0,
+        485.496,
+        537.203,
+        556.464
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "The listing below sets forth some examples of types of items or services that are reimbursed by Medicaid which, when provided by excluded parties, are not reimbursable*:",
+      "page": 2,
+      "bbox": [
+        72.0,
+        443.856,
+        528.554,
+        473.424
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 26,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        90.0,
+        153.876,
+        537.868,
+        431.904
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 6,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            347.136,
+            535.908,
+            431.904
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Services performed by excluded nurses, technicians, or other excluded individuals who work for a hospital, nursing home, home health agency or physician practice, where such services are related to administrative duties, preparation of surgical trays or review of treatment plans if such services are reimbursed directly or indirectly (such as through a pay per service or a bundled payment) by a Medicaid program, even if the individuals do not furnish direct care to Medicaid recipients;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            305.736,
+            526.214,
+            349.104
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Services performed by excluded pharmacists or other excluded individuals who input prescription information for pharmacy billing or who are involved in any way in filling prescriptions for drugs reimbursed, directly or indirectly, by a Medicaid program;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            264.336,
+            516.514,
+            307.704
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Services performed by excluded ambulance drivers, dispatchers and other employees involved in providing transportation reimbursed by a Medicaid program, to hospital patients or nursing home residents;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            236.736,
+            533.069,
+            266.304
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Services performed for program recipients by excluded individuals who sell, deliver or refill orders for medical devices or equipment being reimbursed by a Medicaid program;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            195.336,
+            537.868,
+            238.704
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Services performed by excluded social workers who are employed by health care entities to provide services to Medicaid recipients, and whose services are reimbursed, directly or indirectly, by a Medicaid program;",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            90.0,
+            153.876,
+            535.224,
+            197.304
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Services performed by an excluded administrator, billing agent, accountant, claims processor or utilization reviewer that are related to and reimbursed, directly or indirectly, by a Medicaid program;",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "* This list is drawn from the 1999 HHS-OIG Special Advisory Bulletin: The Effect of Exclusion From Participation in Federal Health Care Programs.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        71.261,
+        537.538,
+        96.825
+      ],
+      "pdfua_tag": "P",
+      "level": "4",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 30,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        90.0,
+        622.236,
+        532.306,
+        693.264
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 2,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            649.896,
+            532.306,
+            693.264
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Items or services provided to a Medicaid recipient by an excluded individual who works for an entity that has a contractual agreement with, and is paid by, a Medicaid program; and",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            90.0,
+            622.236,
+            519.23,
+            651.864
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• Items or equipment sold by an excluded manufacturer or supplier, used in the care or treatment of recipients and reimbursed, directly or indirectly, by a Medicaid program.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "type": "heading",
+      "text": "Consequences to States of Paying Excluded Providers",
+      "page": 3,
+      "bbox": [
+        72.0,
+        594.336,
+        345.96,
+        610.332
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "Because it is prohibited by Federal law from doing so, CMS shall make no payments to States for any amount expended for items or services (other than an emergency item or service not provided in a hospital emergency room) furnished under the plan by an individual or entity while being excluded from participation (unless the claim for payment meets an exception listed in 42",
+      "page": 3,
+      "bbox": [
+        72.0,
+        527.316,
+        538.236,
+        584.424
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 33,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        472.116,
+        532.476,
+        529.284
+      ],
+      "pdfua_tag": "L",
+      "level": "2",
+      "numbering style": "english letters",
+      "number of list items": 1,
+      "previous list id": 21,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            472.116,
+            532.476,
+            529.284
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "CFR section 1001.1901(c)). Any such payments actually claimed for Federal financial participation constitute an overpayment under sections 1903(d)(2)(A) and 1903(i)(2) of the Act, and are therefore subject to recoupment. It is thus incumbent on States to take all reasonable steps to prevent making payments that must ultimately be refunded to CMS.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "Previous Guidance Regarding Preventing Payments For Goods and Services Furnished by Excluded Individuals and Entities",
+      "page": 3,
+      "bbox": [
+        72.0,
+        432.396,
+        533.974,
+        462.192
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 35,
+      "type": "paragraph",
+      "text": "In a State Medicaid Director Letter issued on June 12, 2008, CMS notified States of their own obligation to attempt to determine whether an excluded individual has an ownership or control interest in an entity that is a Medicaid provider, and of States’ obligation to report information regarding such excluded individuals to the HHS-OIG. In a State Medicaid Director Letter issued on March 17, 1999, and in a follow-up State Medicaid Director Letter issued on May 16, 2000 (“Medicare/Medicaid Sanction Reinstatement Report”), CMS described the HHS-OIG’s authority to exclude persons based on actions taken by State Medicaid Agencies.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        323.916,
+        538.224,
+        422.484
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 36,
+      "type": "paragraph",
+      "text": "In the State Medicaid Director Letter dated May 16, 2000, CMS reminded States that the Medicare/Medicaid Sanction-Reinstatement Report, formerly known as HCFA Publication 69 and now replaced by the Medicare Exclusion Database (the MED) is a vital resource available to States for ascertaining and verifying whether an individual or entity is excluded and should not be receiving payments. The guidance also stated that the payment prohibition applies to any managed care organization contracting with an excluded party.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        229.116,
+        536.866,
+        313.884
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "In a second State Medicaid Director Letter dated May 16, 2000 (“State's Obligation to notify the Department of Health and Human Services Office of Inspector General”), CMS reminded States of their responsibility to promptly notify the HHS-OIG of any action taken by a State to limit the ability of an individual or entity to participate in its program. See 42 CFR section 1002.3(b)(3).",
+      "page": 3,
+      "bbox": [
+        72.0,
+        161.916,
+        536.898,
+        219.084
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 39,
+      "type": "heading",
+      "text": "Policy Clarification: States Should Advise Medicaid Providers to Screen for Exclusions",
+      "page": 4,
+      "bbox": [
+        72.0,
+        679.356,
+        516.66,
+        695.352
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 40,
+      "type": "paragraph",
+      "text": "To further protect against payments for items and services furnished or ordered by excluded parties, States should advise all current providers and providers applying to participate in the Medicaid program to take the following steps to determine whether their employees and contractors are excluded individuals or entities:",
+      "page": 4,
+      "bbox": [
+        72.0,
+        612.276,
+        517.368,
+        669.444
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 41,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        90.0,
+        444.216,
+        535.236,
+        601.344
+      ],
+      "pdfua_tag": "L",
+      "level": "3",
+      "numbering style": "unordered",
+      "number of list items": 5,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            558.036,
+            535.236,
+            601.344
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• States should advise providers of their obligation to screen all employees and contractors to determine whether any of them have been excluded. States should communicate this obligation to providers upon enrollment and reenrollment.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            529.536,
+            515.64,
+            559.104
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• States should explicitly require providers to agree to comply with this obligation as a condition of enrollment.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            501.096,
+            529.614,
+            530.664
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• States should inform providers that they can search the HHS-OIG website by the names of any individual or entity.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            472.656,
+            506.246,
+            502.164
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• States should require providers to search the HHS-OIG website monthly to capture exclusions and reinstatements that have occurred since the last search.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            90.0,
+            444.216,
+            481.23,
+            473.724
+          ],
+          "font": "SymbolMT",
+          "font size": 12.0,
+          "text color": "[0.0]",
+          "content": "• States should require that providers immediately report to them any exclusion information discovered.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "This line of defense in combating fraud and abuse must be conducted accurately, thoroughly, and routinely. States must notify the HHS-OIG promptly of any administrative action the State takes against a provider for failure to comply with these screening and reporting obligations. See 42 CFR section 1002.3(b)(3). States can satisfy this obligation by communicating the relevant information to the appropriate Regional Office of the OIG Office of Investigations.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        363.216,
+        539.222,
+        434.184
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "States also should inform providers that civil monetary penalties may be imposed against Medicaid providers and managed care entities (MCEs)† who employ or enter into contracts with excluded individuals or entities to provide items or services to Medicaid recipients. (Section 1128A(a)(6) of the Act; and 42 CFR section 1003.102(a)(2))",
+      "page": 4,
+      "bbox": [
+        72.0,
+        296.016,
+        534.658,
+        353.184
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 44,
+      "type": "heading",
+      "text": "Policy Clarification: Calculation of Overpayments to Excluded Individuals or Entities",
+      "page": 4,
+      "bbox": [
+        72.0,
+        270.096,
+        511.006,
+        286.092
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 45,
+      "type": "paragraph",
+      "text": "As stated above, Federal health care programs, including Medicaid, are generally prohibited from paying for any items or services furnished, ordered, or prescribed by excluded individuals or entities. The amount of the Medicaid overpayment for such items or services is the actual amount of Medicaid dollars that were expended for those items or services. When Medicaid funds have been expended to pay an excluded individual’s salary, expenses, or fringe benefits, the amount of the overpayment is the amount of those expended Medicaid funds. We recognize that there may be instances when the connection between expended Medicaid funds and the",
+      "page": 4,
+      "bbox": [
+        72.0,
+        161.616,
+        533.294,
+        260.184
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 47,
+      "type": "paragraph",
+      "text": "† This State Medicaid Director Letter uses the term “managed care entity” to refer briefly to managed care organizations (MCOs), prepaid inpatient health plans, prepaid ambulatory health plans, and primary care case management (PCCM). States should not confuse this abbreviation with the statutory definition of managed care entity which only refers to MCOs and PCCMs. See section 1932(a)(1)(B) of the Act.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        71.255,
+        521.473,
+        119.865
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 10.02,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 49,
+      "type": "paragraph",
+      "text": "items or services furnished by the excluded individual or entity are too attenuated to trace. When such circumstances arise, the overpayment is no more than the amount which the State is certain was paid with Medicaid dollars.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        651.876,
+        539.585,
+        695.244
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 50,
+      "type": "heading",
+      "text": "Where Providers Can Look for Excluded Parties",
+      "page": 5,
+      "bbox": [
+        72.0,
+        625.956,
+        322.022,
+        641.952
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 51,
+      "type": "paragraph",
+      "text": "While the MED is not readily available to providers, the HHS-OIG maintains the LEIE, a database accessible to the general public that provides information about parties excluded from participation in Medicare, Medicaid, and all other Federal health care programs. The LEIE website is located at http://www.oig.hhs.gov/fraud/exclusions.asp and is available in two formats. The on-line search engine identifies currently excluded individuals or entities. When a match is identified, it is possible for the searcher to verify the accuracy of the match using a Social Security Number (SSN) or Employer Identification Number (EIN). The downloadable version of the database may be compared against an existing database maintained by a provider. However, unlike the on-line format, the downloadable database does not contain SSNs or EINs.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        489.876,
+        535.214,
+        616.044
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 53,
+      "type": "paragraph",
+      "text": "Additionally, some States maintain their own exclusion lists, pursuant to 42 CFR section 1002.210 or State authority, which include individuals and entities whom the State has barred from participating in State government programs. States with such lists should remind providers that they are obligated to search their State list routinely whenever they search the LEIE.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        422.676,
+        536.65,
+        479.844
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 54,
+      "type": "heading",
+      "text": "Conclusion",
+      "page": 5,
+      "bbox": [
+        72.0,
+        396.756,
+        129.359,
+        412.752
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 55,
+      "type": "paragraph",
+      "text": "We know you share our commitment to combating fraud and abuse. We all understand that provider enrollment is the first line of defense in this endeavor. If we strengthen our efforts to identify excluded parties, the integrity and quality of the Medicaid program will be improved, benefiting Medicaid recipients and taxpayers across the country.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        329.676,
+        524.614,
+        386.844
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 56,
+      "type": "paragraph",
+      "text": "If you have any questions or would like any additional information on this guidance, please direct your inquiries to Ms. Claudia Simonson, Centers for Medicare & Medicaid Services, Center for Medicaid and State Operations, Medicaid Integrity Group, 233 North Michigan Avenue, Suite 600, Chicago, Illinois 60601 or claudia.simonson@cms.hhs.gov. Thank you for your assistance in this important endeavor.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        248.736,
+        528.325,
+        319.644
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 58,
+      "type": "paragraph",
+      "text": "Sincerely,",
+      "page": 5,
+      "bbox": [
+        252.0,
+        222.936,
+        300.356,
+        238.704
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 59,
+      "type": "paragraph",
+      "text": "/s/ Herb B. Kuhn Deputy Administrator Acting Director, Center for Medicaid and State Operations",
+      "page": 5,
+      "bbox": [
+        252.0,
+        131.736,
+        534.032,
+        188.904
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    },
+    {
+      "id": 61,
+      "type": "paragraph",
+      "text": "cc: CMS Regional Administrators CMS Associate Regional Administrators Division of Medicaid and Children’s Health Ann C. Kohler NASMD Executive Director American Public Human Services Association Joy Wilson Director, Health Committee National Conference of State Legislatures Matt Salo Director of Health Legislation National Governors Association Debra Miller Director for Health Policy Council of State Governments Christie Raniszewski Herrera Director, Health and Human Services Task Force American Legislative Exchange Council Barbara W. Levine Chief, Government Relations and Legal Affairs Association of State and Territorial Health Officials",
+      "page": 6,
+      "bbox": [
+        72.0,
+        293.676,
+        321.224,
+        695.244
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0]"
+    }
+  ]
+}

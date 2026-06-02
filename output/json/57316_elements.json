@@ -1,0 +1,1559 @@
+{
+  "id": "57316",
+  "elements": [
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        71.978,
+        704.739,
+        319.918,
+        757.522
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 22,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        398.8,
+        701.2,
+        540.0,
+        755.45
+      ],
+      "pdfua_tag": "Figure",
+      "source": "smd18007_images/imageFile1.png"
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "SMD # 18-007 RE: 21st Century Cures Act Section 5006",
+      "page": 1,
+      "bbox": [
+        288.0,
+        635.184,
+        500.4,
+        679.392
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "Compliance – Provider Directories",
+      "page": 1,
+      "bbox": [
+        315.0,
+        621.384,
+        493.188,
+        637.992
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "July 17, 2018 Dear State Medicaid Director: The Centers for Medicare & Medicaid Services (CMS) is issuing this State Medicaid Director (SMD) letter to provide sub-regulatory guidance on compliance with Section 5006 of the 21st Century Cures Act (Cures Act), entitled “Requiring Publication of Fee-for-Service Provider Directory,” and on states’ receiving enhanced federal financial participation (FFP) for such systems per existing guidance. Section 5006 of the Cures Act amended § 1902(a) of the Social Security Act (the Act) to add a new subparagraph (a)(83), requiring each state that provides medical assistance under a state plan or waiver on a fee-for-service basis or through a primary care case-management system to publish a provider directory on the public website of the state agency administering the plan not later than January 1, 2017, and to update this directory at least annually. The requirements of Section 5006 of the Cures Act do not apply to states where all individuals enrolled in Medicaid under a state plan or a waiver, with some exceptions, are enrolled in Medicaid managed care plans for all of their services. States should reach out to their CMS regional office to discuss compliance with Section 5006 of the Cures Act. As states assess how to implement provider directories that comply with the requirements of Section 5006 of the Cures Act, states can also consider how those provider directories can support broader efforts to reduce provider burden, improve interoperability, and promote the objectives of the MyHealthEData Initiative,1 which provides patients greater flexibility to access and share their health data. States can also consider issues that are prevalent among Medicaid patients, including the issue of Medicaid patients moving often between multiple care settings. Provider directories published by State Medicaid agencies can help some Medicaid beneficiaries find out if a provider is accepting new patients, which can help improve access to care. And, with thoughtful implementation, such provider directories could help reduce provider burden and improve interoperability. As Medicaid patients often move between multiple care settings, a more dynamic provider directory that has functionalities beyond a list of providers might also work with a master person index or master client index to coordinate care by exchanging clinical information in a manner which supports the objectives of the MyHealthEData Initiative... Further, linking identity proofing and care coordination technologies to rules engines that allow a Medicaid patient to direct how his or her data is shared further advances the objectives of MyHealthEData.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        97.596,
+        539.76,
+        610.44
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 20,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.0,
+        62.822,
+        520.076,
+        76.238
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "next list id": 28,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            62.822,
+            520.076,
+            76.238
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1 https://www.cms.gov/Newsroom/MediaReleaseDatabase/Fact-sheets/2018-Fact-sheets-items/2018-03-06.html",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "In considering how to build or modify provider directories to comply with the requirements of Section 5006 of the Cures Act, CMS emphasizes the importance of reuse in the Medicaid Information Technology Architecture (MITA) as discussed in detail in SMD # 18-005, “Mechanized Claims Processing and Information Retrieval Systems – Reuse. SMD # 18-005 advises that states should, as appropriate, leverage or build upon existing federal investments supported by the Health Information Technology for Economic and Clinical Health (HITECH) Act, enacted as part of the American Recovery and Reinvestment Act of 2009. Provider directories have historically been considered a credentialing source of truth for payers in verifying a provider’s licensure, board certification, sanctions, etc. In recent years, as states have invested more in systems capable of coordinating care across providers, provider directories are, in many cases, also supporting connections between providers by allowing providers to exchange structured data supporting transitions of care, including summaries of care, discharge summaries, problem lists, medication histories, bi-directional connections to public health for reporting and alerting, etc. Provider directories that are part of health information exchanges outside of state government may provide the data to support this section and should be considered by states as they consider their efforts to meet the requirements of Section 5006 of the Cures Act, so long as the provider directory is also published on the public website of the state agency, particularly if such health information exchanges have previously been supported by HITECH funds.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        465.516,
+        539.448,
+        716.28
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 25,
+      "type": "paragraph",
+      "text": "States may have made investments in provider directories that are also exchanging clinical data or helping coordination of care or public health reporting in a number of ways, which might help states align with MITA business processes in support of Medicaid patients and providers, and advance Medicaid enterprise systems development in accordance with the MITA maturity model, including systems interoperability via an Application Program Interface (API) or enterprise service bus-enabled integration hub. Provider directories exchanging clinical data are potentially aligned with case management business processes.2 MITA supported Case Management3is eligible for FFP at enhanced levels when submitted as part of an Advanced Planning Document defining the scope of the business processes that benefit Medicaid, i.e. activities that support the efficient and cost-effective administration of the Medicaid program. Additionally, for enhanced Medicaid Management Information System (MMIS), Eligibility and Enrollment (E&E), and HITECH funding, cost allocation with other entities accruing benefit is still required.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        272.316,
+        536.76,
+        454.08
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 26,
+      "type": "paragraph",
+      "text": "To facilitate compliance with the requirements of section 5006 of the Cures Act, a sample Medicaid State plan amendment preprint that states can reference is included as Enclosure A. States, particularly those that are planning to come into compliance with the requirements of section 5006 of the Cures Act or may need state legislation to be enacted in order to come into compliance with the requirements of Section 5006 of the Cures Act, should reach out to their CMS regional offices to discuss compliance. Enclosure B discusses optional and required pieces of information to be included in such a provider directory, which CMS refers to as data elements.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        148.116,
+        539.28,
+        247.08
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 28,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        71.993,
+        74.935,
+        516.2,
+        111.398
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 20,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            71.993,
+            74.935,
+            516.2,
+            111.398
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2 Guidance regarding the “Case Management” business process are located in .zip files located at https://www.medicaid.gov/medicaid/data-and-systems/mita/mita-30/index.html. See page 18 of the file named, “MITA 3.0 Part 1” for the details on “Establish Case.”",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "We remind states that Title II of the Americans with Disabilities Act (ADA), Section 504 of the Rehabilitation Act, and Section 1557 of the Affordable Care Act require states as covered entities to ensure that their programs and activities provided through electronic and information technology, such as state websites, be accessible to individuals with disabilities, unless doing so would result in undue financial and administrative burdens or a fundamental alteration in the nature of the program or activity. States should consider following the widely accepted industry standard for web accessibility in the Web Content Accessibility Guidelines (WCAG) 2.0.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        631.116,
+        532.56,
+        730.08
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 31,
+      "type": "heading",
+      "text": "Interoperability",
+      "page": 3,
+      "bbox": [
+        72.0,
+        603.024,
+        153.96,
+        619.632
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "This SMD letter is issued to be consistent with the objectives described in the Medicaid Program; Mechanized Claims Processing and Information Retrieval Systems (90/10) final rule (80 FR 75817). States should also consider aligning any resulting efforts with Section 4003 of the Cures Act, entitled “Interoperability.”",
+      "page": 3,
+      "bbox": [
+        72.0,
+        534.516,
+        525.768,
+        592.08
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 33,
+      "type": "paragraph",
+      "text": "Provider directories have the ability to support the MyHealthEData Initiative by creating a system by which a patient’s health information may follow him or her from provider to provider. Provider directories as described in Section 5006 of the Cures Act and components of the state enterprise such as case management systems, registries, or care coordination platforms, are increasingly likely to support health information exchange and interoperability, often serving as a hub where Medicaid providers coordinate care. States are reminded that 42 CFR § 433.112(b)(16) was amended in the Medicaid Program; Mechanized Claims Processing and Information Retrieval Systems (90/10) final rule (80 FR 75817), to state that “[t]he system supports seamless coordination and integration with the Marketplace, the Federal Data Services Hub, and allows interoperability with health information exchanges, public health agencies, human services programs, and community organizations, providing outreach and enrollment assistance services as applicable.”",
+      "page": 3,
+      "bbox": [
+        72.0,
+        355.116,
+        537.12,
+        523.08
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 34,
+      "type": "paragraph",
+      "text": "States have the support of CMS to use enhanced FFP to integrate provider directories, fee-forservice or otherwise, and master person indexes in a manner that supports the MyHealthEData Initiative goals that encourage self-directed data exchange in a manner consistent with 42 CFR Part 433. A state may consider leveraging such support to create a consent registry layer supporting the goals of the MyHealthEData Initiative, as well as data segmentation concerns related to the regulations at 42 CFR Part 2 regarding the confidentiality of substance use disorder records, or the consent components of Section 4003 of the Cures Act. These efforts can be aligned with business process described in MITA, specifically, “Advocating for the member,” as a function of, “Manage Case Information4.” States should consider whether the provider directories constructed for Section 5006 of the Cures Act, or any other components of the Medicaid enterprise (e.g., record locator services connecting human services and public health, disease management platforms, data tools for identifying special populations or special needs, etc.), might help a state support Case Management business processes described within the Case Management business area of MITA 3.05. The Case Management business processes require",
+      "page": 3,
+      "bbox": [
+        72.0,
+        148.116,
+        538.116,
+        343.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 37,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        71.963,
+        77.07,
+        538.053,
+        136.358
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "next list id": 47,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            71.963,
+            88.371,
+            538.053,
+            136.358
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "4 Guidance regarding the “Manage Case Information” business process are located in .zip files located at https://www.medicaid.gov/medicaid/data-and-systems/mita/mita-30/index.html. In the MITA 3.0 Part 1 .zip file, see page 21 of the “Part I – Business Architecture – Appendix C – Business Process Model Details” .pdf document for the details on “Manage Case Information.”",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            77.07,
+            409.07,
+            87.9
+          ],
+          "font": "Calibri",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "5 https://www.medicaid.gov/medicaid/data-and-systems/mita/mita-30/index.html",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "integrating many data sources to facilitate care coordination, as well as interoperability with human services and appropriate public health registries. As states look to add new systems in order to comply with the requirements of Section 5006 of the Cures Act, or to meet the Case Management requirements in MITA 3.0, states are reminded of SMD # 18-005 and the emphasis on reusability of state systems, including systems originally supported by HITECH funds, described in SMDL# 16-0036 and the reuse of those systems as described in SMDL# 18-0057. As states move closer to quality based reimbursement or states exercise greater flexibility in program design, CMS expects that more states will invest in Case Management business processes, including for provider directories made in order to comply with the requirements of Section 5006 of the Cures Act that connect to the state via an API or other means.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        589.716,
+        536.388,
+        730.08
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "In supporting care coordination via provider directories and MyHealthEData, a state may also leverage the enhanced match in building and operationally supporting interoperability networks as described in MITA as “Establish Business Relationship,” which states:",
+      "page": 4,
+      "bbox": [
+        72.0,
+        534.516,
+        531.108,
+        578.28
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "“The Establish Business Relationship business process encompasses activities undertaken by the State Medicaid Agency (SMA) to enter into business partner relationships. Agreements are between state agency and its partners, including collaboration amongst intrastate agencies, the interstate and federal agencies. It contains functionality for interoperability, establishment of inter-agency service agreements, identification of the types of information exchanged, and security and privacy requirements. These include Trading Partner Agreements (TPA), Service Level Agreements (SLA), and Memoranda of Understanding (MOU) with other agencies; Electronic Data Interchange (EDI) agreements with providers, Managed Care Organizations (MCOs), and others; and Centers for Medicare & Medicaid Services (CMS), other federal agencies, and Regional Health Information Organizations (RHIO)8,” which could include any state investments in supporting Section 4003 of the Cures Act, both in terms of the design, development and implementation of such connections as well as the maintenance and operations of such connections.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        341.316,
+        535.848,
+        523.08
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 43,
+      "type": "paragraph",
+      "text": "States are also reminded of the importance of complying with industry standards as a condition of receiving FFP under MITA. 42 CFR § 433.112(b) lists the conditions that need to be met for CMS to approve the E&E or claim system. Specifically, CMS reminds states that “[t]he agency ensures alignment with, and incorporation of, industry standards adopted by the Office of the National Coordinator [ONC] for Health IT in accordance with 45 CFR part 170, subpart B . . .”",
+      "page": 4,
+      "bbox": [
+        72.0,
+        258.516,
+        533.04,
+        329.88
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 44,
+      "type": "paragraph",
+      "text": "States are also encouraged to consider ongoing efforts at multi-payer alignment on provider directory architecture and business rules, as stewarded by the ONC. States are encouraged to review this ongoing work and participate here9. Provider directories are increasingly needed to support advanced patient and provider attribution models for state innovations in delivery system reform. Other use cases to consider with provider directory design or procurement might include",
+      "page": 4,
+      "bbox": [
+        72.0,
+        175.716,
+        538.728,
+        247.08
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 47,
+      "type": "list",
+      "text": "",
+      "page": 4,
+      "bbox": [
+        71.953,
+        77.07,
+        538.043,
+        158.22
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 4,
+      "previous list id": 37,
+      "next list id": 57,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            147.39,
+            399.511,
+            158.22
+          ],
+          "font": "Calibri",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "6 https://www.medicaid.gov/federal-policy-guidance/downloads/SMD16003.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            135.27,
+            397.352,
+            146.1
+          ],
+          "font": "Calibri",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "7 https://www.medicaid.gov/federal-policy-guidance/downloads/smd18005.pdf",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            71.953,
+            88.371,
+            538.043,
+            136.358
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "8 Guidance regarding the “Establish Business Relationship” business process are located in .zip files located at https://www.medicaid.gov/medicaid/data-and-systems/mita/mita-30/index.html. In the MITA 3.0 Part 1 .zip file, see page 21 of the “Part I – Business Architecture – Appendix C – Business Process Model Details” .pdf document for the details on “Establish Business Relationship.”",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 4,
+          "bounding box": [
+            72.0,
+            77.07,
+            424.772,
+            87.9
+          ],
+          "font": "Calibri",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "9 https://oncprojectracking.healthit.gov/wiki/display/TechLabSC/HealthCare+Directory",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "type": "paragraph",
+      "text": "network adequacy review, bidirectional connections to public health, or revenue cycle management initiatives. The diversity of use cases captured by this workgroup participation is encouraged. Similarly, states considering provider directories, for fee for service and otherwise that link to patient-facing systems should consider leveraging the BlueButton 2.0 API10 to facilitate greater interoperability.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        658.716,
+        528.528,
+        730.08
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "As key components of identity management solutions and shared services, provider directories can have wide application across the state Medicaid enterprise, and should advance the integration of key Medicaid systems including the MMIS, E&E system, and solutions promoting health information exchange. Provider directories and other identity management solutions (including master person indexes) are critical to ensuring the effective and secure exchange of patient health and other sensitive information across the Medicaid enterprise and other human services organizations. In coordination with other MITA-aligned modules, shared services, and technical architecture components, provider directories facilitate an enterprise approach, where individual processes, modules, systems, and sub-systems are interoperable and work together seamlessly and transparently to support a unified Medicaid enterprise.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        493.116,
+        536.76,
+        633.48
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 51,
+      "type": "paragraph",
+      "text": "Consistent with the modularity standard described in SMD # 16-11011, as well as the final rule cited previously and subsequent CMS sub-regulatory guidance promoting modularity in development and operations of Medicaid systems, provider directories and associated enterprise identity management solutions should harmonize with state efforts to implement discrete, independent, interoperable modules and other components to support the state Medicaid “system of systems” environment. Finally, provider directories can have a role in emerging state efforts to integrate clinical and administrative data, thereby enhancing visibility into the connection between services provided across health and human service agencies, and beneficiary health outcomes.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        355.116,
+        536.376,
+        482.122
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 52,
+      "type": "heading",
+      "text": "Provider Training",
+      "page": 5,
+      "bbox": [
+        72.0,
+        327.024,
+        165.72,
+        343.632
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 53,
+      "type": "paragraph",
+      "text": "States are reminded that Appendix A of SMDL# 16-004 describes the 90 percent FFP for planning mechanized claims processing and information retrieval systems under section 1903(a)(3) of the Act, as well as several instances of 75 percent FFP for provider support, which might help in reducing provider burden with thoughtful training and outreach to help Medicaid providers with new system operation. As Medicaid providers are being introduced to new systems, including but not limited to a provider directory required by Section 5006 of the Cures Act, workflow analysis, business process modeling, and other sorts of thorough training might be required for meaningful on-boarding. As states attempt to align various quality reporting programs, CMS notes that this training support could prove helpful in easing provider burden by helping Medicaid providers in their on-boarding to quality reporting systems, as well as provider directories or other systems performing the Case Management business processes in MITA 3.0.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        161.916,
+        539.208,
+        316.08
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 55,
+      "type": "paragraph",
+      "text": "As Medicaid technology continues to evolve into more nimble and efficient modular systems, considerations for state approaches supporting the same are critical to meeting the needs of Medicaid patients and providers. As states consider their compliance with Section 5006 of the",
+      "page": 5,
+      "bbox": [
+        72.0,
+        106.716,
+        523.248,
+        150.48
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 57,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        72.0,
+        62.822,
+        391.869,
+        87.758
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 47,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            74.342,
+            190.329,
+            87.758
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "10 https://bluebutton.cms.gov/",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            62.822,
+            391.869,
+            76.238
+          ],
+          "font": "TimesNewRomanPSMT",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "11 https://www.medicaid.gov/federal-policy-guidance/downloads/smd16010.pdf",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "type": "paragraph",
+      "text": "Cures Act, a careful review of what options might leverage or reuse existing federal investments is encouraged.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        700.116,
+        534.828,
+        730.08
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 60,
+      "type": "paragraph",
+      "text": "Sincerely,",
+      "page": 6,
+      "bbox": [
+        288.0,
+        672.516,
+        336.24,
+        688.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 61,
+      "type": "paragraph",
+      "text": "Timothy Hill Acting Director",
+      "page": 6,
+      "bbox": [
+        288.0,
+        584.916,
+        363.516,
+        614.88
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 62,
+      "type": "paragraph",
+      "text": "cc: National Association of Medicaid Directors National Academy for State Health Policy National Governors Association American Public Human Services Association Association of State Territorial Health Officials Council of State Governments National Conference of State Legislatures Academy Health",
+      "page": 6,
+      "bbox": [
+        72.0,
+        433.116,
+        300.949,
+        559.68
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 64,
+      "type": "paragraph",
+      "text": "State: _____________________________ Date: ______________________________",
+      "page": 7,
+      "bbox": [
+        72.002,
+        657.426,
+        221.509,
+        695.209
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 63,
+      "type": "paragraph",
+      "text": "Enclosure A",
+      "page": 7,
+      "bbox": [
+        277.92,
+        743.107,
+        334.234,
+        756.05
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 65,
+      "type": "paragraph",
+      "text": "21ST CENTURY CURES ACT – Section 5006: “Requiring Publication of Fee-for-Service Provider Directory”",
+      "page": 7,
+      "bbox": [
+        162.36,
+        558.067,
+        449.688,
+        595.85
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 66,
+      "type": "paragraph",
+      "text": "⎕ State is in compliance with the requirements of Section 5006 of the 21st Century Cures Act. ⎕ State will be in compliance with Section 5006 of the 21st Century Cures Act by ________. ⎕ State Plan’s managed care coverage exempts this state from the requirements of Section 5006 of the 21st Century Cures Act. ⎕ State would potentially need to enact legislation to comply with Section 5006 of the 21st Century Cures Act and will discuss compliance with CMS.",
+      "page": 7,
+      "bbox": [
+        71.987,
+        404.347,
+        531.439,
+        521.452
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 68,
+      "type": "paragraph",
+      "text": "Section 5006(a) of the 21st Century Cures Act (Cures Act), by adding a new Section 1902(a)(83) to the Social Security Act (the Act), requires “in the case of a State plan (or waiver of the plan) that provides medical assistance on a fee-for-service basis or through a primary care case-management system described in section 1915(b)(1) (other than a primary care case management entity (as defined by the Secretary)), the State shall publish (and update on at least an annual basis) on the public website of the State agency administering the State Plan, a directory of the physicians described in section 1902(mm) of the Act and, at State option, other providers described in such subsection.”",
+      "page": 8,
+      "bbox": [
+        71.978,
+        603.298,
+        534.464,
+        720.05
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 69,
+      "type": "paragraph",
+      "text": "Section 5006(a) of the Cures Act lists certain pieces of information, which CMS refers to below as “data elements,” that such provider directories are either required to include or may be included at State option. Section 5006(b) of the Cures Act adds a new Section 1902(mm) of the Act, which sets forth who are “directory physicians or providers.”",
+      "page": 8,
+      "bbox": [
+        71.923,
+        533.934,
+        535.516,
+        591.401
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 70,
+      "type": "paragraph",
+      "text": "Data Element Fee For",
+      "page": 8,
+      "bbox": [
+        104.64,
+        508.627,
+        269.693,
+        521.57
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria-Bold",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 72,
+      "type": "paragraph",
+      "text": "Fee for Service Other Provider",
+      "page": 8,
+      "bbox": [
+        309.113,
+        469.988,
+        354.041,
+        521.57
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria-Bold",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 73,
+      "type": "paragraph",
+      "text": "Primary Care Case Management System Physician",
+      "page": 8,
+      "bbox": [
+        382.44,
+        457.026,
+        449.845,
+        521.57
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria-Bold",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 74,
+      "type": "paragraph",
+      "text": "Primary Care Case Management System Other Provider",
+      "page": 8,
+      "bbox": [
+        469.08,
+        444.187,
+        536.485,
+        521.57
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria-Bold",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 71,
+      "type": "paragraph",
+      "text": "Service Physician",
+      "page": 8,
+      "bbox": [
+        226.436,
+        482.826,
+        275.341,
+        508.73
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria-Bold",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 76,
+      "type": "paragraph",
+      "text": "The name of the physician or provider",
+      "page": 8,
+      "bbox": [
+        72.0,
+        417.907,
+        194.912,
+        443.69
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 77,
+      "type": "paragraph",
+      "text": "Required At State",
+      "page": 8,
+      "bbox": [
+        229.2,
+        430.747,
+        349.905,
+        443.69
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 79,
+      "type": "paragraph",
+      "text": "Required At State Option,",
+      "page": 8,
+      "bbox": [
+        394.44,
+        430.747,
+        539.616,
+        443.69
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 78,
+      "type": "paragraph",
+      "text": "Option, CMS Recommends",
+      "page": 8,
+      "bbox": [
+        299.76,
+        404.947,
+        363.311,
+        430.85
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 80,
+      "type": "paragraph",
+      "text": "CMS Recommends",
+      "page": 8,
+      "bbox": [
+        471.12,
+        404.947,
+        534.664,
+        430.85
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 82,
+      "type": "paragraph",
+      "text": "The specialty of the physician or provider",
+      "page": 8,
+      "bbox": [
+        72.0,
+        378.667,
+        173.411,
+        404.57
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 83,
+      "type": "paragraph",
+      "text": "Required At State",
+      "page": 8,
+      "bbox": [
+        229.2,
+        391.627,
+        349.905,
+        404.57
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 85,
+      "type": "paragraph",
+      "text": "Required At State Option,",
+      "page": 8,
+      "bbox": [
+        394.44,
+        391.627,
+        539.616,
+        404.57
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 84,
+      "type": "paragraph",
+      "text": "Option, CMS Recommends",
+      "page": 8,
+      "bbox": [
+        299.88,
+        365.827,
+        363.424,
+        391.61
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 86,
+      "type": "paragraph",
+      "text": "CMS Recommends",
+      "page": 8,
+      "bbox": [
+        471.12,
+        365.827,
+        534.664,
+        391.61
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 88,
+      "type": "paragraph",
+      "text": "The address at which the physician or provider provides services",
+      "page": 8,
+      "bbox": [
+        72.0,
+        326.587,
+        189.459,
+        365.33
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 89,
+      "type": "paragraph",
+      "text": "Required At State",
+      "page": 8,
+      "bbox": [
+        229.2,
+        352.387,
+        349.905,
+        365.33
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 91,
+      "type": "paragraph",
+      "text": "Required At State Option,",
+      "page": 8,
+      "bbox": [
+        394.44,
+        352.387,
+        539.616,
+        365.33
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 90,
+      "type": "paragraph",
+      "text": "Option, CMS Recommends",
+      "page": 8,
+      "bbox": [
+        299.88,
+        326.587,
+        363.424,
+        352.49
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 92,
+      "type": "paragraph",
+      "text": "CMS Recommends",
+      "page": 8,
+      "bbox": [
+        471.12,
+        326.587,
+        534.664,
+        352.49
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 94,
+      "type": "paragraph",
+      "text": "The telephone number of the physician or provider",
+      "page": 8,
+      "bbox": [
+        72.0,
+        300.307,
+        191.032,
+        326.09
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 95,
+      "type": "paragraph",
+      "text": "Required At State",
+      "page": 8,
+      "bbox": [
+        229.2,
+        313.147,
+        349.905,
+        326.09
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 97,
+      "type": "paragraph",
+      "text": "Required At State Option,",
+      "page": 8,
+      "bbox": [
+        394.44,
+        313.147,
+        539.616,
+        326.09
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 96,
+      "type": "paragraph",
+      "text": "Option, CMS Recommends",
+      "page": 8,
+      "bbox": [
+        299.88,
+        287.467,
+        363.424,
+        313.25
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 98,
+      "type": "paragraph",
+      "text": "CMS Recommends",
+      "page": 8,
+      "bbox": [
+        471.12,
+        287.467,
+        534.664,
+        313.25
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 100,
+      "type": "paragraph",
+      "text": "Whether the physician or provider is accepting as new patients individuals who receive medical assistance under this title",
+      "page": 8,
+      "bbox": [
+        72.0,
+        222.427,
+        192.111,
+        286.97
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 101,
+      "type": "paragraph",
+      "text": "At State Option, CMS Recommends",
+      "page": 8,
+      "bbox": [
+        219.12,
+        248.227,
+        282.668,
+        286.97
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 102,
+      "type": "paragraph",
+      "text": "At State Option, CMS Recommends",
+      "page": 8,
+      "bbox": [
+        299.88,
+        248.227,
+        363.424,
+        286.97
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 103,
+      "type": "paragraph",
+      "text": "Required At State Option,",
+      "page": 8,
+      "bbox": [
+        394.44,
+        274.027,
+        539.616,
+        286.97
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 104,
+      "type": "paragraph",
+      "text": "CMS Recommends",
+      "page": 8,
+      "bbox": [
+        471.12,
+        248.227,
+        534.664,
+        274.01
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 106,
+      "type": "paragraph",
+      "text": "The physician's or provider's cultural and linguistic capabilities, including the languages spoken by the physician or provider or by the skilled medical interpreter providing interpretation",
+      "page": 8,
+      "bbox": [
+        72.0,
+        118.747,
+        197.74,
+        221.93
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 107,
+      "type": "paragraph",
+      "text": "Not Specified, CMS Recommends",
+      "page": 8,
+      "bbox": [
+        218.52,
+        183.187,
+        283.052,
+        221.93
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 108,
+      "type": "paragraph",
+      "text": "Not Specified, CMS Recommends",
+      "page": 8,
+      "bbox": [
+        299.28,
+        183.187,
+        363.812,
+        221.93
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 109,
+      "type": "paragraph",
+      "text": "Required At State Option,",
+      "page": 8,
+      "bbox": [
+        394.44,
+        208.987,
+        539.616,
+        221.93
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 110,
+      "type": "paragraph",
+      "text": "CMS Recommends",
+      "page": 8,
+      "bbox": [
+        471.12,
+        183.187,
+        534.664,
+        209.09
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 113,
+      "type": "paragraph",
+      "text": "Data Element Fee For",
+      "page": 9,
+      "bbox": [
+        104.64,
+        706.627,
+        269.693,
+        719.57
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria-Bold",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 115,
+      "type": "paragraph",
+      "text": "Fee for Service Other Provider",
+      "page": 9,
+      "bbox": [
+        309.113,
+        667.866,
+        354.041,
+        719.57
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria-Bold",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 116,
+      "type": "paragraph",
+      "text": "Primary Care Case Management System Physician",
+      "page": 9,
+      "bbox": [
+        382.44,
+        655.027,
+        449.845,
+        719.57
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria-Bold",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 117,
+      "type": "paragraph",
+      "text": "Primary Care Case Management System Other Provider",
+      "page": 9,
+      "bbox": [
+        469.08,
+        642.187,
+        536.485,
+        719.57
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria-Bold",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 114,
+      "type": "paragraph",
+      "text": "Service Physician",
+      "page": 9,
+      "bbox": [
+        226.436,
+        680.828,
+        275.341,
+        706.61
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria-Bold",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 119,
+      "type": "paragraph",
+      "text": "services at the physician's or provider's office1",
+      "page": 9,
+      "bbox": [
+        72.0,
+        615.787,
+        193.989,
+        641.69
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 121,
+      "type": "paragraph",
+      "text": "The Internet website of such physician or provider",
+      "page": 9,
+      "bbox": [
+        72.0,
+        564.187,
+        181.884,
+        602.93
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 122,
+      "type": "paragraph",
+      "text": "At State Option, CMS Recommends",
+      "page": 9,
+      "bbox": [
+        219.12,
+        564.187,
+        282.664,
+        602.93
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 123,
+      "type": "paragraph",
+      "text": "At State Option, CMS Recommends",
+      "page": 9,
+      "bbox": [
+        299.88,
+        564.187,
+        363.424,
+        602.93
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 124,
+      "type": "paragraph",
+      "text": "At State Option, CMS Recommends",
+      "page": 9,
+      "bbox": [
+        379.32,
+        564.187,
+        452.856,
+        602.93
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 125,
+      "type": "paragraph",
+      "text": "At State Option, CMS Recommends",
+      "page": 9,
+      "bbox": [
+        466.08,
+        564.187,
+        539.616,
+        602.93
+      ],
+      "pdfua_tag": "P",
+      "font": "Cambria",
+      "font size": 11.04,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 128,
+      "type": "paragraph",
+      "text": "1This is not specified in the statute but whether the physician or provider offers accessibility features to patients with disabilities and/or limited mobility, including ADA compliant facilities, and/or accessible examination and/or medical diagnostic equipment should be consistent with Section 510 of the Rehabilitation Act as appropriate (https://www.access-board.gov/). States should also consider including whether a provider provides effective communication to individuals with disabilities and auxiliary aids and services, including sign language interpreters, when necessary for effective communication,",
+      "page": 9,
+      "bbox": [
+        71.993,
+        71.443,
+        538.363,
+        142.358
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPSMT",
+      "font size": 9.96,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

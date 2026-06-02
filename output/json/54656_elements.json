@@ -1,0 +1,3278 @@
+{
+  "id": "54656",
+  "elements": [
+    {
+      "id": 1,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        345.6,
+        656.76,
+        547.2,
+        737.4
+      ],
+      "pdfua_tag": "Figure",
+      "source": "smd121503_images/imageFile1.png"
+    },
+    {
+      "id": 2,
+      "type": "paragraph",
+      "text": "DEPARTMENT OF HEALTH & HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, Maryland 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        674.079,
+        284.194,
+        719.67
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 3,
+      "type": "paragraph",
+      "text": "Center for Medicaid and State Operations",
+      "page": 1,
+      "bbox": [
+        72.0,
+        646.953,
+        283.64,
+        661.42
+      ],
+      "pdfua_tag": "P",
+      "font": "BookAntiqua",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 5,
+      "type": "paragraph",
+      "text": "SMD #03-010",
+      "page": 1,
+      "bbox": [
+        324.0,
+        618.404,
+        390.471,
+        631.693
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 6,
+      "type": "paragraph",
+      "text": "December 15, 2003 Dear State Medicaid Director: On Monday, December 8, President Bush signed the Medicare Prescription Drug, Improvement, and Modernization Act of 2003. (P.L. 108-173.) As part of this historic Act, Medicare beneficiaries will be able to receive discounts on their drug purchases by next spring. Furthermore, certain low-income beneficiaries will also receive up to $600 annually toward the purchase of prescription drugs. The purpose of this letter is to transmit the data specifications that you must use to implement those provisions relating to the Medicare-endorsed prescription drug discount card and transitional assistance (TA) program. The new law requires the Centers for Medicare and Medicaid Services (CMS) and the states to implement the discount card and TA program not later than June 8, 2004. States need to begin preparations immediately to send CMS data test files beginning on January 5, but not later than February 14. The Act states that Medicare low-income beneficiaries with Medicaid prescription drug coverage (including those who receive prescription drug coverage through a section 1115 waiver) are excluded from participation in the discount card and TA. The Act also requires that states provide CMS with the data we need in the format we stipulate to enable us to identify on a current basis which of the estimated 6 to 7 million dual eligibles in the United States will not be eligible for the discount card or TA. In early October, we solicited your views on the best way to provide CMS with the data we thought might be needed. Forty-two states and the District of Columbia responded. From the information received, we conducted a pilot test with six volunteer states using a very simple, small set of data specifications. The data specifications, submittal requirements, and due dates that we have attached were designed with the input of those responding states and are based on the results of the pilot test. If you have technical questions about these data specifications, you can send an e-mail to State_Drug_Card@cms.hhs.gov beginning December 19. For all other questions about the state’s role in the eligibility verification process, contact Richard Friedman, of my office, at",
+      "page": 1,
+      "bbox": [
+        72.0,
+        159.706,
+        538.953,
+        604.094
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 9,
+      "type": "paragraph",
+      "text": "(410) 786-4451 or rfriedman2@cms.hhs.gov.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        145.904,
+        290.4,
+        159.195
+      ],
+      "pdfua_tag": "P",
+      "level": "1",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 1.0]"
+    },
+    {
+      "id": 11,
+      "type": "paragraph",
+      "text": "Page 2 – State Medicaid Director With the implementation deadline, it is essential that you and your staff work to meet the deadlines for your data submittals. We have done everything we can to make this requirement as easy and non-burdensome as we can, and we are grateful for your help and cooperation to ensure the success of this interim program.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        637.364,
+        538.747,
+        719.653
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 12,
+      "type": "paragraph",
+      "text": "Sincerely, /s/ Dennis G. Smith Director",
+      "page": 2,
+      "bbox": [
+        288.0,
+        540.765,
+        368.28,
+        623.054
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 13,
+      "type": "paragraph",
+      "text": "Attachment cc: Timothy P. Love Director, Office of Information Services CMS Regional Administrators CMS Associate Regional Administrators",
+      "page": 2,
+      "bbox": [
+        72.0,
+        402.766,
+        268.3,
+        526.454
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 14,
+      "type": "paragraph",
+      "text": "for Medicaid and State Operations",
+      "page": 2,
+      "bbox": [
+        81.0,
+        388.966,
+        246.3,
+        402.255
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 15,
+      "type": "paragraph",
+      "text": "Kathryn Kotula Director, Health Policy Unit American Public Human Services Association",
+      "page": 2,
+      "bbox": [
+        72.0,
+        333.826,
+        294.695,
+        374.655
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 16,
+      "type": "paragraph",
+      "text": "Joy Wilson Director, Health Committee National Conference of State Legislatures",
+      "page": 2,
+      "bbox": [
+        72.0,
+        278.626,
+        273.384,
+        319.515
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "Matt Salo Director of Health Legislation National Governors Association",
+      "page": 2,
+      "bbox": [
+        72.0,
+        223.427,
+        226.709,
+        264.316
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "Brent Ewig Senior Director, Access Policy Association of State and Territorial Health Officials",
+      "page": 2,
+      "bbox": [
+        72.0,
+        168.227,
+        321.254,
+        209.116
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "Jim Frogue Director, Health and Human Services Task Force American Legislative Exchange Council",
+      "page": 2,
+      "bbox": [
+        72.0,
+        113.027,
+        308.831,
+        153.916
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "Trudi Matthews Senior Health Policy Analyst Council of State Governments",
+      "page": 2,
+      "bbox": [
+        72.0,
+        57.828,
+        217.63,
+        98.717
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 21,
+      "type": "heading",
+      "text": "Attachment Data Specifications for State Data for Medicare Discount Card Eligibility Verification Process Header Input Record Format",
+      "page": 3,
+      "bbox": [
+        72.0,
+        637.364,
+        531.961,
+        719.653
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRoman,Bold",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 23,
+      "type": "table",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        70.98,
+        520.44,
+        612.0,
+        623.4
+      ],
+      "pdfua_tag": "Table",
+      "level": "2",
+      "number of rows": 7,
+      "number of columns": 4,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                71.7,
+                608.13,
+                170.34,
+                622.35
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 1,
+                  "page number": 3,
+                  "bounding box": [
+                    98.46,
+                    608.813,
+                    143.268,
+                    619.909
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Data Field"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                170.34,
+                608.13,
+                218.34,
+                622.35
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 2,
+                  "page number": 3,
+                  "bounding box": [
+                    185.806,
+                    608.813,
+                    202.985,
+                    619.909
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Size"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                218.34,
+                608.13,
+                286.38,
+                622.35
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 3,
+                  "page number": 3,
+                  "bounding box": [
+                    236.283,
+                    608.813,
+                    268.477,
+                    619.909
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Format"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                286.38,
+                608.13,
+                611.64,
+                622.35
+              ],
+              "row number": 1,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 4,
+                  "page number": 3,
+                  "bounding box": [
+                    423.401,
+                    608.813,
+                    475.705,
+                    619.909
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Information"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                71.7,
+                593.49,
+                170.34,
+                608.13
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 5,
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    594.233,
+                    111.498,
+                    605.329
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "State-CD"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                170.34,
+                593.49,
+                218.34,
+                608.13
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 6,
+                  "page number": 3,
+                  "bounding box": [
+                    191.85,
+                    594.233,
+                    196.86,
+                    605.329
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "2"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                218.34,
+                593.49,
+                286.38,
+                608.13
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 7,
+                  "page number": 3,
+                  "bounding box": [
+                    237.93,
+                    594.233,
+                    266.852,
+                    605.329
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "X(002)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                286.38,
+                593.49,
+                611.64,
+                608.13
+              ],
+              "row number": 2,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 8,
+                  "page number": 3,
+                  "bounding box": [
+                    287.028,
+                    594.233,
+                    333.414,
+                    605.329
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "State Code"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                71.7,
+                578.91,
+                170.34,
+                593.49
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 9,
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    579.593,
+                    95.307,
+                    590.689
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Filler"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                170.34,
+                578.91,
+                218.34,
+                593.49
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 10,
+                  "page number": 3,
+                  "bounding box": [
+                    191.832,
+                    579.593,
+                    196.842,
+                    590.689
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "8"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                218.34,
+                578.91,
+                286.38,
+                593.49
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 11,
+                  "page number": 3,
+                  "bounding box": [
+                    237.912,
+                    579.593,
+                    266.86,
+                    590.689
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "X(008)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                286.38,
+                578.91,
+                611.64,
+                593.49
+              ],
+              "row number": 3,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 12,
+                  "page number": 3,
+                  "bounding box": [
+                    287.0,
+                    579.593,
+                    310.307,
+                    590.689
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Filler"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                71.7,
+                564.33,
+                170.34,
+                578.91
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 13,
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    565.013,
+                    118.702,
+                    576.109
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Month-CD"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                170.34,
+                564.33,
+                218.34,
+                578.91
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 14,
+                  "page number": 3,
+                  "bounding box": [
+                    191.785,
+                    565.013,
+                    196.795,
+                    576.109
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "2"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                218.34,
+                564.33,
+                286.38,
+                578.91
+              ],
+              "row number": 4,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 15,
+                  "page number": 3,
+                  "bounding box": [
+                    238.922,
+                    565.013,
+                    265.671,
+                    576.109
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "9(002)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                286.38,
+                564.33,
+                611.64,
+                578.91
+              ],
+              "row number": 4,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 16,
+                  "page number": 3,
+                  "bounding box": [
+                    286.977,
+                    565.013,
+                    519.169,
+                    576.109
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Month Code for Reporting Month - Valid Codes 1 - 12"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                71.7,
+                549.69,
+                170.34,
+                564.33
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 17,
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    550.433,
+                    110.926,
+                    561.529
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Year-CD"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                170.34,
+                549.69,
+                218.34,
+                564.33
+              ],
+              "row number": 5,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 18,
+                  "page number": 3,
+                  "bounding box": [
+                    191.834,
+                    550.433,
+                    196.844,
+                    561.529
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "4"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                218.34,
+                549.69,
+                286.38,
+                564.33
+              ],
+              "row number": 5,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 19,
+                  "page number": 3,
+                  "bounding box": [
+                    238.995,
+                    550.433,
+                    265.678,
+                    561.529
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "9(004)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                286.38,
+                549.69,
+                611.64,
+                564.33
+              ],
+              "row number": 5,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 20,
+                  "page number": 3,
+                  "bounding box": [
+                    287.01,
+                    550.433,
+                    521.078,
+                    561.529
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Year for Reporting Month - Valid years 2003 and 2004"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 6,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                71.7,
+                535.11,
+                170.34,
+                549.69
+              ],
+              "row number": 6,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 21,
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    535.793,
+                    135.892,
+                    546.889
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Return-Option"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                170.34,
+                535.11,
+                218.34,
+                549.69
+              ],
+              "row number": 6,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 22,
+                  "page number": 3,
+                  "bounding box": [
+                    191.803,
+                    535.793,
+                    196.813,
+                    546.889
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "1"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                218.34,
+                535.11,
+                286.38,
+                549.69
+              ],
+              "row number": 6,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 23,
+                  "page number": 3,
+                  "bounding box": [
+                    237.883,
+                    535.793,
+                    266.811,
+                    546.889
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "X(001)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                286.38,
+                535.11,
+                611.64,
+                549.69
+              ],
+              "row number": 6,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 24,
+                  "page number": 3,
+                  "bounding box": [
+                    286.997,
+                    535.793,
+                    528.678,
+                    546.889
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Records Return “A” = All “F” = Failed – Default is “F”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 7,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                71.7,
+                520.8,
+                170.34,
+                535.11
+              ],
+              "row number": 7,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 25,
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    521.213,
+                    95.307,
+                    532.309
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Filler"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                170.34,
+                520.8,
+                218.34,
+                535.11
+              ],
+              "row number": 7,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 26,
+                  "page number": 3,
+                  "bounding box": [
+                    189.312,
+                    521.213,
+                    199.358,
+                    532.309
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "23"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                218.34,
+                520.8,
+                286.38,
+                535.11
+              ],
+              "row number": 7,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 27,
+                  "page number": 3,
+                  "bounding box": [
+                    237.912,
+                    521.213,
+                    266.86,
+                    532.309
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "X(023)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                286.38,
+                520.8,
+                611.64,
+                535.11
+              ],
+              "row number": 7,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 28,
+                  "page number": 3,
+                  "bounding box": [
+                    287.001,
+                    521.213,
+                    310.307,
+                    532.309
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Filler"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "type": "caption",
+      "text": "State Input Record Format",
+      "page": 3,
+      "bbox": [
+        72.0,
+        493.004,
+        199.466,
+        506.293
+      ],
+      "linked content id": 23,
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 26,
+      "type": "table",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        71.22,
+        366.0,
+        606.48,
+        479.04
+      ],
+      "pdfua_tag": "Table",
+      "level": "3",
+      "number of rows": 8,
+      "number of columns": 4,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                71.46,
+                464.49,
+                170.34,
+                478.47
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 29,
+                  "page number": 3,
+                  "bounding box": [
+                    98.46,
+                    464.993,
+                    143.268,
+                    476.089
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Data Field"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                170.34,
+                464.49,
+                218.34,
+                478.47
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 30,
+                  "page number": 3,
+                  "bounding box": [
+                    185.806,
+                    464.993,
+                    202.985,
+                    476.089
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Size"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                218.34,
+                464.49,
+                286.38,
+                478.47
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 31,
+                  "page number": 3,
+                  "bounding box": [
+                    236.283,
+                    464.993,
+                    268.477,
+                    476.089
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Format"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                286.38,
+                464.49,
+                606.24,
+                478.47
+              ],
+              "row number": 1,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 32,
+                  "page number": 3,
+                  "bounding box": [
+                    420.16,
+                    464.993,
+                    472.465,
+                    476.089
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Information"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                71.46,
+                450.39,
+                170.34,
+                464.49
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 33,
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    450.893,
+                    114.833,
+                    461.989
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Bene-SSN"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                170.34,
+                450.39,
+                218.34,
+                464.49
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 34,
+                  "page number": 3,
+                  "bounding box": [
+                    191.843,
+                    450.893,
+                    196.853,
+                    461.989
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "9"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                218.34,
+                450.39,
+                286.38,
+                464.49
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 35,
+                  "page number": 3,
+                  "bounding box": [
+                    238.987,
+                    450.893,
+                    265.66,
+                    461.989
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "9(009)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                286.38,
+                450.39,
+                606.24,
+                464.49
+              ],
+              "row number": 2,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 36,
+                  "page number": 3,
+                  "bounding box": [
+                    286.97,
+                    450.893,
+                    356.766,
+                    461.989
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Beneficiary SSN"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                71.46,
+                436.29,
+                170.34,
+                450.39
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 37,
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    436.793,
+                    168.717,
+                    447.889
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Bene-HICN-RRB-IND"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                170.34,
+                436.29,
+                218.34,
+                450.39
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 38,
+                  "page number": 3,
+                  "bounding box": [
+                    191.864,
+                    436.793,
+                    196.874,
+                    447.889
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "1"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                218.34,
+                436.29,
+                286.38,
+                450.39
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 39,
+                  "page number": 3,
+                  "bounding box": [
+                    237.944,
+                    436.793,
+                    266.857,
+                    447.889
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "X(001)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                286.38,
+                436.29,
+                606.24,
+                450.39
+              ],
+              "row number": 3,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 40,
+                  "page number": 3,
+                  "bounding box": [
+                    287.049,
+                    436.793,
+                    508.35,
+                    447.889
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Indicator for HICN or RRB – “R” or “H” or Blank"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                71.46,
+                422.19,
+                170.34,
+                436.29
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 41,
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    422.693,
+                    122.553,
+                    433.789
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Bene-HICN"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                170.34,
+                422.19,
+                218.34,
+                436.29
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 42,
+                  "page number": 3,
+                  "bounding box": [
+                    189.298,
+                    422.693,
+                    199.347,
+                    433.789
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "11"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                218.34,
+                422.19,
+                286.38,
+                436.29
+              ],
+              "row number": 4,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 43,
+                  "page number": 3,
+                  "bounding box": [
+                    237.898,
+                    422.693,
+                    266.81,
+                    433.789
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "X(011)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                286.38,
+                422.19,
+                606.24,
+                436.29
+              ],
+              "row number": 4,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 44,
+                  "page number": 3,
+                  "bounding box": [
+                    287.002,
+                    422.693,
+                    373.223,
+                    433.789
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "HICN – CAN + BIC"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                71.46,
+                408.09,
+                170.34,
+                422.19
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 45,
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    408.593,
+                    95.281,
+                    419.689
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Filler"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                170.34,
+                408.09,
+                218.34,
+                422.19
+              ],
+              "row number": 5,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 46,
+                  "page number": 3,
+                  "bounding box": [
+                    191.802,
+                    408.593,
+                    196.812,
+                    419.689
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "3"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                218.34,
+                408.09,
+                286.38,
+                422.19
+              ],
+              "row number": 5,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 47,
+                  "page number": 3,
+                  "bounding box": [
+                    237.882,
+                    408.593,
+                    266.804,
+                    419.689
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "X(003)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                286.38,
+                408.09,
+                606.24,
+                422.19
+              ],
+              "row number": 5,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 48,
+                  "page number": 3,
+                  "bounding box": [
+                    286.992,
+                    408.593,
+                    574.116,
+                    419.689
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Space to allow the RRB in the HICN position in the Record Format"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 6,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                71.46,
+                393.99,
+                170.34,
+                408.09
+              ],
+              "row number": 6,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 49,
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    394.493,
+                    118.082,
+                    405.589
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Bene-DOB"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                170.34,
+                393.99,
+                218.34,
+                408.09
+              ],
+              "row number": 6,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 50,
+                  "page number": 3,
+                  "bounding box": [
+                    191.749,
+                    394.493,
+                    196.759,
+                    405.589
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "8"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                218.34,
+                393.99,
+                286.38,
+                408.09
+              ],
+              "row number": 6,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 51,
+                  "page number": 3,
+                  "bounding box": [
+                    221.149,
+                    394.493,
+                    283.393,
+                    405.589
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "MMDDCCYY"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                286.38,
+                393.99,
+                606.24,
+                408.09
+              ],
+              "row number": 6,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 52,
+                  "page number": 3,
+                  "bounding box": [
+                    286.967,
+                    394.493,
+                    500.478,
+                    405.589
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Month, Day, Century & Year of Beneficiary Birth"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 7,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                71.46,
+                379.89,
+                170.34,
+                393.99
+              ],
+              "row number": 7,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 53,
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    380.393,
+                    111.74,
+                    391.489
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Sex Code"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                170.34,
+                379.89,
+                218.34,
+                393.99
+              ],
+              "row number": 7,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 54,
+                  "page number": 3,
+                  "bounding box": [
+                    191.759,
+                    380.393,
+                    196.769,
+                    391.489
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "1"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                218.34,
+                379.89,
+                286.38,
+                393.99
+              ],
+              "row number": 7,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 55,
+                  "page number": 3,
+                  "bounding box": [
+                    237.839,
+                    380.393,
+                    266.761,
+                    391.489
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "X(001)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                286.38,
+                379.89,
+                606.24,
+                393.99
+              ],
+              "row number": 7,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 56,
+                  "page number": 3,
+                  "bounding box": [
+                    286.949,
+                    380.393,
+                    435.522,
+                    391.489
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Beneficiary Sex – “M”, “F” or “U”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 8,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                71.46,
+                366.12,
+                170.34,
+                379.89
+              ],
+              "row number": 8,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 57,
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    366.293,
+                    95.307,
+                    377.389
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Filler"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                170.34,
+                366.12,
+                218.34,
+                379.89
+              ],
+              "row number": 8,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 58,
+                  "page number": 3,
+                  "bounding box": [
+                    191.832,
+                    366.293,
+                    196.842,
+                    377.389
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "7"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                218.34,
+                366.12,
+                286.38,
+                379.89
+              ],
+              "row number": 8,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 59,
+                  "page number": 3,
+                  "bounding box": [
+                    237.912,
+                    366.293,
+                    266.86,
+                    377.389
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "X(007)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                286.38,
+                366.12,
+                606.24,
+                379.89
+              ],
+              "row number": 8,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 60,
+                  "page number": 3,
+                  "bounding box": [
+                    287.001,
+                    366.293,
+                    310.307,
+                    377.389
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Filler"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "type": "caption",
+      "text": "Trailer Input Record Format",
+      "page": 3,
+      "bbox": [
+        72.0,
+        338.564,
+        208.152,
+        351.853
+      ],
+      "linked content id": 29,
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 29,
+      "type": "table",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        70.98,
+        236.28,
+        612.0,
+        324.6
+      ],
+      "pdfua_tag": "Table",
+      "level": "4",
+      "number of rows": 6,
+      "number of columns": 4,
+      "rows": [
+        {
+          "type": "table row",
+          "row number": 1,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                71.7,
+                309.33,
+                170.34,
+                323.55
+              ],
+              "row number": 1,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 61,
+                  "page number": 3,
+                  "bounding box": [
+                    98.46,
+                    310.013,
+                    143.268,
+                    321.109
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Data Field"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                170.34,
+                309.33,
+                218.34,
+                323.55
+              ],
+              "row number": 1,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 62,
+                  "page number": 3,
+                  "bounding box": [
+                    185.806,
+                    310.013,
+                    202.985,
+                    321.109
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Size"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                218.34,
+                309.33,
+                286.38,
+                323.55
+              ],
+              "row number": 1,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 63,
+                  "page number": 3,
+                  "bounding box": [
+                    236.283,
+                    310.013,
+                    268.477,
+                    321.109
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Format"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                286.38,
+                309.33,
+                611.64,
+                323.55
+              ],
+              "row number": 1,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 64,
+                  "page number": 3,
+                  "bounding box": [
+                    423.401,
+                    310.013,
+                    475.705,
+                    321.109
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Information"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 2,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                71.7,
+                294.75,
+                170.34,
+                309.33
+              ],
+              "row number": 2,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 65,
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    295.433,
+                    111.498,
+                    306.529
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "State-CD"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                170.34,
+                294.75,
+                218.34,
+                309.33
+              ],
+              "row number": 2,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 66,
+                  "page number": 3,
+                  "bounding box": [
+                    191.85,
+                    295.433,
+                    196.86,
+                    306.529
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "2"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                218.34,
+                294.75,
+                286.38,
+                309.33
+              ],
+              "row number": 2,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 67,
+                  "page number": 3,
+                  "bounding box": [
+                    237.93,
+                    295.433,
+                    266.852,
+                    306.529
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "X(002)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                286.38,
+                294.75,
+                611.64,
+                309.33
+              ],
+              "row number": 2,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 68,
+                  "page number": 3,
+                  "bounding box": [
+                    287.028,
+                    295.433,
+                    333.414,
+                    306.529
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "State Code"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 3,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                71.7,
+                280.11,
+                170.34,
+                294.75
+              ],
+              "row number": 3,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 69,
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    280.853,
+                    147.038,
+                    291.949
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Bene-Record-Cnt"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                170.34,
+                280.11,
+                218.34,
+                294.75
+              ],
+              "row number": 3,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 70,
+                  "page number": 3,
+                  "bounding box": [
+                    191.824,
+                    280.853,
+                    196.834,
+                    291.949
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "8"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                218.34,
+                280.11,
+                286.38,
+                294.75
+              ],
+              "row number": 3,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 71,
+                  "page number": 3,
+                  "bounding box": [
+                    238.966,
+                    280.853,
+                    265.63,
+                    291.949
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "9(008)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                286.38,
+                280.11,
+                611.64,
+                294.75
+              ],
+              "row number": 3,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 72,
+                  "page number": 3,
+                  "bounding box": [
+                    286.948,
+                    280.853,
+                    447.846,
+                    291.949
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Total Number of Beneficiaries on File"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 4,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                71.7,
+                265.53,
+                170.34,
+                280.11
+              ],
+              "row number": 4,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 73,
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    266.213,
+                    118.702,
+                    277.309
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Month-CD"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                170.34,
+                265.53,
+                218.34,
+                280.11
+              ],
+              "row number": 4,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 74,
+                  "page number": 3,
+                  "bounding box": [
+                    191.785,
+                    266.213,
+                    196.795,
+                    277.309
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "2"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                218.34,
+                265.53,
+                286.38,
+                280.11
+              ],
+              "row number": 4,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 75,
+                  "page number": 3,
+                  "bounding box": [
+                    238.922,
+                    266.213,
+                    265.671,
+                    277.309
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "9(002)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                286.38,
+                265.53,
+                611.64,
+                280.11
+              ],
+              "row number": 4,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 76,
+                  "page number": 3,
+                  "bounding box": [
+                    286.977,
+                    266.213,
+                    519.169,
+                    277.309
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Month Code for Reporting Month - Valid Codes 1 - 12"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 5,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                71.7,
+                250.95,
+                170.34,
+                265.53
+              ],
+              "row number": 5,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 77,
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    251.633,
+                    110.926,
+                    262.729
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Year-CD"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                170.34,
+                250.95,
+                218.34,
+                265.53
+              ],
+              "row number": 5,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 78,
+                  "page number": 3,
+                  "bounding box": [
+                    191.834,
+                    251.633,
+                    196.844,
+                    262.729
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "4"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                218.34,
+                250.95,
+                286.38,
+                265.53
+              ],
+              "row number": 5,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 79,
+                  "page number": 3,
+                  "bounding box": [
+                    238.995,
+                    251.633,
+                    265.678,
+                    262.729
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "9(004)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                286.38,
+                250.95,
+                611.64,
+                265.53
+              ],
+              "row number": 5,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 80,
+                  "page number": 3,
+                  "bounding box": [
+                    287.01,
+                    251.633,
+                    521.078,
+                    262.729
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Year for Reporting Month - Valid years 2003 and 2004"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table row",
+          "row number": 6,
+          "cells": [
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                71.7,
+                236.64,
+                170.34,
+                250.95
+              ],
+              "row number": 6,
+              "column number": 1,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 81,
+                  "page number": 3,
+                  "bounding box": [
+                    72.0,
+                    237.053,
+                    95.307,
+                    248.149
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Filler"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                170.34,
+                236.64,
+                218.34,
+                250.95
+              ],
+              "row number": 6,
+              "column number": 2,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 82,
+                  "page number": 3,
+                  "bounding box": [
+                    189.312,
+                    237.053,
+                    199.358,
+                    248.149
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "24"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                218.34,
+                236.64,
+                286.38,
+                250.95
+              ],
+              "row number": 6,
+              "column number": 3,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 83,
+                  "page number": 3,
+                  "bounding box": [
+                    237.912,
+                    237.053,
+                    266.86,
+                    248.149
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "X(024)"
+                }
+              ]
+            },
+            {
+              "type": "table cell",
+              "pdfua_tag": "TD",
+              "page number": 3,
+              "bounding box": [
+                286.38,
+                236.64,
+                611.64,
+                250.95
+              ],
+              "row number": 6,
+              "column number": 4,
+              "row span": 1,
+              "column span": 1,
+              "kids": [
+                {
+                  "type": "paragraph",
+                  "pdfua_tag": "P",
+                  "id": 84,
+                  "page number": 3,
+                  "bounding box": [
+                    287.001,
+                    237.053,
+                    310.307,
+                    248.149
+                  ],
+                  "font": "TimesNewRoman,Bold",
+                  "font size": 10.02,
+                  "text color": "[0.0, 0.0, 0.0]",
+                  "content": "Filler"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "Send test files on CDs to: Division of Quality Coordination and Data Distribution Attn: Robyn Thomas Mailstop N1-15-03 7500 Security Blvd. Baltimore, MD 21244-1850 Please enclose a cover letter indicating that this is a test file for the drug card program, and include the name and contact information for your technical contact.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        84.645,
+        507.792,
+        222.134
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}

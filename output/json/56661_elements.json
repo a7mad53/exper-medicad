@@ -1,0 +1,896 @@
+{
+  "id": "56661",
+  "elements": [
+    {
+      "id": 14,
+      "type": "caption",
+      "text": "DEPARTMENT OF HEALTH AND HUMAN SERVICES Centers for Medicare & Medicaid Services 7500 Security Boulevard, Mail Stop S2-26-12 Baltimore, MD 21244-1850",
+      "page": 1,
+      "bbox": [
+        72.0,
+        714.807,
+        287.217,
+        755.86
+      ],
+      "linked content id": 15,
+      "font": "TimesNewRoman",
+      "font size": 9.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 13,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        404.2,
+        705.5,
+        535.0,
+        757.7
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD050715_images/imageFile1.png"
+    },
+    {
+      "id": 15,
+      "type": "image",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        74.5,
+        690.0,
+        537.5,
+        698.05
+      ],
+      "pdfua_tag": "Figure",
+      "source": "SMD050715_images/imageFile2.png"
+    },
+    {
+      "id": 16,
+      "type": "heading",
+      "text": "SMD# 15-001 ACA# 32",
+      "page": 1,
+      "bbox": [
+        324.0,
+        645.036,
+        393.6,
+        674.832
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 17,
+      "type": "paragraph",
+      "text": "May 07, 2015",
+      "page": 1,
+      "bbox": [
+        72.0,
+        604.964,
+        138.84,
+        618.253
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 19,
+      "type": "paragraph",
+      "text": "Dear State Medicaid Director:",
+      "page": 1,
+      "bbox": [
+        72.0,
+        535.964,
+        216.816,
+        549.253
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 18,
+      "type": "paragraph",
+      "text": "Re: Affordable Care Act’s Amendments to the Spousal Impoverishment Statute",
+      "page": 1,
+      "bbox": [
+        324.0,
+        562.236,
+        532.908,
+        592.032
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 20,
+      "type": "paragraph",
+      "text": "This letter provides guidance to states on implementation of section 2404 of the Affordable Care Act which amended section 1924 of the Social Security Act (the Act) (“Protection for Recipients of Home and Community-Based Services Against Spousal Impoverishment”).",
+      "page": 1,
+      "bbox": [
+        72.0,
+        480.764,
+        536.988,
+        521.653
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 21,
+      "type": "heading",
+      "text": "Background",
+      "page": 1,
+      "bbox": [
+        72.0,
+        451.836,
+        135.432,
+        467.832
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 22,
+      "type": "paragraph",
+      "text": "Section 1924 of the Act requires the use of special financial eligibility rules, generally referred to as the “spousal impoverishment” rules, for certain married Medicaid applicants and beneficiaries who need or receive long-term services and supports (LTSS). Prior to enactment of section 1924, married individuals requiring Medicaid-covered LTSS were commonly faced with either forgoing services or leaving the spouse still living at home with little income or resources. The spousal provisions were enacted in 1988 to address this issue. In determining the eligibility of married applicants for Medicaid coverage of care in a medical institution, nursing facility or, at state option, home and community-based services provided under section 1915 waivers, states were required to exclude a certain share of the couple’s income and resources.1 Section 2404 of the Affordable Care Act amended section 1924, for the five-year period beginning January 1, 2014, to require states to apply the spousal impoverishment rules to additional individuals receiving LTSS. This guidance describes how states would apply the statute in making Medicaid eligibility determinations.",
+      "page": 1,
+      "bbox": [
+        72.0,
+        259.964,
+        538.32,
+        438.853
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 23,
+      "type": "heading",
+      "text": "Definition of an Institutionalized Spouse",
+      "page": 1,
+      "bbox": [
+        72.0,
+        231.036,
+        278.208,
+        247.032
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 24,
+      "type": "paragraph",
+      "text": "The spousal rules apply to married individuals who meet the definition of an “institutionalized spouse” in section 1924(h) (1). Prior to the Affordable Care Act, states were required to include in this definition all married individuals actually in institutions, and had the option to include individuals described in section 1902(a)(10)(A)(ii)(VI) of the Act, referred to as the “217” category,2 which is composed of individuals who, in the absence of home and community-based",
+      "page": 1,
+      "bbox": [
+        72.0,
+        149.684,
+        534.72,
+        218.053
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 26,
+      "type": "list",
+      "text": "",
+      "page": 1,
+      "bbox": [
+        72.0,
+        72.366,
+        431.229,
+        119.294
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "next list id": 35,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            95.286,
+            431.229,
+            119.294
+          ],
+          "font": "TimesNewRoman",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "1 For the 2015 standards, see http://medicaid.gov/medicaid-chip-program-information/bytopics/eligibility/downloads/2015-ssi-and-spousal-impoverishment-standards.pdf.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 1,
+          "bounding box": [
+            72.0,
+            72.366,
+            351.899,
+            84.854
+          ],
+          "font": "TimesNewRoman",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "2 The reference is based on its regulatory citation, 42 C.F.R. §435.217",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "type": "paragraph",
+      "text": "services provided through a 1915 waiver, would require care in an institutional setting and who would generally not qualify for Medicaid under other categories.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        692.804,
+        532.56,
+        719.893
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 29,
+      "type": "paragraph",
+      "text": "The Affordable Care Act amended section 1924(h)(1) to require, for the five-year period beginning January 1, 2014, that states include in the definition of an “institutionalized spouse” married individuals who are “eligible for medical assistance for home and community-based services provided under subsection (c), (d), or (i) of section 1915, under a waiver approved under section 1115, or who [are] eligible for such medical assistance by reason of being determined eligible under section 1902(a)(10)(C) or by reason of section 1902(f) or otherwise on the basis of a reduction of income based on costs incurred for medical or other remedial care, or who is eligible for medical assistance for home and community-based attendant services and supports under section 1915(k). . . . ''",
+      "page": 2,
+      "bbox": [
+        72.0,
+        554.804,
+        539.196,
+        680.076
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 30,
+      "type": "paragraph",
+      "text": "The new definition eliminates the discrete reference to the 217 category and applies to all married individuals eligible for home and community-based services (HCBS) delivered through 1915(c) waivers, 1915(i) or (k) state plan benefits, or section 1115 waivers who are married to a spouse who is not in a medical institution or nursing facility.3 Also included are those who qualify through a spend down, either as medically needy or categorically needy in a 209(b) state. This expanded definition (hereafter “new definition”) means that states must apply the spousal rules to Medicaid applicants who historically have not had their eligibility determined under these rules.",
+      "page": 2,
+      "bbox": [
+        72.0,
+        430.604,
+        536.76,
+        540.493
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 31,
+      "type": "heading",
+      "text": "Individuals eligible for 1915(c), (i) and (k) Services",
+      "page": 2,
+      "bbox": [
+        72.0,
+        401.676,
+        330.588,
+        417.672
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 32,
+      "type": "paragraph",
+      "text": "As a result of the new definition, section 1924(a) (1) requires states to apply the spousal impoverishment rules in determining eligibility for married Medicaid applicants who are eligible for services under 1915(c), (i) or (k), are married to a spouse who is not in a medical institution or nursing facility and are likely to require such services for at least 30 consecutive days. For married individuals who may meet the eligibility requirements for a category to which 1915(i) or (k) benefits are available in the state, or which is included in an approved 1915(c) waiver, we interpret the statute to result in application of the spousal eligibility rules to those who meet the coverage requirements for such services. Thus, the state would determine Medicaid eligibility and also make an assessment that the applicant satisfies other criteria for receipt of services under 1915(c), (i) or (k).",
+      "page": 2,
+      "bbox": [
+        72.0,
+        251.204,
+        537.876,
+        388.693
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 33,
+      "type": "paragraph",
+      "text": "For example, a married Medicaid applicant receives Social Security Disability Insurance (SSDI) benefits (and not Supplemental Security Income). The only non-institutional optional category covered in the state plan that includes people with disabilities is the “aged and disabled” (A/D) poverty level category (authorized under section 1902(a)(10)(A)(ii)(X) of the Act). The state has included the A/D poverty level category in an approved 1915(c) waiver, and the individual requests HCBS at application. The state would evaluate the individual’s eligibility for the A/D category using the spousal eligibility rules if the individual meets the criteria for the waiver. Applying spousal eligibility rules would mean counting only the applicant’s income and",
+      "page": 2,
+      "bbox": [
+        72.0,
+        127.004,
+        536.148,
+        236.893
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 35,
+      "type": "list",
+      "text": "",
+      "page": 2,
+      "bbox": [
+        71.994,
+        72.361,
+        527.814,
+        108.42
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 26,
+      "next list id": 44,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 2,
+          "bounding box": [
+            71.994,
+            72.361,
+            527.814,
+            108.42
+          ],
+          "font": "Calibri",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "3 The new definition includes HCBS provided under section 1915(d) waivers. As we noted in our final regulation on HCBS waivers and state plan benefits, no state presently operates a section 1915(d) waiver. See 79 Fed. Reg. 2948, 2956. (January 16, 2014). For brevity, references to section 1915(d) are therefore omitted.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "type": "paragraph",
+      "text": "comparing that income to a household of one for income eligibility for the category, and removing the community spouse’s resource allowance (CSRA) from the total combined resources of the spouses in the individual’s resource eligibility determination. Similarly, if the same applicant could not receive 1915(c) services because the applicant does not meet the targeting criteria for a 1915(c) waiver operating in the state, but is eligible for an approved 1915(i) benefit available under the state plan, spousal eligibility rules would apply to the applicant’s eligibility determination. In either case, the individual would be enrolled in the A/D poverty level category if eligible using spousal eligibility rules, provided that the individual is determined to need the relevant HCBS as part of the underlying eligibility determination. Eligibility for the HCBS described in the new definition is the basis for using spousal eligibility rules. (See below the discussion on “Determining Eligibility for HCBS.”)",
+      "page": 3,
+      "bbox": [
+        72.0,
+        568.604,
+        538.776,
+        719.893
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 38,
+      "type": "paragraph",
+      "text": "The new definition of an institutionalized spouse also specifically includes married individuals eligible for HCBS by reason of section 1902(a)(10)(C) (medically needy), or through a spend down in a 209(b) state.4 Thus, such married individuals with income above the threshold for any optional state plan categories in a state that covers the medically needy, or above the categorically needy standard in a 209(b) state, should be permitted the option to spend down to qualify, and the community spouse’s income and community spouse’s resource allowance (CSRA) would not be deemed available to the individual for the purpose of spend down.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        458.204,
+        535.8,
+        554.293
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 39,
+      "type": "paragraph",
+      "text": "For example, if the married applicant is determined, based on the separation of income mandated by the spousal eligibility rules, to have income above the poverty level and the state covers the medically needy, the statute requires that the individual be permitted to spend down to the state’s medically needy income level (MNIL), based on the difference between the individual’s income and the MNIL for a one-person household. In addition, no part of the CSRA would be deemed available to the individual in the resource eligibility determination. If the individual qualifies on this basis, the individual would be eligible for coverage of all services provided under the state plan to his or her medically needy group.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        334.004,
+        537.828,
+        443.893
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 40,
+      "type": "heading",
+      "text": "Determining Eligibility for HCBS",
+      "page": 3,
+      "bbox": [
+        72.0,
+        305.076,
+        244.392,
+        321.072
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 41,
+      "type": "paragraph",
+      "text": "As described above, an individual must be eligible for HCBS provided under specified sections of the statute for the spousal eligibility rules to apply. We interpret this to mean that an individual who would meet the nonfinancial eligibility requirements for any new HCBS referenced in the new definition that is covered in the state would be “eligible for medical assistance for home and community-based services . . .” within the meaning of the statute. This means that a state would determine a married applicant’s need for the relevant HCBS within the underlying Medicaid eligibility process in order to determine if spousal eligibility rules apply.",
+      "page": 3,
+      "bbox": [
+        72.0,
+        196.004,
+        532.848,
+        292.093
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 42,
+      "type": "paragraph",
+      "text": "The determination of need for HCBS would be triggered when a married applicant requests HCBS coverage offered under the state plan. States should permit applicants a method of requesting such HCBS coverage. This could be done through a supplemental form that asks applicants if they need HCBS, or a process whereby written or verbal requests for HCBS are",
+      "page": 3,
+      "bbox": [
+        72.0,
+        127.004,
+        516.528,
+        181.693
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 44,
+      "type": "list",
+      "text": "",
+      "page": 3,
+      "bbox": [
+        72.0,
+        72.358,
+        514.854,
+        107.774
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 1,
+      "previous list id": 35,
+      "next list id": 63,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 3,
+          "bounding box": [
+            72.0,
+            72.358,
+            514.854,
+            107.774
+          ],
+          "font": "TimesNewRoman",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "4 Under section 1902(f) of the Act, and 42 C.F.R. §435.121, 209(b) states must permit individuals applying for Medicaid on the basis of being aged, blind or disabled to reduce their available income by incurred medical expenses, even if the state does not provide medically needy coverage to these groups.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "type": "paragraph",
+      "text": "acknowledged and used to determine whether spousal impoverishment rules should apply. The single streamlined application contains a question regarding whether an applicant has any health conditions that cause limitations in activities, and many states have questions in their nonmodified adjusted gross income (MAGI) applications that solicit information from applicants on whether they need assistance with activities of daily living. Affirmative answers to these questions by married applicants would be the most practical basis for proceeding to evaluate whether the applicants meet the criteria for the relevant HCBS.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        623.804,
+        534.72,
+        719.893
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 47,
+      "type": "paragraph",
+      "text": "States would perform the evaluation of the need for HCBS with respect to the services for which an applicant may be eligible under the state plan or the state’s approved waivers. For example, where a state covers 1915(i) services and operates a 1915(c) waiver, and a married applicant who indicates a need for HCBS does not meet the targeting criteria for the state’s 1915(i) benefit, the state would limit its HCBS assessment to whether the individual meets the waiver’s clinical standard (assuming the individual meets the targeting criteria for the waiver).",
+      "page": 4,
+      "bbox": [
+        72.0,
+        527.204,
+        539.04,
+        609.493
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 48,
+      "type": "paragraph",
+      "text": "Importantly, for those eligible through use of the spousal eligibility rules based on their need for HCBS, the statute does not require that they actually receive the HCBS for which they are eligible. While the discrete HCBS-related eligibility categories—the 217 category and the 1915(i)-related category described in section 1902(a)(10)(A)(ii)(XXII)—generally impose actual receipt of 1915(c) or (i) services as an eligibility condition, the new definition explicitly applies to individuals “eligible for” the relevant HCBS.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        430.604,
+        537.456,
+        512.893
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 49,
+      "type": "paragraph",
+      "text": "For example, where an applicant meets the financial eligibility requirements for the A/D poverty level category by application of spousal eligibility rules based on meeting a 1915(c) clinical standard (as in one of the examples described above), the individual would be enrolled in the A/D poverty level category even if the individual will not receive 1915(c) services upon enrollment because there is a waiting list for the waiver. If, however, an individual who is eligible under spousal eligibility rules based on a need for HCBS is later determined not to meet the coverage requirements for 1915(c), (i) or (k) services, the individual’s financial eligibility would be re-determined using the standard methodology that applies to the category in which the individual is enrolled.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        292.604,
+        537.888,
+        416.293
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 50,
+      "type": "paragraph",
+      "text": "Alternatively, however, because states are generally required in the application process to collect information on the income and, where applicable, resources of a Medicaid applicant’s spouse, regardless of whether spousal eligibility rules are applied, the state may enroll the individual without screening the applicant’s need for HCBS if it can determine that a married applicant potentially in need of HCBS is eligible for Medicaid even if the spouse’s income and resources are deemed available.",
+      "page": 4,
+      "bbox": [
+        72.0,
+        196.004,
+        537.096,
+        278.293
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 51,
+      "type": "heading",
+      "text": "Application of Spousal Rules to Section 1115 Waivers",
+      "page": 4,
+      "bbox": [
+        72.0,
+        167.076,
+        345.588,
+        183.072
+      ],
+      "pdfua_tag": "H1",
+      "level": "Doctitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 52,
+      "type": "paragraph",
+      "text": "As mentioned above, the new statutory definition of an institutionalized spouse includes individuals eligible to receive HCBS under a section 1115 waiver. The provision does not specifically define the type of HCBS for which a married section 1115 applicant must be eligible. In each of the other HCBS examples identified in the new definition—1915(c), (i) and (k)—an eligible individual who meets the nonfinancial requirements for coverage is potentially",
+      "page": 4,
+      "bbox": [
+        72.0,
+        85.604,
+        531.48,
+        154.093
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 54,
+      "type": "paragraph",
+      "text": "eligible for a multiple-service HCBS package. In the context of section 1915(c) waivers and the 1915(k) benefit, an individual is only eligible for the coverage if he or she would otherwise be institutionalized in the absence of the HCBS.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        679.004,
+        531.408,
+        719.893
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 55,
+      "type": "paragraph",
+      "text": "We interpret the statute’s reference to HCBS provided under a section 1115 waiver to apply to HCBS in which: a) an individual who meets a clinical eligibility standard is potentially eligible for a multi-service benefit package of the type authorized under 1915(c), (i), or (k); or b) an individual is eligible for coverage of a service or services of the type provided under 1915(c), (i) or (k) where the individual demonstrates that, in the absence of such service(s), the individual would otherwise require the level of care provided in an institution. In either case, where a married individual is seeking coverage for such HCBS under a section 1115 waiver and is subject to an income and asset test, the spousal eligibility rules would apply. The applicant’s need for HCBS would be determined in the eligibility process in the same manner described above.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        527.204,
+        537.876,
+        664.693
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 56,
+      "type": "heading",
+      "text": "Section 1924 and the Post-eligibility Treatment of Income",
+      "page": 5,
+      "bbox": [
+        72.0,
+        498.276,
+        366.288,
+        514.272
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 57,
+      "type": "paragraph",
+      "text": "Section 1924 imposes both eligibility and post-eligibility rules. The post-eligibility rules, or post-eligibility treatment-of-income (PETI) rules, require that a state Medicaid agency’s payment for institutional and HCBS waiver services be reduced by the amount of available income a beneficiary has after certain deductions are made. Required deductions include a personal needs allowance, an amount for the maintenance needs of the individual’s spouse and family, and certain other deductions.5 Under these regulations, when spousal rules apply to individuals subject to PETI, the amount deducted from the beneficiary’s income for the community spouse and family must be determined based in accordance with the formula mandated by section 1924(d).",
+      "page": 5,
+      "bbox": [
+        72.0,
+        361.604,
+        539.376,
+        485.293
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 58,
+      "type": "paragraph",
+      "text": "These regulations apply only to HCBS waiver enrollees eligible under the 217 category.6 By virtue of the new statutory definition, for married individuals who are enrolled in the 217 category, states are required to deduct in the PETI determination, for the maintenance needs of a community spouse and family members, the amounts required under section 1924(d). Additionally, for all section 1115 waiver participants who are subject to PETI rules, all married individuals must have the deductions for the community spouse and family members calculated under section 1924(d).",
+      "page": 5,
+      "bbox": [
+        72.0,
+        251.204,
+        534.768,
+        349.285
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 59,
+      "type": "paragraph",
+      "text": "For all other individuals whose eligibility is determined using the spousal rules of section 1924 on the basis of the new definition of an institutionalized spouse, section 1924’s PETI rules will not be applied because these individuals are not subject to PETI rules.",
+      "page": 5,
+      "bbox": [
+        72.0,
+        196.004,
+        527.88,
+        236.893
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 60,
+      "type": "heading",
+      "text": "The New Definition of an “Institutionalized Spouse” and MAGI",
+      "page": 5,
+      "bbox": [
+        72.0,
+        167.076,
+        398.028,
+        183.072
+      ],
+      "pdfua_tag": "H1",
+      "level": "Subtitle",
+      "heading level": 1,
+      "font": "TimesNewRomanPS-BoldMT",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 61,
+      "type": "paragraph",
+      "text": "Because 217 category enrollees are the only HCBS beneficiaries subject to PETI rules under current regulations, and as the 217 category is exempt from MAGI per 42 C.F.R. §435.603(j)(4), section 1924’s PETI rules are not relevant for individuals whose eligibility is based on MAGI",
+      "page": 5,
+      "bbox": [
+        72.0,
+        113.204,
+        536.4,
+        154.093
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 63,
+      "type": "list",
+      "text": "",
+      "page": 5,
+      "bbox": [
+        72.0,
+        72.362,
+        518.5,
+        107.774
+      ],
+      "pdfua_tag": "L",
+      "level": "1",
+      "numbering style": "arabic numbers",
+      "number of list items": 2,
+      "previous list id": 44,
+      "list items": [
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            95.286,
+            305.147,
+            107.774
+          ],
+          "font": "TimesNewRoman",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "5 See 42 C.F.R. §435.700 et seq., and 42 C.F.R. §435.832.",
+          "kids": []
+        },
+        {
+          "type": "list item",
+          "pdfua_tag": "LI",
+          "page number": 5,
+          "bounding box": [
+            72.0,
+            72.362,
+            518.5,
+            96.374
+          ],
+          "font": "TimesNewRoman",
+          "font size": 9.96,
+          "text color": "[0.0, 0.0, 0.0]",
+          "content": "6 We have also authorized application of PETI rules to section 1115 waiver participants receiving HCBS whose financial eligibility determinations are effectively identical to 217 financial eligibility determinations.",
+          "kids": []
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "type": "paragraph",
+      "text": "even if receiving HCBS. Likewise, because MAGI individuals may not be subject to a resource test, the CSRA is also not relevant for MAGI individuals. For a married Medicaid applicant potentially eligible for HCBS and being screened for a MAGI category, only section 1924’s mandatory separation of income between spouses could be implicated. However, we have concluded that section 1924’s income deeming rules do not effectuate a change in the definition of a MAGI household described in our regulations at §435.603(f), under which a married individual’s household includes his or her spouse if the spouses file their tax returns jointly or are living together.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        610.004,
+        539.808,
+        719.893
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 66,
+      "type": "paragraph",
+      "text": "Therefore, states should screen a married applicant subject to MAGI rules under the MAGI household rules of §435.603(f) and enroll the applicant if he or she is eligible. If the individual is not eligible and requests HCBS coverage, the instructions provided above, under “Determining Eligibility for HCBS,” will apply. Implementation Considerations The change to section 1924’s definition of an institutionalized spouse became effective January 1, 2014. This change affects initial eligibility determinations and in some circumstances redeterminations of eligibility. States that have not already done so should begin work on conforming their eligibility practices for married individuals potentially in need of HCBS as soon as possible. We are available to provide technical assistance to states to facilitate implementation of eligibility policies consistent with the statute in light of this guidance. If you have questions about this guidance, please contact Gene Coffey at 410-786-2234, or gene.coffey@cms.hhs.gov, or contact your SOTA team lead.",
+      "page": 6,
+      "bbox": [
+        72.0,
+        375.404,
+        537.588,
+        595.693
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 70,
+      "type": "paragraph",
+      "text": "cc: National Association of Medicaid Directors National Academy for State Health Policy National Governors Association American Public Human Services Association Association of State and Territorial Health Officials Council of State Governments",
+      "page": 6,
+      "bbox": [
+        72.0,
+        85.604,
+        321.348,
+        264.493
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 68,
+      "type": "paragraph",
+      "text": "Sincerely, /s/",
+      "page": 6,
+      "bbox": [
+        346.8,
+        320.204,
+        395.04,
+        361.093
+      ],
+      "pdfua_tag": "P",
+      "level": "2",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    },
+    {
+      "id": 69,
+      "type": "paragraph",
+      "text": "Vikki Wachino Director",
+      "page": 6,
+      "bbox": [
+        346.8,
+        278.804,
+        420.48,
+        305.893
+      ],
+      "pdfua_tag": "P",
+      "font": "TimesNewRoman",
+      "font size": 12.0,
+      "text color": "[0.0, 0.0, 0.0]"
+    }
+  ]
+}
